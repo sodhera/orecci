@@ -2,7 +2,7 @@
 
 The closest alternative is an online Toastmasters club, which you can join from home. Without a club, combine two things: frequent private practice out loud (a speaking app, recording yourself, or a friend) and occasional live audiences (an improv or speaking class, a work meeting, a private coach). No single option replaces everything a club gives you, so pick by what you're missing.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/toastmasters-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/toastmasters-alternatives/
 
 ## What a Toastmasters club actually gives you
 

@@ -2,7 +2,7 @@
 
 Op je eerste werkdag stel je je voor in drie zinnen: je naam, je functie en team, en één ding over waar je vandaan komt of wat je hiervoor deed. Stel daarna een vraag aan de ander, zoals 'Hoelang werk jij hier al?' Bij de lunch en de koffieautomaat volgen de echte gesprekken; daar vraag je vooral, en luister je naar hoe het hier gaat.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/first-day-at-work/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/first-day-at-work/
 
 ## Je voorstelzin van vijftien seconden
 

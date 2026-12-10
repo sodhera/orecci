@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Chúng tôi là ai
 
-Speaking Coach do Sodhera Intelligence Private Limited phát triển; công ty còn phát hành một số ứng dụng khác, bạn có thể xem trên [orecci.com](/). Ứng dụng có trên [App Store](https://apps.apple.com/app/id6767124039) và [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), và có thêm phần nhận xét giọng nói miễn phí ngay trong ChatGPT.
+Speaking Coach do Sodhera Intelligence Private Limited phát triển; công ty còn phát hành một số ứng dụng khác, bạn có thể xem trên [apps.sodhera.com](/). Ứng dụng có trên [App Store](https://apps.apple.com/app/id6767124039) và [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), và có thêm phần nhận xét giọng nói miễn phí ngay trong ChatGPT.
 
 ## Speaking Coach bằng tiếng Việt
 

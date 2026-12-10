@@ -2,7 +2,7 @@
 
 Przywództwo bez stanowiska to sytuacja, w której wziąłeś na siebie coś, czego nikt ci nie kazał, i inni poszli za tobą: wdrożyłeś nową osobę, zorganizowałeś rozwiązanie problemu, przekonałeś zespół do zmiany. Opowiedz jedną taką historię: co zauważyłeś, jak przekonałeś innych, co się zmieniło i jak to wygląda dziś.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Przywództwo to nie stanowisko
 

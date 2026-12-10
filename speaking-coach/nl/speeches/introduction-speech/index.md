@@ -2,7 +2,7 @@
 
 Een goede aankondiging van een spreker duurt 30 tot 60 seconden en beantwoordt drie vragen: waarom dit onderwerp ertoe doet voor dit publiek, waarom juist deze persoon erover komt praten en wat mensen eraan hebben. Noem de naam van de spreker als laatste, zet zelf het applaus in en blijf bij het spreekgestoelte tot de spreker er is.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/speeches/introduction-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/introduction-speech/
 
 ## Je taak in één zin
 

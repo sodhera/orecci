@@ -2,7 +2,7 @@
 
 Bank teller interviews test three things: that you are careful with cash, that you will follow procedure when something looks wrong, and that you can talk to customers about fees and products without sounding pushy. Give answers that show the steps you would take, who you would tell, and how you would keep the customer on side.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/bank-teller/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/bank-teller/
 
 ## What the branch manager is listening for
 

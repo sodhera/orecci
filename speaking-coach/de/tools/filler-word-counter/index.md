@@ -2,7 +2,7 @@
 
 Drück auf Start, sprich eine Minute lang über irgendetwas und drück auf Stopp: Der Zähler zeigt, wie viele Füllwörter du benutzt hast, und markiert jedes einzelne im Transkript. Du kannst auch einen fertigen Text einfügen. Alles läuft in deinem Browser, ohne Anmeldung.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/filler-word-counter/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/filler-word-counter/
 
 ## So funktioniert es
 

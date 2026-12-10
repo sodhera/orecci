@@ -2,7 +2,7 @@
 
 Receptionist interviews test how you greet people, what you do when the phone rings while someone is standing at the desk, how you stay polite with a rude caller and how you juggle several small tasks. The interview itself is part of the test, so answer warmly and clearly, and include the exact words you would say at the desk.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/receptionist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/receptionist/
 
 ## You're being interviewed as the first voice of the company
 

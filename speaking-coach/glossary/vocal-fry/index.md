@@ -2,7 +2,7 @@
 
 Vocal fry, also called creaky voice or glottal fry, is the low, crackling or popping sound your voice makes at the very bottom of its pitch range, usually on the last word of a sentence. Almost everyone does it sometimes. When you speak on calls or to a room, it matters because the creaky part is quieter, so the ends of your sentences, often where the key word sits, can be harder to hear.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/vocal-fry/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/vocal-fry/
 
 ## Meaning
 

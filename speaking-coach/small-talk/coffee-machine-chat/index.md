@@ -2,7 +2,7 @@
 
 At the office coffee machine, say hi, make a quick comment about the day or the machine, and ask one easy question, like 'Busy morning?' or 'Any plans for the weekend?'. Keep it to the time it takes to make your drinks, then leave with a friendly line such as 'Good luck with the rest of the day.'
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/coffee-machine-chat/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/coffee-machine-chat/
 
 ## The shape of a coffee machine chat
 

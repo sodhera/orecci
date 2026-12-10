@@ -2,7 +2,7 @@
 
 Kimseyi tanımadığın bir partiye başlangıçtan kısa süre sonra git, önce ev sahibini bul ve seni bir kişiyle tanıştırmasını iste. Sonra ikram ya da içecek masasının yakınında dur, tek başına duran birine ya da açık duran iki kişiye yaklaş ve “Ev sahibini nereden tanıyorsun?” diye başla. Bu soru neredeyse her partide işe yarar.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/party-where-you-know-no-one/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/party-where-you-know-no-one/
 
 ## Geç değil, erken git
 

@@ -2,7 +2,7 @@
 
 A case interview gives you a business problem, such as falling profits or whether to enter a market, and asks you to solve it out loud with the interviewer. You clarify the goal, lay out a structure, ask for the data you need, work through the numbers aloud, and end with a recommendation stated first, backed by two or three reasons, risks and next steps.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/case-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/case-interview/
 
 ## What a case interview tests
 

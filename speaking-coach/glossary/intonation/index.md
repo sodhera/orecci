@@ -2,7 +2,7 @@
 
 Intonation is the rise and fall of your pitch across a sentence: the melody of speech. It tells listeners what your words alone don't, such as whether you're stating or asking, finished or still going, sure or unsure, and which word matters most. In English, a falling pitch at the end usually signals a statement, and a rising pitch often signals a yes/no question.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/intonation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/intonation/
 
 ## Meaning
 

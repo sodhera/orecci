@@ -2,7 +2,7 @@
 
 A birthday toast should take 30 to 90 seconds: get everyone's attention, say one specific thing about the birthday person (a quick story or a quality you love), add a wish for the year ahead, and raise your glass with their name. One true detail is all it takes; a birthday dinner isn't the place for a long speech.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/birthday-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/birthday-toast/
 
 ## The 4-beat birthday toast
 

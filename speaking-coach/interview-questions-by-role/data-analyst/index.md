@@ -2,7 +2,7 @@
 
 Data analyst interviews ask you to walk through an analysis from question to decision, explain a finding to someone who doesn't read charts, describe how you handled messy data and talk through a SQL query or spreadsheet in plain words. The skill being tested is explanation: lead with the business question and the answer, then show only as much method as the listener needs.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/data-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/data-analyst/
 
 ## The job is explaining, so the interview is too
 

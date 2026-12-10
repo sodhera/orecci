@@ -2,7 +2,7 @@
 
 Executive presence is a loose term for the impression that someone is ready to lead: calm under pressure, clear when they speak and worth listening to. There's no single definition, but in speaking it usually means getting to the point, sounding sure without overclaiming, handling tough questions calmly and being comfortable with a pause.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/executive-presence/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/executive-presence/
 
 ## Speaking behaviours usually linked to it
 

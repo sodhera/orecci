@@ -2,7 +2,7 @@
 
 Un buon discorso del testimone dura 3–5 minuti, cioè circa 400–700 parole, e segue cinque passi: chi sei e come conosci lo sposo, una o due storie che mostrano com'è davvero, il momento in cui lui ha incontrato la sposa, qualche parola per lei e un brindisi agli sposi. Le battute devono far ridere anche la nonna, e gli aneddoti dell'addio al celibato restano all'addio al celibato.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/best-man-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/best-man-speech/
 
 ## Chi parla e quando
 

@@ -2,7 +2,7 @@
 
 UX designer interviews test how you think out loud. Expect to present one or two case studies, describe research that changed your design, explain how you work with engineers when something can't be built, and solve a whiteboard or design challenge live. Answer with the decisions you made, the evidence behind them and what you would do differently.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/ux-designer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/ux-designer/
 
 ## Where UX candidates lose points
 

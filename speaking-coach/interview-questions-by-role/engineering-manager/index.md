@@ -2,7 +2,7 @@
 
 Engineering manager interviews test how you build and run a team, not how you code: how you hire, how you handle someone who is struggling, how you trade technical debt against features and how you grow senior engineers. Answer each with one real person or decision, say what you did week by week, and end with the outcome for the team.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/engineering-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/engineering-manager/
 
 ## What these interviews are really checking
 

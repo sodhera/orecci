@@ -2,7 +2,7 @@
 
 Non dire un tratto di carattere («sono molto empatico»): lo dicono tutti. Trova la combinazione di due o tre cose che hai insieme e che pochi altri candidati avranno, per esempio un'esperienza di settore più una competenza tecnica più una lingua, e spiega in una frase perché serve proprio a questo ruolo.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-makes-you-unique/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-makes-you-unique/
 
 ## Perché i tratti di carattere non bastano
 

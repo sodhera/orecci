@@ -2,7 +2,7 @@
 
 Podaj przedział w złotych brutto miesięcznie, w którym dolna granica to kwota, z którą naprawdę możesz przyjść, a górna jest o 10–20 procent wyżej. Zaznacz formę umowy („na umowie o pracę”) i jedno zdanie uzasadnienia. Jeśli firma podała widełki, odnieś się do nich zamiast wymyślać własne.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-are-your-salary-expectations/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-are-your-salary-expectations/
 
 ## Co się zmieniło: widełki przed rozmową
 

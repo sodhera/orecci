@@ -2,7 +2,7 @@
 
 Elige dos o tres fortalezas que el puesto necesite de verdad, nómbralas con palabras concretas y respalda cada una con una prueba corta: algo que hiciste y lo que pasó. Una fortaleza sin ejemplo es solo un adjetivo, y palabras como «proactivo» o «trabajo en equipo» ya no dicen nada por sí solas.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-are-your-strengths/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-are-your-strengths/
 
 ## Qué buscan con esta pregunta
 

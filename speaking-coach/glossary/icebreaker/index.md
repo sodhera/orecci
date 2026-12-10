@@ -2,7 +2,7 @@
 
 An icebreaker (also written ice breaker) is a short question, activity or remark that gets people who don't know each other well talking, so the first minutes feel less stiff. It is used at the start of meetings, classes, parties and dates. A good one takes under a minute per person, is easy for anyone to answer and doesn't push anyone to share something personal.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/icebreaker/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/icebreaker/
 
 ## What icebreaker means
 

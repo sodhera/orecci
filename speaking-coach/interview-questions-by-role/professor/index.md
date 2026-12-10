@@ -2,7 +2,7 @@
 
 Faculty and lecturer interviews test whether you can explain your research to people outside your subfield, show how you actually teach, run a teaching demo that engages students and contribute to the department beyond your own work. Prepare a 30-second and a two-minute version of your research, tie your teaching philosophy to one real course, and be specific about the service you'd take on.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/professor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/professor/
 
 ## The parts of a faculty interview
 

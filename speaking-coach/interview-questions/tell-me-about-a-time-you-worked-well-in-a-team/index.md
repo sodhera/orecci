@@ -2,7 +2,7 @@
 
 Tell one story about a team result, but make it clear what you did inside it. Use STAR: a sentence on the team and goal, your specific part, the two or three things you did that helped others succeed, and the shared result. Say "I" for your actions and "we" for the outcome, and keep it to about 90 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## The problem with most teamwork answers
 

@@ -2,7 +2,7 @@
 
 Eine Begrüßungsrede heißt das Publikum willkommen, sagt, warum alle hier sind, nennt das Organisatorische, das die Gäste wirklich brauchen, und übergibt an die erste Rednerin oder den ersten Programmpunkt. Bei den meisten Veranstaltungen dauert sie zwei bis vier Minuten. Fang mit der Begrüßung und dem Anlass an, nicht mit einer langen Liste von Namen und Danksagungen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/speeches/welcome-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/speeches/welcome-speech/
 
 ## Was eine Begrüßungsrede leisten muss
 

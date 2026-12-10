@@ -2,7 +2,7 @@
 
 Pick the two or three things the job needs most, and for each name one specific course, project or experience from your degree that built it, with a detail that proves it. End with how you'd use them in the role. Avoid 'my degree gave me a strong foundation': name the course, the project and the result instead.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-has-your-education-prepared-you-for-this-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-has-your-education-prepared-you-for-this-job/
 
 ## What the interviewer wants to hear
 

@@ -2,7 +2,7 @@
 
 Start a conversation with something you both share right now: the place, the event, the wait, the food. Make a short comment or ask a simple question about it, then add one small thing about yourself so they have something to answer. You don't need a clever line; a friendly, ordinary one works.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-start-a-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-start-a-conversation/
 
 ## Three kinds of opener
 

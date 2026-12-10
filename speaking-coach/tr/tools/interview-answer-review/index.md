@@ -2,7 +2,7 @@
 
 12 klasik mülakat sorusundan birini seç, Konuşmaya başla düğmesine bas ve karşında görüşmeyi yapan kişi varmış gibi sesli cevap ver. Durdurduğunda dakikadaki kelime sayını, dolgu kelimelerini, uzun duraklamalarını ve dökümü görürsün; sonra aynı soruyu tekrar cevaplayıp karşılaştırırsın.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/interview-answer-review/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/interview-answer-review/
 
 ## Nasıl kullanılır
 

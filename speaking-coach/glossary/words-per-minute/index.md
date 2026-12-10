@@ -2,7 +2,7 @@
 
 Words per minute (wpm) is how many words you say in one minute, the standard measure of speaking pace. Conversational English is commonly cited at about 120 to 160 wpm, and presentations often land around 130 to 150. To find yours, count the words in a recording and divide by its length in minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/words-per-minute/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/words-per-minute/
 
 ## How to calculate it
 

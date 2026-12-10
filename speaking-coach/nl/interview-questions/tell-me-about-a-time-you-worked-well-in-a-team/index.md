@@ -2,7 +2,7 @@
 
 Vertel één verhaal over een teamresultaat, maar maak duidelijk wat jij daarin deed. Gebruik STAR: een zin over het team en het doel, jouw rol, de twee of drie dingen die je deed waardoor anderen beter konden werken, en het gezamenlijke resultaat. Zeg ‘ik’ bij je eigen acties en ‘we’ bij de uitkomst, en houd het op ongeveer 90 seconden.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Het probleem met de meeste antwoorden over samenwerken
 

@@ -2,7 +2,7 @@
 
 Wenn du dich locker vorstellst, sagst du deinen Namen, was dich mit der Person oder dem Ort verbindet, und ein kleines Detail, nach dem sie fragen kann. Dann fragst du nach ihrem Namen. Zum Beispiel: „Hallo, ich bin Marco. Ich bin gerade oben im Dritten eingezogen, aus Hamburg, und finde mich hier noch nicht so richtig zurecht. Wir kennen uns noch nicht, oder?“ Das dauert fünf Sekunden und macht dem Gegenüber die Antwort leicht.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/small-talk/introduce-yourself-to-someone-new/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/introduce-yourself-to-someone-new/
 
 ## Das ist keine Rede
 

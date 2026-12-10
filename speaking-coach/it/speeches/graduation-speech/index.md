@@ -2,7 +2,7 @@
 
 Un discorso per la consegna dei diplomi o il graduation day dura di solito 3–6 minuti e regge su un solo tema: un'idea semplice che lega i ricordi comuni a quello che vi aspetta. Apri con un momento che tutti in sala riconoscono, racconta due o tre ricordi di classe che sviluppano il tema, ringrazia in modo breve e chiudi con un invito rivolto ai compagni, non con un elenco di auguri.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/graduation-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/graduation-speech/
 
 ## In Italia: quando capita di farlo
 

@@ -2,7 +2,7 @@
 
 Als je een prijs uitreikt, zeg je waar de prijs voor staat, laat je met een of twee concrete voorbeelden zien waarom deze persoon hem verdient, en noem je daarna duidelijk de naam terwijl je het applaus inzet. Zestig tot negentig seconden is genoeg. Is de winnaar een verrassing, bewaar de naam dan tot het einde.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/speeches/award-presentation-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/award-presentation-speech/
 
 ## Jouw taak: het moment van de winnaar maken
 

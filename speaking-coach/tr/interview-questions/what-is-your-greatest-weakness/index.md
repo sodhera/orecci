@@ -2,7 +2,7 @@
 
 Gerçek ama bu işin temelini sarsmayan bir zayıflık seç, onu düzeltmek için ne yaptığını somut olarak anlat ve bir sonuçla kapat. “Mükemmeliyetçiyim” gibi kılık değiştirmiş övgülerden ve “zayıf yönüm yok” cevabından uzak dur; 45–60 saniye yeterli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/
 
 ## Bu soru neden soruluyor
 

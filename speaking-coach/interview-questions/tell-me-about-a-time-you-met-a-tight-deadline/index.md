@@ -2,7 +2,7 @@
 
 Tell one story with real timings: how much time you had, how much work there was, and the gap between them. Then spend most of the answer on how you closed the gap: how you planned the days, what you cut or simplified, and who you agreed that with. Finish with the delivery date and one number that shows the result held up.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-met-a-tight-deadline/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-met-a-tight-deadline/
 
 ## What a strong answer proves
 

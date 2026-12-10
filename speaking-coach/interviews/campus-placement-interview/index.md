@@ -2,7 +2,7 @@
 
 Campus placement drives usually have three or four rounds: an online aptitude test, sometimes a group discussion, a technical interview on your subjects and projects, and an HR interview on you, your goals and your fit. Prepare for each separately: practise aptitude daily, revise core subjects and your final-year project, and say your HR answers out loud until you can give each in about a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/campus-placement-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/campus-placement-interview/
 
 ## How a campus drive usually runs
 

@@ -2,7 +2,7 @@
 
 Nombra una o dos cosas que de verdad te motivan y que este puesto ofrece a diario, como resolver problemas, ayudar a alguien o alcanzar un objetivo, y prueba con una situación concreta en la que esa motivación te hizo trabajar mejor. Evita motivos que el puesto no da o que suenan a que solo te interesa lo que recibes.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-motivates-you/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-motivates-you/
 
 ## Qué quieren saber
 

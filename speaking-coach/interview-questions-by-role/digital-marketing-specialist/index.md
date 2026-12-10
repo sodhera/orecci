@@ -2,7 +2,7 @@
 
 Digital marketing specialist interviews test whether you can run paid campaigns that pay back, read analytics without fooling yourself, design a clean test and explain why you'd put budget in one channel over another. Answer with one real campaign: the goal, the budget, what you changed after looking at the data and the result in cost per result or revenue.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/digital-marketing-specialist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/digital-marketing-specialist/
 
 ## What digital marketing interviews check
 

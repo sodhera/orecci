@@ -2,7 +2,7 @@
 
 When a conversation goes quiet, the easiest restart is a callback: go back to something they mentioned earlier ('You said you'd just been to Porto. How was it?'). You can also comment on what's around you or ask a fresh open question. A pause of a few seconds is normal, though; not every silence needs filling.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/awkward-silence/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/awkward-silence/
 
 ## First, check: is it actually awkward?
 

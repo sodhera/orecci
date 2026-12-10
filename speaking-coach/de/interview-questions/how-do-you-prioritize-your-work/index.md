@@ -2,7 +2,7 @@
 
 Beschreib in einem Satz, nach welchen Kriterien du entscheidest, etwa Frist, Auswirkung und wer auf dich wartet, und zeig es an einem echten Arbeitstag, an dem zu viel auf einmal kam. Sag auch, wann du Rücksprache hältst: Wenn zwei Aufgaben gleich dringend sind und von verschiedenen Leuten kommen, klärst du das mit der Führungskraft, statt still allein zu entscheiden.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-do-you-prioritize-your-work/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-do-you-prioritize-your-work/
 
 ## Was hinter der Frage steckt
 

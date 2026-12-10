@@ -2,7 +2,7 @@
 
 When you meet your partner's friends, be curious about them rather than trying to impress: ask how they know your partner, what they do for fun and for a story about your partner. Laugh along with in-jokes and ask for the backstory. Spend a few minutes with each person, give your partner some space to catch up, and don't expect to fit in completely on the first night.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/meeting-your-partners-friends/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/meeting-your-partners-friends/
 
 ## What your partner's friends are really wondering
 

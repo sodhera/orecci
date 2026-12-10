@@ -2,7 +2,7 @@
 
 Donnez votre position honnête en une phrase : oui, non, ou oui sous certaines conditions. Si vous hésitez, dites que vous êtes ouvert et nommez la ou les deux choses que vous auriez besoin de savoir, comme la ville ou le calendrier. Posez la question de l'aide au déménagement comme une question pratique, pas comme une exigence, et gardez la négociation détaillée pour après l'offre.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/are-you-willing-to-relocate/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/are-you-willing-to-relocate/
 
 ## Pourquoi le recruteur pose la question
 

@@ -2,7 +2,7 @@
 
 Pharmacist interviews test your judgment when a prescription looks wrong, how you counsel patients so they actually understand, how you hold your ground with a prescriber who disagrees and how you manage your workload in retail or hospital settings. Answer with a real case, say what you checked and who you called, and show how you kept the patient safe without damaging the working relationship.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/pharmacist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/pharmacist/
 
 ## What a pharmacy manager wants to hear
 

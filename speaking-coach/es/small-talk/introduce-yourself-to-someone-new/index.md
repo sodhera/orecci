@@ -2,7 +2,7 @@
 
 Para presentarte de manera informal, di tu nombre, lo que te une a esa persona o a ese sitio y un detalle pequeño sobre el que pueda preguntarte, y después pregúntale su nombre. Por ejemplo: «Hola, soy Marcos. Me acabo de mudar al tercero; vengo de Bilbao, así que todavía no sé dónde está nada. Creo que no nos conocemos, ¿no?». Son cinco segundos y le das una respuesta fácil.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/small-talk/introduce-yourself-to-someone-new/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/introduce-yourself-to-someone-new/
 
 ## No es un discurso
 

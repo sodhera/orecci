@@ -2,7 +2,7 @@
 
 Rispondi con sincerità con quello che puoi fare davvero: «Sì, quando il lavoro lo richiede, con un minimo di preavviso» è una risposta comune e corretta. Se hai limiti fissi, come i figli da prendere a scuola o un secondo lavoro, dillo con calma e offri quello che puoi. Poi chiedi quanto spesso capitano davvero straordinari e weekend, così entrambi sapete a cosa vi state impegnando.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/are-you-willing-to-work-overtime/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/are-you-willing-to-work-overtime/
 
 ## Cosa ti stanno chiedendo davvero
 

@@ -2,7 +2,7 @@
 
 Pindutin ang Simulan magsalita, magsalita nang isang minuto, at pindutin ang Itigil para makita ang salita kada minuto mo; o i-type ang bilang ng salita at ilang minuto mo itong sinabi. Bilang gabay, karaniwang binabanggit na 120 hanggang 160 salita kada minuto ang usapan sa English, at 130 hanggang 150 sa presentation; minamarkahan ng tool na mabagal ang mas mababa sa 110 at mabilis ang lampas 170.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/pace-checker/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/pace-checker/
 
 ## Dalawang paraan para sukatin ang bilis mo
 

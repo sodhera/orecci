@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## من نحن
 
-Speaking Coach من تطوير Sodhera Intelligence Private Limited، وهي تنشر أيضًا تطبيقات أخرى تجدها على [orecci.com](/). التطبيق متاح على [App Store](https://apps.apple.com/app/id6767124039) و[Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)، وكذلك مراجعةً صوتية مجانية داخل ChatGPT.
+Speaking Coach من تطوير Sodhera Intelligence Private Limited، وهي تنشر أيضًا تطبيقات أخرى تجدها على [apps.sodhera.com](/). التطبيق متاح على [App Store](https://apps.apple.com/app/id6767124039) و[Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)، وكذلك مراجعةً صوتية مجانية داخل ChatGPT.
 
 ## Speaking Coach بالعربية
 

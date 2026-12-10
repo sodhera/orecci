@@ -2,7 +2,7 @@
 
 Supervisor interviews focus on the frontline: how you'll manage people who used to be your coworkers, how you enforce rules fairly on the floor, how you handle scheduling clashes and how you coach someone who is struggling. Answer with the exact conversation you'd have, show you treat everyone the same, and keep safety and the customer at the center.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/supervisor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/supervisor/
 
 ## What a supervisor interview is checking
 

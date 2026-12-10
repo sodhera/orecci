@@ -2,7 +2,7 @@
 
 A phone screen is a short first-round interview, usually 15 to 30 minutes by phone or video, where a recruiter checks that you match the basics before you meet the hiring team. Expect questions about your background, why you're interested, availability and salary, and expect to be judged on your voice alone.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/phone-screen/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/phone-screen/
 
 ## Questions you'll usually hear
 

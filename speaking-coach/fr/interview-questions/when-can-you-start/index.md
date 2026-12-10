@@ -2,7 +2,7 @@
 
 Donnez une réponse précise, calculée à partir de votre préavis : « J'ai un mois de préavis, je pourrais donc commencer début mars. » Si vous voulez une courte pause entre deux postes, intégrez-la dans la même phrase, comme un plan et non comme une demande d'autorisation. Montrez votre envie de commencer, mais ne proposez pas de sauter votre préavis : cela dit au recruteur comment vous le traiteriez, lui.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/when-can-you-start/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/when-can-you-start/
 
 ## Ce que la question veut vraiment dire
 

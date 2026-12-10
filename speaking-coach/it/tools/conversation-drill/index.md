@@ -2,7 +2,7 @@
 
 Leggi lo spunto, premi «Inizia a parlare» e rispondi ad alta voce in 10–30 secondi. Gli spunti allenano le tre cose che tengono viva una conversazione: fare una domanda su quello che l'altro ha appena detto, raccontare qualcosa di tuo e chiudere con garbo quando devi andare. Alla fine vedi velocità, intercalari, pause lunghe e trascrizione.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/conversation-drill/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/conversation-drill/
 
 ## Come si usa
 

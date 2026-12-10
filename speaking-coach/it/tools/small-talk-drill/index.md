@@ -2,7 +2,7 @@
 
 Leggi la frase che ti dice lo sconosciuto, premi «Inizia a parlare» e rispondi come faresti davvero, in 10–20 secondi. Una buona risposta fa tre cose: risponde, aggiunge un dettaglio tuo e restituisce una domanda. Alla fine vedi velocità, intercalari, pause lunghe e la trascrizione.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/small-talk-drill/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/small-talk-drill/
 
 ## Come si usa
 

@@ -2,7 +2,7 @@
 
 Truly free, as of November 2026: PowerPoint's Speaker Coach (free preview, English, for slide rehearsals), Huru (free mock interviews for job seekers), the free voice review on this site and in the Speaking Coach app in ChatGPT (two reviews a day, English), and visiting a Toastmasters club. Yoodli's free plan stops after 5 lifetime sessions and Interviews by AI's after 3 questions a month. Orai and Speeko are free to download, with the full apps paid.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-free-public-speaking-apps/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-free-public-speaking-apps/
 
 ## Free, free for a while, or free to download
 

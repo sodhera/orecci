@@ -2,7 +2,7 @@
 
 Escolha uma decisão que era sua, em que toda opção tinha um custo real e você não tinha todas as informações. Diga quais eram as opções, o que você sabia e o que não sabia, como escolheu e o que aconteceu. Depois assuma o resultado, inclusive a parte que deu errado. O entrevistador está avaliando o seu raciocínio diante da incerteza, não se você teve sorte.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## O que torna uma decisão "difícil" para o entrevistador
 

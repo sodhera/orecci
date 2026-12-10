@@ -2,7 +2,7 @@
 
 The CAR method answers behavioral questions in three parts: the Challenge you faced, the Action you took and the Result. It merges STAR's Situation and Task into one opening line, so answers come out shorter, about 30 to 60 seconds. Use it for phone screens, follow-up questions, quick-fire rounds and resume bullets; use STAR when the context needs explaining.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/car-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/car-method/
 
 ## CAR in one line each
 

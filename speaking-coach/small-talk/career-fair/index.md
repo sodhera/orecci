@@ -2,7 +2,7 @@
 
 At a career fair booth, open with a 20-second introduction: your name, what you study or do, what kind of role you want and one reason you're interested in this company. Then ask one or two specific questions the website doesn't answer, and close by asking about next steps and getting the recruiter's name or contact. Keep each booth visit to about three to five minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/career-fair/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/career-fair/
 
 ## What recruiters at a booth are looking for
 

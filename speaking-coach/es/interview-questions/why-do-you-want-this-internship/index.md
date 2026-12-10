@@ -2,7 +2,7 @@
 
 Responde en tres partes breves: qué quieres aprender en concreto, por qué esta empresa o este equipo es el sitio para aprenderlo y qué puedes aportar durante los meses que vas a estar. «Para ganar experiencia» lo puede decir cualquier candidato; lo que hace tuya la respuesta es nombrar el trabajo del equipo, una habilidad que quieres desarrollar y una tarea de la que podrías encargarte.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-do-you-want-this-internship/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-do-you-want-this-internship/
 
 ## Qué valora quien te entrevista
 

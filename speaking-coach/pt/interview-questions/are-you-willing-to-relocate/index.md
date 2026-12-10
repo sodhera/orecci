@@ -2,7 +2,7 @@
 
 Dê a sua posição sincera em uma frase: sim, não ou sim sob condições específicas. Se estiver em dúvida, diga que está aberto e cite as uma ou duas coisas que precisaria saber, como prazo ou cidade. Pergunte sobre ajuda com a mudança como uma dúvida prática sobre como funciona, não como exigência, e deixe a negociação de detalhes para depois da proposta.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/are-you-willing-to-relocate/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/are-you-willing-to-relocate/
 
 ## Por que perguntam
 

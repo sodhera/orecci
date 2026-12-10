@@ -2,7 +2,7 @@
 
 Pecha Kucha (often written PechaKucha) is a presentation format of 20 slides that advance automatically every 20 seconds, so each talk lasts exactly 6 minutes 40 seconds. It was created in Tokyo in 2003 by the architecture firm Klein Dytham, and the name comes from the Japanese for "chit-chat".
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/pecha-kucha/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/pecha-kucha/
 
 ## The rules
 

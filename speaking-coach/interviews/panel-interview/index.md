@@ -2,7 +2,7 @@
 
 In a panel interview, answer the person who asked the question, then let your eyes move to the others during the answer and come back to the asker to finish. Learn each panelist's name and role at the start, expect each to care about something different, and prepare at least one question for each person.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/panel-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/panel-interview/
 
 ## What changes when there are three people
 

@@ -2,7 +2,7 @@
 
 Speaking Coach는 중요한 대화를 실제로 겪기 전에 소리 내어 연습하도록 돕습니다. 이곳에는 자주 나오는 면접 질문, 축사와 연설, 스몰토크에 관한 무료 가이드와 말하기 속도와 군말을 재는 무료 도구가 있고, AI 파트너가 상대 역할을 맡아 바꿀 점 하나를 짚어 주는 Speaking Coach 앱이 있습니다.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/
 
 ## 머릿속이 아니라 입으로 연습하세요
 

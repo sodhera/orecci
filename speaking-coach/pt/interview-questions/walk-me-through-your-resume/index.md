@@ -2,7 +2,7 @@
 
 Percorra o currículo em ordem cronológica, do primeiro emprego relevante até hoje, e dê a cada etapa três coisas: o cargo, uma conquista e o motivo da mudança para a próxima. As transições são o que o recrutador mais quer entender. Pule o que não tem relação com a vaga, gaste mais tempo nas experiências recentes e termine em menos de dois minutos, ligando o presente à vaga.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/walk-me-through-your-resume/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/walk-me-through-your-resume/
 
 ## Trajetória não é a mesma coisa que "fale sobre você"
 

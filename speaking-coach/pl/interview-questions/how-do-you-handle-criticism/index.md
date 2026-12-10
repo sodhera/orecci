@@ -2,7 +2,7 @@
 
 Opisz swój sposób reagowania w czterech krokach: słucham do końca, dopytuję o przykład, poprawiam, wracam po informację, czy jest lepiej. Potem podaj jedną prawdziwą uwagę, którą dostałeś, i powiedz, co konkretnie zmieniłeś. Sam opis „przyjmuję krytykę konstruktywnie” bez przykładu nie przekonuje.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-do-you-handle-criticism/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-do-you-handle-criticism/
 
 ## Po co to pytanie
 

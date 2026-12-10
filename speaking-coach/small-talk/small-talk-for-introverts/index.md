@@ -2,7 +2,7 @@
 
 As an introvert, treat small talk as something to budget, not avoid: decide how long you'll stay and how many people you'll talk to, choose one-to-one chats over big groups, and bring three prepared questions so you're not inventing everything live. Let the other person talk more, steer toward topics you find interesting, and plan your exit before you're drained.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-for-introverts/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-for-introverts/
 
 ## Introverts can be good at small talk
 

@@ -2,7 +2,7 @@
 
 Responda em três partes curtas: o que exatamente você quer aprender, por que esta empresa ou esta área é o lugar certo para aprender isso e com o que você pode contribuir nos meses em que estiver lá. Seja concreto em cada uma. "Ganhar experiência" vale para qualquer candidato; citar o trabalho da área, uma habilidade que você quer desenvolver e uma tarefa que pode assumir é o que torna a resposta sua.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-do-you-want-this-internship/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-do-you-want-this-internship/
 
 ## O que o recrutador está avaliando
 

@@ -2,7 +2,7 @@
 
 At a conference, the sessions give you a ready-made topic. Ask 'Which talk did you just come from?' or 'What's been the best session so far?', follow up on their answer, then share one thing you found useful. At lunch, ask if a seat is free and introduce yourself to the table. Swap details only when there's a reason to follow up.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/conference-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/conference-small-talk/
 
 ## The sessions are your opener
 

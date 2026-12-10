@@ -2,7 +2,7 @@
 
 A 2-minute speech is about 280 words at an average speaking pace of 140 words per minute, and between 220 words (slow) and 340 words (fast). For a toast or any speech with pauses and laughs, write about 225 to 250 words, which is 80 to 90 percent of 280. That is room for one point and one short story.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/guides/how-many-words-in-a-2-minute-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/guides/how-many-words-in-a-2-minute-speech/
 
 ## The word count for 2 minutes
 

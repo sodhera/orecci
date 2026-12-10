@@ -2,7 +2,7 @@
 
 K-12 teacher interviews keep coming back to four things: how you run a classroom, how you teach students at different levels in the same room, a lesson you actually taught and how you work with parents. Answer each with a real class, a real routine and what students did as a result, not with a teaching philosophy.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/teacher/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/teacher/
 
 ## Why vague answers sink teacher interviews
 

@@ -2,7 +2,7 @@
 
 Responde con lo que de verdad puedes hacer: «Sí, cuando el trabajo lo pida y con algo de antelación» es una respuesta habitual y justa. Si tienes límites fijos, como recoger a tus hijos o un segundo empleo, dilo con calma y ofrece lo que sí puedes. Después pregunta con qué frecuencia se alargan las jornadas o se trabaja en fin de semana, para que los dos sepáis a qué os comprometéis.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/are-you-willing-to-work-overtime/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/are-you-willing-to-work-overtime/
 
 ## Qué te están preguntando en realidad
 

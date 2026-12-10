@@ -2,7 +2,7 @@
 
 面接の定番の質問を表示し、声に出して答えてから「停止」を押すと、話した時間、話す速さ、「えー」「あのー」などのフィラーの数、2秒を超えて詰まった箇所、ブラウザが聞き取った内容がわかります。多くの質問は、結論から話して30秒〜1分半に収めるのが目安です。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/interview-answer-review/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/interview-answer-review/
 
 ## 練習のしかた
 

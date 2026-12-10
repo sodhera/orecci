@@ -2,7 +2,7 @@
 
 Đọc câu bắt chuyện của một người lạ, bấm Bắt đầu nói và trả lời thành tiếng trong 10 đến 20 giây: trả lời, thêm một chi tiết của bạn, rồi hỏi lại. Khi dừng, bạn sẽ thấy tốc độ, từ đệm và bản chép lời, rồi chuyển sang câu khác.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/small-talk-drill/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/small-talk-drill/
 
 ## Cách dùng bài luyện
 

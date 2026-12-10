@@ -2,7 +2,7 @@
 
 Explain your final year project in five parts: the problem it solved, what you personally did, how you did it, the result with a number if you have one, and what you would do differently now. Give a 90-second version first, then let the interviewer pull you into the technical detail. Know every tool and decision on your slide, because the follow-ups test whether the work was really yours.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-your-final-year-project/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-your-final-year-project/
 
 ## Why campus interviewers love this question
 

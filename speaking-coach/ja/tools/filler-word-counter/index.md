@@ -2,7 +2,7 @@
 
 「話し始める」を押して1分ほど何か話し、「停止」を押すと、使ったフィラー（「えー」「あのー」などのつなぎ言葉）の数と、どの言葉を何回使ったかが表示され、文字起こしの中で印がつきます。文字起こしを貼り付けて数えることもできます。ブラウザの中で動き、登録は不要です。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/filler-word-counter/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/filler-word-counter/
 
 ## 使い方
 

@@ -2,7 +2,7 @@
 
 For a live video interview, put the camera at eye level with light in front of you, move the interviewer's window right under the camera so your eyes stay close to the lens, and test the link 15 minutes early. Leave a short pause before answering to allow for lag, end answers clearly, and if the connection breaks, say so calmly and ask them to repeat the last part.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/video-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/video-interview/
 
 ## Set up the room the day before
 

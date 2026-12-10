@@ -2,7 +2,7 @@
 
 Als vader van de bruid ben je vaak de gastheer van de avond. Heet de gasten welkom, bedank wie er moeite voor heeft gedaan, vertel één herinnering aan je dochter als kind, heet haar partner hartelijk welkom in de familie en eindig met een toost. Drie tot vijf minuten is genoeg.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/father-of-the-bride-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/father-of-the-bride-speech/
 
 ## Jouw rol: gastheer en vader tegelijk
 

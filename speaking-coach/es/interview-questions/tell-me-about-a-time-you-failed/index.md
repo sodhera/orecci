@@ -2,7 +2,7 @@
 
 Elige un fracaso real y de tamaño medio, en el que algo importante no salió como esperabas y parte de la responsabilidad era tuya. Cuéntalo en poco tiempo, asume tu parte sin culpar a nadie y dedica la mayor parte de la respuesta a lo que cambiaste después y a cómo sabes que funcionó.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-failed/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Qué buscan con esta pregunta
 

@@ -2,7 +2,7 @@
 
 Sempre tenha perguntas. Leve cinco anotadas e faça duas ou três, escolhidas pela fase: com o RH, pergunte sobre próximas etapas e modelo de trabalho; com o gestor, sobre os primeiros meses e os desafios do time; na fase final, sobre a direção da área. Responder 'não, tudo certo' passa a impressão de pouco interesse.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/do-you-have-any-questions-for-us/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/do-you-have-any-questions-for-us/
 
 ## Por que esse momento conta
 

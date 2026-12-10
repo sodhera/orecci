@@ -2,7 +2,7 @@
 
 상황과 상대의 말을 읽고, 말하기 시작을 눌러 15~30초 동안 소리 내어 이어 가세요. 12개 상황은 꼬리 질문하기, 내 이야기 한 조각 꺼내기, 예의 있게 대화 끝내기 세 가지 기술로 나뉘어 있어요. 멈추기를 누르면 속도, 군말, 인식된 답이 나와요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/conversation-drill/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/conversation-drill/
 
 ## 사용 방법
 

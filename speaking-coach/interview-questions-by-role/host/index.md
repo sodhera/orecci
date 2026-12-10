@@ -2,7 +2,7 @@
 
 Restaurant host interviews check how you sound in the first ten seconds with a guest and how you stay organized when the door is busy. Expect questions on quoting wait times, calming an angry walk-in, rotating sections fairly between servers, and greeting people. Answer with the exact words you would say at the stand.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/host/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/host/
 
 ## Why a host interview is really a voice test
 

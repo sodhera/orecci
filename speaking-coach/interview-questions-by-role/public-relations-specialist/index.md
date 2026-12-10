@@ -2,7 +2,7 @@
 
 PR interviews test how you handle a crisis in the first hours, whether you can pitch a story to a journalist in 30 seconds, how you recover when coverage goes wrong and how you show that coverage mattered. Expect to pitch live. Answer with a real campaign or crisis, the steps you took in order and a measure of the result beyond clip counts.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/public-relations-specialist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/public-relations-specialist/
 
 ## Why PR interviews feel like a performance
 

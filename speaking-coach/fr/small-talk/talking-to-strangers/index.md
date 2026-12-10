@@ -2,7 +2,7 @@
 
 Commencez par une seule remarque sur ce que vous voyez tous les deux, l'attente, la météo, un chien, et n'attendez rien de plus qu'un sourire. Si l'autre répond par plus d'un mot ou vous pose une question, il est partant pour discuter ; sinon, vous n'avez rien perdu. C'est la répétition de ces petits échanges qui fait disparaître la gêne.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/talking-to-strangers/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/talking-to-strangers/
 
 ## Visez une phrase, pas une conversation
 

@@ -2,7 +2,7 @@
 
 Kies een keer dat je een collega of iemand die je aanstuurde iets vertelde wat hij of zij liever niet hoorde, over werk dat ertoe deed. Vertel waarom je het niet kon laten liggen, hoe je je voorbereidde, welke woorden je echt gebruikte (concreet gedrag, het gevolg en een vraag), hoe de ander reageerde en wat er daarna veranderde. Juist het citeren van je eigen woorden maakt dit antwoord geloofwaardig.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Waar de interviewer op let
 

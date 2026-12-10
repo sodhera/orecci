@@ -2,7 +2,7 @@
 
 If your pronunciation improved but you still freeze when someone talks back, you need conversation practice, not more drills. Try a human tutor (italki, Cambly), a language exchange partner (Tandem), an AI conversation app (Speak), or, for interviews and meetings in English, a role-play partner like Speaking Coach. Keep ELSA if pronunciation is still your main problem; it does that job well.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/elsa-speak-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/elsa-speak-alternatives/
 
 ## Why good scores don't always mean easy conversations
 

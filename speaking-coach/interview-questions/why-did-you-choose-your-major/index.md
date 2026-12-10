@@ -2,7 +2,7 @@
 
 Give the honest reason you chose your major in one sentence, then spend most of your answer on what the degree gave you, the skills, projects or ways of thinking, and how they fit this job. If your major is unrelated, name two transferable skills with proof. If you chose it for marks or family, say so briefly and focus on what you made of it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-did-you-choose-your-major/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-did-you-choose-your-major/
 
 ## What the question is really about
 

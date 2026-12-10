@@ -2,7 +2,7 @@
 
 Leadership non vuol dire avere un titolo: vuol dire aver fatto muovere altre persone verso un risultato. Racconta una situazione in cui hai preso l'iniziativa senza che nessuno te lo chiedesse (un progetto, un collega da formare, un gruppo all'università), cosa hai fatto per coinvolgere gli altri e com'è finita, con il metodo STAR.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-showed-leadership/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Leadership senza titolo
 

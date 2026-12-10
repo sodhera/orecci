@@ -2,7 +2,7 @@
 
 An extemporaneous speech is a speech you prepare and rehearse but don't memorise or read: you know your structure and key points and speak from brief notes, choosing the exact words as you go. It sits between an impromptu speech, which has little or no preparation, and a manuscript speech, which is read word for word. Most good class presentations, lectures and work talks are given this way.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/extemporaneous-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/extemporaneous-speech/
 
 ## What extemporaneous means
 

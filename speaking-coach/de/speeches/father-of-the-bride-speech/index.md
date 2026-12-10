@@ -2,7 +2,7 @@
 
 Die Rede des Brautvaters eröffnet oft den Abend und dauert 4 bis 6 Minuten, also etwa 550 bis 800 Wörter. Sie begrüßt die Gäste und die Familie des Partners, erzählt eine oder zwei kurze Erinnerungen an die Tochter, heißt den neuen Schwiegersohn oder die Schwiegertochter herzlich willkommen und endet mit einem Wunsch und dem Trinkspruch. Peinliche Kindheitsgeschichten und Sätze wie „Ich gebe sie jetzt ab“ lässt du weg.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/father-of-the-bride-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/father-of-the-bride-speech/
 
 ## Deine Rolle an diesem Abend
 

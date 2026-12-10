@@ -2,7 +2,7 @@
 
 Front-end interviews test whether you can explain UI decisions out loud. Expect to design a component while talking, walk through a browser bug you tracked down, describe how you handle a design handoff that doesn't quite work, and justify where state lives in your app. Name the options you considered, what you chose and the trade-off you accepted.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/frontend-developer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/frontend-developer/
 
 ## What's different about front-end interviews
 

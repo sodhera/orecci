@@ -2,7 +2,7 @@
 
 Välj ett verkligt men avgränsat misstag från jobbet, säg rakt ut vad du gjorde fel och lägg sedan tyngden på fyra saker: hur du upptäckte det, vem du berättade det för, hur du rättade till det och vilken rutin du har i dag för att det inte ska hända igen. 60–90 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Misstag, inte misslyckande
 

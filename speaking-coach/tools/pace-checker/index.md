@@ -2,7 +2,7 @@
 
 Press start and talk for at least a minute, or type a word count and how many minutes it took: the checker shows your pace in words per minute and whether it reads as slow, comfortable or fast. Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/tools/pace-checker/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tools/pace-checker/
 
 ## Two ways to check your pace
 

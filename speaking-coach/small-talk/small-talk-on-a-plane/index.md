@@ -2,7 +2,7 @@
 
 Say a quick hello when you sit down and, if you want to chat, use a light opener about the trip ("Heading home or away?"). Their answer tells you whether to continue. On a long flight, chat for a few minutes, then close it kindly: "I'm going to try to sleep, but nice talking with you." Headphones, a book or closed eyes are a polite, clear signal.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-on-a-plane/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-on-a-plane/
 
 ## The seatmate rule: easy in, easy out
 

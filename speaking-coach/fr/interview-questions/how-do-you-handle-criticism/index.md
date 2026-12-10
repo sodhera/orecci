@@ -2,7 +2,7 @@
 
 Expliquez en une phrase votre façon de recevoir un retour (écouter jusqu'au bout, demander un exemple, remercier, revenir avec un changement), puis racontez une critique réelle que vous avez reçue et ce que vous avez modifié ensuite. Le recruteur veut voir un changement concret, pas seulement une bonne attitude.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-do-you-handle-criticism/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-do-you-handle-criticism/
 
 ## Ce que le recruteur veut savoir
 

@@ -2,7 +2,7 @@
 
 Bir sohbeti kibarca dört kısa adımda bitirirsin: toparladığını belli eden küçük bir işaret ver, sohbetle ilgili içten bir şey söyle, basit bir sebep ya da sonraki adımı söyle ve git. Örneğin: “Çok keyifliydi. Yemekler bitmeden bir tabak alayım, ama sonra devam edelim.” Kısa ve dürüst tut.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/how-to-end-a-conversation/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/how-to-end-a-conversation/
 
 ## Dört adımda çıkış
 

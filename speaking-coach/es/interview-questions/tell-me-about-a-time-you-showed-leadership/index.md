@@ -2,7 +2,7 @@
 
 No necesitas un cargo para responder: el liderazgo es conseguir que un grupo avance hacia algo sin que nadie te obligue a hacerlo. Elige una situación en la que tomaste la iniciativa, organizaste a otras personas o las convenciste, y cuéntala con el método STAR, dejando claro qué hiciste tú para que los demás se movieran y qué resultado tuvo.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Qué buscan si no has tenido un cargo
 

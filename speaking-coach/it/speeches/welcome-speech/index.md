@@ -2,7 +2,7 @@
 
 Un discorso di benvenuto saluta il pubblico, dice perché siete tutti lì, dà le informazioni pratiche che servono e passa la parola al primo relatore o alla prima attività. Per la maggior parte degli eventi bastano due-quattro minuti. Apri con il saluto e lo scopo dell'evento, non con una lunga lista di ringraziamenti.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/speeches/welcome-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/speeches/welcome-speech/
 
 ## Cosa deve fare un discorso di benvenuto
 

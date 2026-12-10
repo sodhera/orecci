@@ -2,7 +2,7 @@
 
 Décrivez votre façon de travailler en trois temps : comment vous organisez votre travail au départ, comment vous tenez les autres informés en cours de route, et comment vous vous assurez que c'est vraiment terminé. Donnez un exemple concret pour au moins l'un des trois, adapté à la façon dont on travaille dans le poste.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
 
 ## Ce que la question cherche
 

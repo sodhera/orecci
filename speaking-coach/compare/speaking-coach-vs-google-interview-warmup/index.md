@@ -2,7 +2,7 @@
 
 Google Interview Warmup was a free, low-pressure way to answer set questions and see your transcript with insights, and if you can still reach it and it covers your field, it's a fine first step. Move on when you need follow-up questions, questions about your own CV, or measured pace and filler feedback; that's what Speaking Coach adds. As of October 2026, Warmup's old address redirects to a Google interview tips article.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-google-interview-warmup/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-google-interview-warmup/
 
 ## What each one is
 

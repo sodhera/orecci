@@ -2,7 +2,7 @@
 
 Civil engineer interviews ask you to walk through a project you worked on, describe a problem found on site, explain how you made sure a design met the relevant codes and standards, and show how you communicate with contractors. Answer with your exact role, the numbers behind the design, and the decision you made when the site didn't match the drawings.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/civil-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/civil-engineer/
 
 ## What the interviewer is listening for
 

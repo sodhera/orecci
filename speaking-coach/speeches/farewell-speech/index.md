@@ -2,7 +2,7 @@
 
 A farewell speech when you leave a job should be under 3 minutes, about 200 to 350 words: thank the team with one or two specific details, share one memory you all have, say what you'll take with you, and tell people how to stay in touch. Keep it positive whatever your reason for leaving, and don't spend more than one sentence on your new job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/farewell-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/farewell-speech/
 
 ## Leaving is not retiring
 

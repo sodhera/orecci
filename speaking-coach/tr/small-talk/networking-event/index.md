@@ -2,7 +2,7 @@
 
 Kendine küçük bir hedef koy, örneğin üç gerçek sohbet, ve gruplar daha oluşmadan erken git. Önce tek başına duranlara yaklaş, etkinliğin kendisiyle başla ve “Ne iş yapıyorsunuz?” sorusunu tek cümle artı merak edilecek bir ayrıntıyla cevapla. İletişim bilgisini sadece sonra yazmak için bir sebebin olduğunda iste, ardından sohbetten kibarca ayrıl.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/networking-event/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/networking-event/
 
 ## Hedefini değiştir
 

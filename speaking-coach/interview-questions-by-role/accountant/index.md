@@ -2,7 +2,7 @@
 
 Accountant interviews ask you to walk through your month-end close, describe an error you caught, explain a number to someone outside finance and show how you handle deadline pressure. Answer with your actual steps and timings, the amount and cause of the error, and plain language a sales manager would understand.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/accountant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/accountant/
 
 ## What the controller is listening for
 

@@ -2,7 +2,7 @@
 
 Como convidado, seu brinde deve durar de 1 a 2 minutos e caber em quatro frases: quem você é para os noivos, uma qualidade ou lembrança curta de um deles ou do casal, um desejo para os dois e o convite para levantar as taças. Não tente fazer o discurso do padrinho; o seu papel é ser breve, carinhoso e claro.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/wedding-toast/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/wedding-toast/
 
 ## Quando um convidado faz brinde
 

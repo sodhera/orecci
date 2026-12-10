@@ -2,7 +2,7 @@
 
 Cada situação traz algo que alguém acabou de dizer ou um momento da conversa, e você responde em voz alta. Algumas pedem uma pergunta de continuação, outras que você conte algo seu, e outras que você encerre a conversa com educação. Ao parar, você vê ritmo, vícios de linguagem, pausas e a transcrição.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/conversation-drill/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/conversation-drill/
 
 ## Como treinar
 

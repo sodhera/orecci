@@ -2,7 +2,7 @@
 
 A 5-minute presentation is about 650–750 spoken words at a typical pace of 130–150 words per minute, so aim to write around 600 and leave room for pauses. Use 3–5 slides, make one main point with two or three pieces of support, open with your point in the first 30 seconds, and rehearse out loud until you finish at about 4 minutes 30.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/5-minute-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/5-minute-presentation/
 
 ## The word count for 5 minutes
 

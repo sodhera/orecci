@@ -2,7 +2,7 @@
 
 Principal and assistant principal interviews test whether you can improve teaching across a whole school: how you lead instruction, how you support and hold accountable a struggling teacher, how you build a culture students and staff want to be part of, and how you use data to decide. Answer with one real school, one decision you made, the evidence you used and what changed for students.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/school-principal/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/school-principal/
 
 ## Who is on the panel, and what each wants
 

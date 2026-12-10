@@ -2,7 +2,7 @@
 
 If you already know the language but freeze when you speak it, match the app to the problem. For pronunciation scores in English, ELSA Speak; for lots of relaxed conversation, Praktika, Speak or a human tutor on Cambly; for interviews and meetings under pressure, Huru (free, five languages) or the Speaking Coach app, which works in 20 languages and never rates your accent. Most delivery apps, like Orai, are English only.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-speaking-practice-apps-for-non-native-speakers/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-speaking-practice-apps-for-non-native-speakers/
 
 ## First, name the problem
 

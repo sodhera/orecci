@@ -2,7 +2,7 @@
 
 Choose a time you told a peer or someone you managed something they didn't want to hear, about work that mattered. Say why you couldn't let it go, how you prepared, the actual words you used (a specific behavior, its effect and a question), how they reacted, and what changed afterwards. Quoting your own words is what makes this answer believable.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## What the interviewer is checking
 

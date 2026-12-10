@@ -2,7 +2,7 @@
 
 Small talk is light, polite conversation about safe, everyday topics, such as the event you're both at, the weekend or the weather, usually with people you don't know well. Its job isn't the information: it shows you're friendly, finds common ground and opens the door to a real conversation, which is why it matters before interviews, meetings and at networking events.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/small-talk/
 
 ## Meaning
 

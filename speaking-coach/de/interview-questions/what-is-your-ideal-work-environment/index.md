@@ -2,7 +2,7 @@
 
 Nenn zwei oder drei Dinge, die dir bei der Arbeit wirklich wichtig sind, zum Beispiel wie Entscheidungen fallen, wie viel Abstimmung es gibt oder wie viel du allein arbeitest, und belege jedes mit einer kurzen Erfahrung. Prüf vorher, was du über die Firma weißt, und betone die Punkte, die dort tatsächlich zutreffen. Erfinde nichts, sonst landest du in einem Umfeld, das nicht zu dir passt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-is-your-ideal-work-environment/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-is-your-ideal-work-environment/
 
 ## Warum die Frage gestellt wird
 

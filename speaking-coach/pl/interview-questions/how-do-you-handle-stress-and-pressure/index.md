@@ -2,7 +2,7 @@
 
 Nie mów, że stres cię nie dotyczy. Nazwij rodzaj presji, który jest typowy dla tej pracy, opisz dwa, trzy konkretne rzeczy, które wtedy robisz, i podaj jedną sytuację, w której to zadziałało. Rekruter sprawdza, czy masz sposób, a nie czy jesteś odporny z natury.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Co naprawdę jest pytaniem
 

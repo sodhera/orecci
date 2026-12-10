@@ -2,7 +2,7 @@
 
 Speaking Coach membantumu melatih percakapan penting dengan bersuara, sebelum percakapan itu benar-benar terjadi. Di sini ada panduan gratis untuk pertanyaan wawancara, pidato, dan basa-basi, alat gratis untuk mengecek kecepatan bicara dan kata pengisi, serta aplikasi Speaking Coach, tempat partner AI memerankan lawan bicaramu dan menunjukkan satu hal untuk diperbaiki.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/
 
 ## Latihan dengan bersuara, bukan cuma di kepala
 

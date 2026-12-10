@@ -2,7 +2,7 @@
 
 Kies een beslissing die echt van jou was, waarbij elke optie iets kostte en je niet alle feiten had. Vertel welke opties er waren, wat je wist en niet wist, hoe je koos en wat er gebeurde. Neem daarna verantwoordelijkheid voor de uitkomst, ook voor het deel dat tegenviel. De interviewer beoordeelt hoe je redeneert als je het niet zeker weet, niet of je geluk had.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Wanneer is een beslissing ‘moeilijk’ voor de interviewer?
 

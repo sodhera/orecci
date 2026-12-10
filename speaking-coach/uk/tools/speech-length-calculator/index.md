@@ -2,7 +2,7 @@
 
 Поділіть кількість слів у промові на свій темп: за 140 слів на хвилину 700 слів триватимуть близько п’яти хвилин, а за повільних 110 — трохи більше шести. І навпаки, у три хвилини вміщується приблизно 330–510 слів. Калькулятор показує обидва варіанти для повільного, середнього й швидкого темпу; найточніше буде, якщо ви один раз прочитаєте текст уголос із секундоміром.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/speech-length-calculator/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/speech-length-calculator/
 
 ## Як користуватися калькулятором
 

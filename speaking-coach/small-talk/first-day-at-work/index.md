@@ -2,7 +2,7 @@
 
 On your first day, use one short introduction everywhere: your name, your role, and one personal detail, followed by a question about them. For example: 'Hi, I'm Sara, the new account manager. I've just moved from Bristol. How long have you been on the team?' Then listen more than you talk, and write names down.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/small-talk/first-day-at-work/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/small-talk/first-day-at-work/
 
 ## Your 10-second introduction
 

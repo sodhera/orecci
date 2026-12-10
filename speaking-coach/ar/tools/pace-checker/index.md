@@ -2,7 +2,7 @@
 
 اضغط «ابدأ الكلام» وتكلّم دقيقة ثم اضغط «إيقاف» لترى عدد كلماتك في الدقيقة، أو اكتب عدد كلمات نصك والدقائق التي استغرقها. للإنجليزية يُذكر عادةً نطاق 120 إلى 160 كلمة في الدقيقة للمحادثة و130 إلى 150 للعروض؛ وتصف الأداة ما دون 110 بالبطيء وما فوق 170 بالسريع. في العربية تكون الأرقام أقل عادةً لأن حروفًا وضمائر كثيرة تُلصق بالكلمة.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/pace-checker/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/pace-checker/
 
 ## طريقتان لقياس سرعتك
 

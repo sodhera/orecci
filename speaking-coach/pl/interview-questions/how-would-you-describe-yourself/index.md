@@ -2,7 +2,7 @@
 
 Opisz siebie w trzech warstwach: jak pracujesz, jak działasz z ludźmi i na czym ci zależy. Do każdej cechy dodaj jeden krótki przykład z pracy, bo przymiotnik bez dowodu nic nie znaczy. Wybierz cechy, które pasują do tego stanowiska, i zmieść się w minucie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-would-you-describe-yourself/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-would-you-describe-yourself/
 
 ## Czym to pytanie różni się od „Proszę opowiedzieć o sobie”
 

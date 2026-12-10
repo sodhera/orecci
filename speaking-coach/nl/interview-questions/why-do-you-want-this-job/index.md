@@ -2,7 +2,7 @@
 
 Kies twee taken uit het dagelijkse werk van deze functie die je echt leuk vindt, zeg waarom je daar goed in bent met een kort bewijs, en eindig met wat je in deze rol wilt leren of bereiken. Praat over het werk zelf, niet over het bedrijf of de arbeidsvoorwaarden.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-do-you-want-this-job/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-do-you-want-this-job/
 
 ## Het verschil met ‘Waarom wil je bij ons werken?’
 

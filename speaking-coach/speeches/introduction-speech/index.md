@@ -2,7 +2,7 @@
 
 A good speaker introduction takes 30 to 60 seconds and answers three things: why this topic matters to this audience, why this person is the one to talk about it, and what people will get. Say the speaker's name last, lead the applause, and wait at the lectern until they arrive.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/introduction-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/introduction-speech/
 
 ## Your job in one sentence
 

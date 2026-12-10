@@ -2,7 +2,7 @@
 
 Wręczając nagrodę, powiedz, za co się ją przyznaje, pokaż na jednym, dwóch konkretnych przykładach, dlaczego ta osoba na nią zasłużyła, a potem wyraźnie ogłoś imię i nazwisko i zacznij brawa. Wystarczy od sześćdziesięciu do dziewięćdziesięciu sekund. Jeśli laureat ma być niespodzianką, nazwisko zostaw na sam koniec.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/speeches/award-presentation-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/award-presentation-speech/
 
 ## Twoje zadanie: to ma być ich chwila
 

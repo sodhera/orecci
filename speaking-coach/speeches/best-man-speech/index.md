@@ -2,7 +2,7 @@
 
 A good best man speech runs 3 to 5 minutes, about 400 to 650 words, and has five parts: who you are, one or two stories that show the groom at his best, what changed when he met his partner, a sincere word to the couple, and the toast. Keep the jokes affectionate, leave out exes and anything you wouldn't say in front of his grandmother, and rehearse it out loud at least five times.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/speeches/best-man-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/speeches/best-man-speech/
 
 ## The structure, with timings
 

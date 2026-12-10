@@ -2,7 +2,7 @@
 
 Podaj konkretny termin wynikający z twojego okresu wypowiedzenia: „Mam miesięczne wypowiedzenie, więc mogę zacząć od początku lutego”. Jeśli chcesz krótkiej przerwy między pracami, dodaj ją w tym samym zdaniu jako plan, a nie prośbę o zgodę. Pokaż, że ci zależy, ale nie proponuj, że rzucisz obecną pracę z dnia na dzień, bo rekruter usłyszy, jak kiedyś potraktujesz jego firmę.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/when-can-you-start/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/when-can-you-start/
 
 ## Co naprawdę oznacza to pytanie
 

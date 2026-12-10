@@ -2,7 +2,7 @@
 
 For most speeches, don't memorize every word and don't read a full script. Memorize your first and last lines, then speak from a short outline of key phrases. Memorize the whole thing only for very short, polished pieces like a 60-second pitch, and read from a script only when exact wording matters, such as a eulogy or a formal statement.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/memorize-speech-or-use-notes/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/memorize-speech-or-use-notes/
 
 ## Four ways to deliver a speech
 

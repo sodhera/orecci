@@ -2,7 +2,7 @@
 
 Säg ditt namn, vad som kopplar dig till personen eller platsen och en liten detalj som hen kan fråga om, och fråga sedan vad hen heter. Till exempel: ”Hej, jag heter Marco. Jag har precis flyttat in ovanför, från Lissabon. Jag tror inte att vi har träffats?” Det tar fem sekunder och gör det lätt att svara.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/introduce-yourself-to-someone-new/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/introduce-yourself-to-someone-new/
 
 ## Det här är inget tal
 

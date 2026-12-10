@@ -2,7 +2,7 @@
 
 No último dia de trabalho, fale menos de 3 minutos: diga em uma frase que está indo, agradeça com um detalhe concreto, lembre um momento que a equipe viveu junto e diga como as pessoas podem te encontrar. Não explique os motivos da saída, não fale do salário novo e não critique ninguém; as pessoas lembram do tom da despedida.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/farewell-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/farewell-speech/
 
 ## Onde acontece a despedida
 

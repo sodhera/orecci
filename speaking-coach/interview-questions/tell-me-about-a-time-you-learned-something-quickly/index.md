@@ -2,7 +2,7 @@
 
 Choose a time you had a real deadline and a real gap: a new tool, system, subject or client you had days, not months, to learn. Spend most of the answer on how you learned it (what you studied first, who you asked, how you practiced on something real) and end with what you delivered on time. The interviewer wants your method, because that's what you'll use in their job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-learned-something-quickly/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-learned-something-quickly/
 
 ## Why they ask it
 

@@ -2,7 +2,7 @@
 
 At after-work drinks, start with the shared day ("Glad that week's over?") and move to life outside work within a few minutes: weekend plans, where people live, hobbies, food. You don't need to drink alcohol to join in; order anything and nobody will notice. If you don't know the group, sit next to one friendly person, ask them to introduce you, and leave after an hour if you want to.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/after-work-drinks/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/after-work-drinks/
 
 ## What after-work drinks are for
 

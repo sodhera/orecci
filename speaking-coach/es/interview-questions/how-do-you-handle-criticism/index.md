@@ -2,7 +2,7 @@
 
 Explica en una frase cómo recibes un comentario sobre tu trabajo, escuchando hasta el final y preguntando lo que no entiendes, y cuenta un ejemplo concreto: qué te dijeron, qué cambiaste y qué resultado tuvo. Lo que quieren ver es que no te pones a la defensiva y que conviertes la crítica en un cambio real.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-do-you-handle-criticism/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-do-you-handle-criticism/
 
 ## Qué quieren saber
 

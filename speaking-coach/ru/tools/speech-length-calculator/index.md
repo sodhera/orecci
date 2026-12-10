@@ -2,7 +2,7 @@
 
 Разделите число слов в речи на темп: при 140 словах в минуту 700 слов займут около пяти минут, при медленных 110 — больше шести. И наоборот, в три минуты помещается примерно 330–510 слов. Калькулятор показывает оба направления для медленного, среднего и быстрого темпа, а точнее всего будет, если один раз прочитать текст вслух с секундомером.
 
-Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/ru/tools/speech-length-calculator/
+Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ru/tools/speech-length-calculator/
 
 ## Как пользоваться калькулятором
 

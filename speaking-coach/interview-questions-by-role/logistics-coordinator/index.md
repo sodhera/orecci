@@ -2,7 +2,7 @@
 
 Logistics coordinator interviews ask how you handled a delayed shipment, how you choose and manage carriers, how you track shipments and keep people updated, and how you coordinate warehouse, sales and transport teams. Answer with the shipment, how early you spotted the delay, who you told and when, and the backup you arranged.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/logistics-coordinator/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/logistics-coordinator/
 
 ## What the hiring manager is listening for
 

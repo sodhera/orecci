@@ -2,7 +2,7 @@
 
 Diction has two meanings in speaking. It can mean word choice, the words you pick for your audience ("use" rather than "utilise"), or how clearly you pronounce those words. Good diction in either sense makes you easier to understand.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/diction/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/diction/
 
 ## Meaning 1: word choice
 

@@ -2,7 +2,7 @@
 
 A parent's bar or bat mitzvah speech speaks directly to the child: what you've watched them become, a quality you see in them, perhaps a link to their Torah portion, and a blessing or wish for the future. Keep it to two to four minutes. The teen's own speech usually explains their portion, what it means to them, and thanks people.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/bar-mitzvah-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/bar-mitzvah-speech/
 
 ## Two different speeches
 

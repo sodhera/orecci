@@ -2,7 +2,7 @@
 
 Övningen visar en replik som en okänd person kan säga till dig, till exempel ”Hur känner du brudparet?”. Svara högt inom några sekunder, gärna i 15–30 sekunder: ge ett svar, en detalj om dig själv och en fråga tillbaka. Efteråt ser du tempo, utfyllnadsord, pauser och vad du faktiskt sa.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/small-talk-drill/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/small-talk-drill/
 
 ## Så övar du
 

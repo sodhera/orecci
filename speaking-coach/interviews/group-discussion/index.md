@@ -2,7 +2,7 @@
 
 In a group discussion round, a group of candidates discusses a topic with no leader while assessors watch for content, clarity, listening and how you work with others. Prepare by reading widely on current topics, then practise three things out loud: a structured opening, adding a new angle that builds on someone else's point, and a balanced 30–45 second summary.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/group-discussion/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/group-discussion/
 
 ## How a GD round works
 

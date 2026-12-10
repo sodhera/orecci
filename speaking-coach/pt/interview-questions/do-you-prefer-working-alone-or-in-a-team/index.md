@@ -2,7 +2,7 @@
 
 Diga que trabalha bem dos dois jeitos e depois seja honesto sobre para qual lado você pende, mostrando que isso combina com a vaga. Dê um exemplo curto de cada: algo que você fez bem sozinho e algo que fez bem com outras pessoas. Leia a descrição da vaga antes, porque um cargo de trabalho concentrado e solitário e um cargo de muita colaboração pedem ênfases diferentes.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Por que "os dois" está certo, mas não basta
 

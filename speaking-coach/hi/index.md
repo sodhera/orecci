@@ -2,7 +2,7 @@
 
 Speaking Coach आपको ज़रूरी बातचीत की प्रैक्टिस पहले से, ज़ोर से बोलकर करने में मदद करता है। यहाँ आपको इंटरव्यू के आम सवालों, स्पीच और स्मॉल टॉक पर फ़्री गाइड मिलेंगी, अपनी रफ़्तार और फ़िलर वर्ड जाँचने के फ़्री टूल मिलेंगे, और Speaking Coach ऐप मिलेगा, जिसमें AI पार्टनर सामने वाले का रोल निभाता है और बताता है कि कौन-सी एक चीज़ बदलें।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/
 
 ## मन में नहीं, ज़ोर से बोलकर प्रैक्टिस करें
 

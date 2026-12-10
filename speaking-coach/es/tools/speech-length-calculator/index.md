@@ -2,7 +2,7 @@
 
 Escribe cuántas palabras tiene tu discurso y la calculadora te dice cuánto durará a ritmo lento (110 palabras por minuto), normal (140) y rápido (170); o escribe los minutos que tienes y te dice cuántas palabras caben. Un discurso de 5 minutos tiene unas 700 palabras a ritmo normal.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/speech-length-calculator/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/speech-length-calculator/
 
 ## Cómo usarla
 

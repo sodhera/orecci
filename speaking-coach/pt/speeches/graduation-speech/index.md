@@ -2,7 +2,7 @@
 
 Um bom discurso de formatura tem um tema só, dito numa frase, e três partes: agradecimentos rápidos a quem sustentou a turma, duas ou três memórias que todos viveram juntos e uma despedida que olha para frente. Pergunte à comissão de formatura ou ao cerimonial quanto tempo você tem, geralmente poucos minutos, e escreva para caber nele.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/graduation-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/graduation-speech/
 
 ## O que é diferente numa formatura brasileira
 

@@ -2,7 +2,7 @@
 
 Escolha uma paixão verdadeira, dentro ou fora do trabalho, conte em uma ou duas frases o que você faz com ela e mostre o que ela revela sobre você: disciplina, curiosidade, cuidado com detalhe, gosto por ensinar. Não force a paixão a ser o próprio emprego. O entrevistador quer conhecer você, e a ligação com o trabalho pode ser indireta.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-are-you-passionate-about/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-are-you-passionate-about/
 
 ## Por que perguntam isso
 

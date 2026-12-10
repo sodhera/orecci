@@ -2,7 +2,7 @@
 
 Treat 'overqualified' as a polite way of saying the interviewer is worried you'll want more money, get bored, or leave when something better comes up. Name your real reason for wanting this level of role, answer the specific worry directly, and show how your extra experience helps them without threatening anyone on the team.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/are-you-overqualified-for-this-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/are-you-overqualified-for-this-job/
 
 ## What "overqualified" usually means
 

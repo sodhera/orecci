@@ -2,7 +2,7 @@
 
 Börja med en kort kommentar om något ni båda ser, som väntan, vädret eller en hund, och räkna inte med mer än ett leende tillbaka. Svarar hen med mer än ett ord eller frågar något tillbaka är hen öppen för att prata, och gör hen det inte har du inte förlorat något. Det är att göra det ofta som gör att det slutar kännas konstigt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/talking-to-strangers/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/talking-to-strangers/
 
 ## Sänk ribban: sikta på en mening, inte ett samtal
 

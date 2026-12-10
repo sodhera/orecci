@@ -2,7 +2,7 @@
 
 Parlare con gli sconosciuti diventa normale se parti da scambi brevissimi e senza rischio: un commento sulla coda alle Poste, una domanda al barista, un complimento al cane al parco. Una frase, una risposta, e puoi già andare. Se l'altra persona ti guarda e risponde con una frase intera, puoi continuare; se torna al telefono, hai finito, e va benissimo così.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/talking-to-strangers/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/talking-to-strangers/
 
 ## Perché ci sembra strano
 

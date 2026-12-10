@@ -2,7 +2,7 @@
 
 Konuşmaya başla düğmesine bas, konuşmanı ya da sunumunun bir bölümünü sesli söyle ve Durdur'a bas: dakikadaki kelime sayını, kaç dolgu kelimesi kullandığını, uzun duraklamalarını ve her dolgu kelimesinin işaretlendiği dökümü görürsün. Araç tarayıcında çalışır, üyelik istemez ve yapay zekâ değerlendirmesi değildir: ölçer, yorum yapmaz.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/free-speech-review/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/free-speech-review/
 
 ## Nasıl kullanılır
 

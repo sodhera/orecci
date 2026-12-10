@@ -2,7 +2,7 @@
 
 Isi jumlah kata pidatomu dan kalkulator akan menunjukkan durasinya pada kecepatan lambat (110 kata per menit), sedang (140), dan cepat (170); atau isi berapa menit waktumu dan lihat berapa kata yang muat. Pidato 5 menit berisi sekitar 700 kata pada kecepatan sedang.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/speech-length-calculator/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/speech-length-calculator/
 
 ## Cara memakainya
 

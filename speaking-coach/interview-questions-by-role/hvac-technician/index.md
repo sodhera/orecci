@@ -2,7 +2,7 @@
 
 HVAC technician interviews ask how you'd diagnose a no-heat call, how you handle refrigerant, how you recommend extra work without pressuring customers, and how you feel about on-call shifts. Walk through diagnostics in order, be clear about which EPA 608 certification you hold, and show you recommend repairs a customer actually needs.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/hvac-technician/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/hvac-technician/
 
 ## What the service manager is listening for
 

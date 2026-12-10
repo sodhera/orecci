@@ -2,7 +2,7 @@
 
 Speech-language pathologist interviews test how you plan and communicate: how you manage a large caseload, how you write measurable goals, how you bring families into therapy, and why you fit this setting, whether it's a school, a clinic or a hospital. Answer with one real client or student (never identifiable), say what you assessed, what you did and how you measured progress.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/speech-language-pathologist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/speech-language-pathologist/
 
 ## What the hiring panel is listening for
 

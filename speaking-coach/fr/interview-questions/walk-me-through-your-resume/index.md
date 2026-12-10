@@ -2,7 +2,7 @@
 
 Parcourez votre CV dans l'ordre chronologique, en deux minutes maximum : la formation en une phrase, chaque poste en 20 à 30 secondes (ce que vous y faisiez, ce que vous y avez appris), et surtout la raison de chaque changement. Terminez par votre poste actuel et le lien avec celui que vous visez.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/walk-me-through-your-resume/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/walk-me-through-your-resume/
 
 ## Parcours ou présentation ?
 

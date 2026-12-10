@@ -2,7 +2,7 @@
 
 A behavioral interview asks about things you have actually done, usually starting with 'Tell me about a time…', because past behaviour is the evidence the interviewer wants. Prepare by building a bank of 8–10 real stories, mapping each to the competencies in the job post, and practising each one out loud in the STAR order in about 90 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/behavioral-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/behavioral-interview/
 
 ## How to spot a behavioral question
 

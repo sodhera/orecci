@@ -2,7 +2,7 @@
 
 En una fiesta donde no conoces a nadie, busca primero al anfitrión y pídele que te presente a alguien. Luego quédate donde la gente se para (la cocina, la comida, las bebidas) y abre con la pregunta más fácil de una fiesta: «¿De qué conoces a Marta?». Acércate a personas solas o a grupos de dos, ofrécete a ayudar con algo y ponte una meta pequeña: dos conversaciones y te puedes ir.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/party-where-you-know-no-one/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/party-where-you-know-no-one/
 
 ## Antes de llegar: un plan de tres pasos
 

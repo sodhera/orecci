@@ -2,7 +2,7 @@
 
 Nenn ein Thema, das dich wirklich begeistert, beruflich oder privat, und erzähl konkret, was du dafür tust: wie oft, seit wann, was dabei entstanden ist. Schlag dann in einem Satz die Brücke zu einer Eigenschaft oder Fähigkeit, die auch in der Stelle zählt. Ehrliche Begeisterung für ein kleines Thema wirkt besser als gespielte für das Produkt der Firma.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-are-you-passionate-about/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-are-you-passionate-about/
 
 ## Was die Frage soll
 

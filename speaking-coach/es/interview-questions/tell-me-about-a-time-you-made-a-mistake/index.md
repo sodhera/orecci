@@ -2,7 +2,7 @@
 
 Elige un error concreto y real de tu trabajo, de tamaño pequeño o mediano, y cuéntalo en cuatro pasos: qué hiciste mal, cómo lo detectaste, qué hiciste para arreglarlo y qué comprobación añadiste para que no se repitiera. Asúmelo en primera persona, sin excusas, y dedica más tiempo al arreglo y a la comprobación que al error.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Qué quieren comprobar
 

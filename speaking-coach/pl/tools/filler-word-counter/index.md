@@ -2,7 +2,7 @@
 
 Kliknij start, mów przez minutę o czymkolwiek i kliknij stop: licznik pokaże, ile użyłeś wypełniaczy, takich jak „yyy”, „jakby”, „w sensie” czy „generalnie”, i zaznaczy każdy z nich w tekście. Możesz też wkleić gotową transkrypcję. Wszystko działa w przeglądarce, bez zakładania konta.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/filler-word-counter/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/filler-word-counter/
 
 ## Jak z tego korzystać
 

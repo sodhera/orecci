@@ -2,7 +2,7 @@
 
 A 50th birthday speech picks three or four moments from the person's life instead of covering every decade, teases them gently about one or two habits, and ends with what they mean to the people in the room. Three to five minutes is right, then raise a glass to them by name.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/50th-birthday-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/50th-birthday-speech/
 
 ## Milestone birthdays need a real speech
 

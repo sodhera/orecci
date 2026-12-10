@@ -2,7 +2,7 @@
 
 Berätta om ett verkligt tillfälle då du fick kritik på jobbet, till exempel i ett utvecklingssamtal. Säg vad kritiken gällde, hur du tog emot den, vilka frågor du ställde och vad du ändrade efteråt. Visa att du kan lyssna utan att försvara dig och att kritiken ledde till något konkret.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-do-you-handle-criticism/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-do-you-handle-criticism/
 
 ## Vad frågan egentligen testar
 

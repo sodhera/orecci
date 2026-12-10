@@ -2,7 +2,7 @@
 
 "How is your weekend going?" is a check-in sent while the weekend is still happening, usually by text. It means the person is thinking of you and wants to chat, and from someone you're dating it is often an opening to make a plan. Reply with one thing you're doing and a question back: "Good so far. I just got back from a swim and now I'm making pancakes. How's yours?"
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/small-talk/how-is-your-weekend-going/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-is-your-weekend-going/
 
 ## What "How is your weekend going?" means
 

@@ -2,11 +2,11 @@
 
 Speaking Coach — це застосунок від Sodhera Intelligence Private Limited, у якому ви тренуєте співбесіди, промови й розмови вголос із ШІ-співрозмовником. Ці посібники пише й перевіряє команда Speaking Coach у Sodhera Intelligence.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/about/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/about/
 
 ## Хто ми
 
-Speaking Coach створює Sodhera Intelligence Private Limited — компанія, яка випускає й інші застосунки, перелічені на [orecci.com](/). Speaking Coach можна завантажити в [App Store](https://apps.apple.com/app/id6767124039) і [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), а також є безкоштовний розбір голосу всередині ChatGPT.
+Speaking Coach створює Sodhera Intelligence Private Limited — компанія, яка випускає й інші застосунки, перелічені на [apps.sodhera.com](/). Speaking Coach можна завантажити в [App Store](https://apps.apple.com/app/id6767124039) і [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), а також є безкоштовний розбір голосу всередині ChatGPT.
 
 Застосунок працює 20 мовами, зокрема українською: інтерфейс, ШІ-співрозмовник і зворотний зв’язок. Версія в ChatGPT доступна лише англійською.
 

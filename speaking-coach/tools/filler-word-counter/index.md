@@ -2,7 +2,7 @@
 
 Press start, talk for a minute about anything, then press stop: the counter shows how many filler words you used and highlights each one in what you said. You can also paste a transcript. It runs in your browser and needs no sign-up.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/tools/filler-word-counter/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tools/filler-word-counter/
 
 ## How to use it
 

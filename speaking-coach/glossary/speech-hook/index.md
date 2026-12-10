@@ -2,7 +2,7 @@
 
 A hook in a speech is the opening line or moment that makes the audience want to keep listening. It can be a question, a surprising fact, a short story, a quote, a bold statement, an "imagine" scene or a remark about the room, and it should lead straight to your main point. Most hooks take under 30 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/speech-hook/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/speech-hook/
 
 ## What a speech hook is
 

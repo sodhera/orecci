@@ -2,7 +2,7 @@
 
 A father of the bride speech usually has five parts: welcome everyone as host, thank the people who made the day happen, share one memory of your daughter growing up, welcome her new spouse and their family, and propose a toast to the couple. Aim for 4 to 6 minutes, about 520 to 780 words, and keep the childhood section to one or two stories rather than a full timeline.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/father-of-the-bride-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/father-of-the-bride-speech/
 
 ## Your job in this speech
 

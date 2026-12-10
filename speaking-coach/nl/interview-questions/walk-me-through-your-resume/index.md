@@ -2,7 +2,7 @@
 
 Loop je cv chronologisch door, van je opleiding of eerste relevante baan naar nu, en zeg per stap drie dingen: wat je deed, één resultaat en waarom je de volgende stap zette. Laat een rode draad horen die eindigt bij deze functie. Houd het onder twee minuten; de commissie heeft je cv voor zich en vraagt zelf door.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/walk-me-through-your-resume/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/walk-me-through-your-resume/
 
 ## Wat de commissie wil horen
 

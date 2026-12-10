@@ -2,7 +2,7 @@
 
 Podziel liczbę słów przez tempo: przy 140 słowach na minutę 700 słów to około pięciu minut, przy wolnych 110 ponad sześć. W drugą stronę: w trzech minutach mieści się mniej więcej 330–510 słów. Kalkulator pokazuje oba wyniki dla tempa wolnego, średniego i szybkiego, a najdokładniej będzie, gdy raz przeczytasz tekst na głos ze stoperem.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/speech-length-calculator/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/speech-length-calculator/
 
 ## Jak korzystać z kalkulatora
 

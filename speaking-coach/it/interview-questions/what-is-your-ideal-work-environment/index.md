@@ -2,7 +2,7 @@
 
 Descrivi due o tre condizioni in cui lavori bene (come si comunica, quanta autonomia, che ritmo), scelte tra quelle che sai esserci in quell'azienda, e spiega perché ti aiutano a lavorare meglio. Parla di condizioni, non di benefit, e mostra che sai adattarti anche quando non sono perfette.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-is-your-ideal-work-environment/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-is-your-ideal-work-environment/
 
 ## Cosa vuole capire il selezionatore
 

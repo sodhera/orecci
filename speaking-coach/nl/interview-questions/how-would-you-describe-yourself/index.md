@@ -2,7 +2,7 @@
 
 Noem twee of drie eigenschappen die bij de functie passen en geef bij elk één zin bewijs: iets wat je deed of wat anderen over je zeggen. Houd het op 30 tot 45 seconden. Het is geen levensverhaal zoals bij ‘Vertel eens iets over jezelf’, maar een kort portret van hoe je bent als collega.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-would-you-describe-yourself/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-would-you-describe-yourself/
 
 ## Hoe deze vraag verschilt van verwante vragen
 

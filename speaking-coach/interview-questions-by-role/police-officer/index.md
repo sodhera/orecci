@@ -2,7 +2,7 @@
 
 A police oral board asks why you want the job, what you would do about a colleague's misconduct, how you calm people down, and how you handle stress. Give a real example wherever you have one, say exactly what you would do and who you would tell, and never bend on honesty: the ethics scenarios are built to see whether you will.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/police-officer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/police-officer/
 
 ## How the oral board works
 

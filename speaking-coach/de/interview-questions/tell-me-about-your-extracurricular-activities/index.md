@@ -2,7 +2,7 @@
 
 Nimm ein oder zwei Aktivitäten, in denen du eine echte Aufgabe hattest, und erzähl zu jeder eine konkrete Geschichte: wofür du zuständig warst, was du getan hast und was sich dadurch verändert hat. Sag dann, welche Fähigkeit das zeigt und wie sie zur Stelle passt. Behandle Verein, Fachschaft und Ehrenamt wie Berufserfahrung, denn für Studierende kommen sie dem am nächsten.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-your-extracurricular-activities/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Warum danach gefragt wird
 

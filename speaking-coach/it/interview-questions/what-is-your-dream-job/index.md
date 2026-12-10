@@ -2,7 +2,7 @@
 
 Descrivi il lavoro dei tuoi sogni come il tipo di attività che ami e l'impatto che vuoi avere, non come un titolo preciso o un'altra azienda. Poi collegalo a questo ruolo: nomina due o tre parti di questo lavoro che sono già quel tipo di attività, o che ti ci avvicinano. Chi ti fa il colloquio vuole sentire che questo posto va nella direzione in cui stai andando.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-is-your-dream-job/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-is-your-dream-job/
 
 ## Perché è una domanda insidiosa
 

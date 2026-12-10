@@ -2,7 +2,7 @@
 
 Per mandare avanti una conversazione non serve un nuovo argomento: serve agganciarti a quello che l'altro ha appena detto. Ogni risposta contiene almeno tre fili, un fatto, un'emozione e una persona o un luogo: scegline uno, fai una domanda di approfondimento o racconta qualcosa di tuo sullo stesso tema, e lascia all'altro lo spazio per rispondere.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/how-to-keep-a-conversation-going/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/how-to-keep-a-conversation-going/
 
 ## Perché la conversazione si ferma
 

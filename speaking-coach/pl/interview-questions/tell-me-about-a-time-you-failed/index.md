@@ -2,7 +2,7 @@
 
 Wybierz prawdziwą porażkę, w której zrobiłeś, co mogłeś, a cel i tak nie został osiągnięty: przegrany przetarg, projekt, który nie wypalił, cel sprzedażowy, którego nie dowiozłeś. Opowiedz krótko, co się stało, wyjaśnij bez wymówek, dlaczego się nie udało, i poświęć najwięcej czasu temu, co od tamtej pory robisz inaczej.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-failed/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Porażka to nie to samo co błąd
 

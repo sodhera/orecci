@@ -2,7 +2,7 @@
 
 Натисніть «Почати говорити», скажіть свою промову або її частину вголос і натисніть «Стоп»: ви побачите темп у словах за хвилину, слова-паразити, довгі паузи й текст того, що розпізнав браузер. Інструмент вимірює, а не оцінює зміст. Поради, які цитують ваші власні фрази, є в застосунку Speaking Coach і безкоштовно англійською в ChatGPT.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/free-speech-review/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/free-speech-review/
 
 ## Як це працює
 

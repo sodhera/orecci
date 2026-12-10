@@ -2,7 +2,7 @@
 
 Para puxar assunto, comente algo que vocês dois estão vivendo naquele momento, faça uma observação simples sobre o lugar ou peça uma opinião ou recomendação. A primeira frase não precisa ser inteligente, só leve e fácil de responder. O que mantém a conversa é a segunda frase: uma pergunta aberta sobre o que a pessoa respondeu.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/how-to-start-a-conversation/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/how-to-start-a-conversation/
 
 ## A primeira frase não precisa ser boa
 

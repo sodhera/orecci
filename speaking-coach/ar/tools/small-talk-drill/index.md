@@ -2,7 +2,7 @@
 
 اقرأ الجملة التي يقولها لك شخص غريب، واضغط «ابدأ الكلام»، وردّ عليها بصوت عالٍ في 10 إلى 20 ثانية: أجب، ثم أضف تفصيلًا عنك، ثم أعد سؤالًا. عند الإيقاف سترى سرعتك وكلمات الحشو ونص ردّك، ثم تنتقل إلى جملة أخرى.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/small-talk-drill/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/small-talk-drill/
 
 ## طريقة التمرين
 

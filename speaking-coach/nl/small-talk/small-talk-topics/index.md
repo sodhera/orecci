@@ -2,7 +2,7 @@
 
 Veilige onderwerpen voor small talk zijn de situatie waarin je samen bent, het weer, het weekend of de vakantie, eten, reizen, series, sport en wat iemand in zijn vrije tijd doet. Laat bij onbekenden salaris, politiek als discussie, geloof, gewicht en vragen over kinderwens liggen. Een onderwerp werkt pas als je er een open vraag bij stelt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/small-talk-topics/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/small-talk-topics/
 
 ## Onderwerpen die bijna altijd werken
 

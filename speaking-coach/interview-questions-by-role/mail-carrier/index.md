@@ -2,7 +2,7 @@
 
 Mail carrier interviews ask why you want the job, how you'd stay reliable on a route, how you'd handle bad weather, what you'd do about an aggressive dog, and how you work alone for hours. Give short, concrete answers that show you follow safety rules, show up every day, stay accurate when tired, and stay polite with customers on your route.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/mail-carrier/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/mail-carrier/
 
 ## What the interviewer wants to know
 

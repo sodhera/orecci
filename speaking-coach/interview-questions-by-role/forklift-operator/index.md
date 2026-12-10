@@ -2,7 +2,7 @@
 
 Forklift operator interviews test whether you work safely when nobody is watching. Expect questions on your pre-shift inspection, a near miss, how you keep picks and loads accurate, and exactly which trucks you are certified on. Answer with the real steps you take, in order, plus one short example.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/forklift-operator/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/forklift-operator/
 
 ## What the interviewer is checking
 

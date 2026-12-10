@@ -2,7 +2,7 @@
 
 Komm nicht als Erster, aber auch nicht zu spät, such zuerst den Gastgeber und bitte ihn, dich jemandem vorzustellen. Stell dich dahin, wo man ohnehin redet, in die Küche oder an die Getränke, und frag: „Woher kennst du eigentlich Max?“ Nimm dir zwei, drei Gespräche vor und erlaub dir, nach einer Stunde zu gehen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/party-where-you-know-no-one/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/party-where-you-know-no-one/
 
 ## Vorher: ein kleiner Plan
 

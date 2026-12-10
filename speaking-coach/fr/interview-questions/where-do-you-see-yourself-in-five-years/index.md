@@ -2,7 +2,7 @@
 
 Décrivez où vous voulez en être dans cinq ans en suivant l'évolution possible du poste : les compétences que vous aurez construites, les responsabilités que vous aimeriez prendre, et le lien avec l'entreprise. Restez assez précis pour montrer un cap, assez ouvert pour ne pas sonner comme un plan de départ.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Pourquoi cette question
 

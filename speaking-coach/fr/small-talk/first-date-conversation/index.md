@@ -2,7 +2,7 @@
 
 À un premier rendez-vous, partez de ce que vous savez déjà (son profil, le lieu, ce qui vous a fait matcher), puis posez des questions sur ce que l'autre aime faire plutôt que sur son CV. Après chaque réponse, partagez quelque chose de vous avant de poser la question suivante, pour éviter l'effet entretien d'embauche. Si l'autre relance, rit et vous pose des questions en retour, c'est bon signe.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/first-date-conversation/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/first-date-conversation/
 
 ## Les cinq premières minutes
 

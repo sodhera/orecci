@@ -2,7 +2,7 @@
 
 Ödül takdim ederken önce ödülün neyi temsil ettiğini söyle, sonra bir iki somut örnekle bu kişinin onu neden hak ettiğini göster, ardından ismini net bir şekilde açıkla ve alkışı başlat. Altmış ile doksan saniye yeterli. Kazanan sürprizse ismi sona sakla.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/award-presentation-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/award-presentation-speech/
 
 ## Senin işin: anı ona ait kılmak
 

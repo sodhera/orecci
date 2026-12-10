@@ -2,7 +2,7 @@
 
 To convert words to minutes, divide the word count by your speaking pace: minutes = words ÷ words per minute. At 140 words per minute, the middle of the 120 to 160 range commonly cited for conversational English, 500 words takes about 3 minutes 34 seconds and a 5-minute speech is about 700 words. The calculator shows the speaking time for any word count at slow (110), average (140) and fast (170) paces, and the word count for any number of minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/tools/speech-length-calculator/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/tools/speech-length-calculator/
 
 ## How to use it
 

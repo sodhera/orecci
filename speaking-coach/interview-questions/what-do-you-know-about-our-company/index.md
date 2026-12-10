@@ -2,7 +2,7 @@
 
 Give a short summary in your own words: what the company does and for whom, one or two recent developments, and why that connects to the role you're interviewing for. Fifteen minutes of focused research is enough if you look in the right places and finish with a link to the job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-do-you-know-about-our-company/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-do-you-know-about-our-company/
 
 ## What the interviewer is really asking
 

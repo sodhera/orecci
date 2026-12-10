@@ -2,7 +2,7 @@
 
 Flight attendant interviews ask why you want to fly, how you balance safety with service, how you would handle an unruly passenger and how you get on with crew you barely know. Show warmth and firmness in the same answer: be kind to the passenger, but never let a safety rule bend, and bring in the senior crew member when it escalates.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/flight-attendant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/flight-attendant/
 
 ## What airline interview days look like
 

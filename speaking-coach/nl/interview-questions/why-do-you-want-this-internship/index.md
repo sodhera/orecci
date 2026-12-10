@@ -2,7 +2,7 @@
 
 Geef een antwoord in drie korte delen: wat je precies wilt leren, waarom dit bedrijf of team de plek is om dat te leren, en wat je in de maanden dat je er bent kunt bijdragen. ‘Ervaring opdoen’ wil elke stagiair; het werk van het team noemen, plus een vaardigheid die je wilt opbouwen en een taak die je kunt oppakken, maakt het jouw antwoord.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-do-you-want-this-internship/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-do-you-want-this-internship/
 
 ## Waar de interviewer op let
 

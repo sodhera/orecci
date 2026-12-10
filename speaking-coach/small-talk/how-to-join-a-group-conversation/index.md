@@ -2,7 +2,7 @@
 
 To join a group conversation, pick a group that's open (loose circle, gaps, people glancing around), step to the edge and listen for 30 seconds to a minute, then add something to the current topic at a natural pause, or ask a short question about it. Introduce yourself once you're in, not before. If the group stays closed, that's fine: move on to another.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-join-a-group-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-join-a-group-conversation/
 
 ## Step 1: pick a group that's open
 

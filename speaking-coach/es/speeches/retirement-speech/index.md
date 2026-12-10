@@ -2,7 +2,7 @@
 
 Tu discurso de jubilación dura de 3 a 5 minutos y tiene cuatro partes: gracias a los compañeros y a quien organizó la despedida, una sola historia de tu carrera que diga qué te llevas, lo que viene ahora y un cierre o brindis. No repases cada puesto y cada año: con un recuerdo bien contado y unos agradecimientos agrupados, la sala se queda con lo que importa.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/retirement-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/retirement-speech/
 
 ## Cómo suele ser el momento
 

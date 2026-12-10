@@ -2,7 +2,7 @@
 
 Tryck på Börja prata, håll talet eller en del av det högt och tryck på Stopp. Du ser hur många ord per minut du pratar, dina utfyllnadsord, långa pauser och en utskrift av det webbläsaren uppfattade. Verktyget mäter men bedömer inte: feedback med tips som citerar dina egna meningar finns i Speaking Coach-appen och gratis på engelska i ChatGPT.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/free-speech-review/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/free-speech-review/
 
 ## Så gör du
 

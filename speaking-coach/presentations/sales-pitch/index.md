@@ -2,7 +2,7 @@
 
 A sales pitch that sounds like a conversation starts with questions, not slides: spend the first third of the meeting learning the prospect's problem, then describe only the parts of your product that solve it, in the words they used. Check in every few minutes, treat objections as questions to explore rather than attacks, and end by agreeing a specific next step.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/sales-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/sales-pitch/
 
 ## Why most pitches sound like pitches
 

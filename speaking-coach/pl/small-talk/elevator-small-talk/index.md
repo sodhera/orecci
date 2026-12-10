@@ -2,7 +2,7 @@
 
 W windzie wystarczy „Dzień dobry” i jedno lekkie zdanie: „Które piętro?” albo „Dużo dziś pracy?”. Koledze zadaj pytanie o coś, czym wiesz, że się zajmuje, a do nieznajomego wystarczy skinienie głową albo uwaga o budynku. W zatłoczonej windzie i wcześnie rano cisza jest zupełnie normalna. Kiedy drzwi się otwierają, pożegnaj się krótkim „Miłego dnia”.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/small-talk/elevator-small-talk/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/elevator-small-talk/
 
 ## Trzydzieści sekund to niewiele
 

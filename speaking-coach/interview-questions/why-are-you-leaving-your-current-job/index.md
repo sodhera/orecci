@@ -2,7 +2,7 @@
 
 Frame the move as going toward something this job offers, such as more scope, a different kind of work or a skill you want to build, and leave criticism of your current employer out. Give one or two sentences on why now, then turn to why this role fits.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-are-you-leaving-your-current-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-are-you-leaving-your-current-job/
 
 ## The rule: toward, not away
 

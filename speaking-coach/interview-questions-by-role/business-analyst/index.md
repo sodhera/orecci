@@ -2,7 +2,7 @@
 
 Business analyst interviews test whether you can find out what people actually need, settle conflicting requests, document how work really happens and turn a vague ask like "we need a dashboard" into requirements a team can build. Answer by naming the questions you asked, the people you spoke to, the document you produced and how you confirmed it was right.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/business-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/business-analyst/
 
 ## What a business analyst interview is really about
 

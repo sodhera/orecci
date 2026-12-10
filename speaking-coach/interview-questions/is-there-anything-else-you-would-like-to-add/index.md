@@ -2,7 +2,7 @@
 
 Yes, say something: this is your last chance to shape what the interviewer remembers. Give a 20 to 30 second close that names the one or two reasons you fit the role, fixes or adds to any answer you were unhappy with, and ends with a clear statement that you want the job. Then stop talking.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/is-there-anything-else-you-would-like-to-add/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/is-there-anything-else-you-would-like-to-add/
 
 ## Why "No, I think we covered everything" wastes the moment
 

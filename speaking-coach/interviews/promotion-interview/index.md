@@ -2,7 +2,7 @@
 
 In a promotion interview, the strongest case is evidence that you already do parts of the next-level job. Get the criteria for the higher role, gather three to five examples where you worked at that level, and answer with those, not with how long you've been there. Be ready to talk honestly about any gaps and, if you'd manage former peers, how you'd handle that.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/promotion-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/promotion-interview/
 
 ## What the panel is really deciding
 

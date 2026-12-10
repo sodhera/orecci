@@ -2,7 +2,7 @@
 
 Say honestly that you're comfortable with routine work, then show how you keep it accurate (checks, a system, breaks between batches) and how you stay engaged (targets, small improvements). Finish with one example where you improved a repetitive process, with the time saved or errors reduced. Never say you find it boring, and don't pretend you love every minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-handle-repetitive-work/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Why they ask
 

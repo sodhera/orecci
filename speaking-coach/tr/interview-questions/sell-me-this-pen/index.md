@@ -2,7 +2,7 @@
 
 Kalemi anlatarak başlama. Mülakatçıya kalemi nasıl ve ne zaman kullandığına dair iki üç soru sor, bir ihtiyaç bul, kalemi o ihtiyacın cevabı olarak sun, itirazı karşıla ve satışı açıkça iste. Bu alıştırma özellik sayıp sayamadığını değil, dinleyerek satıp satışı kapatabildiğini ölçer.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/sell-me-this-pen/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/sell-me-this-pen/
 
 ## Bu alıştırma aslında neyi ölçüyor
 

@@ -2,7 +2,7 @@
 
 If your goal is stage speaking (talks, pitches, a confident voice in meetings), Speeko fits: as of October 2026 it offers lessons, courses, voice exercises, AI feedback and live sessions with human coaches. If your goal is everyday high-stakes talk (an interview, asking for a raise, small talk with strangers), Speaking Coach (our app) fits better: a partner plays the other side in scenes like these, in 20 languages.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-speeko/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-speeko/
 
 ## Who we are, and what we checked
 

@@ -2,7 +2,7 @@
 
 Radiologic technologist interviews test safety and judgment more than physics: how you position a patient who can't cooperate, how you keep radiation dose as low as reasonably achievable, how you calm a frightened patient, and how you work fast in a trauma bay without moving an injured patient unsafely. Answer with a real exam, the steps in order, and how you checked your work.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/radiologic-technologist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/radiologic-technologist/
 
 ## What the imaging manager is listening for
 

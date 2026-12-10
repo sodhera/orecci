@@ -2,7 +2,7 @@
 
 A 1-minute speech is about 140 words at an average speaking pace of 140 words per minute, and between 110 words (slow) and 170 words (fast). For a real one-minute slot, write about 110 to 125 words, which is 80 to 90 percent of 140, because pauses and the room's reactions take time too. That is enough for one point, not two.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/guides/how-many-words-in-a-1-minute-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/guides/how-many-words-in-a-1-minute-speech/
 
 ## The word count for 1 minute
 

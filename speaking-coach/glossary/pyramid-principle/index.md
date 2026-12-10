@@ -2,7 +2,7 @@
 
 The pyramid principle is a way of structuring a message answer-first: you state your main point, group the supporting reasons beneath it, and give the details under each reason. Barbara Minto set it out for business writing, and it works just as well for spoken updates, presentations and interview answers, because the listener hears your conclusion first and can stop you at any level.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/pyramid-principle/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/pyramid-principle/
 
 ## Meaning
 

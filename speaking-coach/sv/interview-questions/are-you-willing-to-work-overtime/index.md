@@ -2,7 +2,7 @@
 
 Svara ärligt med det du faktiskt kan: ”Ja, när jobbet kräver det, om jag får veta det i förväg” är ett vanligt och rimligt svar. Har du fasta begränsningar, som hämtning på förskolan eller ett annat jobb, säg det lugnt och erbjud det du kan. Fråga sedan hur ofta övertid eller helgjobb verkligen förekommer, så att ni båda vet vad du säger ja till.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/are-you-willing-to-work-overtime/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/are-you-willing-to-work-overtime/
 
 ## Vad de egentligen frågar
 

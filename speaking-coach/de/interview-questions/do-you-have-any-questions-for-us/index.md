@@ -2,7 +2,7 @@
 
 Ja, immer, und zwar zwei oder drei echte Fragen zur Stelle, zum Team und zur Einarbeitung, idealerweise mit Bezug auf etwas, das im Gespräch gesagt wurde. Fragen, die die Website beantwortet, und Fragen nur nach Urlaub oder Homeoffice lässt du in der ersten Runde weg.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/do-you-have-any-questions-for-us/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/do-you-have-any-questions-for-us/
 
 ## Warum diese Frage kein Abschluss ist
 

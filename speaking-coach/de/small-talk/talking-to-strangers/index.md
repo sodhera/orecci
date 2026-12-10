@@ -2,7 +2,7 @@
 
 Mit Fremden zu reden fühlt sich weniger komisch an, wenn du einen Anlass nutzt, den ihr beide teilt, und das Gespräch kurz hältst: ein Kommentar, eine Frage, ein freundlicher Ausstieg. Achte auf Signale wie Kopfhörer oder ein abgewandter Blick und lass es dann. Fang mit kleinen Begegnungen an, beim Bäcker, im Zug, auf der Hundewiese, und steigere dich langsam.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/talking-to-strangers/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/talking-to-strangers/
 
 ## Warum es sich komisch anfühlt
 

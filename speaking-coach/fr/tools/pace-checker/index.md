@@ -2,7 +2,7 @@
 
 Parlez au moins une minute après avoir appuyé sur Commencer à parler, ou entrez un nombre de mots et une durée : l'outil calcule vos mots par minute. Il considère qu'en dessous de 110 mots par minute le débit est lent et qu'au-dessus de 170 il est rapide ; pour l'anglais, on cite souvent 120 à 160 mots par minute en conversation.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/pace-checker/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/pace-checker/
 
 ## Deux façons de mesurer
 

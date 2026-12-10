@@ -2,7 +2,7 @@
 
 Choose someone you know well enough to describe specifically, often a manager, teacher, family member or colleague rather than a celebrity. Name the one quality you admire, give a moment that showed it, and then explain how you copy that quality in your own work, with an example. The quality and your example matter far more than who the person is.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/who-is-your-role-model/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/who-is-your-role-model/
 
 ## What the interviewer is really asking
 

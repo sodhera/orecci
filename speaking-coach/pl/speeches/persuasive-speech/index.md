@@ -2,7 +2,7 @@
 
 Przemówienie perswazyjne zaczyna się od problemu, który słuchacze już czują, a kończy jedną konkretną prośbą: co mają zrobić i kiedy. Pomiędzy postaw tezę, daj dwa, trzy mocne argumenty z przykładem, sam przywołaj najpoważniejszy kontrargument i odpowiedz na niego. Wygłaszaj je wolniej niż zwykłą rozmowę i z pauzą przed najważniejszym zdaniem.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/persuasive-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/persuasive-speech/
 
 ## Czym różni się od zwykłego przemówienia
 

@@ -2,7 +2,7 @@
 
 Nämn två eller tre förutsättningar där du verkligen gör ditt bästa jobb, som tydliga mål, snabb återkoppling eller en blandning av fokustid och samarbete, och backa upp en av dem med ett kort exempel. Välj sådana som arbetsgivaren faktiskt erbjuder, utifrån annonsen och det du har hört under intervjun, och lägg till att du kan anpassa dig när det ser annorlunda ut.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-is-your-ideal-work-environment/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-is-your-ideal-work-environment/
 
 ## Vad frågan egentligen handlar om
 

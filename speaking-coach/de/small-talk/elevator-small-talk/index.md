@@ -2,7 +2,7 @@
 
 Im Aufzug reichen ein kurzer Gruß und ein lockerer Satz: „Morgen, welcher Stock?“ oder „Viel los heute?“. Bei Kollegen fragst du nach etwas, von dem du weißt, dass sie gerade daran arbeiten. Bei Fremden genügt ein Nicken oder ein Satz über das Gebäude. In einem vollen Aufzug oder früh am Morgen ist Schweigen ganz normal. Wenn die Tür aufgeht, verabschiedest du dich mit „Schönen Tag noch“.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/small-talk/elevator-small-talk/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/elevator-small-talk/
 
 ## Dreißig Sekunden sind kurz
 

@@ -2,7 +2,7 @@
 
 Parla del lavoro, non dell'azienda: scegli due o tre mansioni dell'annuncio, spiega perché le sai fare con un fatto concreto e perché ti piace farle, e chiudi con cosa ti fa crescere in questo ruolo. «È vicino a casa» o «cerco stabilità» possono essere veri, ma non sono la risposta.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-do-you-want-this-job/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-do-you-want-this-job/
 
 ## Questa domanda riguarda il ruolo
 

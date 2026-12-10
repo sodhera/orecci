@@ -2,7 +2,7 @@
 
 Kendi emeklilik konuşmanı 3–5 dakikada tut ve beş parçaya ayır: ilk gününden kısa bir anı, yıllar içinde öğrendiğin bir iki şey, isimle birkaç teşekkür, bundan sonra ne yapacağın ve kalanlara bir dilek. Herkesi tek tek saymak, yönetime sitem etmek ve “eskiden işler böyle değildi” demek yerine, ekibin yıllarca hatırlayacağı tek bir somut anıyı anlat.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/retirement-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/retirement-speech/
 
 ## Bu konuşmanın farkı
 

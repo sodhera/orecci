@@ -2,7 +2,7 @@
 
 Admit a real missed deadline in one sentence, then spend most of the answer on two things: how early you warned the people affected and what you offered them, and what you changed in how you plan so it hasn't happened since. Interviewers know deadlines slip; they want to hear that people weren't surprised and that you learned.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-missed-a-deadline/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-missed-a-deadline/
 
 ## Why they ask, and why "never" is the wrong answer
 

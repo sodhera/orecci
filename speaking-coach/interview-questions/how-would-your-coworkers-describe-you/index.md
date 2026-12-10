@@ -2,7 +2,7 @@
 
 Pick two or three words or phrases your coworkers have actually used about you, in reviews, thank-you messages or feedback, and back each one with the moment that earned it. Quoting real feedback ("my team lead once said…") sounds honest and checkable, which is the point, because the interviewer may ask your references the same thing.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-would-your-coworkers-describe-you/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-would-your-coworkers-describe-you/
 
 ## Why this question is different
 

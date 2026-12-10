@@ -2,7 +2,7 @@
 
 Un discurso persuasivo para clase tiene cinco partes: un gancho que plantea el problema, tu tesis en una frase, dos o tres argumentos con pruebas, la objeción más fuerte con tu respuesta, y una llamada a la acción concreta. Para convencer, la forma de decirlo pesa tanto como el texto: ritmo pausado, una pausa antes de cada dato y mirar al público en la tesis y en el cierre.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/persuasive-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/persuasive-speech/
 
 ## Qué es y en qué se diferencia de una exposición
 

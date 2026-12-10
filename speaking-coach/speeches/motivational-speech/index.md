@@ -2,7 +2,7 @@
 
 A motivational speech moves people when it is honest, specific and ends with a clear ask. Say plainly where the group stands, tell one true story that shows what's possible, set one challenge, and ask for one specific action with a date attached. Skip the hype words and the borrowed quotes: people are moved by a leader who sounds like they mean it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/motivational-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/motivational-speech/
 
 ## Why most motivational speeches don't work
 

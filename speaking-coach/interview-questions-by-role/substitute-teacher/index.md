@@ -2,7 +2,7 @@
 
 Substitute teacher interviews check whether you can walk into a room you've never seen, take control in the first five minutes, keep teaching when the lesson plan is missing and handle behavior without the regular teacher's relationships. Answer with a clear first-minutes routine, a backup plan and one real example, and show that you leave the teacher a useful note.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/substitute-teacher/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/substitute-teacher/
 
 ## What districts and agencies want
 

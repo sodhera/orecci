@@ -2,7 +2,7 @@
 
 An informative speech explains a topic so the audience understands it or can do something they couldn't before, without asking them to take a side. It defines, describes, explains or demonstrates. If your speech ends with "so you should…", it has turned into a persuasive speech.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/informative-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/informative-speech/
 
 ## Types of informative speech
 

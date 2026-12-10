@@ -2,7 +2,7 @@
 
 If you were fired, say so plainly, in one or two sentences, without blaming anyone. Then say what you learned or changed, with one piece of evidence from since, and move to why you're a good fit for this role. The whole answer should take about 30 seconds; the shorter and calmer it is, the smaller the issue sounds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/have-you-ever-been-fired/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/have-you-ever-been-fired/
 
 ## Tell the truth, and keep it short
 

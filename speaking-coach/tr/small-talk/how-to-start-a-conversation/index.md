@@ -2,7 +2,7 @@
 
 Sohbete o an ikinizin de paylaştığı bir şeyle başla: mekân, etkinlik, bekleyiş, yemek. Bununla ilgili kısa bir yorum yap ya da basit bir soru sor, sonra kendinden küçük bir ayrıntı ekle ki karşındakinin cevap verecek bir şeyi olsun. Zekice bir cümleye ihtiyacın yok; samimi ve sıradan bir cümle yeter.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/how-to-start-a-conversation/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/how-to-start-a-conversation/
 
 ## Üç tür açılış
 

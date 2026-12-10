@@ -2,7 +2,7 @@
 
 Pour faire durer une conversation, rebondissez sur un détail de ce que l'autre vient de dire plutôt que de changer de sujet. Alternez : une question de relance ouverte (« Comment ça ? », « Et alors ? »), puis quelque chose de vous qui fait écho, puis une nouvelle question. Chaque réponse contient deux ou trois fils ; il suffit d'en tirer un.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/how-to-keep-a-conversation-going/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/how-to-keep-a-conversation-going/
 
 ## La méthode des fils
 

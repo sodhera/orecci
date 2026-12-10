@@ -2,7 +2,7 @@
 
 Je houdt een gesprek gaande door te luisteren naar het detail in iemands antwoord en daar op door te vragen, in plaats van een nieuwe vraag te bedenken. Wissel af: een vraag, dan iets van jezelf dat aansluit, dan weer een vraag. Valt het stil, ga dan terug naar iets dat eerder werd gezegd.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/
 
 ## Elk antwoord bevat haakjes
 

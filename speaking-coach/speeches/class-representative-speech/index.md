@@ -2,7 +2,7 @@
 
 A class representative (CR) speech should last about a minute: say who you are, show you understand the job, make two or three small promises you can keep, give one reason your classmates can trust you, and ask for their vote. A CR's main job is passing information between the class and its teachers, so promise reliable updates and fair representation, not changes only the school can make.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/speeches/class-representative-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/speeches/class-representative-speech/
 
 ## What a class representative does
 

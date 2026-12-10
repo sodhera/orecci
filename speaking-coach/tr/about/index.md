@@ -2,11 +2,11 @@
 
 Speaking Coach, Sodhera Intelligence Private Limited'in geliştirdiği ve iş görüşmelerini, konuşmaları ve sohbetleri bir yapay zekâ partneriyle sesli olarak çalışmaya yarayan bir uygulamadır. Bu rehberler, Sodhera Intelligence bünyesindeki Speaking Coach ekibi tarafından yazılır ve kontrol edilir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/about/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/about/
 
 ## Biz kimiz
 
-Speaking Coach, [orecci.com](/) üzerinde listelenen başka uygulamaları da yayımlayan Sodhera Intelligence Private Limited tarafından geliştirilir. Uygulama [App Store](https://apps.apple.com/app/id6767124039) ve [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)'de bulunur; ayrıca ChatGPT içinde ücretsiz bir ses değerlendirmesi olarak da kullanılabilir.
+Speaking Coach, [apps.sodhera.com](/) üzerinde listelenen başka uygulamaları da yayımlayan Sodhera Intelligence Private Limited tarafından geliştirilir. Uygulama [App Store](https://apps.apple.com/app/id6767124039) ve [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)'de bulunur; ayrıca ChatGPT içinde ücretsiz bir ses değerlendirmesi olarak da kullanılabilir.
 
 ## Türkçede Speaking Coach
 

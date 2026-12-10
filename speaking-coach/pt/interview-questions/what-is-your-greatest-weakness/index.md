@@ -2,7 +2,7 @@
 
 Escolha um defeito real que não seja essencial para a vaga, conte em uma frase quando ele apareceu e diga o que você faz hoje para controlá-lo, com um sinal de melhora. Evite falsos defeitos como 'sou perfeccionista' ou 'trabalho demais': o recrutador ouve isso o tempo todo e entende como fuga da pergunta.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-is-your-greatest-weakness/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-is-your-greatest-weakness/
 
 ## O que o recrutador está testando
 

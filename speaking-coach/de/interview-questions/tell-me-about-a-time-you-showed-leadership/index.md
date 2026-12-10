@@ -2,7 +2,7 @@
 
 Erzähl eine Situation, in der du ohne Weisungsbefugnis andere in eine Richtung gebracht hast: eine Urlaubsvertretung, ein Projekt, ein neuer Kollege, den du eingearbeitet hast. Beschreib kurz die Lage, dann ausführlich, wie du die anderen überzeugt und koordiniert hast, und am Ende ein Ergebnis mit Zahl oder sichtbarer Folge.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Was eigentlich gefragt wird
 

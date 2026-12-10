@@ -2,7 +2,7 @@
 
 Choose a professional regret that is real but not damaging, such as not speaking up sooner, not asking for help, or staying too long in a comfortable role. Explain it in a sentence or two, say what it taught you, and spend most of the answer on what you do differently now. Keep family, health, relationships and anything unethical out of it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-biggest-regret/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-biggest-regret/
 
 ## Why they ask
 

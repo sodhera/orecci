@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Vilka vi är
 
-Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [orecci.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), och dessutom som en gratis röstgenomgång i ChatGPT.
+Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [apps.sodhera.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), och dessutom som en gratis röstgenomgång i ChatGPT.
 
 Appen fungerar på 20 språk, bland annat svenska: skärmar, AI-partner och feedback. Versionen i ChatGPT finns bara på engelska.
 

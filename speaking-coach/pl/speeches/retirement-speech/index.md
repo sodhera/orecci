@@ -2,7 +2,7 @@
 
 Na własnym pożegnaniu przed emeryturą mów 2–4 minuty: podziękuj za pożegnanie, przywołaj jedno wspomnienie z początku pracy, powiedz, co było w niej najlepsze, podziękuj kilku osobom z imienia, zdradź, co teraz zamierzasz, i zostaw życzenie dla tych, którzy zostają. Starych żali nie wyciągaj, bo zapamiętają je bardziej niż całą resztę.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/retirement-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/retirement-speech/
 
 ## Jak zwykle wygląda takie pożegnanie
 

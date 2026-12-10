@@ -2,7 +2,7 @@
 
 Choisissez une seule réussite qui parle au poste visé, dont vous avez été l'acteur principal, et chiffrez-la : temps gagné, argent économisé, clients, délais. Racontez d'où vous partiez, ce que vous avez fait et le résultat, en une minute à une minute trente. Si vous débutez, un projet d'études, un job ou un engagement associatif peut tout à fait convenir.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-is-your-greatest-achievement/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-is-your-greatest-achievement/
 
 ## Ce que la question révèle
 

@@ -2,7 +2,7 @@
 
 İyi bir sağdıç konuşması 3–4 dakika sürer, sakin tempoda aşağı yukarı 330–440 kelimedir ve beş bölümden oluşur: kim olduğun, damadı en iyi hâliyle gösteren bir iki anı, gelinle tanışınca ne değiştiği, çifte içten bir dilek ve kapanış. Esprilerin damadı da güldürmeli; eski sevgilileri, bekârlığa veda gecesini ve ailelerin önünde kimseyi utandıracak şeyleri dışarıda bırak, metni en az beş kez sesli prova et.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/best-man-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/best-man-speech/
 
 ## Türk düğününde sağdıç ne zaman konuşur
 

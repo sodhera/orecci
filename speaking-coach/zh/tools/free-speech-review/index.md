@@ -2,7 +2,7 @@
 
 点“开始说话”，把演讲或其中一段完整讲一遍，再点“停止”：你会看到每分钟词数、用了哪些口头禅、超过两秒的停顿次数，以及浏览器识别出的文字。这个工具只负责测量，不做评价；引用你原话、告诉你怎么改的 AI 反馈，在 Speaking Coach App 里有，ChatGPT 里也有免费的英文版。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/free-speech-review/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/free-speech-review/
 
 ## 怎么用
 

@@ -2,7 +2,7 @@
 
 İkisinde de rahat olduğunu söyle, sonra hangisine daha yatkın olduğunu dürüstçe belirt ve bunun pozisyona uyduğunu göster. Her biri için kısa bir örnek ver: tek başına iyi yaptığın bir iş ve başkalarıyla birlikte iyi yaptığın bir iş. Önce ilanı oku; çoğunlukla tek başına derin odak isteyen bir işle çoğunlukla iş birliği isteyen bir iş farklı vurgu ister.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## “İkisi de” doğru, ama yetmez
 

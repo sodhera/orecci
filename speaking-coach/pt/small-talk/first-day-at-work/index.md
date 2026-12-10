@@ -2,7 +2,7 @@
 
 No primeiro dia, tenha uma apresentação de 15 segundos pronta (nome, cargo, de onde veio e um detalhe pessoal leve) e use a mesma frase com todo mundo. Faça mais perguntas do que afirmações: como a equipe trabalha, onde o pessoal almoça, o que o gestor espera do primeiro mês. Anote os nomes e aceite todo convite para almoço ou café da primeira semana.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/first-day-at-work/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/first-day-at-work/
 
 ## A apresentação de 15 segundos
 

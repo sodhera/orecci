@@ -2,7 +2,7 @@
 
 Przemowa ojca panny młodej trwa zwykle 2–3 minuty: powitanie gości, jedno konkretne wspomnienie o córce, ciepłe przyjęcie zięcia i jego rodziny, życzenia dla pary i toast. Na polskim weselu tata najczęściej mówi na początku, zaraz po powitaniu chlebem i solą, więc krótkie powitanie w minutę też w zupełności wystarczy.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/father-of-the-bride-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/father-of-the-bride-speech/
 
 ## Kiedy tata mówi na polskim weselu
 

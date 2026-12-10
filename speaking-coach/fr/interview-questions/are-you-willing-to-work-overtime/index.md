@@ -2,7 +2,7 @@
 
 Répondez honnêtement avec ce que vous pouvez vraiment faire : « Oui, quand le travail l'exige, si je suis prévenu un peu à l'avance » est une réponse courante et juste. Si vous avez des contraintes fixes, comme la garde des enfants ou un autre emploi, dites-le calmement et proposez ce que vous pouvez faire. Demandez ensuite à quelle fréquence les heures supplémentaires ou le travail le week-end arrivent vraiment, pour que chacun sache à quoi il s'engage.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/are-you-willing-to-work-overtime/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/are-you-willing-to-work-overtime/
 
 ## Ce que le recruteur demande vraiment
 

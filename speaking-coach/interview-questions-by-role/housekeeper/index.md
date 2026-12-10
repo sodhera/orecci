@@ -2,7 +2,7 @@
 
 Housekeeper interviews, in hotels and private homes, check four things: that you clean to a standard without being told twice, that you keep a steady pace, that you are completely honest with other people's belongings, and that you work well unsupervised. Answer with your actual cleaning order and short, true examples.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/housekeeper/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/housekeeper/
 
 ## Hotel or private home: what changes
 

@@ -2,7 +2,7 @@
 
 Give three short parts: what specifically you want to learn, why this company or team is the place to learn it, and what you can contribute in the weeks you'll be there. Be concrete about each. 'To gain experience' is true for every applicant; naming the team's work, a skill you'll build and a task you could take on is what makes it yours.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-do-you-want-this-internship/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-do-you-want-this-internship/
 
 ## What the interviewer is weighing
 

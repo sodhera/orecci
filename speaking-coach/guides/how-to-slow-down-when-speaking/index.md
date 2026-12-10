@@ -2,7 +2,7 @@
 
 Measure your pace first: record a minute of speech and count the words, or use a pace checker. Presentations commonly land around 130–150 words per minute and conversation around 120–160. If you're well above that, slow down by adding pauses rather than stretching words: pause at every full stop, break long sentences into short ones, and slow down most on your first sentence and key points.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-slow-down-when-speaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-slow-down-when-speaking/
 
 ## Step 1: Measure your pace
 

@@ -2,7 +2,7 @@
 
 A good toast lasts one to two minutes, about 150 to 280 spoken words. Get the room's attention, say who you are, tell one short story about the person, say what it shows about them, then make a wish and raise your glass with their name. Practice it out loud and keep the story to one.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-give-a-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-give-a-toast/
 
 ## A toast in five beats
 

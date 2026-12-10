@@ -2,7 +2,7 @@
 
 Lab technician interviews ask about the techniques and equipment you've used, how you follow protocols, what you'd do with a contaminated or mislabelled sample, how you handle quality control results that are out of range, and how you keep records. Show that you stop and report problems instead of working around them, document everything as you go, and never change a method without approval.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/lab-technician/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/lab-technician/
 
 ## What the interviewer is checking
 

@@ -2,7 +2,7 @@
 
 Recruiter interviews test whether you can fill hard roles, manage hiring managers and read your own funnel. Expect a sourcing walk-through, a story about a demanding hiring manager, a candidate who backed out, and questions on your metrics. Answer with one real search each time: the role, what you did, and the numbers that moved.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/recruiter/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/recruiter/
 
 ## What the interviewer is listening for
 

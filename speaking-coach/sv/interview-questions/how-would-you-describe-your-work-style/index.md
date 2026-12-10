@@ -2,7 +2,7 @@
 
 Beskriv din arbetsstil med tre vanor: hur du planerar ditt arbete, hur du håller andra uppdaterade medan det pågår och hur du ser till att det blir ordentligt klart. Ge varje vana en konkret detalj, lägg till ett kort exempel och välj vanor som passar hur just den här tjänsten fungerar. Runt 45–60 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-would-you-describe-your-work-style/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-would-you-describe-your-work-style/
 
 ## Vad de vill höra
 

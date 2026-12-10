@@ -2,7 +2,7 @@
 
 Sales representative interviews test whether you can sell in the room: "sell me this pen", a live objection, how you talk about a missed target and how you describe your process from first contact to close. Ask questions before you pitch, use numbers when you talk about results, and treat every answer as a small demonstration of how you'd sound with a customer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/sales-representative/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/sales-representative/
 
 ## The interview is a sales call
 

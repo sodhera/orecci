@@ -2,7 +2,7 @@
 
 Asansörde kısa bir selam ve tek bir rahat cümle yeter: “Günaydın, kaçıncı kat?” ya da “Yoğun bir gün mü?” Tanıdığın bir iş arkadaşına üzerinde çalıştığını bildiğin bir şeyi sor; tanımadığın biriyle bir selam ya da binayla ilgili bir yorum yeterli. Kalabalık ya da sabahın erken saatindeki bir asansörde sessizlik normaldir. Kapı açılınca “İyi günler” ya da “İyi çalışmalar” diyerek bitir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/elevator-small-talk/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/elevator-small-talk/
 
 ## Otuz saniye kısa bir süre
 

@@ -2,7 +2,7 @@
 
 Treat a phone interview as a short, voice-only screen: find a quiet room, keep one page of notes in front of you, and prepare 30–60 second answers to the questions screeners nearly always ask, such as tell me about yourself, why this job, salary range and start date. Without your face, your voice does all the work, so speak a little slower and end each answer clearly.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/phone-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/phone-interview/
 
 ## What a phone screen is really for
 

@@ -2,7 +2,7 @@
 
 Nazwij jedną lub dwie rzeczy, których to stanowisko potrzebuje najbardziej, udowodnij krótkim przykładem, że je masz, i powiedz, co z nimi zrobisz w tej firmie. Zmieść się w minucie i mów o potrzebach pracodawcy, nie o tym, jak bardzo zależy ci na tej pracy.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-should-we-hire-you/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-should-we-hire-you/
 
 ## Co rekruter chce usłyszeć
 

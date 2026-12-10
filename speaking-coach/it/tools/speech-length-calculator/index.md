@@ -2,7 +2,7 @@
 
 Inserisci il numero di parole e vedi quanto dura il discorso a velocità lenta (110 parole al minuto), media (140) e veloce (170). Oppure inserisci i minuti che hai e scopri quante parole scrivere. Per esempio, 500 parole durano circa 3 minuti e mezzo a velocità media, e per 5 minuti ne servono circa 700.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/speech-length-calculator/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/speech-length-calculator/
 
 ## Come si usa
 

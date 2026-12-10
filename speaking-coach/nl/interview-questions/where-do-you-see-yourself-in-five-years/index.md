@@ -2,7 +2,7 @@
 
 Beschrijf waar je over vijf jaar goed in wilt zijn en welke verantwoordelijkheid je dan wilt dragen, en laat zien dat die groei binnen deze functie en organisatie past. Noem vaardigheden en type werk in plaats van een functietitel, en vermijd plannen die buiten het bedrijf liggen, zoals een eigen zaak of een wereldreis.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/where-do-you-see-yourself-in-five-years/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Wat de interviewer hoort
 

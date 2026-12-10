@@ -2,7 +2,7 @@
 
 To the family, keep it short and sincere: "I'm so sorry. I'll really miss her", or a single specific memory, then let them lead. With other guests at a funeral or wake, ask how they knew the person who died and share a story of your own. You don't need perfect words; being there and saying something simple matters more than what you say.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/funeral-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/funeral-small-talk/
 
 ## The short version
 

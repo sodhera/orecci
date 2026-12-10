@@ -2,7 +2,7 @@
 
 An informational interview is a short, informal conversation, often about 20 minutes, where you ask someone about their job, career path or industry. It isn't a job interview: you lead it with prepared questions, you don't ask for a job, and you follow up with a thank-you within a day. Good questions ask about their real experience, such as what a typical week looks like or what they wish they'd known earlier.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/informational-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/informational-interview/
 
 ## How it differs from a job interview
 

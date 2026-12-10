@@ -2,7 +2,7 @@
 
 Araştırmaya dayalı bir aralık söyle, alt ucunu kabul edebileceğin rakam yap ve net mi brüt mü olduğunu mutlaka belirt. Ardından yan hakların toplam paketi değiştirebileceğini ekle: “Aylık net 60 ile 70 bin TL arasını düşünüyorum, yan haklara göre esnekliğim var” gibi kısa ve sakin bir cevap yeterli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-are-your-salary-expectations/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-are-your-salary-expectations/
 
 ## Bu soru ne zaman ve neden gelir
 

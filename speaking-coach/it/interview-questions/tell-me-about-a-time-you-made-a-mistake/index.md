@@ -2,7 +2,7 @@
 
 Racconta un errore preciso e reale, di dimensione contenuta: cosa hai sbagliato, come te ne sei accorto, cosa hai fatto subito per rimediare e quale controllo hai aggiunto perché non si ripeta. Il selezionatore non cerca chi non sbaglia mai, ma chi se ne accorge in fretta e ne esce migliorando il modo di lavorare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Cosa misura la domanda
 

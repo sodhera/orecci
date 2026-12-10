@@ -2,7 +2,7 @@
 
 看框里那句别人跟你搭的话，像对方就站在面前一样大声回应，然后点“停止”。一个好接的回应有三部分：先简短回答，再带一点你自己的信息，最后反问一句。这样对方手里就有东西可以接着聊。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/small-talk-drill/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/small-talk-drill/
 
 ## 怎么练
 

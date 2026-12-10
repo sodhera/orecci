@@ -2,7 +2,7 @@
 
 Case manager interviews ask how you assess a client's needs, coordinate services across agencies, respond to a client who keeps missing appointments, keep documentation accurate and manage a large caseload. Answer with real client examples, kept anonymous, that show you look for the barrier behind the behaviour, follow up persistently, document promptly and prioritise by risk.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/case-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/case-manager/
 
 ## What the panel is listening for
 

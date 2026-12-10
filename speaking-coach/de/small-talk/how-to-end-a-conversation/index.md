@@ -2,7 +2,7 @@
 
 Beende ein Gespräch in drei Schritten: ein kurzes Signal („Du, ich …“), ein Satz, der zeigt, dass es nett war, und ein ehrlicher Grund oder Ausblick: „Du, ich will noch kurz zur Gastgeberin. Schön, dass wir uns mal kennengelernt haben, bis später!“ Sag es während einer Pause, nicht mitten in der Geschichte des anderen, und geh dann wirklich.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/how-to-end-a-conversation/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/how-to-end-a-conversation/
 
 ## Warum Aufhören so schwerfällt
 

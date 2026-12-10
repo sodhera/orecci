@@ -2,7 +2,7 @@
 
 Describe two or three specific things you did: what you researched (their product, a recent announcement, the team or the job post), who you spoke to if anyone, and how you practised your answers out loud. Then share one thing you learned that made you more interested in the role. Specific details prove real interest; 'I looked at your website' doesn't.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-did-you-prepare-for-this-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-did-you-prepare-for-this-interview/
 
 ## What the interviewer is checking
 

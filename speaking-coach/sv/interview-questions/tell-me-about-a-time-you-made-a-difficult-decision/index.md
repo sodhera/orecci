@@ -2,7 +2,7 @@
 
 Välj ett beslut som var ditt att fatta, där varje alternativ hade ett verkligt pris och du inte hade alla fakta. Säg vilka alternativen var, vad du visste och inte visste, hur du valde och vad som hände. Ta sedan ansvar för utfallet, även det som gick dåligt. Intervjuaren bedömer hur du resonerar när du inte vet allt, inte om du hade tur.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Vad som gör ett beslut ”svårt” i intervjuarens ögon
 

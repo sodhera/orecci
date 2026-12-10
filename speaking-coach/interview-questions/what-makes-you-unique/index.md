@@ -2,7 +2,7 @@
 
 Name a combination of skills, experience or background that few other candidates for this role will have, and show with one example how that mix helps in this job. Personality claims like 'I'm very passionate' don't make you unique; an unusual pairing, like nursing experience plus data skills, does.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-makes-you-unique/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-makes-you-unique/
 
 ## Unique doesn't mean one of a kind
 

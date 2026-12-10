@@ -2,7 +2,7 @@
 
 Medical billing and coding interviews test accuracy and follow-through: how you work a denied claim, how you keep coding accurate, how you query a provider when documentation is unclear, and how you hit productivity targets without cutting corners. Answer with a real claim or chart situation, the steps you took and what you changed afterwards.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/medical-billing-and-coding/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/medical-billing-and-coding/
 
 ## What the revenue cycle manager is listening for
 

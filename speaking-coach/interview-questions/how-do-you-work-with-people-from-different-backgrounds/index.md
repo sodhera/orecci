@@ -2,7 +2,7 @@
 
 Give one or two habits you actually use, like checking how people prefer to communicate, making space for quieter voices, or explaining jargon, then prove them with a specific example where you worked across cultures, generations or functions. Say what you adjusted and what the result was. Avoid stereotypes and generic lines like 'I treat everyone the same'.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-work-with-people-from-different-backgrounds/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-work-with-people-from-different-backgrounds/
 
 ## What the interviewer wants to hear
 

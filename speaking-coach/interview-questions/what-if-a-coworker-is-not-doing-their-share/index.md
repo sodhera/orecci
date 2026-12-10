@@ -2,7 +2,7 @@
 
 Say you would first check the facts, then talk to the coworker privately and ask what's going on, because there may be a reason you can't see. If the work still isn't getting done and it affects the team or customers, you'd raise it with your manager, focusing on the work rather than the person. Give the actual words you'd use at each step.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-if-a-coworker-is-not-doing-their-share/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-if-a-coworker-is-not-doing-their-share/
 
 ## What the question is testing
 

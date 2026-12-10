@@ -2,7 +2,7 @@
 
 Cevabı üç kısa parçaya böl: tam olarak ne öğrenmek istediğin, bunu öğrenmek için neden bu şirketin ya da ekibin doğru yer olduğu ve orada geçireceğin haftalarda neye katkı verebileceğin. “Tecrübe kazanmak” her aday için geçerlidir; ekibin yaptığı işi, geliştireceğin bir beceriyi ve üstlenebileceğin bir görevi adıyla söylemek cevabını sana özgü kılar.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-do-you-want-this-internship/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-do-you-want-this-internship/
 
 ## Mülakatçı aslında neyi tartıyor
 

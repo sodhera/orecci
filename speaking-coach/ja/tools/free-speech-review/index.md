@@ -2,7 +2,7 @@
 
 「話し始める」を押してスピーチの全部か一部を声に出し、「停止」を押すと、話す速さ、フィラー（「えー」「あのー」などの口癖）の数、2秒を超える間、ブラウザが聞き取った文字起こしが表示されます。このツールは測るだけで、内容の良し悪しは判断しません。あなたの言葉を引用した改善のヒントは、Speaking Coach アプリと、英語版なら ChatGPT で無料で受けられます。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/free-speech-review/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/free-speech-review/
 
 ## 使い方
 

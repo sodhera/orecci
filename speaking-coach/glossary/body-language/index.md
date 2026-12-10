@@ -2,7 +2,7 @@
 
 Body language is the information people take from your posture, gestures, facial expressions, eye contact and movement, alongside your words; it is the visible part of nonverbal communication. When you speak, it tells listeners how sure you are, how you feel about them and whether your words match what you mean, and when the two clash, people tend to believe the body.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/body-language/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/body-language/
 
 ## Meaning
 

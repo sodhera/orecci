@@ -2,7 +2,7 @@
 
 Customer success interviews test whether customers get value and stay: how you onboard a new account, how you spot churn risk before it's too late, how you pass customer feedback to product, and how you handle a renewal that's going badly. Answer with one real customer each time, name the signal you noticed, what you did, and the result in usage or renewal.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/customer-success-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/customer-success-manager/
 
 ## How CSM interviews differ from support and sales
 

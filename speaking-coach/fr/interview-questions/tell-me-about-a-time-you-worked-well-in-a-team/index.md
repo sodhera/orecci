@@ -2,7 +2,7 @@
 
 Racontez une seule histoire de réussite collective, en montrant clairement ce que vous avez fait à l'intérieur. Suivez la méthode STAR : une phrase sur l'équipe et l'objectif, votre rôle précis, les deux ou trois choses que vous avez faites pour aider les autres à réussir, puis le résultat commun. Dites « je » pour vos actions et « nous » pour le résultat, et tenez en 90 secondes environ.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Le problème de la plupart des réponses
 

@@ -2,7 +2,7 @@
 
 Un discours de clôture dure deux à cinq minutes : rappelez deux ou trois moments forts de l'événement, remerciez les intervenants, les organisateurs, les partenaires et le public, annoncez la suite, puis terminez par une dernière phrase nette. Ne résumez pas chaque intervention : choisissez les moments dont les gens reparleront en sortant.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/speeches/closing-remarks/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/closing-remarks/
 
 ## À quoi sert un discours de clôture
 

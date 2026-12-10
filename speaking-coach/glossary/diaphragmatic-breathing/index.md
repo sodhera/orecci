@@ -2,7 +2,7 @@
 
 Diaphragmatic breathing, also called belly or abdominal breathing, means breathing low, so your belly and lower ribs expand as you breathe in, rather than lifting your chest and shoulders. For speaking, it gives you a steadier supply of air, so your voice stays even, carries without strain and doesn't run out mid-sentence. This page gives general practice tips for speakers, not medical advice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/diaphragmatic-breathing/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/diaphragmatic-breathing/
 
 ## What it means
 

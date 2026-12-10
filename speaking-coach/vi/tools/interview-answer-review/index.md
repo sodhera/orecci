@@ -2,7 +2,7 @@
 
 Chọn một trong 12 câu hỏi phỏng vấn quen thuộc, bấm Bắt đầu nói và trả lời thành tiếng như đang ngồi trước nhà tuyển dụng. Khi dừng, bạn sẽ thấy số từ mỗi phút, từ đệm, khoảng lặng dài và bản chép lời, để nói lại câu đó và so sánh.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/interview-answer-review/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/interview-answer-review/
 
 ## Cách dùng
 

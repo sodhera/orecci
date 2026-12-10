@@ -2,7 +2,7 @@
 
 Explique seu método em poucas palavras, por exemplo listar tudo, ordenar por prazo e impacto e alinhar com o gestor quando duas demandas se chocam, e mostre o método funcionando numa semana real e cheia. O entrevistador quer ver um critério claro, a coragem de dizer o que fica para depois e a comunicação com quem vai esperar.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-do-you-prioritize-your-work/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-do-you-prioritize-your-work/
 
 ## O que essa pergunta revela
 

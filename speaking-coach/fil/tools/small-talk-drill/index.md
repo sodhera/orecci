@@ -2,7 +2,7 @@
 
 Basahin ang linyang sinabi sa 'yo ng isang hindi mo kilala, pindutin ang Simulan magsalita, at sagutin ito nang malakas sa loob ng 10 hanggang 20 segundo: sumagot, magdagdag ng isang detalye tungkol sa sarili mo, at magbalik ng tanong. Pagkatapos, makikita mo ang bilis mo, filler words at transcript, at puwede kang lumipat sa ibang linya.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/small-talk-drill/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/small-talk-drill/
 
 ## Paano gamitin
 

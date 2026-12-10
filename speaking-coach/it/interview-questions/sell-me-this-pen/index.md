@@ -2,7 +2,7 @@
 
 Non partire descrivendo la penna. Fai al selezionatore due o tre domande su come e quando usa una penna, trova un bisogno, presenta la penna come la risposta a quel bisogno, gestisci l'obiezione e chiedi di chiudere la vendita. L'esercizio misura se vendi ascoltando e chiudendo, non se sai elencare le caratteristiche di un prodotto.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/sell-me-this-pen/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/sell-me-this-pen/
 
 ## Cosa misura davvero l'esercizio
 

@@ -2,7 +2,7 @@
 
 Rutin işten rahatsız olmadığını dürüstçe söyle, sonra işi nasıl hatasız tuttuğunu (kontroller, bir sistem, partiler arasında kısa molalar) ve dikkatini nasıl canlı tuttuğunu (kendi hedeflerin, küçük iyileştirmeler) göster. Kazanılan süre ya da azalan hatayla birlikte, tekrarlayan bir süreci iyileştirdiğin tek bir örnekle bitir. Sıkıcı bulduğunu söyleme, her dakikasını sevdiğini de iddia etme.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-do-you-handle-repetitive-work/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Neden soruyorlar
 

@@ -2,7 +2,7 @@
 
 Préparez cinq questions et posez-en deux ou trois, adaptées à votre interlocuteur : le déroulé et le poste avec les RH, le quotidien et les priorités avec le manager, la stratégie avec la direction. Ne répondez jamais « Non, vous avez tout dit » ; évitez les questions dont la réponse est sur le site et, au premier entretien, celles qui ne portent que sur les congés ou le salaire.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/do-you-have-any-questions-for-us/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/do-you-have-any-questions-for-us/
 
 ## Pourquoi cette question compte
 

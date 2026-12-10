@@ -2,7 +2,7 @@
 
 O discurso de encerramento deve durar de dois a cinco minutos: relembre dois ou três momentos do evento, agradeça a palestrantes, organização, patrocinadores e público, diga o que acontece em seguida e termine com uma frase final clara. Não resuma todas as palestras; escolha os momentos que as pessoas vão comentar na saída.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/speeches/closing-remarks/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/closing-remarks/
 
 ## Para que serve o encerramento
 

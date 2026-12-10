@@ -2,7 +2,7 @@
 
 Impostor syndrome is the persistent feeling that you aren't as capable as other people think and that you'll be "found out", even when your record shows otherwise. It's a common description of an experience, not a medical diagnosis. When speaking, it often shows up as over-apologising, playing down your results or dreading questions you might not be able to answer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/impostor-syndrome/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/impostor-syndrome/
 
 ## How it shows up when you speak
 

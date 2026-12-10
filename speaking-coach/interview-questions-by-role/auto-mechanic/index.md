@@ -2,7 +2,7 @@
 
 Auto mechanic and technician interviews ask how you diagnose a tricky fault, how you explain repairs to customers, how you handle a comeback, and what tools and equipment you're comfortable with. Answer with real vehicles and real faults: the symptom, how you narrowed it down, what you found, and how you confirmed the fix.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/auto-mechanic/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/auto-mechanic/
 
 ## What the shop is listening for
 

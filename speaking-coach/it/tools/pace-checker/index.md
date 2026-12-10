@@ -2,7 +2,7 @@
 
 Premi «Inizia a parlare», parla per almeno un minuto e premi «Stop»: lo strumento divide le parole riconosciute per il tempo in cui hai parlato e ti dà le parole al minuto. Se hai già un testo e sai quanto ci hai messo, inserisci numero di parole e minuti. Sotto 110 parole al minuto il ritmo risulta lento, sopra 170 veloce.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/pace-checker/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/pace-checker/
 
 ## Due modi per misurarla
 

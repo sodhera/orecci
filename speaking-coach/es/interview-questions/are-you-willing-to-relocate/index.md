@@ -2,7 +2,7 @@
 
 Responde con tu posición real en una frase: sí, no, o sí con condiciones concretas. Si no lo tienes claro, di que estás abierto y nombra una o dos cosas que necesitarías saber, como la ciudad o los plazos. Pregunta por la ayuda al traslado como una cuestión práctica de cómo funciona, no como una exigencia, y deja la negociación de los detalles para cuando tengas una oferta.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/are-you-willing-to-relocate/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/are-you-willing-to-relocate/
 
 ## Por qué te lo preguntan
 

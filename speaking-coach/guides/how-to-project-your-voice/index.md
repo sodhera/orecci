@@ -2,7 +2,7 @@
 
 Projecting is carrying your voice to the furthest listener without forcing it from your throat. Breathe low so your belly moves, let the sound resonate by opening your mouth and keeping your throat relaxed, and aim your words at the back wall. If your throat feels tight, scratchy or sore, you're pushing too hard; back off and use more breath instead.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-project-your-voice/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-project-your-voice/
 
 ## Projecting is not shouting
 

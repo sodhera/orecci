@@ -2,7 +2,7 @@
 
 I-type ang bilang ng salita ng speech mo at sasabihin ng calculator kung gaano ito katagal sa mabagal (110 salita kada minuto), katamtaman (140) at mabilis (170) na bilis; o i-type ang minutong meron ka at makikita mo kung ilang salita ang kasya. Ang 5 minutong speech ay mga 700 salita sa katamtamang bilis.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/speech-length-calculator/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/speech-length-calculator/
 
 ## Paano gamitin
 

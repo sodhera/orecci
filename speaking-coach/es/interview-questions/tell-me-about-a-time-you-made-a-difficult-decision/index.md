@@ -2,7 +2,7 @@
 
 Elige una decisión que te tocara tomar a ti, en la que cada opción tuviera un coste real y no tuvieras toda la información. Cuenta qué opciones había, qué sabías y qué no, cómo elegiste y qué pasó. Después asume el resultado, también la parte que salió mal. Lo que se valora es cómo razonas cuando no tienes certezas, no si tuviste suerte.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Qué hace que una decisión sea «difícil» para quien te entrevista
 

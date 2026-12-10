@@ -2,7 +2,7 @@
 
 Clique em começar, fale por um minuto sobre qualquer assunto e clique em parar: o contador mostra quantos vícios de linguagem você usou e destaca cada um no texto do que você disse. Também dá para colar uma transcrição. Tudo roda no seu navegador, sem cadastro.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/filler-word-counter/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/filler-word-counter/
 
 ## Como usar
 

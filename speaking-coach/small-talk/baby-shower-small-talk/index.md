@@ -2,7 +2,7 @@
 
 At a shower where you only know the guest of honor, your easiest opener is the connection you share: "How do you know Emma?" Then ask about the other guest's own life, offer to help the host, and use the games and gifts as built-in topics. Avoid questions about birth plans, bodies, weight, and "when are you having kids?".
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/baby-shower-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/baby-shower-small-talk/
 
 ## Why showers feel tricky
 

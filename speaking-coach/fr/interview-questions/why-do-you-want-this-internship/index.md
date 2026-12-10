@@ -2,7 +2,7 @@
 
 Répondez en trois temps courts : ce que vous voulez apprendre précisément, pourquoi cette entreprise ou cette équipe est le bon endroit pour l'apprendre, et ce que vous pouvez apporter pendant les semaines où vous serez là. « Acquérir de l'expérience » vaut pour tous les candidats : c'est en citant le travail de l'équipe, une compétence à développer et une tâche que vous pourriez prendre en charge que la réponse devient la vôtre.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-do-you-want-this-internship/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-do-you-want-this-internship/
 
 ## Ce que le recruteur cherche à savoir
 

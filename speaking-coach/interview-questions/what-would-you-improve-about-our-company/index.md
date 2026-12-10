@@ -2,7 +2,7 @@
 
 Offer one specific, researched suggestion about something you've actually used or seen, like their sign-up process, app, store or content, and frame it as an opportunity rather than a flaw. Start with what they already do well, explain what you noticed and why it might matter to customers, then say you'd want to understand the reasons before changing anything. Never criticise their people or strategy.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-would-you-improve-about-our-company/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-would-you-improve-about-our-company/
 
 ## What the interviewer is testing
 

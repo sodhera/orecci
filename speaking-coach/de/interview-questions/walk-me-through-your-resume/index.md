@@ -2,7 +2,7 @@
 
 Geh chronologisch vor, aber nicht gleichmäßig: Ausbildung oder Studium in einem Satz, jede Station mit einem Satz zu Aufgabe und Ergebnis und einem halben Satz, warum du weitergegangen bist, die letzte Station am ausführlichsten. Ende bei dieser Stelle, und bleib unter zwei Minuten.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/walk-me-through-your-resume/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/walk-me-through-your-resume/
 
 ## Was anders ist als bei der Selbstpräsentation
 

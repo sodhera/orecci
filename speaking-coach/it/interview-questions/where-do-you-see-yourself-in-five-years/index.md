@@ -2,7 +2,7 @@
 
 Descrivi dove vuoi arrivare in termini di competenze e responsabilità, in una direzione che questo ruolo può davvero offrire. Mostra che vuoi crescere lì dentro: non dire che vuoi aprire un'attività tua, trasferirti all'estero o prendere il posto di chi ti fa il colloquio.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/where-do-you-see-yourself-in-five-years/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Cosa vuole sapere il selezionatore
 

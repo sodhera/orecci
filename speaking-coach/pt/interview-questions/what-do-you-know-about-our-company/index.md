@@ -2,7 +2,7 @@
 
 Faça uma pesquisa de 15 minutos antes da entrevista e responda com três coisas: o que a empresa faz e para quem, um fato recente (uma expansão, um lançamento, uma mudança) e como isso se liga à vaga e ao seu trabalho. Não recite o site institucional nem a data de fundação: mostre que você entendeu o negócio e o momento dele.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-do-you-know-about-our-company/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-do-you-know-about-our-company/
 
 ## Por que essa pergunta derruba tanta gente
 

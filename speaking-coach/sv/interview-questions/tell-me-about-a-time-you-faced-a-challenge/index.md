@@ -2,7 +2,7 @@
 
 Välj en verklig utmaning där du själv gjorde något avgörande och berätta den med STAR: situationen, din uppgift, vad du gjorde och vad det ledde till. Lägg mest tid på vad du gjorde, säg ”jag” i stället för ”vi” och avsluta med resultatet och vad du lärde dig. Sikta på 1,5–2 minuter.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Varför frågan kommer
 

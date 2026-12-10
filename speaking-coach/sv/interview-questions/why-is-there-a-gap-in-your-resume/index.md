@@ -2,7 +2,7 @@
 
 Förklara uppehållet kort och sakligt i en eller två meningar, utan att be om ursäkt, och gå sedan vidare till vad du gjorde under tiden eller varför du är redo nu. Du behöver inte gå in på detaljer om hälsa eller familj. Det som spelar roll är att du är redo och motiverad nu.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-is-there-a-gap-in-your-resume/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Varför de frågar
 

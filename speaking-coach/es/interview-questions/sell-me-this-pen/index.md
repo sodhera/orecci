@@ -2,7 +2,7 @@
 
 No empieces describiendo el bolígrafo. Hazle a quien te entrevista dos o tres preguntas sobre cuándo y para qué usa un boli, encuentra una necesidad, presenta el bolígrafo como la solución a esa necesidad, responde a la objeción que te ponga y pide la venta. El ejercicio mide si vendes escuchando y cerrando, no si sabes recitar características.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/sell-me-this-pen/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/sell-me-this-pen/
 
 ## Qué mide de verdad el ejercicio
 

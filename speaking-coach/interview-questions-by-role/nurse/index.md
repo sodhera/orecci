@@ -2,7 +2,7 @@
 
 Registered nurse interviews test clinical judgment more than knowledge: how you keep patients safe, which patient you see first, how you calm a frightened family and how you escalate. Answer with one real shift each time, say exactly what you assessed, who you called and what happened, and keep it to 60–90 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/nurse/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/nurse/
 
 ## What an RN interview is really checking
 

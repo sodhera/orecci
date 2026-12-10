@@ -2,7 +2,7 @@
 
 Pierwszego dnia przedstawiaj się krótko: imię, dział lub rola i jedno zdanie, skąd przychodzisz, na przykład „Cześć, jestem Ola, od dziś w księgowości, wcześniej pracowałam w biurze rachunkowym”. Na spotkaniu zespołu dodaj jeden ludzki szczegół. Więcej słuchaj, niż mów, zadawaj pytania o to, jak tu się pracuje, i zapisuj imiona zaraz po rozmowie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/first-day-at-work/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/first-day-at-work/
 
 ## Trzy wersje przedstawienia się
 

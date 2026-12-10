@@ -2,7 +2,7 @@
 
 Una buena presentación de un ponente dura de 30 a 60 segundos y responde a tres cosas: por qué este tema le importa a este público, por qué esta persona es la indicada para hablar de él y qué se va a llevar la gente. Di el nombre al final, empieza tú el aplauso y quédate en el atril hasta que llegue.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/speeches/introduction-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/speeches/introduction-speech/
 
 ## Tu trabajo, en una frase
 

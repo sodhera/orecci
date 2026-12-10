@@ -2,7 +2,7 @@
 
 Vocal variety is changing the pitch, pace, volume and pauses of your voice as you speak, so that how you sound follows what you mean. It keeps listeners attentive and tells them which words matter. The opposite is a monotone, where every sentence sounds equally important.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/vocal-variety/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/vocal-variety/
 
 ## The four elements of vocal variety
 

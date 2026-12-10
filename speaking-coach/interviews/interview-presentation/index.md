@@ -2,7 +2,7 @@
 
 For an interview presentation, answer the brief directly in the first minute, give two or three main points with evidence, and close with a clear recommendation or next step, finishing about a minute under the time limit. For 10 minutes, plan around 6–8 slides and about 1,200–1,350 spoken words; then expect 10–20 minutes of questions, which often count as much as the talk.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/interview-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/interview-presentation/
 
 ## What the panel is judging
 

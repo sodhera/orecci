@@ -2,7 +2,7 @@
 
 Pulsa Empezar a hablar, habla un minuto de lo que quieras y pulsa Parar: el contador te dice cuántas muletillas usaste, cuáles repites más y las marca en la transcripción. También puedes pegar un texto. Funciona en tu navegador y no pide registro.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/filler-word-counter/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/filler-word-counter/
 
 ## Cómo usarlo
 

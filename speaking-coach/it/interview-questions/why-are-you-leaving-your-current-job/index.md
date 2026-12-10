@@ -2,7 +2,7 @@
 
 Racconta il cambio come un passo verso qualcosa che questo ruolo offre e il tuo lavoro attuale no: più responsabilità, un settore che ti interessa, un progetto più grande. Sii onesto ma breve e non parlare mai male del tuo capo o della tua azienda: il selezionatore immagina che un giorno parlerai così anche di lui.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-are-you-leaving-your-current-job/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Cosa c'è dietro la domanda
 

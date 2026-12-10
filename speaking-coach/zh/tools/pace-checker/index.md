@@ -2,7 +2,7 @@
 
 点“开始说话”，按平时的样子讲一分钟以上，再点“停止”，就能看到你的语速。已经知道讲稿字数和用时的，直接在下面输入，先把汉字数除以 1.6 换成词数。工具把每分钟 110 到 170 个词（约 180 到 270 字）当作舒服的区间，低于或高于这个范围会给出提示。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/pace-checker/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/pace-checker/
 
 ## 两种测法
 

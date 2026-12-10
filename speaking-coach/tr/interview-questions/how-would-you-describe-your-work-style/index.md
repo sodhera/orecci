@@ -2,7 +2,7 @@
 
 Çalışma tarzını üç alışkanlık üzerinden anlat: işini nasıl planladığın, iş sürerken insanları nasıl bilgilendirdiğin ve işin iyi bittiğinden nasıl emin olduğun. Her alışkanlığa somut bir ayrıntı ekle, kısa bir örnek ver ve bu pozisyonun gerçekte nasıl işlediğine uyan alışkanlıkları seç. 45–60 saniye yeterli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-would-you-describe-your-work-style/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-would-you-describe-your-work-style/
 
 ## Mülakatçı ne duymak istiyor
 

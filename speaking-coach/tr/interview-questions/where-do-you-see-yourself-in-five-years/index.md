@@ -2,7 +2,7 @@
 
 Unvan ya da şirket adı vermek yerine bir yön anlat: beş yılda hangi becerilerde derinleşmek ve ne kadar sorumluluk almak istediğini söyle, bunun bu pozisyonla nasıl başladığını göster. Gerçekçi, bu şirkette mümkün ve esnek bir hedef, “Sizin koltuğunuzda” şakasından ya da “Bilmiyorum”dan çok daha iyi çalışır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/where-do-you-see-yourself-in-five-years/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Mülakatçı aslında ne soruyor
 

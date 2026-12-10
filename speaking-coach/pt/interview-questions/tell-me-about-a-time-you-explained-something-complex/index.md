@@ -2,7 +2,7 @@
 
 Conte uma história no formato STAR em que quem ouve é o centro: quem precisava entender, o que essa pessoa tinha que decidir ou fazer, como você adaptou a explicação (sem jargão, com uma comparação, começando pela decisão) e como conferiu que ela entendeu. Termine com o que a pessoa fez de diferente por ter entendido. Esse resultado é a prova de que a explicação funcionou.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## O que essa pergunta quer testar
 

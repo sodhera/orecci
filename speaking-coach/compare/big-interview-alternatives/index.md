@@ -2,7 +2,7 @@
 
 Big Interview is strong on lessons: video courses, an answer builder and practice questions with AI feedback. If you want an interviewer who reacts to your answers, try Huru (free) or Speaking Coach (a voice partner that follows up). If you want free human practice, use Aced's peer mock interviews. If you want lessons and recorded practice at a one-time price, Big Interview itself is still a good choice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/big-interview-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/big-interview-alternatives/
 
 ## What Big Interview is good at
 

@@ -2,7 +2,7 @@
 
 Keep Speeko if its short daily exercises and voice analysis suit you. If you want cheaper solo analysis, Orai's plans cost less as of October 2026. If you want realistic practice where someone talks back, try Speaking Coach or Yoodli. For interviews, Huru is free. For small talk and personal conversations rather than speeches, Speaking Coach has built-in scenes for those.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speeko-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speeko-alternatives/
 
 ## What Speeko offers, as of October 2026
 

@@ -2,7 +2,7 @@
 
 Um bom discurso de padrinho dura de 3 a 5 minutos e tem cinco partes: quem você é, uma ou duas histórias que mostram o noivo de verdade, o momento em que você percebeu que a noiva era a pessoa certa, algumas palavras olhando para o casal e o brinde. Escolha histórias que a avó da noiva possa ouvir, corte toda piada que precise de explicação e ensaie em voz alta até conseguir falar olhando para o salão, e não para o papel.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/best-man-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/best-man-speech/
 
 ## Antes de escrever: combine o básico
 

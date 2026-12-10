@@ -2,7 +2,7 @@
 
 Wybierz dwie mocne strony, których najbardziej potrzebuje to stanowisko, i do każdej dodaj krótki przykład z liczbą lub efektem. Zamiast „jestem komunikatywny” powiedz, co dzięki temu się wydarzyło. Cała odpowiedź powinna trwać około minuty.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-are-your-strengths/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-are-your-strengths/
 
 ## Problem z przymiotnikami z CV
 

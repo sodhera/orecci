@@ -2,7 +2,7 @@
 
 A project kickoff should leave everyone able to say the same four things: why the project exists, what's in and out of scope, who does what, and when the key dates are. Present each in a few minutes with example lines rather than long slides, spend real time on risks and how you'll work together, and end by confirming decisions, owners and the next meeting out loud.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/project-kickoff/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/project-kickoff/
 
 ## What a kickoff is for
 

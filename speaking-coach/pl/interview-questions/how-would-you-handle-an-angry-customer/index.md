@@ -2,7 +2,7 @@
 
 Przeprowadź rekrutera przez konkretne kroki i powiedz słowa, których naprawdę byś użył: pozwól klientowi skończyć, nazwij jego emocje, przeproś za to, co go spotkało, dopytaj, żeby zrozumieć problem, powiedz, co zrobisz i do kiedy, a potem dotrzymaj słowa. Dodaj krótki przykład z własnego doświadczenia, jeśli go masz, i powiedz, kiedy poprosiłbyś o pomoc kierownika.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-would-you-handle-an-angry-customer/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Czego szuka rekruter
 

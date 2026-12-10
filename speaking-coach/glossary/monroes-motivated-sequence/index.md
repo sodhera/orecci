@@ -2,7 +2,7 @@
 
 Monroe's motivated sequence is a five-step structure for persuasive speeches: Attention, Need, Satisfaction, Visualization and Action. You grab attention, show a problem the audience cares about, offer your solution, help them picture the result, then ask for one specific action. Alan H. Monroe, a communication professor at Purdue University, developed it in the mid-1930s, and it is still taught for speeches, sales pitches and proposals.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/monroes-motivated-sequence/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/monroes-motivated-sequence/
 
 ## Meaning
 

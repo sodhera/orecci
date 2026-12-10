@@ -2,7 +2,7 @@
 
 Pick a work challenge that was genuinely hard but solvable, where your own actions made the difference, and tell it with STAR: situation, task, action, result. Spend most of your time on what you did, and end with a result you can measure and what you'd keep doing.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## What this question is really testing
 

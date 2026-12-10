@@ -2,7 +2,7 @@
 
 Speaking Coach は、大事な会話を本番の前に声に出して練習するためのアプリです。このサイトでは、面接でよく聞かれる質問、スピーチ、雑談の無料ガイドと、話す速さや口癖を確かめる無料ツールを公開しています。アプリでは、AIの相手役がもう一方を演じ、直すポイントをひとつ示します。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/
 
 ## 頭の中ではなく、声に出して練習する
 

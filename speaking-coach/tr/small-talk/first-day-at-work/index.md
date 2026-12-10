@@ -2,7 +2,7 @@
 
 İlk gün herkese aynı kısa tanıtımı yap: adın, pozisyonun, kişisel bir ayrıntı ve ardından karşındakine bir soru. Örneğin: “Merhaba, ben Elif, müşteri ilişkilerine yeni katıldım. İzmir'den yeni taşındım. Siz ne zamandır bu ekiptesiniz?” Sonra konuştuğundan çok dinle ve isimleri not al.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/first-day-at-work/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/first-day-at-work/
 
 ## 10 saniyelik tanıtımın
 

@@ -2,7 +2,7 @@
 
 Ta reda på vad yrket brukar ge innan intervjun och svara med ett spann i kronor per månad före skatt, där den nedre gränsen är en lön du verkligen kan tacka ja till. Motivera kort med din erfarenhet och säg att du även ser till helheten, som pension, semester och arbetstid.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-are-your-salary-expectations/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-are-your-salary-expectations/
 
 ## När och hur frågan kommer
 

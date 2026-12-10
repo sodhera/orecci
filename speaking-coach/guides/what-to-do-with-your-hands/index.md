@@ -2,7 +2,7 @@
 
 Rest your hands loosely at your sides or lightly touching at waist height, and move them only when a gesture matches what you're saying: showing size, a number, a direction or a contrast. Drop the habits that distract (pockets, clasping, fiddling with a pen). On video, keep gestures smaller and inside the camera frame, around chest height.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/what-to-do-with-your-hands/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/what-to-do-with-your-hands/
 
 ## Why hands feel awkward
 

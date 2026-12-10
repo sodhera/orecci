@@ -2,7 +2,7 @@
 
 Een goede speech voor een diploma-uitreiking duurt 3 tot 6 minuten en draait om één thema. Begin met een moment dat de hele klas kent, gebruik twee of drie gedeelde herinneringen om dat thema te laten zien, bedank kort docenten en ouders en eindig met een afscheid dat vooruitkijkt. Kies herinneringen die iedereen in de zaal snapt, niet alleen je vriendengroep.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/graduation-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/graduation-speech/
 
 ## Eerst: wie zit er in de zaal?
 

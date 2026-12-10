@@ -2,7 +2,7 @@
 
 İşle ilgili iki üç özellik seç, her birini bir cümlelik gerçek bir örnekle destekle ve bu özelliklerin bu pozisyonda neden işe yarayacağını söyle. Bu soru geçmişini değil kim olduğunu soruyor; “çalışkan, dürüst, sorumluluk sahibi” üçlüsü yerine seni ayırt eden, kanıtlayabileceğin kelimeler kullan.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-would-you-describe-yourself/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-would-you-describe-yourself/
 
 ## Bu soru “Kendinizden bahseder misiniz?” ile aynı değil
 

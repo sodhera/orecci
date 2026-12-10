@@ -2,7 +2,7 @@
 
 Powiedz, że dobrze czujesz się w obu trybach, a potem uczciwie przyznaj, w którą stronę się skłaniasz, i pokaż, że to pasuje do stanowiska. Podaj po jednym krótkim przykładzie: coś, co dobrze zrobiłeś sam, i coś, co dobrze zrobiłeś z innymi. Najpierw przeczytaj ogłoszenie, bo praca w większości samodzielna i praca w ciągłej współpracy wymagają innych akcentów.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Dlaczego „jedno i drugie” to dobra odpowiedź, ale za mało
 

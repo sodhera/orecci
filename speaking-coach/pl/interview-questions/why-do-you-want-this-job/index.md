@@ -2,7 +2,7 @@
 
 Mów o samej pracy, nie o firmie: wybierz dwa, trzy zadania z ogłoszenia, powiedz, co w nich już robiłeś i co cię w nich ciągnie, a na koniec dodaj, czego chcesz się na tym stanowisku nauczyć. Zmieść się w 45–75 sekundach i pomiń argumenty, które pasują do każdej pracy, jak „stabilność” czy „rozwój”.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-do-you-want-this-job/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-do-you-want-this-job/
 
 ## Stanowisko, nie firma
 

@@ -2,7 +2,7 @@
 
 Preschool and early years interviews want to hear what learning looks like in your room, how you stay calm with a child in full meltdown, how you talk to parents (including about hard things) and how you keep every child safe. Answer with one real moment from a classroom, describe what the children did, and name the learning or safety habit behind it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/preschool-teacher/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/preschool-teacher/
 
 ## What early years interviewers listen for
 

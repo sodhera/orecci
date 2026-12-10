@@ -2,7 +2,7 @@
 
 A sincere thank-you speech names exactly what someone did and what difference it made, rather than piling on adjectives. Use the pattern "You did this, and because of it, this happened" for each person or group, keep it to 1 to 2 minutes, and speak from a few key words rather than a full script so it sounds like you.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/thank-you-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/thank-you-speech/
 
 ## Why thank-you speeches sound scripted
 

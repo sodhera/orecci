@@ -2,7 +2,7 @@
 
 Name three things you genuinely want in your next job, and choose three that this job clearly offers: for example the type of work, the way the team works, and a chance to grow in a specific direction. Link each one to something in the job post or the interview, so your answer shows you've done your homework and fit the role.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-you-looking-for-in-a-new-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-you-looking-for-in-a-new-job/
 
 ## Turn the question into a fit argument
 

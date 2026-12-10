@@ -2,7 +2,7 @@
 
 Di cómo saliste en una frase neutra y verdadera (renuncia, despido, fin de contrato, reestructuración), añade lo que aprendiste o hiciste allí y pasa a por qué este puesto encaja contigo. No hables mal de nadie y no maquilles los hechos: tu versión tiene que coincidir con lo que diría una referencia.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-did-you-leave-your-last-job/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-did-you-leave-your-last-job/
 
 ## En qué se diferencia de «por qué quieres irte»
 

@@ -2,7 +2,7 @@
 
 बॉक्स में स्थिति पढ़िए, बोलना शुरू करें दबाइए और ज़ोर से वही बोलिए जो आप असल में कहेंगे: अगला सवाल, अपनी कोई बात, या विनम्र विदाई, जैसा स्थिति माँगे। रोकने पर आपको रफ़्तार, फ़िलर वर्ड और ट्रांसक्रिप्ट दिखेगा, ताकि आप देख सकें कि सामने वाले के पास जवाब देने को कुछ छोड़ा या नहीं।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/conversation-drill/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/conversation-drill/
 
 ## ड्रिल कैसे करें
 

@@ -2,7 +2,7 @@
 
 Journalist and reporter interviews test whether you can pitch stories that fit the outlet, find and verify sources, handle ethical calls, file accurately on deadline and work with editors when you disagree. Come with three specific story ideas for their audience, and answer other questions with real stories you reported: what you found, how you checked it and what ran.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/journalist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/journalist/
 
 ## What editors are listening for
 

@@ -2,7 +2,7 @@
 
 Parents interviewing a babysitter or nanny ask what you'd do in an emergency, how you handle discipline, what you think about screen time and who can vouch for you. Answer emergency questions step by step, describe discipline you'd use that matches their rules, ask about their screen time limits instead of guessing, and have two or three references ready with phone numbers.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/babysitter/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/babysitter/
 
 ## What parents are listening for
 

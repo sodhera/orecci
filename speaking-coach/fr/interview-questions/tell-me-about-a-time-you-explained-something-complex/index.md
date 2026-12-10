@@ -2,7 +2,7 @@
 
 Racontez une histoire STAR centrée sur votre interlocuteur : qui devait comprendre, ce qu'il devait en faire (décider, valider, agir, se rassurer), comment vous avez adapté votre explication (sans jargon, avec une image, en commençant par la décision) et comment vous avez vérifié qu'il avait compris. Terminez par ce qu'il a fait différemment grâce à vous : c'est la preuve que votre explication a fonctionné.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Ce que cette question teste vraiment
 

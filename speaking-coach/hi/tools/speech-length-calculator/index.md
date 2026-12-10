@@ -2,7 +2,7 @@
 
 अपनी स्पीच के शब्द लिखिए और कैलकुलेटर बताएगा कि वह धीमी (110 शब्द प्रति मिनट), सामान्य (140) और तेज़ (170) रफ़्तार पर कितनी देर चलेगी; या अपने पास के मिनट लिखिए और देखिए कितने शब्द आएँगे। सामान्य रफ़्तार पर 5 मिनट की स्पीच लगभग 700 शब्दों की होती है।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/speech-length-calculator/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/speech-length-calculator/
 
 ## इस्तेमाल कैसे करें
 

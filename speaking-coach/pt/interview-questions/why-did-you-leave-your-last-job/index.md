@@ -2,7 +2,7 @@
 
 Diga o motivo em uma ou duas frases neutras, sem drama e sem falar mal de ninguém: pedi demissão para buscar algo, o contrato terminou, o estágio acabou sem efetivação, me mudei ou a empresa fez um corte. Em seguida, conte o que você fez desde então e por que esta vaga faz sentido agora. Quanto mais curta e calma, melhor.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-did-you-leave-your-last-job/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-did-you-leave-your-last-job/
 
 ## Já saiu? A pergunta é outra
 

@@ -2,7 +2,7 @@
 
 O pai da noiva fala como anfitrião: dá as boas-vindas, agradece a quem veio e a quem ajudou, conta uma lembrança curta da filha, recebe o genro ou a nora na família e chama o brinde. Tudo em 3 a 5 minutos, com mais carinho do que piada.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/father-of-the-bride-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/father-of-the-bride-speech/
 
 ## O seu papel na festa
 

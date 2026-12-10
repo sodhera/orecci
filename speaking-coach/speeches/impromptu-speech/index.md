@@ -2,7 +2,7 @@
 
 When you're asked to say a few words with no notice, pick one ready-made structure and fill it in: past-present-future for celebrations, PREP (point, reason, example, point) for opinions, or thanks-story-toast for people. Take a breath, say one clear opening line, keep it under a minute, and finish on purpose.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/impromptu-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/impromptu-speech/
 
 ## The first ten seconds
 

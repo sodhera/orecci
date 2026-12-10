@@ -2,7 +2,7 @@
 
 It's fine to talk to people at the gym if you pick the right moment: between sets, at the water fountain, or before and after a class, never mid-set. Start with something practical, like 'Are you using this?' or 'How many sets have you got left?', and keep it short. If they have headphones in and don't look up, leave them to it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/gym/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/gym/
 
 ## Is it okay to talk to people at the gym?
 

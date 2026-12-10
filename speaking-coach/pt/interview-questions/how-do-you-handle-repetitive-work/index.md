@@ -2,7 +2,7 @@
 
 Diga com sinceridade que você se dá bem com rotina, depois mostre como mantém a precisão (conferências, um método, pausas entre lotes) e como continua atento (metas, pequenas melhorias). Feche com um exemplo em que você melhorou um processo repetitivo, com o tempo ganho ou os erros evitados. Nunca diga que acha chato, mas também não finja que ama cada minuto.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-do-you-handle-repetitive-work/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Por que perguntam isso
 

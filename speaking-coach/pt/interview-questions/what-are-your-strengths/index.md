@@ -2,7 +2,7 @@
 
 Escolha dois ou três pontos fortes que a vaga realmente pede e prove cada um com um exemplo curto, de preferência com um número. Troque adjetivos gastos como 'proativo', 'dinâmico' e 'comunicativo' pelo que você fez de fato. Três pontos bem provados valem mais que uma lista de oito qualidades.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-are-your-strengths/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-are-your-strengths/
 
 ## O que essa pergunta mede
 

@@ -2,7 +2,7 @@
 
 Nombra dos o tres condiciones concretas en las que de verdad rindes mejor (por ejemplo, objetivos claros, autonomía para organizarte y un equipo que se dice las cosas a la cara) y respalda una con un ejemplo de tu experiencia. Antes, averigua cómo se trabaja en esa empresa: elige lo que es cierto para ti y también existe allí, sin describir un lugar que no es.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-is-your-ideal-work-environment/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-is-your-ideal-work-environment/
 
 ## Qué buscan con esta pregunta
 

@@ -2,7 +2,7 @@
 
 Assistant manager interviews check whether you can back up the manager and take over when they're gone. Expect questions about disagreeing with your manager in private and supporting them in public, leading a shift alone, managing friends who used to be your peers, and opening and closing. Answer with real shifts and real decisions you made.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/assistant-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/assistant-manager/
 
 ## What makes this interview different
 

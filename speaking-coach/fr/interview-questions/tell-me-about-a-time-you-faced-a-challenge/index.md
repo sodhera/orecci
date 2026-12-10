@@ -2,7 +2,7 @@
 
 Choisissez une difficulté réelle, à votre échelle, dont vous avez été un acteur central, et racontez-la avec la méthode STAR : la situation en une phrase, votre objectif, ce que vous avez fait vous-même (la plus grande partie), puis un résultat mesurable. Visez une minute trente à deux minutes.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Une question comportementale
 

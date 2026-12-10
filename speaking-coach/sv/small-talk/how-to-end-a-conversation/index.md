@@ -2,7 +2,7 @@
 
 Avsluta ett samtal artigt i fyra korta steg: ge en liten signal om att du rundar av, säg något vänligt om samtalet, ge ett enkelt skäl eller ett nästa steg, och gå sedan. Till exempel: ”Nä, men vad kul att höra om det här. Jag ska ta lite mat innan den tar slut, men vi ses sen.” Håll det kort och ärligt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/how-to-end-a-conversation/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/how-to-end-a-conversation/
 
 ## Avslutningen i fyra steg
 

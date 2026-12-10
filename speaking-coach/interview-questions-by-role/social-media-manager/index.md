@@ -2,7 +2,7 @@
 
 Social media manager interviews test whether you can learn from a post that flopped or caused a backlash, pick metrics that match business goals, write in a brand's voice and build a content plan someone can actually run. Answer with real posts and real numbers from your work, say what you changed because of them, and expect to critique the company's own channels.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/social-media-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/social-media-manager/
 
 ## What hiring managers are looking for
 

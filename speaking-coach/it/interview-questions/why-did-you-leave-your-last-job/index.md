@@ -2,7 +2,7 @@
 
 Di' il motivo in una o due frasi neutre, senza criticare l'ex datore di lavoro, e passa subito a cosa cerchi adesso. Una fine contratto, un trasferimento o una riorganizzazione si spiegano da soli. Se ti sei dimesso senza un altro lavoro, spiega cosa hai fatto dopo e perché oggi sei pronto.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-did-you-leave-your-last-job/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-did-you-leave-your-last-job/
 
 ## Già fuori: una domanda diversa
 

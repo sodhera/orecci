@@ -2,7 +2,7 @@
 
 End a conversation politely in four short steps: give a small signal you're wrapping up, say something warm about the chat, give a simple reason or next step, then go. For example: 'I've really enjoyed this. I'm going to grab some food before it's gone, but let's catch up later.' Keep it short and honest.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-end-a-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-end-a-conversation/
 
 ## The four-part exit
 

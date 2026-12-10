@@ -2,7 +2,7 @@
 
 Sales manager interviews test whether you can make other people sell: how you coach reps, how accurate your forecast is, what you did with a team below quota and how you hire. Answer with your team's real numbers, one named rep or deal per story, and what changed in the team because of what you did.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/sales-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/sales-manager/
 
 ## What a VP of sales listens for
 

@@ -2,7 +2,7 @@
 
 With customers, keep small talk short, light and about the moment you share: what they're buying, the weather they just walked in from, or their plans for the day. Use one comment or question, react to their answer, and let them set the length. A good till chat fits into the time it takes to scan and pay, and it never slows down the queue.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-with-customers/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-with-customers/
 
 ## The goal: friendly, fast, about them
 

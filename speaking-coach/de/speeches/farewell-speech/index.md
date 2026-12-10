@@ -2,7 +2,7 @@
 
 Beim Ausstand sprichst du 1 bis 3 Minuten. Bedank dich fürs Kommen, erzähl eine kurze Erinnerung an die gemeinsame Zeit, dank zwei oder drei Menschen konkret, sag in einem Satz, wohin du gehst, und eröffne das Buffet. Keine Abrechnung, kein Schwärmen vom neuen Gehalt, und die Tür bleibt offen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/farewell-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/farewell-speech/
 
 ## Der Ausstand: kurz, freundlich, mit Kuchen
 

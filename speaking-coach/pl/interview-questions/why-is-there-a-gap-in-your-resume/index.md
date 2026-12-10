@@ -2,7 +2,7 @@
 
 Powiedz krótko i bez przepraszania, dlaczego była przerwa, dodaj jedno zdanie o tym, co w tym czasie robiłeś lub czego się nauczyłeś, i zakończ tym, że teraz jesteś gotowy wrócić i dlaczego właśnie do tej pracy. Cała odpowiedź to 20–40 sekund. Nie musisz podawać szczegółów zdrowotnych ani rodzinnych.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-is-there-a-gap-in-your-resume/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Czego naprawdę dotyczy pytanie
 

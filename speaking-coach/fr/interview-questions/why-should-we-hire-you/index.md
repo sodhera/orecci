@@ -2,7 +2,7 @@
 
 Pour répondre à « Pourquoi devrions-nous vous recruter ? », reprenez les deux besoins principaux du poste, apportez pour chacun une preuve courte tirée de votre expérience, puis dites ce que vous feriez dans les premiers mois. Parlez de ce dont l'employeur a besoin, pas de ce que le poste vous apporterait, et tenez en une minute.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-should-we-hire-you/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-should-we-hire-you/
 
 ## Ce que la question veut dire
 

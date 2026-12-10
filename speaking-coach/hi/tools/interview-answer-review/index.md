@@ -2,7 +2,7 @@
 
 इंटरव्यू के 12 आम सवालों में से एक चुनिए, बोलना शुरू करें दबाइए और जवाब वैसे ही बोलिए जैसे HR या मैनेजर के सामने बोलेंगे। रोकने पर आपको शब्द प्रति मिनट, फ़िलर वर्ड, लंबे ठहराव और ट्रांसक्रिप्ट दिखेगा, ताकि आप वही जवाब फिर बोलकर दोनों कोशिशों की तुलना कर सकें।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/interview-answer-review/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/interview-answer-review/
 
 ## इस्तेमाल कैसे करें
 

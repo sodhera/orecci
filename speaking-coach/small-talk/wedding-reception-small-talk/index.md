@@ -2,7 +2,7 @@
 
 Open with "How do you know the couple?" and answer it yourself, then follow the thread their answer gives you: a shared school, a job, a city, a story about the couple. Use the day itself for easy topics (the ceremony, the venue, the food), and bring in anyone who has gone quiet. You only need to carry about two hours, with speeches and dancing doing the rest.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/wedding-reception-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/wedding-reception-small-talk/
 
 ## Why the wedding table is easier than it looks
 

@@ -2,7 +2,7 @@
 
 Calm interview nerves by moving them into action: finish preparing by early evening the night before, say one warm-up answer out loud in the morning, arrive early, and use slow breathing with a longer exhale in the last few minutes. If you blank in the room, pause, repeat the question and start with one true sentence.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/calm-nerves-before-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/calm-nerves-before-interview/
 
 ## Why nerves feel worse the morning of
 

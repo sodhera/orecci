@@ -2,7 +2,7 @@
 
 A stress interview is a job interview in which the interviewer deliberately puts you under pressure, with blunt challenges, interruptions, long silences or rapid questions, to see how you react. It is more likely for jobs where pressure is part of the work, such as sales, trading or front-line customer roles. The test is usually your composure, not a perfect answer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/stress-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/stress-interview/
 
 ## What a stress interview is
 

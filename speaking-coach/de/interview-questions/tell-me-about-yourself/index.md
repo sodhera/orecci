@@ -2,7 +2,7 @@
 
 Antworte in 60 bis 90 Sekunden in drei Schritten: was du heute machst, welche Station dich dorthin gebracht hat und warum diese Stelle der logische nächste Schritt ist. Lass Geburtsort, Schulzeit und Privates weg, außer es passt direkt zur Stelle, und hör mit einem Satz auf, der zur ausgeschriebenen Position führt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-yourself/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-yourself/
 
 ## Was hinter der Frage steckt
 

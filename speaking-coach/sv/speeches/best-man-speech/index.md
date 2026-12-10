@@ -2,7 +2,7 @@
 
 Ett bra bestmanstal är 3–5 minuter långt, ungefär 400–600 ord, och har fem delar: vem du är, en eller två berättelser som visar brudgummen från hans bästa sida, vad som hände när han träffade sin partner, en uppriktig önskan till paret och skålen. Anmäl talet till toastmastern i förväg, låt svensexan stanna på svensexan och öva högt minst fem gånger.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/best-man-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/best-man-speech/
 
 ## Börja med toastmastern
 

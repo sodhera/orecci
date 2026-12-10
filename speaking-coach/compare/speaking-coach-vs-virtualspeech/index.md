@@ -2,7 +2,7 @@
 
 VirtualSpeech suits structured soft-skills training on a laptop or VR headset, usually bought by an employer, university or healthcare organization; as of October 2026 individuals can also subscribe for $45 a month or $399 a year. Speaking Coach (our app) suits one person who wants quick spoken practice on their phone before a specific interview, talk or conversation, in 20 languages. Choose by where you'll practice, on what device, and who is paying.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-virtualspeech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-virtualspeech/
 
 ## Who we are, and what we checked
 

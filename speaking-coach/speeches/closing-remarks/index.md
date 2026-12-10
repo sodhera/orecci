@@ -2,7 +2,7 @@
 
 Closing remarks should take two to five minutes: recap two or three moments from the event, thank speakers, organisers, sponsors and the audience, say what happens next, and end with one clear final line. Don't summarise every session; pick the moments people will repeat afterwards.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/closing-remarks/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/closing-remarks/
 
 ## What closing remarks are for
 

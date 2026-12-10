@@ -2,7 +2,7 @@
 
 Säg det verkliga skälet i en saklig mening, berätta vad du har gjort sedan dess om det har gått ett tag, och gå sedan över till varför just det här jobbet passar. Använd enkla ord som ”vikariatet tog slut”, ”jag sa upp mig för att” eller ”vi flyttade”, kritisera aldrig din förra arbetsgivare och håll hela svaret under 30 sekunder.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-did-you-leave-your-last-job/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-did-you-leave-your-last-job/
 
 ## Varför det är skillnad när du redan har slutat
 

@@ -2,7 +2,7 @@
 
 Ett minnestal är 3–5 minuter, ungefär 350–550 ord, och handlar om vem personen var, inte om hela levnadsbanan. Välj två eller tre egenskaper, berätta ett konkret minne för varje, säg vad personen betydde för dig och familjen, och avsluta med ett farväl. Prata med officianten eller begravningsbyrån först, så att du vet om talet hålls under ceremonin eller på minnesstunden.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/eulogy/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/eulogy/
 
 ## Var och när håller du talet?
 

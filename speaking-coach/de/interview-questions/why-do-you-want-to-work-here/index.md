@@ -2,7 +2,7 @@
 
 Nenn zwei konkrete Gründe, die nur für dieses Unternehmen gelten, etwa ein Produkt, einen Markt, eine Entscheidung oder die Art, wie dort gearbeitet wird, und verbinde jeden mit deiner eigenen Erfahrung oder deinem Ziel. Allgemeines Lob wie „Sie sind ein tolles, innovatives Unternehmen“ passt auf jede Firma und überzeugt deshalb niemanden.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-do-you-want-to-work-here/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-do-you-want-to-work-here/
 
 ## Worum es bei der Frage geht
 

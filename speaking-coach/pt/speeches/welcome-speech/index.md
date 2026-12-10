@@ -2,7 +2,7 @@
 
 O discurso de boas-vindas cumprimenta o público, diz por que todo mundo está ali, dá os avisos de que as pessoas precisam e passa a palavra ao primeiro palestrante ou atividade. Na maioria dos eventos, deve durar de dois a quatro minutos. Abra com o cumprimento e o propósito do evento, e não com uma lista longa de nomes para agradecer.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/speeches/welcome-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/welcome-speech/
 
 ## O que o discurso de boas-vindas precisa fazer
 

@@ -2,7 +2,7 @@
 
 Lees de situatie, druk op start en reageer hardop: stel een vervolgvraag, vertel iets van jezelf of rond het gesprek vriendelijk af, afhankelijk van de opdracht. Daarna zie je je tempo, je stopwoordjes en je lange pauzes, zodat je merkt waar je bleef haperen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/conversation-drill/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/conversation-drill/
 
 ## Zo werkt de oefening
 

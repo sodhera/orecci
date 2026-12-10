@@ -2,7 +2,7 @@
 
 Jede Aufgabe gibt dir einen Satz, den jemand gerade zu dir gesagt hat, und sagt dir, was du tun sollst: nachfragen, etwas Eigenes erzählen oder das Gespräch freundlich beenden. Antworte laut und prüf im Transkript, ob du wirklich getan hast, was die Aufgabe verlangt. Diese drei Fähigkeiten tragen fast jedes Gespräch.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/conversation-drill/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/conversation-drill/
 
 ## So läuft die Übung
 

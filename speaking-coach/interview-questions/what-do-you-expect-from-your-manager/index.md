@@ -2,7 +2,7 @@
 
 Name two or three things that help you do your best work, such as clear goals, regular honest feedback and room to own your work, and for each say what you do with it. Frame them as how you work best, not as demands. End by showing you adapt to different managers and asking how this manager likes to work.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-do-you-expect-from-your-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-do-you-expect-from-your-manager/
 
 ## What's behind the question
 

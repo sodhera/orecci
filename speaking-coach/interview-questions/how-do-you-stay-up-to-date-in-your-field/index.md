@@ -2,7 +2,7 @@
 
 Describe a real learning habit with two or three named sources you actually use, such as a newsletter, a professional body, a community or a course, and how often you use them. Then give one recent example of something you learned and applied at work. The applied example matters most: it proves the habit is real.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-stay-up-to-date-in-your-field/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-stay-up-to-date-in-your-field/
 
 ## What the interviewer wants to know
 

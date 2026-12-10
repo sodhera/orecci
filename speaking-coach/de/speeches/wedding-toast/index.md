@@ -2,7 +2,7 @@
 
 Als Gast sprichst du 1 bis 3 Minuten, also etwa 150 bis 400 Wörter. Sag, wer du bist und woher du das Paar kennst, erzähl eine einzige kurze Erinnerung, wünsch den beiden etwas Konkretes und schließ mit dem Trinkspruch. Melde deine Rede vorher bei den Trauzeugen an, damit sie in den Ablauf passt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/wedding-toast/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/wedding-toast/
 
 ## Erst anmelden, dann schreiben
 

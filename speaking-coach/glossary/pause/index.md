@@ -2,7 +2,7 @@
 
 A pause in speaking is a short, deliberate silence between words or sentences, used to let a point land, separate ideas, take a breath or replace a filler word like "um". Most useful pauses last from half a second to about three seconds. They make you easier to follow and sound more in control, and they always feel longer to you than to your listeners.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/pause/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/pause/
 
 ## What a pause means in speech
 

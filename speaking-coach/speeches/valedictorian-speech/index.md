@@ -2,7 +2,7 @@
 
 A valedictorian speech speaks for the whole graduating class, not just the top students: thank the people who got you there, share two or three moments everyone in the class lived through, draw one idea from them, and send the class off. Plan for 5 to 7 minutes unless the school says otherwise, replace every cliché with a specific memory, and get the draft approved early.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/valedictorian-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/valedictorian-speech/
 
 ## What makes this role different
 

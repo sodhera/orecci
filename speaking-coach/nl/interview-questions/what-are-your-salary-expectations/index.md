@@ -2,7 +2,7 @@
 
 Zoek vooraf uit wat de functie betaalt, via de vacature, de cao of salarisschaal en mensen in je netwerk, en noem een bandbreedte waarvan de onderkant voor jou acceptabel is. Zeg erbij of je bruto per maand of per jaar bedoelt en of het inclusief vakantiegeld is. Vroeg in het proces mag je het bedrag uitstellen tot je meer weet over de functie.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-are-your-salary-expectations/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-are-your-salary-expectations/
 
 ## Eerst je huiswerk: welke bandbreedte is realistisch?
 

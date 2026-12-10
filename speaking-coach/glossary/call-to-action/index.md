@@ -2,7 +2,7 @@
 
 A call to action in a speech is the specific thing you ask your audience to do when you finish: approve a plan, sign up, try something, vote. A strong one names one action, makes it easy and says when, for example "Before you leave today, put your name on the volunteer sheet by the door."
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/call-to-action/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/call-to-action/
 
 ## What a call to action is
 

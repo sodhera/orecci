@@ -2,7 +2,7 @@
 
 Da una respuesta concreta basada en tu preaviso: «Tengo que dar quince días de preaviso, así que podría incorporarme el lunes 3». Si quieres unos días de descanso entre un trabajo y otro, inclúyelos en la misma frase como parte del plan, no como un permiso que pides. Muestra ganas, pero no te ofrezcas a saltarte el preaviso: les dice cómo los tratarías a ellos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/when-can-you-start/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/when-can-you-start/
 
 ## Qué significa la pregunta
 

@@ -2,7 +2,7 @@
 
 Use interviewing.io when you need a senior engineer's judgment: as of October 2026 its anonymous mocks start at $179 each, with written feedback, and its AI Interviewer for coding and system design is free. Use Speaking Coach (our app) for the many cheap repetitions before that: a voice interviewer that reads your CV, follows up, and shows your pace and filler words, on a monthly or yearly subscription rather than a price per session. Most candidates get the best value from daily AI reps plus one or two paid human mocks at the end.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-interviewing-io/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-interviewing-io/
 
 ## Who we are, and what we checked
 

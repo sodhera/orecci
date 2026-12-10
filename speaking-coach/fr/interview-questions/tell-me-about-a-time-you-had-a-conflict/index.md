@@ -2,7 +2,7 @@
 
 Choisissez un désaccord réel avec un collègue, sur un sujet de travail, et racontez-le en montrant trois choses : vous avez cherché à comprendre son point de vue, vous avez proposé une solution concrète, et la relation de travail s'est maintenue. Parlez des faits et de l'enjeu, jamais du caractère de l'autre.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Ce que le recruteur observe
 

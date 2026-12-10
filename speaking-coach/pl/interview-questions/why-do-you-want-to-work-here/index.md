@@ -2,7 +2,7 @@
 
 Podaj jeden lub dwa konkretne powody związane z tą firmą, a nie z każdą, i połącz je z tym, co sam chcesz robić. Dobry powód to coś, co sprawdziłeś: produkt, klienci, sposób pracy, plany rozwoju. „Bo jesteście liderem rynku” i „bo blisko mam do biura” nie wystarczą.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-do-you-want-to-work-here/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-do-you-want-to-work-here/
 
 ## Co sprawdza to pytanie
 

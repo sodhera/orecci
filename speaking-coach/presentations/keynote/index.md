@@ -2,7 +2,7 @@
 
 A keynote sets the tone for an event, so build it around one big theme the whole audience shares, not a specialist finding. Structure 30–60 minutes as four to six story-led sections, each with a personal story, a point and a link back to the theme, and change the pace every eight to ten minutes. Learn it well enough to speak without reading, use the stage deliberately, and end on a line that sends people into the rest of the event.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/keynote/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/keynote/
 
 ## What makes a keynote different
 

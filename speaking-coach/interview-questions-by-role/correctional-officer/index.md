@@ -2,7 +2,7 @@
 
 Correctional officer interviews test whether you'll stay firm, fair and consistent. Expect questions about an inmate trying to manipulate you, how you'd respond to a fight on the unit, following a rule you disagree with, and how you handle stress. Strong answers follow policy, call for backup, document everything, and treat inmates with respect without becoming friendly.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/correctional-officer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/correctional-officer/
 
 ## What the panel is listening for
 

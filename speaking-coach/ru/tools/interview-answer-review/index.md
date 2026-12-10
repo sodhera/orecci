@@ -2,7 +2,7 @@
 
 Выберите классический вопрос собеседования, ответьте на него вслух и нажмите «Стоп»: вы увидите, сколько говорили, в каком темпе, сколько было слов-паразитов, где вы замолкали дольше двух секунд и что разобрал браузер. Хороший ответ на большинство вопросов занимает от 45 секунд до двух минут.
 
-Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/ru/tools/interview-answer-review/
+Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ru/tools/interview-answer-review/
 
 ## Как тренироваться
 

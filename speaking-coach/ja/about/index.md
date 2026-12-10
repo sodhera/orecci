@@ -2,11 +2,11 @@
 
 Speaking Coach は、Sodhera Intelligence Private Limited が開発するアプリで、面接、スピーチ、日常の会話を、AIの相手役と声に出して練習できます。このサイトのガイドは、Sodhera Intelligence の Speaking Coach チームが書き、確認しています。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/about/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/about/
 
 ## 私たちについて
 
-Speaking Coach は Sodhera Intelligence Private Limited が開発しています。同社が公開しているほかのアプリは [orecci.com](/) に掲載しています。Speaking Coach は [App Store](https://apps.apple.com/app/id6767124039) と [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) で配信しているほか、ChatGPT の中でも無料の音声レビューとして使えます（ChatGPT 版は英語のみ）。
+Speaking Coach は Sodhera Intelligence Private Limited が開発しています。同社が公開しているほかのアプリは [apps.sodhera.com](/) に掲載しています。Speaking Coach は [App Store](https://apps.apple.com/app/id6767124039) と [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) で配信しているほか、ChatGPT の中でも無料の音声レビューとして使えます（ChatGPT 版は英語のみ）。
 
 アプリは日本語を含む20言語に対応しており、画面、AIの相手役、フィードバックのすべてが日本語で使えます。
 

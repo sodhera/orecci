@@ -2,7 +2,7 @@
 
 Na imprezie, na której nikogo nie znasz, przyjdź mniej więcej pół godziny po czasie, przywitaj się z gospodarzem i poproś, żeby cię komuś przedstawił. Uniwersalne pierwsze zdanie to „Skąd znasz Kasię?”, bo każdy ma na nie odpowiedź. Trzymaj się miejsc, gdzie rozmowa zaczyna się sama: kuchni, stołu z jedzeniem, balkonu, i daj sobie prawo wyjść po godzinie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/party-where-you-know-no-one/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/party-where-you-know-no-one/
 
 ## Kiedy przyjść
 

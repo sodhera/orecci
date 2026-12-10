@@ -2,7 +2,7 @@
 
 On a first date, talk about how the other person lives and thinks: what they do with a free Saturday, what they're looking forward to, a recent story. Ask one question, follow their answer with a second, then share something of your own, so it feels like a conversation and not an interview.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/first-date-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/first-date-conversation/
 
 ## Go one layer past the CV
 

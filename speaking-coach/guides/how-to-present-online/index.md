@@ -2,7 +2,7 @@
 
 Online audiences drift faster than in-person ones, so present with a bit more energy than feels natural, give people something to do every three to five minutes (a poll, a chat question, a name called), and design slides for a small window: fewer words, bigger text. Share one window rather than your whole screen, and have someone else watch the chat or set fixed times to read it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-present-online/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-present-online/
 
 ## Why online is harder
 

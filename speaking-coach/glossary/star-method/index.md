@@ -2,7 +2,7 @@
 
 The STAR method is a way to answer behavioral interview questions as a short story in four parts: Situation (the context), Task (what you had to do), Action (what you did) and Result (what happened). Most of the answer should be the Action, and the whole thing usually fits in one to two minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/star-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/star-method/
 
 ## The four parts
 

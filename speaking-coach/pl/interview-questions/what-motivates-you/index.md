@@ -2,7 +2,7 @@
 
 Nazwij jedną konkretną rzecz, która daje ci energię w pracy (na przykład zamknięta sprawa klienta, widoczny efekt, rozwiązany problem), pokaż ją na przykładzie z ostatniego roku i powiedz, gdzie znajdziesz ją w tej pracy. Pieniądze mogą być częścią odpowiedzi, ale nie całą.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-motivates-you/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-motivates-you/
 
 ## O co naprawdę pyta rekruter
 

@@ -2,7 +2,7 @@
 
 Descrivi due o tre abitudini concrete che usi quando la pressione sale, per esempio rifare la lista delle priorità, avvisare presto chi aspetta qualcosa da te, staccare cinque minuti, e poi dai una prova con un episodio breve. Non dire che non ti stressi mai: non è credibile e fa pensare che tu non ti accorga dei problemi.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Cosa vuole capire il selezionatore
 

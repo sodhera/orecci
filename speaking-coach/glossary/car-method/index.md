@@ -2,7 +2,7 @@
 
 The CAR method is a way to answer behavioral interview questions in three parts: Challenge (the problem you faced), Action (what you did) and Result (what changed). Some versions call the first part Context. It is a shorter form of STAR that folds the situation and task into one opening line, so answers take about 30 to 60 seconds and get to your actions fast.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/car-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/car-method/
 
 ## What CAR stands for
 

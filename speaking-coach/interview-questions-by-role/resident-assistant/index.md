@@ -2,7 +2,7 @@
 
 Resident assistant interviews ask why you want to be an RA, how you would mediate a roommate conflict, what you would do for a student in distress, how you would enforce a rule on a friend and how you would build community on your floor. Show that you listen first, stay fair, follow policy, and know when to bring in professional staff instead of handling it alone.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/resident-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/resident-assistant/
 
 ## How RA selection usually works
 

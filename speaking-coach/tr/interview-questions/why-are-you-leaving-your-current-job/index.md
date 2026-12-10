@@ -2,7 +2,7 @@
 
 Gerçek sebebini kısa ve tarafsız söyle, sonra yönünü çevir: neyden kaçtığını değil, neye doğru gittiğini anlat ve bunun bu pozisyonda nasıl karşılandığını göster. Mevcut işyerini ve yöneticini kötüleme; cevabın 30–45 saniyede bitsin.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-are-you-leaving-your-current-job/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Mülakatçı neyi kontrol ediyor
 

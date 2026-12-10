@@ -2,7 +2,7 @@
 
 Pour engager la conversation, partez de ce que vous partagez à cet instant avec l'autre : le lieu, l'attente, l'événement. Trois types d'accroche marchent presque partout : un commentaire sur la situation commune (« Ça fait longtemps que vous attendez ? »), une observation sur un détail (« Votre sac de randonnée a vu du pays »), ou une question simple à laquelle l'autre peut répondre (« Vous connaissez les mariés d'où ? »). Commencez par « Bonjour », souriez, puis ajoutez un détail sur vous pour que l'échange continue.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/how-to-start-a-conversation/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/how-to-start-a-conversation/
 
 ## Les trois accroches qui marchent partout
 

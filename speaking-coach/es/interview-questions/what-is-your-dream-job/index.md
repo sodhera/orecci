@@ -2,7 +2,7 @@
 
 Describe el trabajo de tus sueños como el tipo de tareas que te gustan y lo que quieres conseguir con ellas, no como un cargo concreto ni como otra empresa. Después conéctalo con este puesto: nombra dos o tres partes de este trabajo que ya son eso o que te preparan para ello. Quien te entrevista quiere oír que este puesto encaja con el camino que llevas.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-is-your-dream-job/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-is-your-dream-job/
 
 ## Por qué es una pregunta con trampa
 

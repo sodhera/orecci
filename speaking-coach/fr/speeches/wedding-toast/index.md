@@ -2,7 +2,7 @@
 
 Si vous n'êtes ni témoin ni parent, votre mot au mariage doit tenir en 1 à 2 minutes, soit 120 à 220 mots environ. Dites qui vous êtes pour les mariés, partagez un seul détail vrai sur eux, formulez un vœu, puis proposez de lever les verres en disant leurs prénoms. Les discours longs appartiennent aux témoins : le vôtre marque parce qu'il est court.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/wedding-toast/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/wedding-toast/
 
 ## Votre place dans le programme
 

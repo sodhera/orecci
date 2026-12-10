@@ -2,7 +2,7 @@
 
 Security guard interviews ask what you would do about an intruder, how you calm someone down without force, how you write an incident report, and how you stay alert on a long quiet shift. Show that your job is to observe, report and de-escalate, that you call the police when it's beyond you, and that your reports are factual and complete.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/security-guard/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/security-guard/
 
 ## What the security supervisor is checking
 

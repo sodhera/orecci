@@ -2,7 +2,7 @@
 
 Le discours de la témoin de la mariée tient en 3 à 4 minutes et en quatre temps : une ouverture qui dit qui vous êtes pour elle, une seule histoire qui la montre telle que vous la connaissez, quelques phrases adressées directement aux deux mariés, puis le toast. Choisissez l'histoire que son nouveau mari aimerait entendre, parlez-lui à lui aussi, et finissez sur leurs deux prénoms.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/maid-of-honor-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/maid-of-honor-speech/
 
 ## Quatre temps, pas plus
 

@@ -2,7 +2,7 @@
 
 A 3-minute speech is about 420 words at an average speaking pace of 140 words per minute, and between 330 words (slow) and 510 words (fast). For a toast or any speech with pauses and laughs, write about 340 to 380 words, which is 80 to 90 percent of 420. That is room for an opening, two points and a close.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/guides/how-many-words-in-a-3-minute-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/guides/how-many-words-in-a-3-minute-speech/
 
 ## The word count for 3 minutes
 

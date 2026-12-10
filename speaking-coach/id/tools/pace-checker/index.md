@@ -2,7 +2,7 @@
 
 Tekan Mulai bicara, bicara selama satu menit, lalu tekan Berhenti untuk melihat kata per menitmu, atau isi jumlah kata teksmu dan berapa menit kamu membacanya. Sebagai patokan, untuk bahasa Inggris sering disebut 120–160 kata per menit dalam percakapan dan 130–150 saat presentasi; alat ini menandai di bawah 110 sebagai lambat dan di atas 170 sebagai cepat.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/pace-checker/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/pace-checker/
 
 ## Dua cara mengukur kecepatanmu
 

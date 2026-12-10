@@ -2,7 +2,7 @@
 
 Nenn einen Antrieb, der wirklich deiner ist und in der neuen Stelle oft vorkommt, und belege ihn mit einer kurzen Szene aus deinem Arbeitsalltag. Schließ mit einem Satz, wo du diesen Antrieb in der neuen Stelle wiederfindest. Geld, Sicherheit oder „Spaß an der Arbeit“ allein reichen als Antwort nicht.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-motivates-you/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-motivates-you/
 
 ## Worum es bei der Frage geht
 

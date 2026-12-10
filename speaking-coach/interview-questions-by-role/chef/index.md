@@ -2,7 +2,7 @@
 
 Chef and sous chef interviews test whether you can run a kitchen as a business, not just cook well. Expect to pitch menu ideas that fit their concept, talk food cost in percentages, explain how you lead and correct a brigade, and narrate your dishes at a tasting or trial shift. Answer with numbers from kitchens you have run.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/chef/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/chef/
 
 ## A chef interview is three interviews
 

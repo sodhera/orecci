@@ -2,7 +2,7 @@
 
 Responde a «Háblame de ti» en 60 a 90 segundos y en tres tiempos: qué haces ahora, qué parte de tu trayectoria te trajo hasta aquí y por qué este puesto es tu siguiente paso. Habla solo de lo profesional que importa para este trabajo y termina conectándolo con la oferta, no con tu infancia ni con el CV completo.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-yourself/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-yourself/
 
 ## Qué quiere saber quien te entrevista
 

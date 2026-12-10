@@ -2,7 +2,7 @@
 
 Na pierwszej randce rozmawiaj o tym, co ta osoba lubi robić, skąd jest i co ostatnio ją ucieszyło, a na każdą odpowiedź dopytaj o szczegół i dorzuć coś od siebie. Pytań nie zadawaj seriami, bo wtedy robi się przesłuchanie. Byłych partnerów, zarobki i wielkie plany na życie zostaw na później.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/first-date-conversation/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/first-date-conversation/
 
 ## Pierwsze pięć minut
 

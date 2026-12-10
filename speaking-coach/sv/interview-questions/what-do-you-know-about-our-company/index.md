@@ -2,7 +2,7 @@
 
 Nämn tre saker: vad arbetsgivaren gör och för vem, något aktuellt som har hänt eller är på gång, och något om hur de jobbar. Avsluta med vad du tycker om det eller en fråga. Det visar att du har läst på utan att du rabblar fakta. 30 minuters research räcker oftast.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-do-you-know-about-our-company/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-do-you-know-about-our-company/
 
 ## Varför de frågar
 

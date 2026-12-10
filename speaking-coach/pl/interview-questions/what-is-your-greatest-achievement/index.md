@@ -2,7 +2,7 @@
 
 Wybierz osiągnięcie, w którym twoja rola była wyraźna, wynik da się zmierzyć i które pasuje do stanowiska, nawet jeśli nie jest największe w twoim życiu. Opowiedz je w 60–90 sekund: punkt wyjścia, co zrobiłeś, wynik z liczbą i dlaczego jesteś z tego dumny.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-is-your-greatest-achievement/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-is-your-greatest-achievement/
 
 ## Co rekruter chce z tego wyczytać
 

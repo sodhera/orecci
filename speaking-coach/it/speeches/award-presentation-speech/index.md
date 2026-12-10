@@ -2,7 +2,7 @@
 
 Quando consegni un premio, di' cosa rappresenta, mostra con uno o due esempi precisi perché questa persona se l'è meritato, poi annuncia il nome in modo chiaro e fai partire l'applauso. Bastano sessanta-novanta secondi. Se il vincitore è una sorpresa, tieni il nome per la fine.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/speeches/award-presentation-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/speeches/award-presentation-speech/
 
 ## Il tuo compito: far brillare chi vince
 

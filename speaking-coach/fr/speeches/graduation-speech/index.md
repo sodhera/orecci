@@ -2,7 +2,7 @@
 
 Un discours de remise des diplômes réussi tient sur un seul thème, illustré par deux ou trois souvenirs que toute la promo reconnaît, et se termine par un envoi : une phrase qui dit aux diplômés quoi emporter. Comptez 3 à 5 minutes si vous êtes étudiant, un peu plus si vous êtes parrain ou marraine de promotion, et remerciez familles et enseignants en moins de trente secondes.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/graduation-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/graduation-speech/
 
 ## Qui parle, et ce qu'on attend de vous
 

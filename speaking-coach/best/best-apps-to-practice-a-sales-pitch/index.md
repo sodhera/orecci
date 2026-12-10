@@ -2,7 +2,7 @@
 
 If you're one person rehearsing a pitch, use a phone app with an AI buyer who pushes back: SalesDojo and CloserCoach are built for sales calls, and Speaking Coach covers pitches plus the rest of your speaking (customers, interviews, presentations) in 20 languages. If you're buying for a sales team, Second Nature, Hyperbound, PitchMonster and Yoodli score reps against your playbook. Orai helps if your issue is delivery, not objections.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-apps-to-practice-a-sales-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-apps-to-practice-a-sales-pitch/
 
 ## Two markets, one search
 

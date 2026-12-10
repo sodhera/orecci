@@ -2,7 +2,7 @@
 
 Un discours persuasif suit quatre étapes : une thèse claire dès la première minute, deux ou trois arguments appuyés chacun par une preuve, la réponse à l'objection la plus forte, puis un appel à agir précis. À l'oral, on convainc autant par la voix que par les idées : parlez lentement, marquez une pause après chaque argument et regardez votre public, pas vos fiches.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/persuasive-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/persuasive-speech/
 
 ## Le plan, avec un minutage pour 5 minutes
 

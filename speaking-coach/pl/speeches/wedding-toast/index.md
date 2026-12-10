@@ -2,7 +2,7 @@
 
 Toast gościa na weselu trwa 30–60 sekund: kim jesteś dla pary, jedno zdanie o nich, jedno życzenie i „zdrowie Młodej Pary!”. Nie opowiadaj historii na trzy minuty, bo ta rola należy do świadków i rodziców. Przy składaniu życzeń po ślubie wystarczy jeszcze mniej: dziesięć sekund i jedno zdanie od siebie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/wedding-toast/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/wedding-toast/
 
 ## Kiedy gość w ogóle mówi na weselu
 

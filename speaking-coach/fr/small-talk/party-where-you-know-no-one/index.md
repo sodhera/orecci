@@ -2,7 +2,7 @@
 
 Dans une soirée où vous ne connaissez personne, arrivez tôt, saluez l'hôte et demandez-lui de vous présenter à une ou deux personnes. Placez-vous là où les gens passent, près de la cuisine ou du buffet, plutôt que dans un coin. Abordez quelqu'un seul ou un petit groupe ouvert avec la phrase la plus simple qui soit : « Salut, moi c'est Léa. Tu connais Clara comment ? »
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/party-where-you-know-no-one/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/party-where-you-know-no-one/
 
 ## Avant d'arriver
 

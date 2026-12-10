@@ -2,7 +2,7 @@
 
 Kies één prestatie die laat zien wat deze functie nodig heeft, vertel kort wat de uitgangssituatie was, wat jij deed en wat het opleverde, en maak het resultaat zo concreet mogelijk met een getal, tijd of bedrag. Heb je weinig werkervaring, kies dan iets uit je studie, bijbaan, sport of vrijwilligerswerk.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-is-your-greatest-achievement/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-is-your-greatest-achievement/
 
 ## Wat de interviewer eruit haalt
 

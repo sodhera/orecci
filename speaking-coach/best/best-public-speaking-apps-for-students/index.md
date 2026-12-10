@@ -2,7 +2,7 @@
 
 For a class presentation, start free: PowerPoint's Speaker Coach rehearses your slides in English, and the free voice review on this site checks pace, fillers and pauses in two minutes. If the hard part is the questions afterwards, use an app that asks them, such as Speaking Coach, which reads your slides and works in 20 languages including Filipino. Orai and Speeko suit daily delivery drills, and VirtualSpeech or Bodyswaps are worth it when your university pays.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-public-speaking-apps-for-students/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-public-speaking-apps-for-students/
 
 ## What students actually need from a speaking app
 

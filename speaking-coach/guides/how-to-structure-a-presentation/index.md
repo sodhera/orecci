@@ -2,7 +2,7 @@
 
 Pick one of four outlines: problem-solution for persuading, past-present-future for updates and change, three points for explaining, or story for inspiring. Every outline gets an opening of about 10% of your time, a body of about 80%, and a close of about 10%, and every section should support one main message you can say in a sentence.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-structure-a-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-structure-a-presentation/
 
 ## Start with one sentence
 

@@ -2,7 +2,7 @@
 
 Wähl eine Situation, in der du einer Kollegin, einem Kollegen oder jemandem aus deinem Team etwas sagen musstest, das die Person nicht hören wollte, und zwar über Arbeit, auf die es ankam. Erzähl, warum du es nicht einfach laufen lassen konntest, wie du dich vorbereitet hast, welche Worte du benutzt hast (ein konkretes Verhalten, seine Wirkung und eine Frage), wie die Person reagiert hat und was sich danach geändert hat. Dass du deine eigenen Worte zitierst, macht die Antwort glaubwürdig.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Was das Gegenüber prüft
 

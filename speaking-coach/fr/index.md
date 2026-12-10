@@ -2,7 +2,7 @@
 
 Speaking Coach vous aide à répéter à voix haute les conversations qui comptent, avant qu'elles aient lieu. Vous trouverez ici des guides gratuits sur les questions d'entretien, les discours et les petites conversations, des outils gratuits pour mesurer votre débit et vos « euh », et l'app Speaking Coach, où un partenaire IA joue l'autre rôle et vous montre une chose à changer.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/
 
 ## S'entraîner à voix haute, pas dans sa tête
 

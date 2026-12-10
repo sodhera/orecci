@@ -2,7 +2,7 @@
 
 Nazwij jedną rzecz, na której naprawdę ci zależy i na którą poświęcasz czas, pokaż ją konkretnym szczegółem, a potem połącz z cechą, którą wnosisz do pracy, na przykład wytrwałością, ciekawością albo troską o ludzi. Pasją nie musi być sama praca. Prawdziwe zainteresowanie opowiedziane z detalem przekona bardziej niż wymuszone „pasjonują mnie arkusze kalkulacyjne”.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-are-you-passionate-about/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-are-you-passionate-about/
 
 ## Dlaczego rekruter o to pyta
 

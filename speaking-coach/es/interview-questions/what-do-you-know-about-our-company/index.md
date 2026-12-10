@@ -2,7 +2,7 @@
 
 Investiga 15 minutos antes de la entrevista: qué hacen y para quién, una novedad reciente, cómo es el equipo del puesto y su producto visto como cliente. En la respuesta, di dos o tres de esos datos con tus palabras y conecta al menos uno con lo que harías en el puesto; no recites la página «Quiénes somos».
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-do-you-know-about-our-company/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-do-you-know-about-our-company/
 
 ## Qué quieren comprobar
 

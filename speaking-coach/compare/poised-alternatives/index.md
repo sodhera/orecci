@@ -2,7 +2,7 @@
 
 Few tools copy Poised's live, in-call coaching. The closest is Microsoft Teams' built-in Speaker Coach, which gives private real-time feedback during Teams meetings; Yoodli's coach sends a weekly digest on how you came across in real meetings. For practice before a meeting, use a rehearsal tool: PowerPoint Speaker Coach (free preview), Orai or Speeko for solo drills, or Speaking Coach for a partner who talks back.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/poised-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/poised-alternatives/
 
 ## What happened to Poised
 

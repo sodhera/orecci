@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.orecci.com/sitemap.xml
+Sitemap: https://apps.sodhera.com/sitemap.xml

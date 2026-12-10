@@ -2,7 +2,7 @@
 
 Säg ärligt att du trivs med rutinarbete, och visa sedan hur du håller kvaliteten uppe (kontroller, ett system, korta pauser mellan omgångarna) och hur du håller engagemanget vid liv (egna mål, små förbättringar). Avsluta med ett exempel där du förbättrade ett moment, med tiden ni sparade eller felen som försvann. Säg aldrig att det är tråkigt, men låtsas inte heller att du älskar varje minut.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-do-you-handle-repetitive-work/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Därför frågar de
 

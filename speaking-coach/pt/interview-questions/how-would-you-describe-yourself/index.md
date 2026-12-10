@@ -2,7 +2,7 @@
 
 Escolha dois ou três traços que combinem com a vaga e prove cada um com um fato curto, em uns 30 segundos. É diferente de 'fale um pouco sobre você': aqui não é para contar a trajetória, e sim dizer como você é no trabalho. Prefira traços com comportamento visível, como 'organizado' ou 'calmo com cliente', a rótulos vagos como 'gente boa'.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-would-you-describe-yourself/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-would-you-describe-yourself/
 
 ## Não confunda com "fale sobre você"
 

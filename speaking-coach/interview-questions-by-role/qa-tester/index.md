@@ -2,7 +2,7 @@
 
 QA and software tester interviews check how you think about risk. Expect to test a feature out loud (often a login page or an everyday object), describe a bug a developer pushed back on, explain when you automate and when you test by hand, and say what you do when a release is due and testing isn't done. Answer with what you'd test first and why.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/qa-tester/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/qa-tester/
 
 ## What a QA interviewer listens for
 

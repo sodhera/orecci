@@ -2,7 +2,7 @@
 
 At a BBQ or cookout, use what's around you: the food, the grill and the games. Ask the person at the grill "What's your secret?", compliment a dish and ask who made it, or join a lawn game with "Can I get in on the next round?" Offering to help carry, serve or clean up gives you an easy way in, and outdoor parties make it simple to drift between groups.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/cookout-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/cookout-small-talk/
 
 ## Why cookouts are easier than most parties
 

@@ -2,7 +2,7 @@
 
 Nenn ein konkretes Datum, das sich aus deiner Kündigungsfrist ergibt: „Ich habe einen Monat Kündigungsfrist zum Monatsende. Wenn ich noch im Mai kündige, kann ich am 1. Juli anfangen.“ Wenn du eine kurze Pause zwischen den Jobs willst, bau sie gleich als Plan ein, nicht als Bitte. Zeig, dass du dich freust, aber biete nicht an, deine Frist zu umgehen, denn das zeigt dem neuen Arbeitgeber, wie du später mit ihm umgehen würdest.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/when-can-you-start/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/when-can-you-start/
 
 ## Was die Frage eigentlich bedeutet
 

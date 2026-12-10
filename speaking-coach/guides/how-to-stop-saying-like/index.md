@@ -2,7 +2,7 @@
 
 'Like', 'you know', 'basically' and 'so' are discourse fillers: real words doing a small job, such as softening, quoting or checking the listener is with you. To cut them, find your one or two habits by recording yourself, learn what job each does, replace it with a better word or a short pause, and drill one filler at a time for a week.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-stop-saying-like/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-stop-saying-like/
 
 ## Why "like" is different from "um"
 

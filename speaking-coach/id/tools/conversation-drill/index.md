@@ -2,7 +2,7 @@
 
 Setiap kotak berisi satu situasi, misalnya teman baru bilang "Aku baru pindah ke Bandung bulan lalu". Tekan Mulai bicara dan tanggapi dengan bersuara: ajukan pertanyaan lanjutan, bagikan sedikit cerita sendiri, atau pamit dengan sopan, lalu lihat kecepatan, kata pengisi, jeda, dan transkripnya.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/conversation-drill/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/conversation-drill/
 
 ## Cara memakainya
 

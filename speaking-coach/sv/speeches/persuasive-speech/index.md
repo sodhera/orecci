@@ -2,7 +2,7 @@
 
 Ett argumenterande tal har en tydlig tes i början, två eller tre argument med det starkaste sist, ett motargument som du bemöter och en avslutning som upprepar tesen och säger vad publiken ska göra. Ett tal på fem minuter rymmer ungefär 600–700 ord. Framförandet väger lika tungt som texten: tala till publiken, inte till papperet.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/persuasive-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/persuasive-speech/
 
 ## Dispositionen
 

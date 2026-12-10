@@ -2,7 +2,7 @@
 
 Give two or three traits that matter in this job, each followed by one sentence of proof, and stop at about 30 seconds. This is a short self-portrait, not your career story, so leave the timeline for 'Tell me about yourself'.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-would-you-describe-yourself/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-would-you-describe-yourself/
 
 ## A short self-portrait, not a career story
 

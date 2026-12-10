@@ -2,7 +2,7 @@
 
 बोलना शुरू करें दबाइए, किसी भी विषय पर एक मिनट बोलिए और रोकें दबाइए: काउंटर बताएगा कि आपने कितने फ़िलर वर्ड इस्तेमाल किए, कौन-से सबसे ज़्यादा, और ट्रांसक्रिप्ट में हर एक पर निशान लगाएगा। आप टेक्स्ट पेस्ट भी कर सकते हैं। यह ब्राउज़र में चलता है और साइन-अप नहीं माँगता।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/filler-word-counter/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/filler-word-counter/
 
 ## इस्तेमाल कैसे करें
 

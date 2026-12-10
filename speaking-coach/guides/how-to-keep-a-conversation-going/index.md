@@ -2,7 +2,7 @@
 
 When a conversation starts to die, go back to something the other person already said and ask a follow-up about it: how it happened, what was hardest, what's next. If that runs dry, share a short related detail of your own to give them something to ask about. If neither works after a couple of tries, exit warmly; not every conversation needs saving.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-keep-a-conversation-going/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-keep-a-conversation-going/
 
 ## Signs a conversation is fading
 

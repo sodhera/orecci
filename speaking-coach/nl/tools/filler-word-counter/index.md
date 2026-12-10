@@ -2,7 +2,7 @@
 
 Druk op start, praat een minuut over wat dan ook en druk op stop: de teller laat zien hoeveel stopwoordjes je gebruikte en markeert ze in je tekst. Je kunt ook een transcript plakken. Alles draait in je browser, zonder account.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/filler-word-counter/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/filler-word-counter/
 
 ## Zo gebruik je de teller
 

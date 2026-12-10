@@ -2,7 +2,7 @@
 
 Cuenta una sola historia con un resultado de equipo, pero deja claro qué hiciste tú dentro de ella. Usa STAR: una frase sobre el equipo y el objetivo, tu papel concreto, las dos o tres cosas que hiciste para que a los demás les fuera mejor y el resultado común. Usa la primera persona del singular para tus acciones y el plural para el resultado, y no pases de unos 90 segundos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## El problema de casi todas las respuestas
 

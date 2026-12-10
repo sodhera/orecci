@@ -2,7 +2,7 @@
 
 Ge ett konkret svar utifrån din uppsägningstid: ”Jag har en månads uppsägningstid, så jag kan börja den 1 mars.” Vill du ha en kort paus mellan jobben, lägg in den i samma mening som en plan, inte som en fråga om lov. Visa att du är taggad, men erbjud dig inte att hoppa över uppsägningstiden, för det säger hur du skulle behandla dem.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/when-can-you-start/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/when-can-you-start/
 
 ## Vad frågan egentligen betyder
 

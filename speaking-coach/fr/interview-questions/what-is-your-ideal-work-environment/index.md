@@ -2,7 +2,7 @@
 
 Décrivez deux ou trois conditions dans lesquelles vous donnez le meilleur de vous-même (le type d'équipe, le niveau d'autonomie, le rythme), en choisissant celles qui correspondent à ce que vous savez de l'entreprise. Illustrez-les par un exemple, et montrez que vous savez vous adapter quand ces conditions ne sont pas réunies.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-is-your-ideal-work-environment/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-is-your-ideal-work-environment/
 
 ## Une question de compatibilité
 

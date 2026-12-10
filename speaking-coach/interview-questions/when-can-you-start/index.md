@@ -2,7 +2,7 @@
 
 Give a specific answer based on your notice: "I'd need to give two weeks' notice, so I could start on Monday the 3rd." If you want a short break between jobs, add it in the same sentence as a plan, not a request for permission. Show you're keen, but don't offer to skip your notice, since that tells them how you'd treat them.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/when-can-you-start/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/when-can-you-start/
 
 ## What the question really means
 

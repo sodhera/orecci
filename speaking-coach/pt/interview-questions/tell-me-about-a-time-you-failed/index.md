@@ -2,7 +2,7 @@
 
 Conte uma falha real, de tamanho médio, em que você teve responsabilidade: o que você tentou, por que não deu certo e, principalmente, o que você mudou depois. Assuma sua parte sem culpar os outros e sem se crucificar. Metade da resposta deve ser sobre o aprendizado e um sinal de que ele funcionou.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-failed/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Por que alguém perguntaria isso
 

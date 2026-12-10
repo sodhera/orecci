@@ -2,7 +2,7 @@
 
 Eine gute Anmoderation dauert 30 bis 60 Sekunden und beantwortet drei Fragen: Warum ist dieses Thema für dieses Publikum wichtig, warum ist genau diese Person die richtige dafür, und was nehmen die Leute mit? Sag den Namen ganz zum Schluss, fang selbst mit dem Applaus an und bleib am Rednerpult, bis die Person bei dir ist.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/speeches/introduction-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/speeches/introduction-speech/
 
 ## Deine Aufgabe in einem Satz
 

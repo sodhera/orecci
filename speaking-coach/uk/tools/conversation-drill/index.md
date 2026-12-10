@@ -2,7 +2,7 @@
 
 Кожне завдання дає фразу, яку вам щойно сказали, і пояснює, що зробити: поставити уточнювальне запитання, розповісти щось своє або чемно завершити розмову. Відповідайте вголос і перевірте в тексті, чи ви справді зробили те, що просило завдання. Ці три навички тримають майже будь-яку розмову.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/conversation-drill/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/conversation-drill/
 
 ## Як проходить вправа
 

@@ -2,7 +2,7 @@
 
 Beschreib, wie du in fünf Jahren in diesem Fachgebiet tiefer oder breiter arbeitest, als jetzt: mehr Verantwortung, ein Spezialgebiet, vielleicht ein kleines Team. Bleib bei einem Weg, den es im Unternehmen realistisch gibt, und vermeide Antworten, die nach Kündigung, Selbstständigkeit oder dem Stuhl deines Gegenübers klingen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/where-do-you-see-yourself-in-five-years/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Was die Frage wirklich prüft
 

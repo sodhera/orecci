@@ -2,7 +2,7 @@
 
 Operations manager interviews ask you to explain a process you improved, the KPIs you owned and moved, how you handled a supplier or staffing failure, and how you cut costs without breaking service. Answer each with a baseline, what you changed, the result in numbers, and the trade-off you managed, because interviewers will ask about the trade-off anyway.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/operations-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/operations-manager/
 
 ## What operations interviews test
 

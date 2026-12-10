@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## 만드는 곳
 
-Speaking Coach는 Sodhera Intelligence Private Limited가 만들어요. Sodhera Intelligence가 펴내는 다른 앱들은 [orecci.com](/)에서 볼 수 있어요. 앱은 [App Store](https://apps.apple.com/app/id6767124039)와 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)에서 받을 수 있고, ChatGPT 안에서는 무료 음성 리뷰로도 쓸 수 있어요.
+Speaking Coach는 Sodhera Intelligence Private Limited가 만들어요. Sodhera Intelligence가 펴내는 다른 앱들은 [apps.sodhera.com](/)에서 볼 수 있어요. 앱은 [App Store](https://apps.apple.com/app/id6767124039)와 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach)에서 받을 수 있고, ChatGPT 안에서는 무료 음성 리뷰로도 쓸 수 있어요.
 
 ## 한국어로 쓰는 Speaking Coach
 

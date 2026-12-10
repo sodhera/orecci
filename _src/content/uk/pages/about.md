@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Хто ми
 
-Speaking Coach створює Sodhera Intelligence Private Limited — компанія, яка випускає й інші застосунки, перелічені на [orecci.com](/). Speaking Coach можна завантажити в [App Store](https://apps.apple.com/app/id6767124039) і [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), а також є безкоштовний розбір голосу всередині ChatGPT.
+Speaking Coach створює Sodhera Intelligence Private Limited — компанія, яка випускає й інші застосунки, перелічені на [apps.sodhera.com](/). Speaking Coach можна завантажити в [App Store](https://apps.apple.com/app/id6767124039) і [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), а також є безкоштовний розбір голосу всередині ChatGPT.
 
 Застосунок працює 20 мовами, зокрема українською: інтерфейс, ШІ-співрозмовник і зворотний зв’язок. Версія в ChatGPT доступна лише англійською.
 

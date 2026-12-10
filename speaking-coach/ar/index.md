@@ -2,7 +2,7 @@
 
 يساعدك Speaking Coach على التدرّب بصوت عالٍ على المحادثات المهمة قبل أن تحدث. ستجد هنا أدلة مجانية لأسئلة المقابلات الشائعة والخطابات والأحاديث اليومية، وأدوات مجانية لقياس سرعة كلامك وكلمات الحشو، وتطبيق Speaking Coach الذي يؤدي فيه شريك بالذكاء الاصطناعي دور الطرف الآخر ثم يريك شيئًا واحدًا تغيّره.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/
 
 ## تدرّب بصوتك، لا في رأسك
 

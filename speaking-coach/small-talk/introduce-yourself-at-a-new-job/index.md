@@ -2,7 +2,7 @@
 
 Use one formula and change only the length: your name, your role, where you've come from or what you'll work on, one human detail, and an invitation to talk. Say it in 15 to 30 seconds at a team meeting and 30 to 45 seconds at an all-hands; write it in under 150 words for an email and under 80 for Slack or Teams. With senior leaders, two sentences are enough.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/small-talk/introduce-yourself-at-a-new-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/small-talk/introduce-yourself-at-a-new-job/
 
 ## The formula: five parts
 

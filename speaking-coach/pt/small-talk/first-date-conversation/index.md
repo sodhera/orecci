@@ -2,7 +2,7 @@
 
 No primeiro encontro, converse sobre o que dá energia à pessoa, não sobre o currículo dela: o que ela faz no fim de semana, o que anda planejando, histórias de viagem, comida, família de um jeito leve. Alterne pergunta e algo seu, puxe o fio do que ela acabou de dizer e deixe ex, salário e planos de filhos para outro dia.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/first-date-conversation/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/first-date-conversation/
 
 ## Pule o que o aplicativo já respondeu
 

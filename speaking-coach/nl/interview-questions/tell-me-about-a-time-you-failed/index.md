@@ -2,7 +2,7 @@
 
 Kies een echte mislukking van gemiddelde omvang waarbij jij een duidelijk aandeel had, vertel kort wat er misging, neem je eigen deel zonder anderen de schuld te geven, en besteed de meeste tijd aan wat je daarna anders bent gaan doen. Vermijd mislukkingen die de kern van de functie raken of die zo klein zijn dat ze niets zeggen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-failed/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Waarom een werkgever naar mislukkingen vraagt
 

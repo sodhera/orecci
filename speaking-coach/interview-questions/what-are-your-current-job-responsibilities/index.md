@@ -2,7 +2,7 @@
 
 Start with a one-line summary of what your role exists to do, then describe your two or three main responsibilities by what they achieve, each with a detail or number. Finish with one recent result and a sentence on how it connects to the new job. Aim for about a minute, and choose the responsibilities that match the role you're applying for.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-your-current-job-responsibilities/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-your-current-job-responsibilities/
 
 ## What the interviewer is checking
 

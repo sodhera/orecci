@@ -2,7 +2,7 @@
 
 Choisissez une fois où vous avez dit à un collègue ou à quelqu'un de votre équipe une chose qu'il n'avait pas envie d'entendre, sur un sujet de travail important. Expliquez pourquoi vous ne pouviez pas laisser passer, comment vous vous êtes préparé, les mots que vous avez employés (un fait, son impact, une question), sa réaction et ce qui a changé ensuite. Citer vos propres mots, c'est ce qui rend la réponse crédible.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Ce que le recruteur vérifie
 

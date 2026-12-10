@@ -2,7 +2,7 @@
 
 Gerçekten önemsediğin ve zaman ayırdığın tek bir şeyi söyle, bunu somut bir ayrıntıyla göster, sonra işe taşıdığın bir özelliğe bağla: sabır, merak, insanlarla ilgilenmek gibi. Tutkunun işin kendisi olması gerekmez. Somut bir ayrıntıyla anlatılan gerçek bir ilgi, “Excel tablolarına tutkuyla bağlıyım” gibi zorlama bir cümleden her zaman daha inandırıcıdır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-are-you-passionate-about/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-are-you-passionate-about/
 
 ## Mülakatçı bu soruyu neden soruyor
 

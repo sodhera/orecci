@@ -2,7 +2,7 @@
 
 Gli argomenti più sicuri per fare conversazione sono quelli che state vivendo insieme (il posto, l'evento, la giornata), poi cibo, viaggi, weekend, serie e libri, lavoro raccontato in modo leggero. Da evitare con chi conosci poco: politica, religione, soldi, salute, il corpo degli altri e le domande del tipo «E voi, quando vi sposate?». Il meteo va bene per aprire, ma va subito agganciato a qualcosa di più personale.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/small-talk-topics/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/small-talk-topics/
 
 ## La regola generale
 

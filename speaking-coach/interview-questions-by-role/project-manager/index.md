@@ -2,7 +2,7 @@
 
 Project manager interviews focus on what happens when plans break: a project that slipped, scope that kept growing, stakeholders who wanted different things and risks you saw coming. Answer with a real project, the date or budget numbers involved, the trade-off you put in front of the sponsor and what you changed afterwards.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/project-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/project-manager/
 
 ## What interviewers want from a project manager
 

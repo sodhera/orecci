@@ -2,7 +2,7 @@
 
 Responda com sinceridade o que você consegue fazer: "Sim, quando o trabalho pedir, com um pouco de antecedência" é uma resposta comum e justa. Se você tem limites fixos, como faculdade à noite, filhos ou outro emprego, diga com calma e ofereça o que pode. Depois pergunte com que frequência a hora extra ou o fim de semana acontecem de verdade, para os dois lados saberem com o que estão concordando.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/are-you-willing-to-work-overtime/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/are-you-willing-to-work-overtime/
 
 ## O que estão perguntando de verdade
 

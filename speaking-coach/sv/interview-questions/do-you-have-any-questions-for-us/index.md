@@ -2,7 +2,7 @@
 
 Ha tre eller fyra frågor förberedda och ställ två eller tre: en om vad jobbet faktiskt innebär, en om teamet eller chefen och en om nästa steg i processen. Välj frågor som inte redan har besvarats under intervjun. Att säga ”Nej, jag tror ni har svarat på allt” är ett tappat tillfälle.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/do-you-have-any-questions-for-us/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/do-you-have-any-questions-for-us/
 
 ## Varför frågan spelar roll
 

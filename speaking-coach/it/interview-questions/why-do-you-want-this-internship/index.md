@@ -2,7 +2,7 @@
 
 Rispondi in tre parti brevi: cosa vuoi imparare di preciso, perché questa azienda o questo team è il posto giusto per impararlo e cosa puoi fare tu nei mesi in cui sarai lì. «Per fare esperienza» vale per tutti i candidati: a rendere la risposta tua sono il lavoro del team citato con precisione, una competenza da costruire e un compito che puoi prenderti.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-do-you-want-this-internship/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-do-you-want-this-internship/
 
 ## Cosa valuta chi ti fa il colloquio
 

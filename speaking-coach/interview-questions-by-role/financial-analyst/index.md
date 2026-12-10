@@ -2,7 +2,7 @@
 
 FP&A financial analyst interviews ask you to explain how you build a forecast, why actuals differed from budget, how you present numbers to leaders who aren't in finance, and how a model you built works. Lead with the answer in one sentence, then the drivers behind it, and say your assumptions out loud so the interviewer can test them.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/financial-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/financial-analyst/
 
 ## What FP&A interviews test
 

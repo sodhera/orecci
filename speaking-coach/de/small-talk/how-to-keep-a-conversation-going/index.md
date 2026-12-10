@@ -2,7 +2,7 @@
 
 Ein Gespräch läuft weiter, wenn du an ein Detail aus der letzten Antwort anknüpfst, statt ein neues Thema zu suchen. Stell offene Anschlussfragen mit „wie“, „was“ oder „warum“, gib nach jeder Antwort auch etwas von dir preis und halte eine Pause von drei, vier Sekunden aus. Wenn ein Thema erschöpft ist, verbindest du das nächste mit etwas, das schon gesagt wurde.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/how-to-keep-a-conversation-going/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/how-to-keep-a-conversation-going/
 
 ## Warum Gespräche einschlafen
 

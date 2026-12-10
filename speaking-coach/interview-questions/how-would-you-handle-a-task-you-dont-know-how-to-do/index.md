@@ -2,7 +2,7 @@
 
 Say you'd first clarify what done looks like and when it's due, then spend a short, fixed time finding out yourself from documents, past examples and tools. Next, ask the right person a specific question that shows what you've tried, and check in early with a first draft rather than at the deadline. Close with a short real example of doing this.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-would-you-handle-a-task-you-dont-know-how-to-do/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-would-you-handle-a-task-you-dont-know-how-to-do/
 
 ## The balance they're listening for
 

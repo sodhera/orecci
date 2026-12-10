@@ -2,7 +2,7 @@
 
 表示された一言を、目の前の人に話しかけられたつもりで読み、声に出して返事をしてから「停止」を押します。会話が続く返事は、短い答え、自分についてのちょっとした情報、相手への質問の3つでできています。相槌と「そうですね」だけで終わると、相手がまた話題を探すことになります。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/small-talk-drill/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/small-talk-drill/
 
 ## 練習のしかた
 

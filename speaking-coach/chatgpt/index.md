@@ -2,7 +2,7 @@
 
 Open ChatGPT, type "@Speaking Coach" (or find it under Apps), then record or upload yourself speaking. You get your measured pace, filler words and pauses, feedback that quotes your own words, and one change to try, then you can try again and compare. It is free, works in English only, and allows two reviews per network connection per day.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/chatgpt/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/chatgpt/
 
 ## What the ChatGPT app does
 

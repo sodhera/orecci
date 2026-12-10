@@ -2,7 +2,7 @@
 
 A welcome speech greets the audience, says why everyone is here, covers the logistics people need, and hands over to the first speaker or activity. For most events it should take two to four minutes. Open with a greeting and the event's purpose, not with thanks to a long list of names.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/welcome-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/welcome-speech/
 
 ## What a welcome speech has to do
 

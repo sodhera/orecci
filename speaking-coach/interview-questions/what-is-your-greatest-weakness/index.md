@@ -2,7 +2,7 @@
 
 Name a real weakness that isn't central to the job, give one short example of when it showed up, and explain the specific habit you now use to manage it, with a sign that it's working. Skip disguised strengths like 'I'm a perfectionist': interviewers hear them as dodging the question.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-greatest-weakness/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-greatest-weakness/
 
 ## What the interviewer is testing
 

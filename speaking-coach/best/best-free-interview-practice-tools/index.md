@@ -2,7 +2,7 @@
 
 For a free AI mock interview, Huru says it is free for job seekers, with no subscription, paywall or trial. To practice interview answers and hear how they sound, the free AI voice review on this site gives two English reviews a day with no account. For a free mock with a person, Aced (formerly Exponent, now home to Pramp) gives monthly credits for peer interviews, and interviewing.io has a free AI Interviewer for coding and system design.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-free-interview-practice-tools/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-free-interview-practice-tools/
 
 ## Free interview practice tools compared
 

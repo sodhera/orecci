@@ -2,7 +2,7 @@
 
 Je beëindigt een gesprek netjes in vier stappen: wacht op een natuurlijke pauze, verwijs naar iets uit het gesprek, geef een korte reden of richting en sluit af met een groet en de naam van de ander. 'Leuk om over je fietstocht te horen, Ilse. Ik ga nog even naar de gastheer, fijne avond!' Het hoeft niet lang en je hoeft niet te liegen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/how-to-end-a-conversation/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/how-to-end-a-conversation/
 
 ## De vier stappen
 

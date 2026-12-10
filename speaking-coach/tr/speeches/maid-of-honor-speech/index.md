@@ -2,7 +2,7 @@
 
 Nedime konuşması 2–4 dakikadır ve dört bölümden oluşur: geline nereden yakın olduğun, onu en iyi anlatan tek bir anı, damadı ya da eşini aranıza nasıl kabul ettiğin ve çifte bir dilek. Kına gecesinde daha duygusal ve kısa, düğünde daha neşeli ve herkese hitap eden bir ton seç; ağlayacağını düşünüyorsan en duygusal cümleyi sona değil ortaya koy.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/maid-of-honor-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/maid-of-honor-speech/
 
 ## Önce hangi gece konuşacağına karar ver
 

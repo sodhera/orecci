@@ -2,7 +2,7 @@
 
 In an elevator, a short greeting and one easy line is enough: 'Morning, which floor?' or 'Busy day?'. With a colleague, ask about something you know they're doing. With a stranger, a nod or a comment about the building is fine. Silence is normal in a crowded or early-morning elevator. End with 'Have a good one' when the doors open.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/elevator-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/elevator-small-talk/
 
 ## Thirty seconds is short
 

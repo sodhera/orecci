@@ -2,7 +2,7 @@
 
 Choose a time you changed the mind of someone you couldn't instruct, such as a colleague, another team or a client. Show that you first understood why they disagreed, then answered that concern with evidence or a small test, and say what changed as a result. The interviewer is checking that you persuade by listening and proving, not by pushing or pulling rank.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-persuaded-someone/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-persuaded-someone/
 
 ## What "persuaded" means in this question
 

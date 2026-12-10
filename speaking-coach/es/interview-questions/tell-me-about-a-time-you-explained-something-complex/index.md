@@ -2,7 +2,7 @@
 
 Cuenta una historia STAR en la que lo importante sea quien escuchaba: quién tenía que entenderlo, qué tenía que decidir o hacer con esa información, cómo adaptaste la explicación (sin tecnicismos, con una comparación, empezando por lo que le afectaba) y cómo comprobaste que lo había entendido. Termina con lo que esa persona hizo distinto gracias a tu explicación: ese resultado es la prueba de que funcionó.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Qué mide de verdad esta pregunta
 

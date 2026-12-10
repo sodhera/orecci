@@ -2,7 +2,7 @@
 
 New grad nurse interviews know you have no RN experience, so they test how you learn and stay safe: they want clinical placement stories, a clear reason for this residency or unit, an honest mistake from school and what you changed, and a realistic plan for your first year. Answer each with one real patient from your placements, what you noticed, who you told and what you learned.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/new-grad-nurse/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/new-grad-nurse/
 
 ## What a nurse manager wants from a new grad
 

@@ -2,7 +2,7 @@
 
 Physician assistant interviews, for a job or for PA school, ask why you chose PA over medical school, for a patient care story, how you work with supervising physicians, and how you'd handle an ethics scenario. Give a clear, positive reason for the PA role, use a real patient you cared for, and reason through ethics out loud instead of jumping to an answer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/physician-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/physician-assistant/
 
 ## PA school vs PA job interviews
 

@@ -2,7 +2,7 @@
 
 Each prompt gives you a line someone just said, or a moment you're in, and a task. Press start, respond out loud, then press stop to see your words, pace, fillers, long pauses and a transcript. The 12 prompts cover the three skills that keep a conversation alive: following up, sharing something of your own and ending it well.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/tools/conversation-drill/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tools/conversation-drill/
 
 ## How to use it
 

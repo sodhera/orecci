@@ -2,7 +2,7 @@
 
 A self-introduction speech takes about 60 seconds, or 130 to 150 words. Say your name, give one line that makes you memorable, say what you study or do, share one specific detail people can ask you about, and close by saying what you're looking forward to. One real detail beats a list of hobbies.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/self-introduction-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/self-introduction-speech/
 
 ## The 60-second formula
 

@@ -2,7 +2,7 @@
 
 To keep a conversation going, react to what the other person actually said instead of reaching for a new topic. Use three moves in turn: ask a follow-up about a detail they mentioned, share something of your own that connects, and pick up a thread they left open earlier.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-keep-a-conversation-going/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-keep-a-conversation-going/
 
 ## The three moves
 

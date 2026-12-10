@@ -2,7 +2,7 @@
 
 A panel interview is a job interview where two or more people interview you at the same time, often a hiring manager, a future peer and someone from HR or another team. Each panelist may have their own questions and score you separately, so you answer the whole group, not only the person who asked.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/panel-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/panel-interview/
 
 ## Who's usually on the panel
 

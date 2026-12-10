@@ -2,7 +2,7 @@
 
 Натисніть «Почати говорити», говоріть хвилину на будь-яку тему й натисніть «Стоп»: лічильник покаже, скільки слів-паразитів ви використали, і підсвітить кожне в тексті. Можна також вставити готову розшифровку. Усе працює в браузері й не потребує реєстрації.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/filler-word-counter/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/filler-word-counter/
 
 ## Як користуватися
 

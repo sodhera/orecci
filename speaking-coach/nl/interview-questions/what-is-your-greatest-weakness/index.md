@@ -2,7 +2,7 @@
 
 Noem één echt zwak punt dat niet de kern van de functie raakt, geef een kort voorbeeld van wanneer het je opbrak, en vertel wat je er nu concreet aan doet. Vermijd nep-zwaktes als ‘ik ben te perfectionistisch’; interviewers horen die dagelijks en lezen ze als ontwijken.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-is-your-greatest-weakness/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-is-your-greatest-weakness/
 
 ## Wat de interviewer eigenlijk wil weten
 

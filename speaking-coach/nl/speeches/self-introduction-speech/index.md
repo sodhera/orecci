@@ -2,7 +2,7 @@
 
 Bij een voorstelrondje zeg je in 20 tot 30 seconden je naam, waar je vandaan komt of wat je hiervoor deed, één ding dat mensen over je onthouden en waarom je hier zit. Moet je jezelf in twee minuten presenteren, dan voeg je één kort verhaal toe dat bij dat ene ding hoort, en eindig je met een zin die terugkomt op je naam.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/self-introduction-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/self-introduction-speech/
 
 ## Eerst: welke soort voorstellen is het?
 

@@ -2,11 +2,11 @@
 
 O Speaking Coach é um app da Sodhera Intelligence Private Limited que ajuda as pessoas a treinar entrevistas, discursos e conversas em voz alta com um parceiro de IA. Estes guias são escritos e revisados pela equipe do Speaking Coach na Sodhera Intelligence.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/about/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/about/
 
 ## Quem somos
 
-O Speaking Coach é feito pela Sodhera Intelligence Private Limited, que também publica outros apps listados em [orecci.com](/). O app está disponível na [App Store](https://apps.apple.com/app/id6767124039) e no [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), funciona em 20 idiomas, incluindo português do Brasil, e também existe como avaliação de voz grátis dentro do ChatGPT, só em inglês.
+O Speaking Coach é feito pela Sodhera Intelligence Private Limited, que também publica outros apps listados em [apps.sodhera.com](/). O app está disponível na [App Store](https://apps.apple.com/app/id6767124039) e no [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), funciona em 20 idiomas, incluindo português do Brasil, e também existe como avaliação de voz grátis dentro do ChatGPT, só em inglês.
 
 ## Como estas páginas são escritas
 

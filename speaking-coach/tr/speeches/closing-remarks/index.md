@@ -2,7 +2,7 @@
 
 Kapanış konuşması iki ile beş dakika sürmeli: etkinlikten iki üç anı hatırlat, konuşmacılara, düzenleyenlere, sponsorlara ve katılımcılara teşekkür et, bundan sonra ne olacağını söyle ve net bir son cümleyle bitir. Her oturumu tek tek özetleme; insanların çıkışta birbirine anlatacağı anları seç.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/closing-remarks/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/closing-remarks/
 
 ## Kapanış konuşması ne işe yarar
 

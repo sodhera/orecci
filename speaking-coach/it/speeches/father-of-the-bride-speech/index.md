@@ -2,7 +2,7 @@
 
 Il discorso del padre della sposa dura 3–5 minuti e fa cinque cose: dà il benvenuto agli invitati come padrone di casa, ringrazia chi ha aiutato e chi è venuto da lontano, racconta un ricordo di tua figlia da bambina che mostra chi è oggi, accoglie lo sposo e la sua famiglia, e chiude con un brindisi agli sposi. Meno elenco, più un solo ricordo raccontato bene.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/father-of-the-bride-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/father-of-the-bride-speech/
 
 ## Il tuo ruolo: un po' padrone di casa, un po' papà
 

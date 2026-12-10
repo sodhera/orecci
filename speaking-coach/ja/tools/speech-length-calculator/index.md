@@ -2,7 +2,7 @@
 
 原稿の文字数を2.5で割って「語数」に入れると、ゆっくり・ふつう・速めの3つの速さで何分かかるかが出ます。持ち時間を入れれば、話せる量がわかります。ふつうの速さ（約350字/分）なら、1分スピーチは約350字、3分は約1,050字、5分は約1,750字が目安です。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/speech-length-calculator/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/speech-length-calculator/
 
 ## 使い方
 

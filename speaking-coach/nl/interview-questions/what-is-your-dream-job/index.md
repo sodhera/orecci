@@ -2,7 +2,7 @@
 
 Beschrijf je droombaan als het soort werk dat je graag doet en het verschil dat je wilt maken, niet als een bepaalde functietitel of een ander bedrijf. Leg daarna de link met deze functie: noem twee of drie onderdelen van deze baan die al zulk werk zijn, of die je er dichterbij brengen. De interviewer wil horen dat deze baan past bij waar je naartoe wilt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-is-your-dream-job/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-is-your-dream-job/
 
 ## Waarom het een lastige vraag is
 

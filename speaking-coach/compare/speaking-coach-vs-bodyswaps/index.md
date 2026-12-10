@@ -2,7 +2,7 @@
 
 If your school, college or employer already gives you Bodyswaps, use it: as of October 2026 it offers soft-skills roleplays on desktop, browser, mobile or VR, chosen and assessed by your educators, and individual plans are not open yet. Add Speaking Coach (our app) if you want to practice on your own: interviews built from your CV and job post, small talk and hard conversations, in 20 languages, on your phone.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-bodyswaps/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-bodyswaps/
 
 ## Who we are, and what we checked
 

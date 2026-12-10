@@ -2,7 +2,7 @@
 
 Tryck på Börja prata, prata i minst en minut och tryck på Stopp, så räknar verktyget ut hur många ord per minut du pratar. Du kan också fylla i antal ord och minuter. För engelska anges ofta 120–160 ord per minut i samtal och 130–150 i presentationer; på svenska kan siffran bli lägre eftersom sammansatta ord räknas som ett.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/pace-checker/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/pace-checker/
 
 ## Två sätt att mäta
 

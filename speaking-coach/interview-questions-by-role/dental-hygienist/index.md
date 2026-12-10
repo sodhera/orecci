@@ -2,7 +2,7 @@
 
 Dental hygienist interviews focus less on technique and more on how you talk to patients: how you explain gum disease without scaring or lecturing, how you get a patient to accept treatment, how you stay on time when the schedule slips, and how you calm someone who dreads the chair. Answer with a real patient situation, the words you used and what the patient did next.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/dental-hygienist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/dental-hygienist/
 
 ## What the dentist or office manager is listening for
 

@@ -2,7 +2,7 @@
 
 Opowiedz jedną historię o wspólnym wyniku, ale tak, żeby było jasne, co w niej zrobiłeś ty. Użyj metody STAR: zdanie o zespole i celu, twoja konkretna rola, dwie, trzy rzeczy, którymi pomogłeś innym zrobić swoją część, i wspólny wynik. O swoich działaniach mów w pierwszej osobie, o wyniku w liczbie mnogiej i zmieść się w około 90 sekundach.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Problem z większością odpowiedzi o pracy w zespole
 

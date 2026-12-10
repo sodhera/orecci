@@ -2,7 +2,7 @@
 
 Bấm Bắt đầu nói, nói bài phát biểu hoặc một đoạn bài thuyết trình, rồi bấm Dừng: bạn sẽ thấy số từ mỗi phút, số từ đệm, số khoảng lặng dài và bản chép lời có đánh dấu từng từ đệm. Công cụ chạy trong trình duyệt, không cần đăng ký, và không phải nhận xét bằng AI: nó đo đạc, không đánh giá nội dung.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/free-speech-review/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/free-speech-review/
 
 ## Cách dùng
 

@@ -2,7 +2,7 @@
 
 A competency-based interview is a structured job interview in which each question asks for a real example of one skill the job needs, such as teamwork, decision-making or communication, and the panel scores your answer against set criteria. It is common in UK public-sector hiring and at large employers. Answer each question with one specific past example, usually in the STAR order: situation, task, action, result.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/competency-based-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/competency-based-interview/
 
 ## Meaning
 

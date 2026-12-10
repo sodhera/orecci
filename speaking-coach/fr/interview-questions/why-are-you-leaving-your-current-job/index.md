@@ -2,7 +2,7 @@
 
 Présentez votre départ comme un mouvement vers quelque chose que ce nouveau poste offre : plus de responsabilités, un autre secteur, un métier qui vous attire. Restez neutre ou positif sur votre employeur actuel, en une phrase, puis passez à ce que vous cherchez. Ne critiquez jamais votre manager, même si c'est la vraie raison.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-are-you-leaving-your-current-job/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Ce qui se joue
 

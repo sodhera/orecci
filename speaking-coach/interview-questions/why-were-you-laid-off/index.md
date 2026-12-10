@@ -2,7 +2,7 @@
 
 Explain a layoff in two neutral sentences: what the company cut and why, and how your role was affected. Then add one line on what you did well before it and one on what you've done since. A layoff is a business decision about roles, not a judgment of your work, so say it plainly and move on.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-were-you-laid-off/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-were-you-laid-off/
 
 ## A layoff is not a firing
 

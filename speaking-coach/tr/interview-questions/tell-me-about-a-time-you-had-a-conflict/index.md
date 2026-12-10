@@ -2,7 +2,7 @@
 
 Kişiliklerle değil işle ilgili, bir iş arkadaşınla yaşadığın bir anlaşmazlığı seç ve STAR yapısıyla anlat: çatışma neydi, konuyu baş başa ve sakin bir şekilde nasıl açtın, birlikte nasıl bir çözüm buldunuz ve iş ilişkiniz nasıl devam etti. Sonuç kısmı hem sorunun çözüldüğünü hem de ilişkinin korunduğunu göstermeli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Mülakatçı neyi dinliyor
 

@@ -2,7 +2,7 @@
 
 ESL and English-teaching-abroad interviews test whether you can teach students who understand very little English, run a short demo lesson where students talk more than you, keep a mixed-level class working and adapt to life and classrooms in another country. Answer with a real lesson or class, show what students did, and keep your own English simple and clear while you speak.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/esl-teacher/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/esl-teacher/
 
 ## How ESL interviews are different
 

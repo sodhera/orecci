@@ -2,11 +2,11 @@
 
 Speaking Coach 是 Sodhera Intelligence Private Limited 开发的 App，帮你和 AI 对练伙伴一起，把面试、演讲和各种对话大声练出来。这些指南由 Sodhera Intelligence 的 Speaking Coach 团队撰写和审核。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/about/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/about/
 
 ## 我们是谁
 
-Speaking Coach 由 Sodhera Intelligence Private Limited 开发，这家公司还发布了其他一些 App，列在 [orecci.com](/) 上。Speaking Coach 可以在 [App Store](https://apps.apple.com/app/id6767124039) 和 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) 下载，ChatGPT 里也有一个免费的语音点评版本。
+Speaking Coach 由 Sodhera Intelligence Private Limited 开发，这家公司还发布了其他一些 App，列在 [apps.sodhera.com](/) 上。Speaking Coach 可以在 [App Store](https://apps.apple.com/app/id6767124039) 和 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) 下载，ChatGPT 里也有一个免费的语音点评版本。
 
 App 支持 20 种语言，包括简体中文：界面、AI 对练伙伴和反馈都可以用中文。ChatGPT 里的版本目前只支持英文。
 

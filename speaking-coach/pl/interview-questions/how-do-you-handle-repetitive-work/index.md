@@ -2,7 +2,7 @@
 
 Powiedz szczerze, że rutyna ci nie przeszkadza, a potem pokaż, jak dbasz o dokładność (kontrola, własny system, przerwy między partiami) i jak utrzymujesz zaangażowanie (cele, drobne usprawnienia). Zakończ jednym przykładem, kiedy usprawniłeś powtarzalne zadanie, z zaoszczędzonym czasem albo mniejszą liczbą błędów. Nie mów, że to nudne, ale też nie udawaj, że kochasz każdą minutę.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-do-you-handle-repetitive-work/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Dlaczego o to pytają
 

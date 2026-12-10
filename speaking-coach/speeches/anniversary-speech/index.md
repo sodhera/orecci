@@ -2,7 +2,7 @@
 
 An anniversary speech tells the couple's story in one or two moments, says what their marriage has shown you, and ends with a toast. As a child, focus on what you saw growing up; as a spouse, speak to your partner directly. Three to five minutes is plenty for a 25th or 50th.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/anniversary-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/anniversary-speech/
 
 ## What an anniversary speech is for
 

@@ -2,7 +2,7 @@
 
 Bookkeeper interviews ask how you reconcile bank and card accounts, how you work with small business owners who send paperwork late, how you catch and fix errors, and which accounting software you know. Answer with your monthly routine, a real error and how you traced it, and what you did in the software, not just its name.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/bookkeeper/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/bookkeeper/
 
 ## What the interviewer is listening for
 

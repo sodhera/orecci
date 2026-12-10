@@ -2,7 +2,7 @@
 
 Di en una frase qué hiciste durante ese tiempo, sin pedir perdón, añade lo que mantuviste o aprendiste y termina con por qué estás listo ahora para este puesto. Treinta segundos bastan: quien te entrevista no busca juzgar el motivo, quiere saber si el tema está cerrado y si puedes empezar con fuerza.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-is-there-a-gap-in-your-resume/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Cómo suele llegar la pregunta
 

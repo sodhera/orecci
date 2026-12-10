@@ -2,7 +2,7 @@
 
 First decide which problem you have. If it's your voice itself (monotone, thin, shaky, unclear), you need voice training: Speeko, a human voice coach, or Vocal Image itself. If your voice is fine but you blank, ramble or rush when it matters, you need speaking practice: a partner who talks back, like Speaking Coach, Yoodli or, for interviews, Huru. It's easy to buy a voice app when the real problem is the second one.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/vocal-image-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/vocal-image-alternatives/
 
 ## Two different problems
 

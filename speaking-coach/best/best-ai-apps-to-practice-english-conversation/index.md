@@ -2,7 +2,7 @@
 
 Pick by what you need. To learn English step by step with an AI tutor, Praktika and Speak are the most complete; Loora is a pure English conversation partner. For exam speaking (IELTS, TOEFL), Stimuler and ELSA score you. If you already speak English but freeze in real situations like interviews, class or meeting people, Speaking Coach plays the other person and never rates your accent. For free practice, ChatGPT's voice mode and the free voice review on this site are a start.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-ai-apps-to-practice-english-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-ai-apps-to-practice-english-conversation/
 
 ## Two different jobs called "English conversation practice"
 

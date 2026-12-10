@@ -2,7 +2,7 @@
 
 Per presentarti a qualcuno in modo naturale, di' il tuo nome, cosa ti lega a quella persona o a quel posto e un piccolo dettaglio su cui può farti una domanda, poi chiedigli come si chiama. Per esempio: «Ciao, sono Marco. Mi sono appena trasferito da Napoli nell'appartamento qui sopra. Non ci conosciamo ancora, vero?». Ci vogliono cinque secondi e all'altro dai una risposta facile.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/small-talk/introduce-yourself-to-someone-new/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/introduce-yourself-to-someone-new/
 
 ## Non è un discorso
 

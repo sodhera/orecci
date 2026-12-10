@@ -2,7 +2,7 @@
 
 Leia a frase que aparece, como se um desconhecido tivesse acabado de dizer isso para você, e responda em voz alta. A regra é simples: responda, acrescente um detalhe seu e devolva com uma pergunta. Ao parar, você vê seu ritmo, os vícios de linguagem, as pausas e a transcrição.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/small-talk-drill/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/small-talk-drill/
 
 ## Como treinar
 

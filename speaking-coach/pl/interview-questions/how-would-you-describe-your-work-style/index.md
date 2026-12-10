@@ -2,7 +2,7 @@
 
 Opisz swój styl pracy przez trzy nawyki: jak planujesz pracę, jak informujesz innych, kiedy jest w toku, i jak dbasz o to, żeby była porządnie skończona. Do każdego nawyku dodaj konkret, potem jeden krótki przykład, i wybierz nawyki, które pasują do tego, jak naprawdę wygląda ta praca. Wystarczy 45–60 sekund.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-would-you-describe-your-work-style/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-would-you-describe-your-work-style/
 
 ## Co chce usłyszeć rekruter
 

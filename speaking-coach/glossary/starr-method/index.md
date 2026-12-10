@@ -2,7 +2,7 @@
 
 The STARR method is a way to answer behavioral interview questions in five parts: Situation, Task, Action, Result and Reflection. It is the STAR method plus a closing line on what you learned or would do differently. That last line shows the interviewer you learn from experience, which matters most in questions about mistakes, failure and conflict.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/starr-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/starr-method/
 
 ## What STARR stands for
 

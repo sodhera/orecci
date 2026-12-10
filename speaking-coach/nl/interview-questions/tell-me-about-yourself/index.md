@@ -2,7 +2,7 @@
 
 Beantwoord ‘Vertel eens iets over jezelf’ in drie stappen: wat je nu doet, welke twee of drie stappen in je loopbaan je hier hebben gebracht, en waarom deze functie de logische volgende stap is. Houd het op 60 tot 90 seconden, eindig bij de vacature en bewaar je volledige levensloop voor later in het gesprek.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-yourself/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-yourself/
 
 ## Waarom deze vraag bijna altijd als eerste komt
 

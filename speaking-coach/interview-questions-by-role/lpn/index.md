@@ -2,7 +2,7 @@
 
 LPN interviews test whether you work safely inside your scope: how you run an accurate med pass on a busy hall, what you report to the RN and when, what you do when you're asked to do something outside your license, and how you keep long-term care residents' routines on track. Answer with a real shift, say what you checked, who you told and what happened.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/lpn/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/lpn/
 
 ## What the director of nursing is listening for
 

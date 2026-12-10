@@ -2,7 +2,7 @@
 
 Uptalk is ending a statement with a rising pitch, so it sounds like a question even when it isn't: "My name is Dana?" It is also called upspeak, rising inflection or high rising terminal. Listeners may hear it as friendly and open, or as unsure, depending on the setting and how often it happens.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/uptalk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/uptalk/
 
 ## Meaning
 

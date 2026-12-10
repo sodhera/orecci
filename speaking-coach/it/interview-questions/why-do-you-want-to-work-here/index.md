@@ -2,7 +2,7 @@
 
 Dai uno o due motivi che valgono solo per quell'azienda: un prodotto, un progetto, un modo di lavorare, un mercato. Per ciascuno spiega perché ti riguarda e come si collega a quello che sai fare. Frasi come «siete un'azienda leader nel settore» non contano: le può dire chiunque, di chiunque.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-do-you-want-to-work-here/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-do-you-want-to-work-here/
 
 ## Il vero significato della domanda
 

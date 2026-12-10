@@ -2,7 +2,7 @@
 
 Kies een echte fout met een beperkt gevolg, zeg in één zin wat jij fout deed, en besteed de meeste tijd aan wat je daarna deed: hoe je het meldde, hoe je het herstelde en wat je sindsdien anders doet. Geef niemand anders de schuld. Een fout die je zelf ontdekte en meteen meldde, is het sterkste soort antwoord.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Wat de interviewer wil horen
 

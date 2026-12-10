@@ -2,7 +2,7 @@
 
 Start with the haircut itself, then move to light topics like weekend plans, local places or what they enjoy about the job. Let them lead once you're in the chair, and if you'd rather be quiet, say so kindly at the start: "I'm going to switch off for a bit, if that's okay." Silence in the chair is normal and not rude.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/haircut/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/haircut/
 
 ## The haircut conversation has three parts
 

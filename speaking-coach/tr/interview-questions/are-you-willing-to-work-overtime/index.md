@@ -2,7 +2,7 @@
 
 Gerçekten yapabileceğin şeyle dürüstçe cevap ver: “İş gerektirdiğinde, biraz önceden haber verilirse evet” yaygın ve makul bir cevaptır. Çocuk bakımı ya da hafta sonu derslerin gibi sabit sınırların varsa bunu sakince söyle ve yapabileceğin şeyi öner. Sonra fazla mesainin ya da hafta sonu çalışmanın gerçekte ne sıklıkta olduğunu sor ki ikiniz de neye evet dediğinizi bilin.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/are-you-willing-to-work-overtime/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/are-you-willing-to-work-overtime/
 
 ## Aslında ne soruyorlar
 

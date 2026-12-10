@@ -2,7 +2,7 @@
 
 At a work holiday party, use work only as a starting point ("Which team are you on?") and then move to life outside it: holiday plans, traditions, food, travel, hobbies and the year's highlights. Talk to people you don't usually work with, include partners with questions about them rather than about the office, and keep drinks and opinions moderate.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/work-holiday-party/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/work-holiday-party/
 
 ## Why "without talking work" matters
 

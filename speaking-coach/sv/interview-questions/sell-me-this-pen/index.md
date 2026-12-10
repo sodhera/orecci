@@ -2,7 +2,7 @@
 
 Börja inte med att beskriva pennan. Ställ två eller tre frågor om hur och när intervjuaren använder en penna, hitta ett behov, presentera pennan som lösningen på just det behovet, bemöt invändningen och be om affären. Övningen testar om du säljer genom att lyssna och avsluta, inte om du kan rabbla egenskaper.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/sell-me-this-pen/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/sell-me-this-pen/
 
 ## Vad övningen egentligen testar
 

@@ -2,7 +2,7 @@
 
 Para hablar con desconocidos sin sentirte raro, empieza con comentarios de bajo riesgo sobre lo que compartís en ese momento («Esta cola no avanza, ¿eh?»), que se pueden contestar con una palabra o con una conversación. Fíjate en si la persona se gira hacia ti y alarga su respuesta: si contesta corto y vuelve al móvil, sonríe y déjalo. Empieza por saludos y comentarios pequeños y sube poco a poco.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/talking-to-strangers/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/talking-to-strangers/
 
 ## Por qué cuesta tanto (y por qué es menos grave de lo que parece)
 

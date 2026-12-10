@@ -2,7 +2,7 @@
 
 Yeni biriyle tanışırken adını, seni bu kişiye ya da bu yere bağlayan bağlamı ve karşındakinin soru sorabileceği küçük bir ayrıntıyı söyle, sonra onun adını sor. Örneğin: “Merhaba, ben Mert. Üst kattaki daireye Eskişehir'den yeni taşındım. Tanışmadık galiba?” Beş saniye sürer ve karşındakine kolay bir cevap verir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/
 
 ## Bu bir konuşma değil
 

@@ -2,7 +2,7 @@
 
 Erzähl eine STAR-Geschichte, in der der Zuhörer im Mittelpunkt steht: wer etwas verstehen musste, was diese Person damit entscheiden oder tun sollte, wie du deine Erklärung angepasst hast (ohne Fachbegriffe, mit einem Vergleich, mit der Entscheidung zuerst) und wie du geprüft hast, ob es angekommen ist. Hör mit dem auf, was die Person danach anders gemacht hat. Erst das beweist, dass deine Erklärung funktioniert hat.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Was die Frage eigentlich prüft
 

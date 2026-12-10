@@ -2,7 +2,7 @@
 
 Executive assistant interviews ask how you anticipate what your executive needs, how you decide who gets their time, how you protect confidential information, and how you recovered when a day fell apart. Answer with specific systems and real moments, show you make calls on your executive's behalf, and show you know when to check first.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/executive-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/executive-assistant/
 
 ## What the executive is really hiring
 

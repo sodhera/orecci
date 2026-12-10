@@ -2,7 +2,7 @@
 
 Beskriv en riktning, inte en exakt titel: vad du vill ha blivit bättre på, vilket ansvar du vill ha och hur det hänger ihop med tjänsten du söker. Visa att du ser dig själv kvar och växa hos arbetsgivaren. Ett ärligt svar på 30–45 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/where-do-you-see-yourself-in-five-years/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Varför de frågar
 

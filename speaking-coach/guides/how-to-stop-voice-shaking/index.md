@@ -2,7 +2,7 @@
 
 A nervous voice shakes mostly because of tense muscles and short, high breaths. Steady it by breathing low and slowly before you start, warming up your voice, beginning your first sentence slowly at an easy, comfortable volume, and keeping your first lines short. A two-minute routine of breathing, humming and saying your opening line out loud helps most people.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-stop-voice-shaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-stop-voice-shaking/
 
 ## Why your voice shakes
 

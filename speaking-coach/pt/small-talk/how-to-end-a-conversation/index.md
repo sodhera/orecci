@@ -2,7 +2,7 @@
 
 Para encerrar uma conversa com educação, sinalize que vai sair, dê um motivo curto, mencione algo que vocês conversaram e se despeça: "Vou pegar uma água. Adorei saber da sua viagem, boa sorte com a mudança!". Diga a frase quando houver uma pausa natural, e não no meio da fala da outra pessoa. Com quem não para de falar, use o nome dela e repita a saída com gentileza.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/how-to-end-a-conversation/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/how-to-end-a-conversation/
 
 ## A fórmula de quatro passos
 

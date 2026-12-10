@@ -2,7 +2,7 @@
 
 Describe the skills and responsibility you want to have in five years, in a direction this role naturally leads, and say how this job starts that path. Be specific about the work and loose about titles, and don't suggest you'll leave, start your own business or take the interviewer's job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/where-do-you-see-yourself-in-five-years/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## What the interviewer is checking
 

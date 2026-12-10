@@ -2,7 +2,7 @@
 
 Scegli un disaccordo vero con un collega su una questione di lavoro, non personale. Racconta in breve il punto di partenza, come hai parlato con lui a quattr'occhi, l'accordo che avete trovato e come va il rapporto oggi. Non dare la colpa all'altro e non dire «non ho mai avuto conflitti».
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Cosa vuole sapere il selezionatore
 

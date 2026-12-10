@@ -2,7 +2,7 @@
 
 Pick one real change you didn't choose, such as a reorganisation, a new tool or a goal that moved, and tell it in four beats: what changed, how you got up to speed, what you delivered, and how long it took. The interviewer wants to hear that you moved quickly from reacting to producing, without complaining about the change.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-adapted-to-change/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-adapted-to-change/
 
 ## What the interviewer is checking
 

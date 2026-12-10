@@ -2,7 +2,7 @@
 
 Responda em 60 a 90 segundos, em três partes: o que você faz hoje (presente), como chegou até aqui com um resultado concreto (passado) e por que esta vaga é o próximo passo (futuro). Fale da vida profissional, não da pessoal, e termine ligando você à vaga, para o recrutador saber o que perguntar em seguida.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-yourself/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-yourself/
 
 ## O que o recrutador quer com essa pergunta
 

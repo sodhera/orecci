@@ -2,7 +2,7 @@
 
 Citez une ou deux motivations que ce poste peut réellement vous apporter (résoudre des problèmes, aider des clients, voir un résultat concret, apprendre), puis prouvez-les par un moment précis où vous les avez ressenties au travail. Évitez de citer uniquement le salaire, les horaires ou une motivation que le poste ne peut pas offrir.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-motivates-you/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-motivates-you/
 
 ## Ce que le recruteur cherche
 

@@ -2,7 +2,7 @@
 
 In a technical interview, the interviewer is scoring how you reason as much as whether you reach the answer, so think out loud: restate the problem, ask clarifying questions, say your plan before you start, narrate key decisions as you work, and check your result. When you don't know something, say so plainly and explain how you would find out.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/technical-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/technical-interview/
 
 ## Why talking matters as much as solving
 

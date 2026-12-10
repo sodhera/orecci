@@ -2,7 +2,7 @@
 
 BLUF stands for "bottom line up front": you put your main point, decision or request in the first sentence and the supporting details after it. The phrase comes from US Army writing guidance and is now common in business emails, work updates, briefings and interview answers.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/bluf/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/bluf/
 
 ## What BLUF means
 

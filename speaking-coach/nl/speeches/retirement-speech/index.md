@@ -2,7 +2,7 @@
 
 Op je eigen afscheid bij je pensioen spreek je 3 tot 5 minuten. Reageer kort op wie er voor jou sprak, vertel één verhaal uit je loopbaan dat laat zien hoe het werk is veranderd of wat het voor je betekende, bedank collega's per groep in plaats van per naam, zeg wat je nu gaat doen en eindig met een toost. Een opsomming van al je functies laat je weg.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/retirement-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/retirement-speech/
 
 ## Jij spreekt als laatste
 

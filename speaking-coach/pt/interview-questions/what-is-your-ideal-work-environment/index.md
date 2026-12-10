@@ -2,7 +2,7 @@
 
 Descreva duas ou três condições em que você trabalha melhor, como objetivos claros, autonomia para decidir o como e um time que dá retorno rápido, e escolha as que essa empresa realmente oferece. Feche mostrando flexibilidade: 'mas já trabalhei bem em ambientes diferentes'. Pesquise antes o modelo de trabalho, o tamanho e o ritmo da empresa para não descrever o oposto do que ela é.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-is-your-ideal-work-environment/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-is-your-ideal-work-environment/
 
 ## O que essa pergunta testa
 

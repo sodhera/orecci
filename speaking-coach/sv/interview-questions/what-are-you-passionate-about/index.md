@@ -2,7 +2,7 @@
 
 Nämn en sak du verkligen bryr dig om och lägger tid på, visa den med en konkret detalj och koppla den sedan till en egenskap du tar med dig till jobbet, som uthållighet, nyfikenhet eller omtanke om andra. Det du brinner för behöver inte vara själva jobbet. Ett äkta intresse med en tydlig detalj slår ett påklistrat ”jag brinner för Excel”.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-are-you-passionate-about/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-are-you-passionate-about/
 
 ## Varför de frågar
 

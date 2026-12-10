@@ -2,7 +2,7 @@
 
 HR manager interviews test judgment more than knowledge: how you would run a sensitive investigation, whose side you are on when policy and an employee collide, how you have handled layoffs, and what you have actually done to shape culture. Answer with real cases, keep confidential details out, and show you protect both fairness and the business.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/hr-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/hr-manager/
 
 ## What a senior HR interview is testing
 

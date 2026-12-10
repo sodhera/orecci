@@ -2,7 +2,7 @@
 
 Al conocer a los padres de tu pareja, habla sobre todo de ellos y de lo que les gusta: su casa, su comida, su ciudad, sus aficiones y cómo era tu pareja de pequeña. Antes, pregunta a tu pareja tres cosas: cómo saludarlos, si tratarlos de tú o de usted y qué temas evitar. Ofrece ayuda en la mesa, alaba la comida con algo concreto y deja la política, el dinero y los planes de boda para más adelante.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/meeting-your-partners-parents/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/meeting-your-partners-parents/
 
 ## Antes de ir: cinco preguntas para tu pareja
 

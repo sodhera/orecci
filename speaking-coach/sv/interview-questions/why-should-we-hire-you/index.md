@@ -2,7 +2,7 @@
 
 Nämn de en eller två saker som tjänsten behöver mest, bevisa att du har dem med ett kort, verkligt exempel och säg vad du skulle göra med dem hos just den här arbetsgivaren. Håll dig under en minut och prata om deras behov, inte om hur gärna du vill ha jobbet.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-should-we-hire-you/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-should-we-hire-you/
 
 ## Vad intervjuaren lyssnar efter
 

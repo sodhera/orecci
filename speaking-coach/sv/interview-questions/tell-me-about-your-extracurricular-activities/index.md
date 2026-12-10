@@ -2,7 +2,7 @@
 
 Välj en eller två saker där du hade en riktig roll och berätta en konkret händelse från var och en: vad du ansvarade för, vad du gjorde och vad som blev annorlunda. Säg sedan vilken förmåga det visar och hur den passar jobbet. Behandla föreningsliv, idrott och ideellt arbete som arbetslivserfarenhet, för som student är det det närmaste du har.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-your-extracurricular-activities/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Varför de frågar
 

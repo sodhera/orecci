@@ -2,7 +2,7 @@
 
 처음 보는 사람이 건네는 말을 읽고, 말하기 시작을 눌러 10~20초 안에 소리 내어 답하세요. 대답하고, 내 이야기 한 조각을 붙이고, 질문 하나를 돌려주면 대화가 이어져요. 멈추기를 누르면 속도, 군말, 인식된 답이 나오고 다른 첫마디로 넘어갈 수 있어요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/small-talk-drill/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/small-talk-drill/
 
 ## 사용 방법
 

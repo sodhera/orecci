@@ -2,7 +2,7 @@
 
 Bij de eerste kennismaking met de ouders van je partner zeg je eerst 'u', tot ze je vragen 'je' te zeggen. Praat over hun huis of tuin, hun werk of hobby, de streek waar ze wonen en hoe je partner als kind was. Laat politiek, geld en kritiek op de familie liggen, en vraag je partner vooraf welke onderwerpen gevoelig zijn.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/meeting-your-partners-parents/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/meeting-your-partners-parents/
 
 ## Vooraf: vijf vragen aan je partner
 

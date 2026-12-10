@@ -2,7 +2,7 @@
 
 Choose ELSA Speak if people misunderstand specific sounds when you speak English: it scores pronunciation and maps your speaking to IELTS, TOEFL and CEFR, and it is the better tool for that. Choose Speaking Coach if you're understood but freeze, ramble or rush in real situations like interviews and meetings: it gives you a partner who talks back and never rates your accent. Many non-native speakers benefit from both.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-elsa-speak/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-elsa-speak/
 
 ## Two different problems
 

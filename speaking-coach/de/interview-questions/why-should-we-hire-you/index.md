@@ -2,7 +2,7 @@
 
 Nenn die zwei Dinge, die die Stelle am dringendsten braucht, belege jedes mit einem kurzen echten Beispiel und schließ damit, was du in den ersten Monaten konkret beitragen würdest. Wiederhol nicht deinen Lebenslauf und vergleich dich nicht mit anderen Bewerbern; 45 bis 60 Sekunden reichen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-should-we-hire-you/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-should-we-hire-you/
 
 ## Was das Gegenüber eigentlich wissen will
 

@@ -2,7 +2,7 @@
 
 CV'ndeki boşluğu iki üç cümleyle anlat: sade kelimelerle gerçek sebep, varsa o sürede yaptığın ya da sürdürdüğün tek bir şey ve şimdi bu işe neden hazır olduğun. Özür dileme, uzun uzun açıklama yapma; birkaç aydan bir yıla kadar süren çoğu boşluk 20 saniyeden fazlasını gerektirmez ve ne kadar ayrıntı vereceğine sen karar verirsin.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-is-there-a-gap-in-your-resume/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Neden soruyorlar
 

@@ -2,7 +2,7 @@
 
 Name the break in one calm sentence, with the reason and how long it was, then spend most of your answer on why you're ready now and how you've kept or rebuilt your skills. Give one or two concrete examples of being current, such as a course, a tool you've learned or recent volunteer work, and finish with what you want to do in this role.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-are-you-returning-to-work/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-are-you-returning-to-work/
 
 ## A long break is not a short gap
 

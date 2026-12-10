@@ -2,11 +2,11 @@
 
 Speaking Coach är en app från Sodhera Intelligence Private Limited där du övar på anställningsintervjuer, tal och samtal högt med en AI-partner. Guiderna här skrivs och granskas av Speaking Coach-teamet på Sodhera Intelligence.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/about/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/about/
 
 ## Vilka vi är
 
-Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [orecci.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), och dessutom som en gratis röstgenomgång i ChatGPT.
+Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [apps.sodhera.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), och dessutom som en gratis röstgenomgång i ChatGPT.
 
 Appen fungerar på 20 språk, bland annat svenska: skärmar, AI-partner och feedback. Versionen i ChatGPT finns bara på engelska.
 

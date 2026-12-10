@@ -2,7 +2,7 @@
 
 Choisissez trois mots précis qui correspondent au poste, puis justifiez chacun par une phrase tirée de votre expérience. Annoncez les trois mots d'abord, développez ensuite, en 30 à 45 secondes. Évitez les mots que tout le monde dit sans preuve, comme « dynamique », « motivé » ou « perfectionniste ».
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/describe-yourself-in-three-words/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/describe-yourself-in-three-words/
 
 ## Une question de synthèse
 

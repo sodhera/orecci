@@ -2,7 +2,7 @@
 
 Un brindisi da invitato dura 1–2 minuti, cioè 140–280 parole: dici chi sei e come conosci gli sposi, racconti un solo dettaglio vero su di loro e chiudi alzando il calice. Non devi fare il discorso del testimone: niente ringraziamenti, niente biografia, una storia breve e un augurio.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/wedding-toast/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/wedding-toast/
 
 ## Brindisi da invitato e discorso del testimone non sono la stessa cosa
 

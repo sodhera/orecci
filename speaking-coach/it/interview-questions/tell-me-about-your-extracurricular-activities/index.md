@@ -2,7 +2,7 @@
 
 Scegli una o due attività in cui avevi un ruolo vero e racconta per ciascuna un episodio preciso: di cosa eri responsabile, cosa hai fatto e cosa è cambiato. Poi di' quale competenza dimostra e come si collega al lavoro. Tratta associazioni, sport e volontariato come esperienza di lavoro: per uno studente sono la cosa che più ci si avvicina.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-your-extracurricular-activities/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Perché te lo chiedono
 

@@ -2,7 +2,7 @@
 
 They improve different things, so combining them is faster than picking one. Toastmasters gives you a real audience, human evaluators and a community, a couple of times a month. A speaking app like Speaking Coach gives you short daily practice in private, measured feedback, and a partner for interviews and conversations. Use the app for the reps between meetings and the club for the real room.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-toastmasters/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-toastmasters/
 
 ## Not the same kind of thing
 

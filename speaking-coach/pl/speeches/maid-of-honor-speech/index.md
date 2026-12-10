@@ -2,7 +2,7 @@
 
 Przemowa świadkowej powinna trwać 2–4 minuty i opierać się na jednej myśli o pannie młodej, pokazanej na konkretnym wspomnieniu, a nie na liście zalet. Przedstaw się, opowiedz jedną lub dwie historie, powiedz, co zobaczyłaś, gdy pojawił się pan młody, zwróć się do obojga i wznieś toast. Wzruszenie jest w porządku, wystarczy zrobić pauzę i mówić dalej.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/maid-of-honor-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/maid-of-honor-speech/
 
 ## Zacznij od jednej myśli, nie od listy zalet
 

@@ -2,7 +2,7 @@
 
 For behavioral and general interviews, pick an AI interviewer that follows up on your answers: Huru is free, and the Speaking Coach app reads your CV and the job post on iPhone or Android, in 20 languages. For coding, system design or PM rounds, practice with people on Aced (formerly Exponent, now home to Pramp) or interviewing.io. Big Interview suits people who want a video course plus recorded practice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-mock-interview-apps/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-mock-interview-apps/
 
 ## Mock interview apps compared
 

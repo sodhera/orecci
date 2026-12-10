@@ -2,7 +2,7 @@
 
 State your contractual notice period exactly ('My notice period is 60 days'), then say what could shorten it: leave you can use, early release your employer sometimes allows, or a notice buyout if your contract permits one. Only promise an earlier date you're confident you can get. Interviewers mainly want a realistic start date, so honesty beats a guess.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-notice-period/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-notice-period/
 
 ## Why they ask, and when it matters most
 

@@ -2,7 +2,7 @@
 
 Call center interviews ask how you balance speed with solving the problem, how you feel about scripts, how you recover between difficult calls, and then often run a role-play call. Show you can follow a process and still sound like a person: listen, confirm the problem in one sentence, fix it or set a clear next step, and close politely.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/call-center-agent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/call-center-agent/
 
 ## Your voice is the interview
 

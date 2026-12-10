@@ -2,7 +2,7 @@
 
 Antwoord eerlijk met wat je echt kunt: ‘Ja, als het werk erom vraagt en ik het op tijd weet’ is een gebruikelijk en redelijk antwoord. Heb je vaste grenzen, zoals de kinderopvang of een tweede baan, zeg dat dan rustig en vertel wat je wél kunt. Vraag daarna hoe vaak overwerk of weekendwerk echt voorkomt, zodat jullie allebei weten waar je ja tegen zegt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/are-you-willing-to-work-overtime/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/are-you-willing-to-work-overtime/
 
 ## Wat ze eigenlijk vragen
 

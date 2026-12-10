@@ -2,7 +2,7 @@
 
 When your mind goes blank, stop, take one slow breath and let the silence sit for a moment; it feels far longer to you than to the audience. Then say a recovery line such as "Let me come back to the main point", repeat the last thing you said, or jump to the next part you remember. Prepare anchors, like a memorized first line for each section, so there is always somewhere to land.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/mind-goes-blank-while-speaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/mind-goes-blank-while-speaking/
 
 ## The first five seconds
 

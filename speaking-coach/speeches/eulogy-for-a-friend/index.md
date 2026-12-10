@@ -2,7 +2,7 @@
 
 A eulogy for a friend shows the person their family may not have fully seen: who they were with friends, the stories you shared, and what your friendship meant. Speak for three to five minutes, use humour if it was part of who they were, and say something directly to their family.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/eulogy-for-a-friend/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/eulogy-for-a-friend/
 
 ## What only a friend can say
 

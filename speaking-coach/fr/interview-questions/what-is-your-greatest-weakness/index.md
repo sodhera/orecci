@@ -2,7 +2,7 @@
 
 Citez un vrai défaut qui n'est pas au cœur du poste, donnez un exemple concret où il vous a gêné, puis dites ce que vous faites aujourd'hui pour le corriger. En 45 secondes à une minute, sans fausse modestie ni défaut déguisé en qualité comme « je suis trop perfectionniste ».
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-is-your-greatest-weakness/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-is-your-greatest-weakness/
 
 ## Pourquoi le recruteur pose cette question
 

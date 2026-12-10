@@ -2,7 +2,7 @@
 
 Donnez deux raisons qui ne s'appliquent qu'à cette entreprise : un fait précis sur son activité, ses clients ou ses projets, puis le lien avec ce que vous faites ou voulez faire. Évitez les compliments qui marcheraient pour n'importe qui, comme « leader de son secteur » ou « valeurs humaines ».
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-do-you-want-to-work-here/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-do-you-want-to-work-here/
 
 ## Ce que le recruteur veut savoir
 

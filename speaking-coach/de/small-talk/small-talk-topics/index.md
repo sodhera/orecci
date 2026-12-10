@@ -2,7 +2,7 @@
 
 Gute Smalltalk-Themen sind die, zu denen jeder etwas erzählen kann, ohne sich zu entblößen: der Ort, an dem ihr gerade seid, Anreise, Wochenende, Urlaub, Essen, Hobbys und was jemand gerade vorhat. Heikel sind Geld, Parteipolitik, Religion, Gesundheit, Aussehen und Fragen nach Kindern oder Hochzeit. Entscheidend ist weniger das Thema als die Frage dazu: Frag so, dass eine kleine Geschichte als Antwort kommt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/small-talk-topics/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/small-talk-topics/
 
 ## Das Thema ist nur der Türöffner
 

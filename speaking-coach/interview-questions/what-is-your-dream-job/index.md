@@ -2,7 +2,7 @@
 
 Describe your dream job as the kind of work you love and the impact you want to have, not as a specific title or a different company. Then connect it to this role: name two or three parts of this job that are already that kind of work, or that build toward it. The interviewer wants to hear that this job fits where you're heading.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-dream-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-dream-job/
 
 ## Why it's a tricky question
 

@@ -2,7 +2,7 @@
 
 Erzähl einen echten Misserfolg, bei dem du selbst Verantwortung trägst, in wenigen Sätzen, und verwende die meiste Zeit darauf, was du daraus gelernt und seitdem anders gemacht hast. Der Misserfolg darf nicht im Kern der neuen Stelle liegen und sollte schon eine Weile zurückliegen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-failed/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Warum nach Scheitern gefragt wird
 

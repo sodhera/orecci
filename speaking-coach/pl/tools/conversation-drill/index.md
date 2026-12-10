@@ -2,7 +2,7 @@
 
 Wylosuj sytuację, na przykład kolega mówi, że właśnie wrócił z Mazur, i powiedz na głos to, co powiedziałbyś dalej: pytanie pogłębiające, coś od siebie albo grzeczne zakończenie. Rozmowa trwa, kiedy oddajesz piłkę z czymś, czego da się chwycić. Narzędzie pokaże tempo, wypełniacze, pauzy i transkrypcję twojej wypowiedzi.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/conversation-drill/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/conversation-drill/
 
 ## Jak ćwiczyć
 

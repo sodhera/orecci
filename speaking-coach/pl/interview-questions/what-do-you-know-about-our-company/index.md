@@ -2,7 +2,7 @@
 
 Powiedz trzy rzeczy: czym firma się zajmuje i dla kogo (jednym zdaniem, swoimi słowami), co ostatnio się u niej wydarzyło i jak to dotyczy stanowiska, na które aplikujesz. Zakończ pytaniem albo zdaniem o tym, co cię zaciekawiło. Nie recytuj historii firmy ze strony „O nas”.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-do-you-know-about-our-company/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-do-you-know-about-our-company/
 
 ## Dlaczego rekruter o to pyta
 

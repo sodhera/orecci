@@ -2,7 +2,7 @@
 
 Describe a problem you noticed that wasn't assigned to you, show that you checked it was worth fixing and told the right person, then say what you did and the measurable result. A good initiative story proves you act without being asked, but not behind anyone's back.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-took-initiative/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-took-initiative/
 
 ## What the interviewer is looking for
 

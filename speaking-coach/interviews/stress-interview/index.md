@@ -2,7 +2,7 @@
 
 A stress interview is one where the interviewer deliberately applies pressure, through long silences, interruptions, blunt challenges or a cold manner, to see how you think and behave when uncomfortable. Stay composed by slowing down, pausing before answering, keeping your tone level, and using short steady lines that acknowledge the challenge and return to your evidence.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/stress-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/stress-interview/
 
 ## Why some employers do it
 

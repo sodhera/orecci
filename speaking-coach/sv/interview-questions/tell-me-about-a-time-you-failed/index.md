@@ -2,7 +2,7 @@
 
 Välj ett verkligt misslyckande från jobbet eller studierna där du själv bar en del av ansvaret, men där inget avgörande för den här tjänsten gick förlorat. Berätta kort vad som hände, säg rakt ut vad du gjorde fel och lägg mest tid på vad du lärde dig och vad du gör annorlunda i dag.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-failed/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Varför de frågar om misslyckanden
 

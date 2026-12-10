@@ -2,7 +2,7 @@
 
 Dai una risposta precisa basata sul tuo preavviso: «Ho un mese di preavviso, quindi potrei iniziare lunedì 3 marzo». Se vuoi una breve pausa tra un lavoro e l'altro, inseriscila nella stessa frase come parte del piano, non come un permesso da chiedere. Mostra che sei motivato, ma non offrirti di saltare il preavviso: dice come tratteresti anche loro.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/when-can-you-start/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/when-can-you-start/
 
 ## Cosa significa davvero la domanda
 

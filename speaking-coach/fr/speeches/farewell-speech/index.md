@@ -2,7 +2,7 @@
 
 Pour un pot de départ quand vous changez de travail, parlez moins de 3 minutes : remerciez l'équipe pour quelque chose de précis, partagez un souvenir que tout le monde a vécu, dites en une phrase où vous allez, donnez un moyen de rester en contact, puis levez votre verre. Restez positif même si vous partez fâché : c'est la dernière image que vos collègues garderont de vous.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/farewell-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/farewell-speech/
 
 ## Un pot de départ n'est pas une retraite
 

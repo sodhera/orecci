@@ -2,7 +2,7 @@
 
 点“开始说话”，随便讲一分钟，再点“停止”：计数器会告诉你用了多少个口头禅、哪几个用得最多，并在识别文字里逐个标出来。也可以直接粘贴一段文字来统计。全部在浏览器里运行，不用注册。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/filler-word-counter/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/filler-word-counter/
 
 ## 怎么用
 

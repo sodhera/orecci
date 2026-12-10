@@ -2,7 +2,7 @@
 
 Para terminar una conversación con educación, espera a una pausa natural y usa tres pasos: resume algo de lo que habéis hablado, da un motivo breve y verdadero para irte («Voy a saludar a mi prima antes de que se vaya») y despídete con algo amable o un plan («Me ha encantado lo del viaje a Cuzco, pásame las fotos»). Si la persona no para de hablar, puedes interrumpir con suavidad usando su nombre.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/how-to-end-a-conversation/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/how-to-end-a-conversation/
 
 ## Terminar no es de mala educación
 

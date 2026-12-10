@@ -2,7 +2,7 @@
 
 Wähle zwei oder drei Stärken, die in der Stellenanzeige gefordert sind, und belege jede mit einer kurzen Situation aus deinem Berufsleben, Studium oder Ehrenamt. Ein Beleg mit Ergebnis überzeugt mehr als jedes Adjektiv; Begriffe wie „teamfähig“ oder „belastbar“ ohne Beispiel kannst du dir sparen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-are-your-strengths/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-are-your-strengths/
 
 ## Was die Frage prüft
 

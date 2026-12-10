@@ -2,7 +2,7 @@
 
 Dinleyenin merkezde olduğu bir STAR hikâyesi anlat: konuyu kimin anlaması gerekiyordu, bu bilgiyle ne yapacaktı, anlatımını nasıl uyarladın (jargonu atmak, benzetme kullanmak, kararla başlamak) ve anlaşıldığını nasıl kontrol ettin. Sonunda karşındakinin anladığı için neyi farklı yaptığını söyle; anlatımının işe yaradığının kanıtı budur.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Bu soru aslında neyi ölçüyor
 

@@ -2,7 +2,7 @@
 
 Un discurso de bienvenida saluda al público, explica por qué estáis todos ahí, da la información práctica que la gente necesita y da paso al primer ponente o a la primera actividad. En la mayoría de eventos dura de dos a cuatro minutos. Empieza con el saludo y el sentido del evento, no con una larga lista de agradecimientos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/speeches/welcome-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/speeches/welcome-speech/
 
 ## Qué tiene que conseguir una bienvenida
 

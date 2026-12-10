@@ -2,7 +2,7 @@
 
 Escolha três palavras que descrevam como você trabalha e que a vaga valorize, e dê uma frase de prova para cada uma. Fale as três primeiro e depois explique, ou explique uma de cada vez. Evite palavras que qualquer candidato diria sem pensar, como 'dedicado', 'proativo' e 'comunicativo', a não ser que a prova seja muito boa.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/describe-yourself-in-three-words/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/describe-yourself-in-three-words/
 
 ## Por que essa pergunta aparece
 

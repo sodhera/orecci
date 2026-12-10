@@ -2,7 +2,7 @@
 
 Choose Orai if you mainly rehearse speeches and talks on your own and want a scorecard on filler words, pace, clarity and energy after each run; as of October 2026 it is English only. Choose Speaking Coach (our app) if what you need to practice is two-way: interviews, questions after a talk, small talk or a hard conversation, with a partner who replies and follows up, in 20 languages.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-orai/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-orai/
 
 ## Who we are, and how we checked
 

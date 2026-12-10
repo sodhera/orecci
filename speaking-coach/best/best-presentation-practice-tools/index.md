@@ -2,7 +2,7 @@
 
 Rehearse a deck in three steps, with a tool for each. Time it with Keynote's Rehearse Slideshow or a word count. Fix delivery with PowerPoint's free Speaker Coach, Yoodli's speaking report, or the free AI voice review on this site. Then practice the questions with a tool that listens and asks back: Yoodli's AI follow-up questions on a computer, Ovation's virtual rooms, or the Speaking Coach app with your PDF slides on your phone.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-presentation-practice-tools/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-presentation-practice-tools/
 
 ## Presentation practice tools compared
 

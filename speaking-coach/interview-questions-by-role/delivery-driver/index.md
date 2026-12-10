@@ -2,7 +2,7 @@
 
 Delivery driver interviews are short and practical. Expect questions about what you'd do when your route runs late, how you'd handle a damaged package, your driving record, and how you deal with customers at the door. Keep answers brief and honest: show you drive safely, tell dispatch early when something goes wrong, and stay polite with every customer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/delivery-driver/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/delivery-driver/
 
 ## What the hiring manager wants to know
 

@@ -2,7 +2,7 @@
 
 Välj två styrkor som tjänsten verkligen kräver, inte fem allmänna egenskaper. Ge ett kort, konkret exempel på varje: vad hände, vad gjorde du och vad blev resultatet. Ett bra svar tar 45–75 sekunder och slutar med hur styrkorna kommer till nytta i just det här jobbet.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-are-your-strengths/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-are-your-strengths/
 
 ## Vad frågan är till för
 

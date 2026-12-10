@@ -2,7 +2,7 @@
 
 Name a book you've genuinely read recently and could discuss for two minutes if asked. Say in one sentence what it's about, share the single idea that stuck with you, and give an example of how that idea shows up in your work or thinking. It doesn't have to be a business book, but avoid anything you'd struggle to talk about or that invites a debate.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-the-last-book-you-read/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-the-last-book-you-read/
 
 ## Why they ask
 

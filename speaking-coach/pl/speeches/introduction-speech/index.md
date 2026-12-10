@@ -2,7 +2,7 @@
 
 Dobra zapowiedź prelegenta trwa 30–60 sekund i odpowiada na trzy pytania: dlaczego ten temat jest ważny dla tej sali, dlaczego to właśnie ta osoba powinna o nim mówić i co słuchacze z tego wyniosą. Imię i nazwisko powiedz na końcu, zacznij brawa i zostań przy mównicy, aż prelegent do ciebie dojdzie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/speeches/introduction-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/introduction-speech/
 
 ## Twoje zadanie w jednym zdaniu
 

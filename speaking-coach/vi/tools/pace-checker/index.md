@@ -2,7 +2,7 @@
 
 Bấm Bắt đầu nói, nói khoảng một phút rồi bấm Dừng để xem số từ mỗi phút, hoặc nhập số từ trong bài và số phút bạn đã nói. Mốc hay được nhắc đến là 120–160 từ mỗi phút khi trò chuyện và 130–150 khi thuyết trình, nhưng đó là số cho tiếng Anh; công cụ đếm tiếng Việt theo từng tiếng, báo chậm khi dưới 110 và nhanh khi trên 170.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/pace-checker/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/pace-checker/
 
 ## Hai cách đo tốc độ nói
 

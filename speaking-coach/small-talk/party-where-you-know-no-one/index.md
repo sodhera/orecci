@@ -2,7 +2,7 @@
 
 At a party where you don't know anyone, arrive soon after the start, find the host and ask them to introduce you to one person. Then stand near the food or drinks, approach someone on their own or a pair with an open stance, and open with 'How do you know [the host]?' It works at almost every party.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/party-where-you-know-no-one/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/party-where-you-know-no-one/
 
 ## Arrive early, not late
 

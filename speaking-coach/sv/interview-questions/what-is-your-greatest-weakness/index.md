@@ -2,7 +2,7 @@
 
 Välj en verklig svaghet som inte är avgörande för just den här tjänsten, ge ett kort exempel på när den märktes och berätta vad du konkret gör åt den och hur det går. Säg det lugnt på under en minut. Undvik förklädda styrkor som ”jag är för noggrann”.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-is-your-greatest-weakness/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-is-your-greatest-weakness/
 
 ## Vad frågan egentligen testar
 

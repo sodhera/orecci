@@ -2,7 +2,7 @@
 
 Lee la situación, pulsa Empezar a hablar y di en voz alta lo que dirías: una pregunta de seguimiento, algo tuyo o una despedida educada, según lo que pida. Al parar verás tu ritmo, tus muletillas y la transcripción, para comprobar si dejaste a la otra persona algo a lo que contestar.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/conversation-drill/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/conversation-drill/
 
 ## Cómo usar el ejercicio
 

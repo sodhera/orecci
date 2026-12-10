@@ -2,7 +2,7 @@
 
 Scegli una decisione che spettava a te, in cui ogni alternativa aveva un costo vero e non avevi tutte le informazioni. Di' quali erano le opzioni, cosa sapevi e cosa no, come hai scelto e com'è andata. Poi assumiti la responsabilità del risultato, compresa la parte andata male: il selezionatore valuta come ragioni nell'incertezza, non se hai avuto fortuna.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Cosa rende «difficile» una decisione agli occhi del selezionatore
 

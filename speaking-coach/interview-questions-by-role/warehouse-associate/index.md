@@ -2,7 +2,7 @@
 
 Warehouse associate interviews ask about safety, how you feel about working to a pick rate, whether you can handle long physical shifts, and what you would do if you spotted a hazard. Give short, honest answers: safety comes before speed, you'd ask for help if you fell behind your rate, and you'd report a hazard straight away instead of walking past it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/warehouse-associate/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/warehouse-associate/
 
 ## What a warehouse interview is like
 

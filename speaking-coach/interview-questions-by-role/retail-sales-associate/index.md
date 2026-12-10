@@ -2,7 +2,7 @@
 
 Retail sales associate interviews check how you approach shoppers, whether you can suggest more without being pushy, how you handle a customer who wants a return the policy doesn't allow and whether you can work the busy days. Answer with what you'd actually say on the floor, and be clear and honest about your availability.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/retail-sales-associate/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/retail-sales-associate/
 
 ## What a retail interview is looking for
 

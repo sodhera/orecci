@@ -1,10 +1,10 @@
 // Page views and download-button taps on the Speaking Coach pages, sent to PostHog.
 // No cookies and nothing stored on the device: each page view gets a fresh random id, so visits
 // can't be followed from page to page or tied to a person. PostHog adds the approximate location
-// from the request's IP address. Only runs on orecci.com, so local previews send nothing.
+// from the request's IP address. Only runs on apps.sodhera.com, so local previews send nothing.
 (function () {
   var me = document.currentScript;
-  if (!me || !/(^|\.)orecci\.com$/.test(location.hostname)) return;
+  if (!me || !/^apps\.sodhera\.com$/.test(location.hostname)) return;
   var key = me.getAttribute('data-key');
   if (!key) return;
   var page = {

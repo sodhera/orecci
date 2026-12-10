@@ -2,7 +2,7 @@
 
 Pour vous présenter à quelqu'un, dites votre prénom, ce qui vous relie à cette personne ou à ce lieu, et un petit détail sur lequel elle peut rebondir, puis demandez-lui le sien. Par exemple : « Bonjour, moi c'est Marc. Je viens d'emménager au-dessus, j'arrive de Bordeaux. Je crois qu'on ne s'est pas encore croisés ? » Cela prend cinq secondes et lui donne une réponse facile.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/small-talk/introduce-yourself-to-someone-new/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/introduce-yourself-to-someone-new/
 
 ## Ce n'est pas un discours
 

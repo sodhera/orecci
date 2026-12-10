@@ -2,7 +2,7 @@
 
 Säg att du trivs med båda, var sedan ärlig med vilket du lutar åt och visa att det passar jobbet. Ge ett kort exempel på vardera: något du gjorde bra på egen hand och något du gjorde bra tillsammans med andra. Läs annonsen först, eftersom ett jobb med mest eget fokusarbete och ett jobb med mest samarbete kräver olika tyngdpunkt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Varför ”båda” är rätt, men inte räcker
 

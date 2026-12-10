@@ -2,7 +2,7 @@
 
 A memorable graduation speech has one theme, built from moments the whole class shared, and ends with a send-off that tells graduates something to do or remember. Students usually get 5 to 8 minutes; guest speakers 10 to 15. Write for the ear: short sentences, one idea per paragraph, and pauses for applause and laughter in a large, echoing space.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/graduation-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/graduation-speech/
 
 ## Who is speaking changes the speech
 

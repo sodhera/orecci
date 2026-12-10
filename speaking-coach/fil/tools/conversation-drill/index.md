@@ -2,7 +2,7 @@
 
 Basahin ang sitwasyon, pindutin ang Simulan magsalita, at sabihin nang malakas ang sasabihin mo: isang follow-up na tanong, isang kuwento tungkol sa sarili mo, o isang magalang na paalam, depende sa hinihingi. Pagkatapos, makikita mo ang bilis mo, filler words at transcript, para ma-check kung may naiwan kang masasagot ng kausap mo.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/conversation-drill/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/conversation-drill/
 
 ## Paano gamitin ang drill
 

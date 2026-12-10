@@ -2,7 +2,7 @@
 
 Describe your method in one or two sentences, for example ranking tasks by deadline and impact and checking with your manager when priorities clash, then prove it with a real busy week: what landed on your desk, what you did first, what you moved and who you told. Ending with what happened makes the method believable.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-prioritize-your-work/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-prioritize-your-work/
 
 ## What they're testing
 

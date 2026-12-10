@@ -2,7 +2,7 @@
 
 In de lift is een korte groet met één luchtige zin genoeg: ‘Goedemorgen, welke verdieping?’ of ‘Druk vandaag?’ Bij een collega vraag je naar iets waarvan je weet dat die ermee bezig is; bij een onbekende is een knikje of een opmerking over het gebouw prima. In een volle lift of vroeg in de ochtend is stilte heel normaal. Gaat de deur open, dan sluit je af met ‘Fijne dag nog!’
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/small-talk/elevator-small-talk/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/elevator-small-talk/
 
 ## Dertig seconden is kort
 

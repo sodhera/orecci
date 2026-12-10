@@ -2,7 +2,7 @@
 
 Event planner interviews ask about an event that went wrong on the day, how you negotiate with vendors, how you keep to a budget and how you handle a difficult client. Answer with the event's size and budget, what broke, the fix you made in the moment, and what you put in place so it couldn't happen again.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/event-planner/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/event-planner/
 
 ## What the hiring manager is listening for
 

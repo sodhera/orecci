@@ -2,7 +2,7 @@
 
 Loan officer interviews ask how you assess a borrower, how you tell an applicant they've been turned down, how you build a referral pipeline and how you stay compliant. Answer with the factors you weigh, the exact words you'd use to deliver a no while keeping the door open, and the referral sources and numbers you'd actually work.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/loan-officer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/loan-officer/
 
 ## What the hiring manager is listening for
 

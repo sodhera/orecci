@@ -2,7 +2,7 @@
 
 Lees de openingszin, druk op start en reageer hardop alsof iemand hem net tegen je zei: kort antwoorden, iets van jezelf toevoegen en een vraag terugstellen. Daarna zie je je tempo, je stopwoordjes en hoe lang je stil viel, en kun je met de volgende zin verder.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/small-talk-drill/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/small-talk-drill/
 
 ## Zo werkt de oefening
 

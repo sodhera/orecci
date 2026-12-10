@@ -2,7 +2,7 @@
 
 Il discorso della testimone della sposa funziona meglio se è breve, 2–4 minuti, e costruito attorno a una sola storia: apri dicendo chi sei per la sposa, racconta un episodio che mostra com'è lei, passa alla coppia con un ricordo di quando hai capito che lui era quello giusto, parla direttamente a entrambi e chiudi invitando la sala a brindare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/maid-of-honor-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/maid-of-honor-speech/
 
 ## Prima di scrivere: trova la storia giusta
 

@@ -2,7 +2,7 @@
 
 Un buen discurso de graduación se construye sobre un solo tema, dura de 4 a 6 minutos si eres alumno y tiene cuatro partes: una apertura con un recuerdo que todos compartan, dos o tres momentos del curso que lleven al tema, agradecimientos agrupados a familias y profesores, y una despedida con una idea para el futuro. Usa recuerdos que entienda toda la promoción, no los chistes de tu grupo de amigos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/graduation-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/graduation-speech/
 
 ## Quién da el discurso y cuánto dura
 

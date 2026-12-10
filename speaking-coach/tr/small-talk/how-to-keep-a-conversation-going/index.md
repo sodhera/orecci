@@ -2,7 +2,7 @@
 
 Bir sohbeti sürdürmek için yeni bir konu aramak yerine karşındakinin gerçekten söylediği şeye tepki ver. Üç hamleyi sırayla kullan: bahsettiği bir ayrıntıyı sor, kendinden bağlantılı bir şey anlat ve daha önce açıp yarım bıraktığı bir konuyu yeniden ele al.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/how-to-keep-a-conversation-going/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/how-to-keep-a-conversation-going/
 
 ## Üç hamle
 

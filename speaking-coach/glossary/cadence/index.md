@@ -2,7 +2,7 @@
 
 Cadence in speech is the rhythm and flow of your voice: the pattern made by your pace, pauses, stressed words and the rise and fall of your pitch. A varied cadence moves in phrases, slows for key points and lets the voice fall at the end of an idea. A flat cadence gives every word the same speed and weight, so nothing stands out.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/cadence/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/cadence/
 
 ## What cadence means in speaking
 

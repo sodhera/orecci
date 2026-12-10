@@ -2,7 +2,7 @@
 
 Välj ett tillfälle när du sa något till en kollega eller medarbetare som de inte ville höra, om något i jobbet som spelade roll. Berätta varför du inte kunde låta det vara, hur du förberedde dig, de faktiska orden du använde (ett konkret beteende, vad det fick för följder och en fråga), hur personen reagerade och vad som ändrades efteråt. Att citera dina egna ord är det som gör svaret trovärdigt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Vad intervjuaren kontrollerar
 

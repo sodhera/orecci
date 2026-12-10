@@ -2,7 +2,7 @@
 
 Beschrijf twee of drie vaste dingen die je doet als het druk wordt, zoals prioriteren, kort overleggen en één ding tegelijk afmaken, en bewijs het met één situatie waarin je dat echt deed. Zeg niet dat je nooit stress hebt; laat zien dat je weet wat je doet als je het wel hebt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Wat ‘stressbestendig’ in een gesprek betekent
 

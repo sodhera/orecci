@@ -2,7 +2,7 @@
 
 To explain something complex simply, start with a one-sentence summary of what it is and why it matters to this listener. Then add one comparison to something they already know, replace jargon with plain words, and give detail only in the order they need it. Finish by checking understanding with a question that asks them to use the idea, not "Does that make sense?"
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-explain-things-simply/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-explain-things-simply/
 
 ## Start with one sentence
 

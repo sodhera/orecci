@@ -2,7 +2,7 @@
 
 Bu pozisyona başvuran pek az adayda bulunacak bir beceri, deneyim ya da geçmiş birleşimini söyle ve bu birleşimin bu işte nasıl işe yarayacağını tek bir örnekle göster. “Çok azimliyim” gibi kişilik iddiaları seni farklı kılmaz; hemşirelik deneyimiyle veri becerisinin bir arada olması gibi alışılmadık bir eşleşme kılar.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-makes-you-unique/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-makes-you-unique/
 
 ## Farklı olmak, eşsiz olmak demek değil
 

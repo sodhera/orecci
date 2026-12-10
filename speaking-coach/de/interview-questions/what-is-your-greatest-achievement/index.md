@@ -2,7 +2,7 @@
 
 Wähl einen Erfolg, der zur neuen Stelle passt und bei dem dein eigener Anteil klar ist, und erzähl ihn in 60 bis 90 Sekunden: Ausgangslage, was du getan hast, was dabei herauskam, mit einer Zahl. Sag zum Schluss in einem Satz, warum er dir wichtig ist.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-is-your-greatest-achievement/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-is-your-greatest-achievement/
 
 ## Worum es bei der Frage geht
 

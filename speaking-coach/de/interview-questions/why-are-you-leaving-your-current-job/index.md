@@ -2,7 +2,7 @@
 
 Nenn einen echten Grund und formuliere ihn als Ziel: was du suchst, nicht was dich stört. Ein Satz zur aktuellen Situation reicht, danach sprichst du über das, was die neue Stelle bietet. Über deinen jetzigen Arbeitgeber sagst du nichts Schlechtes, auch wenn es stimmt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-are-you-leaving-your-current-job/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Was hinter der Frage steckt
 

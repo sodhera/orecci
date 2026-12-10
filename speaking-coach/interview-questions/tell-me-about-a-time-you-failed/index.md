@@ -2,7 +2,7 @@
 
 Pick a real failure from work or study where the outcome clearly fell short, own your part in one plain sentence, then spend most of the answer on what you learned and what you now do differently, with proof that it worked later. Avoid failures that caused serious harm or broke rules, and ones so small they don't count.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-failed/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Why interviewers ask about failure
 

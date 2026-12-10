@@ -2,7 +2,7 @@
 
 Mów swobodnie przez mniej więcej minutę i kliknij stop albo wpisz liczbę słów tekstu i zmierzony czas: narzędzie pokaże twoje tempo w słowach na minutę. Dla angielskiego często podaje się 120–160 słów na minutę w rozmowie i 130–150 w prezentacji; narzędzie oznacza wynik poniżej 110 jako wolny, a powyżej 170 jako szybki.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/pace-checker/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/pace-checker/
 
 ## Dwa sposoby na zmierzenie tempa
 

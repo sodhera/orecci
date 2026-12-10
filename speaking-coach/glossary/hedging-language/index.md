@@ -2,7 +2,7 @@
 
 Hedging language is words and phrases that soften or qualify what you say, such as "just", "maybe", "I think", "sort of" and "I might be wrong, but". In speech, a hedge is useful when you are genuinely unsure or being tactful, but stacked in front of a point you are sure of, hedges make it sound weaker than it is.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/hedging-language/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/hedging-language/
 
 ## Meaning
 

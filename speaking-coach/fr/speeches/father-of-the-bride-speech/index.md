@@ -2,7 +2,7 @@
 
 Le discours du père de la mariée dure 3 à 5 minutes et suit cinq temps : accueillir les invités en tant qu'hôte, remercier ceux qui ont rendu la journée possible, raconter un souvenir d'enfance de votre fille, accueillir son nouveau conjoint dans la famille, puis lever votre verre au couple. Un seul souvenir bien raconté vaut mieux que toute son enfance en résumé.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/father-of-the-bride-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/father-of-the-bride-speech/
 
 ## Votre rôle ce jour-là
 

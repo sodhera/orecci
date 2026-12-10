@@ -2,7 +2,7 @@
 
 A pitch deck is a short set of slides, usually 10 to 15, that backs up a spoken pitch, most often a startup founder asking investors for money. It covers the problem, the solution, the market, the business model, traction, the team and the ask. When you present it, the slides are the outline and you are the pitch: say each point in one sentence and let the slide prove it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/pitch-deck/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/pitch-deck/
 
 ## Meaning
 

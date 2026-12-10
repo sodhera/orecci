@@ -2,7 +2,7 @@
 
 Network engineer interviews test whether you troubleshoot in a clear order and design with failure in mind. Expect to talk through a 'users can't reach a site' problem layer by layer, justify a design choice, describe how you run a change window safely, and tell the story of an outage. Say what you check, in what order, and what each result tells you.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/network-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/network-engineer/
 
 ## What network interviews feel like
 

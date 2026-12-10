@@ -2,7 +2,7 @@
 
 End a presentation with a short summary of your main message, a clear ask (what you want the audience to do, decide or remember), and a final line you've written in advance. Take questions before that final line, not after, so the last words people hear are yours rather than the last question or 'so, yeah, that's it'.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-end-a-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-end-a-presentation/
 
 ## Why "that's it" and "any questions?" fall flat
 

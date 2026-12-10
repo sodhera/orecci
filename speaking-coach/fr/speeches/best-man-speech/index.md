@@ -2,7 +2,7 @@
 
 Un bon discours de témoin du marié dure 3 à 5 minutes, soit environ 350 à 550 mots dits sans se presser. Il suit cinq temps : qui vous êtes, une ou deux anecdotes qui montrent le marié sous son meilleur jour, ce qui a changé quand il a rencontré sa moitié, un vœu sincère pour le couple, puis le toast. Taquinez gentiment, laissez les ex et l'EVG de côté, et répétez-le au moins cinq fois à voix haute.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/best-man-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/best-man-speech/
 
 ## La structure, minute par minute
 

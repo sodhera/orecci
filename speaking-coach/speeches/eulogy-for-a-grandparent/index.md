@@ -2,7 +2,7 @@
 
 A eulogy for a grandparent works best when you speak as a grandchild: share what they were like with you, one or two stories from their long life that the family loves, and what they passed down through the generations. Keep it to three to five minutes and don't try to cover every decade.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/eulogy-for-a-grandparent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/eulogy-for-a-grandparent/
 
 ## The grandchild's view is your strength
 

@@ -2,7 +2,7 @@
 
 Gerçekten bir rol üstlendiğin bir ya da iki etkinlik seç ve her birinden tek bir somut hikâye anlat: neyden sorumluydun, ne yaptın, ne değişti. Sonra bunun hangi beceriyi gösterdiğini ve işle nasıl bağlandığını söyle. Kulüpleri, sporu ve gönüllülüğü iş deneyimi gibi anlat; bir öğrenci için iş deneyimine en yakın şey bunlardır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-your-extracurricular-activities/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Mülakatçı bunu neden soruyor
 

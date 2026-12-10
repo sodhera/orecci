@@ -2,7 +2,7 @@
 
 Berätta om ett resultat som gruppen nådde, men gör det tydligt vad du själv gjorde. Använd STAR: en mening om teamet och målet, din egen uppgift, de två eller tre saker du gjorde som hjälpte de andra att lyckas, och det gemensamma resultatet. Säg ”jag” om det du gjorde och ”vi” om resultatet, och håll dig till ungefär 90 sekunder.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Problemet med de flesta svar om samarbete
 

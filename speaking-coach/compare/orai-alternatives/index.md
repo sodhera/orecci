@@ -2,7 +2,7 @@
 
 Stay with Orai if solo recordings with filler, pace and clarity scores are working for you. Switch or add a second tool if you need something Orai doesn't do: a partner who talks back (Speaking Coach, Huru for interviews), feedback in a language other than English (Speaking Coach, 20 languages), slide-by-slide presentation rehearsal (PowerPoint Speaker Coach, free), or guided daily drills with a voice coach's content (Speeko).
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/orai-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/orai-alternatives/
 
 ## What Orai does well
 

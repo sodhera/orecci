@@ -2,7 +2,7 @@
 
 När du slutar och får ordet på din avtackning räcker 1–2 minuter: tacka för orden och presenten, säg en eller två konkreta saker du har lärt dig eller kommer att sakna, tacka teamet och avsluta med något framåtblickande. Var generös och kort, oavsett varför du går. Det du säger sista dagen är det kollegorna minns.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/farewell-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/farewell-speech/
 
 ## Kort är rätt
 

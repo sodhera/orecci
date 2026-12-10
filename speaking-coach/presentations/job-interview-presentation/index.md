@@ -2,7 +2,7 @@
 
 Start from the brief: work out the one decision or problem the panel wants to see you handle, and make your presentation an answer to it. Build 10–15 minutes around one recommendation and two or three supporting points, finish a minute early, and prepare as hard for the questions as for the talk, because the panel often learns most there.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/job-interview-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/job-interview-presentation/
 
 ## Pick the angle before you open your slides
 

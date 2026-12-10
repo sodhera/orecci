@@ -2,7 +2,7 @@
 
 Eine persönliche Trauerrede dauert meist 3 bis 7 Minuten, also etwa 350 bis 800 Wörter bei ruhigem Tempo. Sie beginnt mit dem Namen und deiner Beziehung zum Verstorbenen, zeigt ihn in zwei oder drei kleinen Geschichten statt in einem vollständigen Lebenslauf und endet mit dem, was bleibt, und einem direkten Abschiedssatz. Du darfst sie vollständig ablesen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/eulogy/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/eulogy/
 
 ## Bevor du schreibst: Klär deine Rolle
 

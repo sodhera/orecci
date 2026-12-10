@@ -2,7 +2,7 @@
 
 A eulogy is usually 3 to 7 minutes long, about 400 to 900 words. Open by saying who you are to the person, give a short outline of their life, tell two or three specific stories that show what they were like, say what they gave the people around them, and end with a goodbye. Print it in large type, mark your pauses, and arrange a backup reader in case you can't continue.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/eulogy/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/eulogy/
 
 ## First, check three things
 

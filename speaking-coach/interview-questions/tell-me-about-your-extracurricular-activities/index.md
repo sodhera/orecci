@@ -2,7 +2,7 @@
 
 Pick one or two activities where you had a real role, and tell one specific story from each: what you were responsible for, what you did, and what changed. Then say which skill it shows and how it fits the job. Treat clubs, sports and volunteering like work experience, because for a student they are the closest thing to it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-your-extracurricular-activities/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Why interviewers ask
 

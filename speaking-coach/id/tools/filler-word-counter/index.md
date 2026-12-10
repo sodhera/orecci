@@ -2,7 +2,7 @@
 
 Tekan Mulai bicara, bicara satu menit tentang apa saja, lalu tekan Berhenti: penghitung akan menunjukkan berapa kata pengisi yang kamu pakai dan menandai masing-masing di transkrip. Kamu juga bisa menempel transkrip. Alat ini jalan di browser dan tidak perlu daftar.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/filler-word-counter/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/filler-word-counter/
 
 ## Cara memakainya
 

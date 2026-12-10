@@ -2,7 +2,7 @@
 
 Tell a short story in five steps: the question you needed to answer, the data you gathered and why you trusted it, what the data showed, the decision you made, and the result. Include one thing the data couldn't tell you and how you handled it. You don't need to be an analyst: a spreadsheet, a customer log or a simple count can be the data.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-used-data-to-make-a-decision/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-used-data-to-make-a-decision/
 
 ## What the interviewer is checking
 

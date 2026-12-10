@@ -2,7 +2,7 @@
 
 Signposting is using short phrases that tell listeners where you are in a speech or presentation: what is coming, when you move on and when you are wrapping up. Examples include "I'll cover three things", "That brings me to the second point" and "To sum up". It matters more in speech than in writing because listeners can't look back up the page.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/signposting/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/signposting/
 
 ## What signposting means
 

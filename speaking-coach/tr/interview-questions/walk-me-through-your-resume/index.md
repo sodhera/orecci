@@ -2,7 +2,7 @@
 
 CV'ni sırayla anlat: eğitiminden ya da ilk ilgili işinden bugüne kadar her adıma bir iki cümle ayır; ne yaptın, bir sonuç ve neden ayrıldın. Her geçişi bilinçli bir tercih olarak açıkla, bu pozisyonun neden mantıklı bir sonraki adım olduğunu söyleyerek bitir ve anlatımın tamamını iki dakikanın altında tut.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/walk-me-through-your-resume/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/walk-me-through-your-resume/
 
 ## “Kendinizden bahseder misiniz?” sorusundan farkı
 

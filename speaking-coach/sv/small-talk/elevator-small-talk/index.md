@@ -2,7 +2,7 @@
 
 I hissen räcker en kort hälsning och en enkel mening: ”Hej, vilken våning?” eller ”Mycket i dag?”. Med en kollega kan du fråga om något du vet att hen håller på med. Med en främling räcker en nick eller en kommentar om huset eller vädret. Tystnad är helt normalt i en full hiss eller tidigt på morgonen. Avsluta med ”Ha det bra!” när dörrarna öppnas.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/elevator-small-talk/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/elevator-small-talk/
 
 ## Trettio sekunder är kort
 

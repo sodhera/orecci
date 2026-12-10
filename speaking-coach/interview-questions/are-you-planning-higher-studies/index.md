@@ -2,7 +2,7 @@
 
 Say honestly that your focus for the next few years is building experience in this job, and if you might study later, frame it as something you'd consider after gaining real work experience, possibly with the company's support. The interviewer is checking whether you'll leave within a year, so show commitment to the role without making promises you won't keep.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/are-you-planning-higher-studies/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/are-you-planning-higher-studies/
 
 ## Why HR asks this in campus placements
 

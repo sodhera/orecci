@@ -2,7 +2,7 @@
 
 Nie zaczynaj od opisywania długopisu. Zadaj rekruterowi dwa, trzy pytania o to, kiedy i do czego używa długopisu, znajdź potrzebę, przedstaw długopis jako odpowiedź na nią, odpowiedz na zarzut i poproś o decyzję. To zadanie sprawdza, czy sprzedajesz, słuchając i domykając, a nie czy umiesz wyliczyć cechy produktu.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/sell-me-this-pen/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/sell-me-this-pen/
 
 ## Co naprawdę sprawdza to zadanie
 

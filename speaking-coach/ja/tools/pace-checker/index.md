@@ -2,7 +2,7 @@
 
 1分ほど自由に話して「停止」を押すか、原稿の文字数を2.5で割った数と、読み上げにかかった時間を入力すると、話す速さが「語/分」で表示されます。×2.5で1分あたりの文字数になり、このツールは275字/分未満を「ゆっくり」、425字/分を超えると「速め」と表示します。聞きやすい速さの目安は、1分300〜350字とする説明も400字とする説明もあり、幅があります。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/pace-checker/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/pace-checker/
 
 ## 測り方は2通り
 

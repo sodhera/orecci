@@ -2,7 +2,7 @@
 
 While people join a video call, greet each person by name as they arrive and ask one light question, like 'How's your week going?' or 'What's the weather doing where you are?'. If you're hosting, give it a minute or two, then move on with 'Let's give it one more minute, then dive in.' Keep it short; on video, long small talk drags.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/video-call-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/video-call-small-talk/
 
 ## Why the first minutes feel awkward
 

@@ -2,7 +2,7 @@
 
 A follow-up question is a question that builds on the answer the other person has just given, instead of starting a new topic. It asks for more detail, a reason, an example, a feeling or what happened next: "What was the best part?" or "What happened next?" In an interview, the interviewer's follow-up questions test how deep your answer goes, and yours show you were listening.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/follow-up-question/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/follow-up-question/
 
 ## Meaning
 

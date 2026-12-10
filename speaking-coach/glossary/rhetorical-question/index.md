@@ -2,7 +2,7 @@
 
 A rhetorical question is a question asked to make a point or create an effect, not to get an answer: the listener answers it silently, or the speaker answers it straight away. "Who doesn't want more free time?" is one. In a speech it can open a topic, make a point feel obvious or challenge the audience just before you give your own answer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/rhetorical-question/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/rhetorical-question/
 
 ## What a rhetorical question means
 

@@ -2,7 +2,7 @@
 
 Describe your work style through three habits: how you plan your work, how you communicate while it's in progress, and how you make sure it's finished well. Give each habit a concrete detail, add one short example, and choose habits that match how this role actually works. About 45 to 60 seconds is enough.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-would-you-describe-your-work-style/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-would-you-describe-your-work-style/
 
 ## What they want to hear
 

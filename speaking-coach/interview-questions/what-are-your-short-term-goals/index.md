@@ -2,7 +2,7 @@
 
 Give one or two specific goals for the next one to two years that you can reach in this job: a skill you want to learn properly and a contribution you want to make. Say how you'll work toward them. Short-term goals should be concrete and close to the role, unlike five-year goals, which can be broader.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-your-short-term-goals/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-your-short-term-goals/
 
 ## Short-term versus long-term goals
 

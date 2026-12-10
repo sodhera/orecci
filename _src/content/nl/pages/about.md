@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Wie we zijn
 
-Speaking Coach wordt gemaakt door Sodhera Intelligence Private Limited, dat ook de andere apps op [orecci.com](/) uitbrengt. De app staat in de [App Store](https://apps.apple.com/app/id6767124039) en op [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), en er is een gratis stemreview in ChatGPT.
+Speaking Coach wordt gemaakt door Sodhera Intelligence Private Limited, dat ook de andere apps op [apps.sodhera.com](/) uitbrengt. De app staat in de [App Store](https://apps.apple.com/app/id6767124039) en op [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), en er is een gratis stemreview in ChatGPT.
 
 De app werkt in 20 talen, waaronder Nederlands. Je oefent hardop met een stempartner die de andere kant speelt, zoals een interviewer, een publiek of iemand die je net ontmoet, en die doorvraagt op wat je zei. De versie in ChatGPT werkt alleen in het Engels.
 

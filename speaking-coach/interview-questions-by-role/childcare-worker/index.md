@@ -2,7 +2,7 @@
 
 Daycare and childcare worker interviews are mostly about safety and routine: how you run the day, what you do when a child bites, how you handle and report an injury, and how you manage pickup when something isn't right. Answer with the steps you'd actually take, in order, and show that you follow the center's policies and tell the right people.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/childcare-worker/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/childcare-worker/
 
 ## What a center director is checking
 

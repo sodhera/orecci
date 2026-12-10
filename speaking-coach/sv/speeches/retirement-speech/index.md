@@ -2,7 +2,7 @@
 
 När du själv tackar för dig vid pensionsavtackningen räcker 2–4 minuter. Tacka för talen och presenten, berätta ett eller två minnen som säger något om arbetsplatsen och hur den har förändrats, nämn några personer som betytt mycket, säg vad du kommer att sakna och vad du ska göra nu, och avsluta med en önskan till dem som stannar kvar.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/retirement-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/retirement-speech/
 
 ## Så brukar avtackningen gå till
 

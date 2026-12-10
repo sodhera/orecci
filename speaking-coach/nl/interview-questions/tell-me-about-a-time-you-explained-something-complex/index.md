@@ -2,7 +2,7 @@
 
 Vertel een STAR-verhaal waarin je luisteraar centraal staat: wie het moest begrijpen, wat diegene ermee moest doen, hoe je je uitleg aanpaste (zonder vakjargon, met een vergelijking, met de beslissing voorop) en hoe je checkte of het overkwam. Sluit af met wat de ander daardoor anders deed. Dat resultaat is het bewijs dat je uitleg werkte.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Waar de interviewer echt naar luistert
 

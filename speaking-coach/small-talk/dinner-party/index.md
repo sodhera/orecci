@@ -2,7 +2,7 @@
 
 At a dinner party, talk to the people on both sides of you, not just the one you know. Start with how they know the host, then follow up. When the table talks together, offer a light question everyone can answer, bring quieter guests in by name, and steer away from politics with a neutral line and a new question.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/dinner-party/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/dinner-party/
 
 ## The table is different from a party
 

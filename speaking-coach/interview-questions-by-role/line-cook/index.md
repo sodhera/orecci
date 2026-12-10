@@ -2,7 +2,7 @@
 
 Line cook interviews are short and practical: the chef wants to know if you can keep up on a full rush, hit ticket times without sending bad plates, follow food safety without reminders, and take a correction mid-service without sulking. Answer in kitchen language, with your station, your covers and a real night.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/line-cook/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/line-cook/
 
 ## What a chef is actually checking
 

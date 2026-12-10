@@ -2,7 +2,7 @@
 
 On a second date, skip the job-and-hometown basics you covered last time and build on them: call back to something they told you on date one, then ask questions one layer deeper, about why they chose things, what they're looking forward to and what matters to them. Share at the same depth they do, and if it's going well, float a light plan for next time.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/second-date-conversation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/second-date-conversation/
 
 ## What changes on a second date
 

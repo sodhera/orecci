@@ -2,7 +2,7 @@
 
 Small talk with your boss works best when it's about things you'd talk about with any coworker: the week, weekend plans, a shared project, something they mentioned last time. Ask about them, follow up later on what they told you, and keep compliments about their decisions out of it. Short and genuine beats long and eager.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-with-your-boss/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-with-your-boss/
 
 ## Why it feels awkward (and why it matters)
 

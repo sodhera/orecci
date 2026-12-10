@@ -2,7 +2,7 @@
 
 Pick a moment when you moved a group forward without being asked: you saw what nobody owned, proposed a direction, got people to go along with it, and the result improved. Tell it with STAR in about 90 seconds, spend most of that time on what you said and did to bring people with you, and finish with a concrete result.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-showed-leadership/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## What counts as leadership when you're not the boss
 

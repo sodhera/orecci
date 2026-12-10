@@ -2,7 +2,7 @@
 
 A work holiday party speech should take two to three minutes: welcome everyone, name two or three real moments from the year, thank people specifically, and send them off to enjoy the night. Skip targets, forecasts and anything that sounds like a performance review. Short is the kindest thing you can do.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/christmas-party-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/christmas-party-speech/
 
 ## What people want from this speech
 

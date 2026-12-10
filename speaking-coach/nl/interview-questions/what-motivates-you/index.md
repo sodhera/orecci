@@ -2,7 +2,7 @@
 
 Noem één concrete drijfveer die ook in deze functie elke week terugkomt, en bewijs hem met een moment waarop je dat gevoel had: "Ik krijg energie van… Dat merkte ik toen…" Eindig met waar je dat in deze baan terugziet. Geld, vrije tijd of "mensen helpen" zonder uitleg zijn te algemeen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-motivates-you/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-motivates-you/
 
 ## Wat de interviewer wil weten
 

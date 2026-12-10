@@ -2,7 +2,7 @@
 
 Fale do que você está buscando, não do que está fugindo: um desafio maior, uma área nova, um tipo de trabalho que a empresa atual não oferece. Seja breve, cite um ponto positivo do emprego atual e nunca fale mal do chefe ou da empresa. Em 30 a 45 segundos, leve a conversa para o que a nova vaga tem.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-are-you-leaving-your-current-job/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Por que essa pergunta é delicada
 

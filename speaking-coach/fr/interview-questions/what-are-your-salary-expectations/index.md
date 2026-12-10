@@ -2,7 +2,7 @@
 
 Préparez une fourchette en brut annuel à partir des offres comparables, de votre convention collective et de votre réseau, puis donnez-la quand on vous la demande, avec un bas de fourchette que vous accepteriez vraiment. Précisez si vous parlez du fixe seul ou du package, et répondez en une ou deux phrases, sans vous justifier.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-are-your-salary-expectations/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-are-your-salary-expectations/
 
 ## Pourquoi c'est si difficile
 

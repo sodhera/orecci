@@ -2,7 +2,7 @@
 
 På en första dejt pratar ni bäst om saker som säger något om vem ni är utan att bli för tunga: vad ni gör om dagarna och varför, var ni växt upp, vad ni gör på helgerna och något ni ser fram emot. Ställ öppna frågor, följ upp det den andra faktiskt säger och dela lika mycket om dig själv. Vänta med exar, pengar och stora livsplaner.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/small-talk/first-date-conversation/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/first-date-conversation/
 
 ## Samtalet har tre faser
 

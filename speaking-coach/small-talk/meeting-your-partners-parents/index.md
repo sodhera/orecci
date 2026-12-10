@@ -2,7 +2,7 @@
 
 When you meet your partner's parents, ask your partner beforehand what to call them, what they're into and what to steer clear of. On the day, greet them warmly, then ask about them: their home, their work, their town, and stories about your partner growing up. Answer their questions about you simply and honestly, and avoid politics, money and your relationship's private details.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/meeting-your-partners-parents/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/meeting-your-partners-parents/
 
 ## Ask your partner five things first
 

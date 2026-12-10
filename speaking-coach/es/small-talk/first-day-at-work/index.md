@@ -2,7 +2,7 @@
 
 El primer día en un trabajo nuevo basta con una presentación de 15 segundos: tu nombre, de dónde vienes profesionalmente y una frase de lo que te hace ilusión («Soy Clara, vengo de cinco años en atención al cliente en una aseguradora y tengo muchas ganas de aprender cómo trabajáis aquí»). Después, pregunta más de lo que hablas: qué hace cada persona, cómo se organiza el equipo y dónde se come. Repite cada nombre al oírlo para recordarlo.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/first-day-at-work/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/first-day-at-work/
 
 ## Tu presentación de 15 segundos
 

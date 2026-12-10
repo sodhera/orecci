@@ -2,7 +2,7 @@
 
 An impromptu speech is a short talk you give with little or no preparation, usually with only seconds to think and no notes. Typical examples are being asked to "say a few words" at a dinner or leaving party, answering a surprise question in a meeting, or speaking on a topic you draw in class. It tests whether you can organise your thoughts quickly and still sound clear.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/impromptu-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/impromptu-speech/
 
 ## What impromptu means
 

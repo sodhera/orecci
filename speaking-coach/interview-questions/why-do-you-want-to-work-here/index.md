@@ -2,7 +2,7 @@
 
 Give two or three reasons that only fit this company: something specific about what it makes, who it serves, how it works or where it's heading, each tied to your own experience or goals. Generic praise like 'great culture' or 'industry leader' tells the interviewer you haven't looked.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-do-you-want-to-work-here/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-do-you-want-to-work-here/
 
 ## What a good answer proves
 

@@ -2,7 +2,7 @@
 
 “Neden sizi işe almalıyız?” sorusunu üç parçada cevapla: bu işin en çok ihtiyaç duyduğu bir iki şeyi söyle, sende olduğunu kısa ve gerçek bir örnekle kanıtla, bu rolde onunla ne yapacağını anlat. Bir dakikanın altında kal ve işin sana ne katacağını değil, senin işe ne katacağını konuş.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-should-we-hire-you/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-should-we-hire-you/
 
 ## Mülakatçı ne duymak istiyor
 

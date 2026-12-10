@@ -2,7 +2,7 @@
 
 İhbar sürene dayanan net bir cevap ver: “Mevcut işyerime iki hafta ihbar süresi vermem gerekiyor, ayın 3'ünde pazartesi başlayabilirim.” İki iş arasında kısa bir mola istiyorsan bunu izin ister gibi değil, aynı cümlenin içinde bir plan olarak söyle. İstekli olduğunu göster, ama ihbar süreni atlamayı teklif etme; bu, ileride onlara nasıl davranacağını gösterir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/when-can-you-start/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/when-can-you-start/
 
 ## Soru aslında ne anlama geliyor
 

@@ -2,7 +2,7 @@
 
 Yes, cheaper mocks are good for most of your practice, as long as you save a paid expert session for the end. Free options include Aced's peer mock interviews and interviewing.io's own free AI Interviewer for coding and system design; Hello Interview bundles live practice into paid plans. For the behavioral round, an AI speaking partner is enough. What only a senior human gives is calibration: whether you'd pass at your target level.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/interviewing-io-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/interviewing-io-alternatives/
 
 ## What you'd be giving up
 

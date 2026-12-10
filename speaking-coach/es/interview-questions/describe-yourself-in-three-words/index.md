@@ -2,7 +2,7 @@
 
 Elige tres palabras que el puesto necesite y que puedas demostrar, y acompaña cada una con una sola frase que la pruebe con un hecho. Evita las palabras que dice todo el mundo, como «responsable», si no puedes respaldarlas, y no tardes más de 30 segundos en total.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/describe-yourself-in-three-words/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/describe-yourself-in-three-words/
 
 ## Qué buscan con esta pregunta
 

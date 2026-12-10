@@ -2,7 +2,7 @@
 
 Podaj jedną prawdziwą słabość, która nie jest kluczowa dla tego stanowiska, powiedz, co konkretnie z nią robisz, i pokaż jeden dowód, że jest lepiej. Unikaj „jestem perfekcjonistą” i „za bardzo się angażuję”: rekruterzy słyszą to codziennie i odbierają jako unik.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-is-your-greatest-weakness/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-is-your-greatest-weakness/
 
 ## Po co rekruter o to pyta
 

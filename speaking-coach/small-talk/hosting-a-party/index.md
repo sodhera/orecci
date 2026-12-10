@@ -2,7 +2,7 @@
 
 As a host, your main job is introductions. Introduce people with their names plus a hook they share, such as "Leah, this is Tom. Tom just got back from Japan, and you're going in March", then step away once they're talking. Greet every guest in the first minute, look out for anyone standing alone, and keep moving between groups rather than settling in one.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/hosting-a-party/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/hosting-a-party/
 
 ## The host's real job
 

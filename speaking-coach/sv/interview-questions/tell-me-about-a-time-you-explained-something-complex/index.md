@@ -2,7 +2,7 @@
 
 Berätta en STAR-historia där lyssnaren står i centrum: vem som behövde förstå, vad de skulle besluta eller göra, hur du anpassade förklaringen (färre facktermer, en liknelse, beslutet först) och hur du kontrollerade att de hade förstått. Avsluta med vad de gjorde annorlunda tack vare det, för det är resultatet som visar att förklaringen fungerade.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Vad frågan egentligen testar
 

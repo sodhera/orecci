@@ -2,7 +2,7 @@
 
 İşten ayrılırken yapılan veda konuşması 3 dakikayı geçmemeli, yani yaklaşık 200–350 kelime olmalı: ekibe bir iki somut ayrıntıyla teşekkür et, herkesin paylaştığı bir anıyı anlat, buradan ne götürdüğünü söyle ve nasıl iletişimde kalınacağını belirt. Ayrılma sebebin ne olursa olsun olumlu kal ve yeni işine bir cümleden fazla ayırma.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/farewell-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/farewell-speech/
 
 ## Ayrılmak emekli olmak değil
 

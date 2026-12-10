@@ -2,7 +2,7 @@
 
 Đọc tình huống, bấm Bắt đầu nói và nói thành tiếng điều bạn sẽ nói: một câu hỏi tiếp nối, một chuyện của bạn, hoặc lời chào ra về lịch sự, tùy tình huống yêu cầu. Khi dừng, bạn sẽ thấy tốc độ, từ đệm và bản chép lời, để kiểm tra xem mình đã để lại cho người kia điều gì để đáp chưa.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/conversation-drill/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/conversation-drill/
 
 ## Cách dùng bài luyện
 

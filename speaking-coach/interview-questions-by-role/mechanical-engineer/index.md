@@ -2,7 +2,7 @@
 
 Mechanical engineer interviews ask about a design you improved, a part that failed and how you found the root cause, how you set or worked with tolerances, and how you work with manufacturing, quality and other teams. Answer with the numbers (loads, dimensions, costs, failure rates), the method you used, and what changed in the drawing or process as a result.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/mechanical-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/mechanical-engineer/
 
 ## What the interviewer is listening for
 

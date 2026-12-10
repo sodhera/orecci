@@ -2,7 +2,7 @@
 
 Customer service interviews test how you sound when a customer is upset, when the answer is no and when the mistake was yours. Answer with a real example, and use the actual words you said to the customer: interviewers judge your tone and phrasing as much as your story.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/customer-service-representative/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/customer-service-representative/
 
 ## Your answers are a sample of your service
 

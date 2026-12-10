@@ -2,7 +2,7 @@
 
 You may not need an alternative to skip VR: as of October 2026, VirtualSpeech says it runs in the browser, with VR optional. If you want practice on your phone, try Speaking Coach, Orai or Speeko. If you want practice without a course structure, Speaking Coach, Yoodli or Huru (free, for interviews) let you jump straight into a conversation. If you do want VR, Ovation VR and Bodyswaps also offer headset practice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/virtualspeech-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/virtualspeech-alternatives/
 
 ## What VirtualSpeech is now
 

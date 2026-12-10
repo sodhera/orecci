@@ -2,7 +2,7 @@
 
 Zoek eerst uit hoe het team echt werkt: hybride of op kantoor, zelfstandig of veel overleg, vaste structuur of veel verandering. Noem dan twee dingen die jou helpen goed te werken, elk met een kort voorbeeld, en zeg hoe je omgaat met het tegenovergestelde. Eerlijk mag, zolang het geen verlanglijstje van arbeidsvoorwaarden wordt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-is-your-ideal-work-environment/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-is-your-ideal-work-environment/
 
 ## Wat de interviewer eigenlijk vraagt
 

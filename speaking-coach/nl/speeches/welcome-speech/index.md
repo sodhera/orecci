@@ -2,7 +2,7 @@
 
 Een welkomstwoord begroet het publiek, zegt waarom iedereen er is, geeft de praktische informatie die mensen nodig hebben en geeft daarna het woord aan de eerste spreker of het eerste onderdeel. Bij de meeste evenementen duurt het twee tot vier minuten. Begin met een begroeting en het doel van de dag, niet met een lange lijst mensen die je wilt bedanken.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/speeches/welcome-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/welcome-speech/
 
 ## Wat een welkomstwoord moet doen
 

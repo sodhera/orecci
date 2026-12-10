@@ -2,7 +2,7 @@
 
 Erzähl ein einziges, echtes Beispiel nach der STAR-Methode: Situation und Aufgabe in zwei Sätzen, dann ausführlich, was du selbst getan hast, und zum Schluss ein messbares Ergebnis. Die Hälfte der Zeit gehört deinem Handeln, und du sagst „ich“, nicht „wir“.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Was hinter der Frage steckt
 

@@ -2,7 +2,7 @@
 
 Name one thing you genuinely care about and spend time on, show it with a specific detail, and then connect it to a quality you bring to work, such as persistence, curiosity or care for people. The passion doesn't have to be the job itself. A real interest told with a concrete detail beats a forced claim that you're passionate about spreadsheets.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-you-passionate-about/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-you-passionate-about/
 
 ## Why interviewers ask it
 

@@ -2,7 +2,7 @@
 
 Beschreib deinen Traumjob als die Art von Arbeit, die dir liegt, und die Wirkung, die du haben willst, nicht als einen bestimmten Titel oder eine andere Firma. Verbinde ihn dann mit der Stelle: Nenn zwei oder drei Teile dieser Stelle, die schon genau diese Arbeit sind oder dich dorthin bringen. Das Gegenüber will hören, dass diese Stelle zu deinem Weg passt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-is-your-dream-job/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-is-your-dream-job/
 
 ## Warum die Frage heikler ist, als sie klingt
 

@@ -2,7 +2,7 @@
 
 Dedica 15 minuti alla ricerca: sito, notizie recenti, pagina LinkedIn, prodotti e il profilo di chi ti farà il colloquio. Al colloquio di' due o tre fatti precisi (cosa fanno, per chi, una novità recente) e collega l'ultimo al ruolo per cui ti candidi. Non recitare la pagina «Chi siamo».
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-do-you-know-about-our-company/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-do-you-know-about-our-company/
 
 ## Perché te lo chiedono
 

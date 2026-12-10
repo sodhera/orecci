@@ -2,7 +2,7 @@
 
 Explain a resume gap in two or three sentences: the honest reason in plain words, one thing you did or kept up during that time if there is one, and why you're ready for this role now. Don't apologise or over-explain; most gaps of a few months to a year need no more than 20 seconds, and you control how much detail you share.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-is-there-a-gap-in-your-resume/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Why they ask
 

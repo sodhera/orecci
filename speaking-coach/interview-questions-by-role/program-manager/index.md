@@ -2,7 +2,7 @@
 
 Program manager interviews test whether you can see across several projects at once: how you map dependencies, how you tell executives the truth in two minutes, and what you do when the whole program is slipping. Answer with one real program each time, name the dependency or decision that mattered, and end with what changed because of you.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/program-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/program-manager/
 
 ## What the panel is listening for
 

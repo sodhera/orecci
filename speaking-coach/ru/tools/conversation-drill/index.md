@@ -2,7 +2,7 @@
 
 Каждое задание даёт фразу, которую вам только что сказали, и то, что нужно сделать: задать уточняющий вопрос, рассказать что-то своё или вежливо закончить разговор. Ответьте вслух и проверьте по расшифровке, выполнили ли вы задание. На этих трёх навыках держится почти любой разговор.
 
-Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/ru/tools/conversation-drill/
+Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ru/tools/conversation-drill/
 
 ## Как тренироваться
 

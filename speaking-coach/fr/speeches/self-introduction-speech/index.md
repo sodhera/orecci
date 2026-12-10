@@ -2,7 +2,7 @@
 
 Pour vous présenter devant une classe, un groupe ou une nouvelle équipe, tenez en une minute avec quatre temps : votre prénom et votre situation, une phrase sur votre parcours, un détail personnel qui vous rend mémorable, puis pourquoi vous êtes là ou ce que vous attendez. Environ 120 à 150 mots, dits sans vous presser, en regardant le groupe.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/self-introduction-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/self-introduction-speech/
 
 ## La formule en quatre temps
 

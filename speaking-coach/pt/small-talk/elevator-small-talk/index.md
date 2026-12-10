@@ -2,7 +2,7 @@
 
 No elevador, um cumprimento e uma frase leve bastam: "Bom dia, qual andar?" ou "Dia corrido?". Com um colega, pergunte sobre algo que você sabe que ele está fazendo. Com um desconhecido, um aceno ou um comentário sobre o prédio está ótimo. Em elevador cheio ou bem cedo, o silêncio é normal. Quando a porta abrir, feche com "Bom dia pra você".
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/small-talk/elevator-small-talk/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/elevator-small-talk/
 
 ## Trinta segundos passam rápido
 

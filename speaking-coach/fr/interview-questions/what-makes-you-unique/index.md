@@ -2,7 +2,7 @@
 
 Ne répondez pas par un trait de personnalité : tous les candidats se disent motivés. Cherchez une combinaison rare, deux compétences ou expériences qu'on trouve rarement ensemble (un métier plus un secteur, une technique plus une langue), montrez-la par un exemple et dites ce qu'elle apporte à ce poste précis.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-makes-you-unique/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-makes-you-unique/
 
 ## Ce que la question demande vraiment
 

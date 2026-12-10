@@ -2,7 +2,7 @@
 
 Geef in één of twee zinnen de echte reden, neutraal en zonder verwijt, en ga dan door naar wat je nu zoekt. Of je contract niet werd verlengd, je functie verviel of je zelf opzegde zonder nieuwe baan: zeg het feitelijk, noem eventueel wat je ervan leerde, en eindig bij deze functie. Hoe korter en rustiger, hoe minder het opvalt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-did-you-leave-your-last-job/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-did-you-leave-your-last-job/
 
 ## Waarom deze vraag anders is als je al weg bent
 

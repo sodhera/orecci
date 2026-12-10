@@ -2,7 +2,7 @@
 
 Fang nicht damit an, den Stift zu beschreiben. Stell dem Gegenüber zwei oder drei Fragen dazu, wann und wofür es einen Stift benutzt, finde einen Bedarf, präsentier den Stift als Lösung genau dafür, geh auf einen Einwand ein und frag nach dem Abschluss. Die Übung prüft, ob du verkaufst, indem du zuhörst und zum Abschluss kommst, nicht ob du Eigenschaften aufzählen kannst.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/sell-me-this-pen/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/sell-me-this-pen/
 
 ## Was die Übung wirklich prüft
 

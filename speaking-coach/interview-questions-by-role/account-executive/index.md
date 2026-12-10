@@ -2,7 +2,7 @@
 
 Account executive interviews check whether you can run a full sales cycle and close: they ask you to walk through your process, tell the story of a big deal, dissect a deal you lost and often run a mock discovery call. Use real deal sizes and cycle lengths, show the questions you asked buyers, and in the mock call spend more time asking than pitching.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/account-executive/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/account-executive/
 
 ## How AE interviews usually run
 

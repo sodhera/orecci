@@ -2,7 +2,7 @@
 
 Beskriv din metod på en eller två meningar, till exempel att du rangordnar efter deadline och hur många som påverkas, och att du stämmer av med chefen när prioriteringar krockar. Visa den sedan med en verklig hektisk vecka: vad som kom in, vad du gjorde först, vad du sköt upp och vem du sa till. Avsluta med hur det gick, så blir metoden trovärdig.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-do-you-prioritize-your-work/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-do-you-prioritize-your-work/
 
 ## Vad de vill ta reda på
 

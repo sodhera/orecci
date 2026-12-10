@@ -2,7 +2,7 @@
 
 A 10-minute speech is about 1,400 words at an average speaking pace of 140 words per minute, and between 1,100 words (slow) and 1,700 words (fast). For a talk with slides, pauses or laughs, write about 1,120 to 1,260 words, which is 80 to 90 percent of 1,400. That is enough for three sections with a point each, an opening and a close.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/guides/how-many-words-in-a-10-minute-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/guides/how-many-words-in-a-10-minute-speech/
 
 ## The word count for 10 minutes
 

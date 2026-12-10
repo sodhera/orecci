@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Chi siamo
 
-Speaking Coach è realizzato da Sodhera Intelligence Private Limited, che pubblica anche altre app elencate su orecci.com. L'app è disponibile su [App Store](https://apps.apple.com/app/id6767124039) e [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) e funziona in 20 lingue, italiano compreso: schermate, partner vocale e feedback. Esiste anche un'analisi vocale gratuita dentro ChatGPT, che però funziona solo in inglese.
+Speaking Coach è realizzato da Sodhera Intelligence Private Limited, che pubblica anche altre app elencate su apps.sodhera.com. L'app è disponibile su [App Store](https://apps.apple.com/app/id6767124039) e [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) e funziona in 20 lingue, italiano compreso: schermate, partner vocale e feedback. Esiste anche un'analisi vocale gratuita dentro ChatGPT, che però funziona solo in inglese.
 
 In italiano trovi anche alcuni [strumenti gratuiti](/speaking-coach/it/tools/) che funzionano direttamente nel browser, come l'[analisi gratuita del discorso](/speaking-coach/it/tools/free-speech-review/).
 

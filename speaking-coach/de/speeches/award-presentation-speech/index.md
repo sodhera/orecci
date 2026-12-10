@@ -2,7 +2,7 @@
 
 In einer Laudatio sagst du, wofür der Preis steht, zeigst mit ein, zwei konkreten Beispielen, warum genau diese Person ihn verdient hat, nennst dann deutlich ihren Namen und stimmst den Applaus an. Für die meisten Preise reichen 60 bis 90 Sekunden. Wenn der Gewinner eine Überraschung ist, hebst du dir den Namen bis ganz zum Schluss auf.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/speeches/award-presentation-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/speeches/award-presentation-speech/
 
 ## Deine Aufgabe: Der Moment gehört den anderen
 

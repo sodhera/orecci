@@ -2,7 +2,7 @@
 
 اقرأ الموقف، واضغط «ابدأ الكلام»، وقل بصوت عالٍ ما كنت ستقوله فعلًا: سؤال متابعة، أو شيئًا عن نفسك، أو استئذانًا مهذبًا، حسب ما يطلبه الموقف. عند الإيقاف سترى سرعتك وكلمات الحشو ونص كلامك، لتتأكد أنك تركت للطرف الآخر شيئًا يردّ عليه.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/conversation-drill/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/conversation-drill/
 
 ## طريقة التمرين
 
