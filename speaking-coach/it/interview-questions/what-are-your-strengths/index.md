@@ -2,7 +2,7 @@
 
 Scegli due o tre punti di forza che il ruolo richiede davvero e accompagna ognuno con una prova breve: un fatto, un numero, un episodio. Evita le parole da curriculum come «dinamico», «solare» o «predisposto al lavoro di squadra»: senza una prova non dicono nulla.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-are-your-strengths/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-are-your-strengths/
 
 ## Cosa cerca chi te lo chiede
 

@@ -2,7 +2,7 @@
 
 Rispondi in tre mosse: nomina le una o due cose di cui il ruolo ha più bisogno, dimostra di averle con un esempio breve e reale, e chiudi con cosa faresti nei primi mesi. Non ripetere il CV e non parlare di quanto il lavoro serve a te: parla di cosa porti tu a loro, in meno di un minuto.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-should-we-hire-you/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-should-we-hire-you/
 
 ## Cosa c'è dietro la domanda
 

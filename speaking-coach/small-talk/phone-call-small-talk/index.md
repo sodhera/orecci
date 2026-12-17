@@ -2,7 +2,7 @@
 
 On a phone call, keep the opening small talk short, about 30 to 60 seconds for work calls, and make your voice do the work your face would: sound warm, say their name, and react out loud ("Oh, nice!") so they know you're listening. Pause a beat longer than you would in person before speaking to avoid talking over each other, then signal the move to business: "So, I wanted to talk about…"
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/phone-call-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/phone-call-small-talk/
 
 ## What's different on the phone
 

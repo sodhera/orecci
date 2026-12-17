@@ -2,7 +2,7 @@
 
 Introduce yourself in about 10 seconds using three parts: your name, your role or connection to the room, and a hook, meaning one detail that's relevant here and easy to remember. For example: 'I'm Maya, I run payroll in the Leeds office, and I'm here because the new system lands on my desk in March.'
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-introduce-yourself/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-introduce-yourself/
 
 ## The 10-second formula: name, role, hook
 

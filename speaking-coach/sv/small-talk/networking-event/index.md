@@ -2,7 +2,7 @@
 
 Sätt ett litet mål, som tre riktiga samtal, och kom tidigt medan grupperna fortfarande bildas. Gå först fram till dem som står ensamma, börja prata om själva träffen och svara på ”Vad jobbar du med?” med en mening plus en detalj de kan fråga om. Byt kontaktuppgifter bara när ni har ett skäl att höras igen, och gå sedan vidare artigt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/networking-event/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/networking-event/
 
 ## Byt mål
 

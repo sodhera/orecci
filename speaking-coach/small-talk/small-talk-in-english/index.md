@@ -2,7 +2,7 @@
 
 Small talk in English follows a small set of patterns: a greeting question that isn't a real question ("How are you?"), a light topic, a follow-up and a friendly exit. Learn a few phrases for each part, plus lines that buy you time or ask someone to repeat. Speak a little slower, not faster, and don't worry about perfect grammar: people care far more about friendliness than accuracy.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-in-english/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-in-english/
 
 ## Small talk is a pattern, not a test
 

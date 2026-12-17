@@ -2,7 +2,7 @@
 
 Expliquez votre méthode en une ou deux phrases (par exemple trier selon l'urgence et l'impact, chaque matin), puis montrez-la en action sur une semaine chargée réelle : ce qui est arrivé, ce que vous avez fait en premier, ce que vous avez reporté ou délégué, et qui vous avez prévenu. Terminez par le résultat.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/
 
 ## Ce que la question teste
 

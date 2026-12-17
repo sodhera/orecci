@@ -2,7 +2,7 @@
 
 Share one specific thing about you that your resume can't show, such as a side project, a responsibility you carried, or how you learned a skill, and tell it as a short story with a concrete detail. Then link it in one sentence to why you'd be good in this job. Keep it to about a minute and avoid anything too private.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-something-not-on-your-resume/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-something-not-on-your-resume/
 
 ## What the interviewer wants to find out
 

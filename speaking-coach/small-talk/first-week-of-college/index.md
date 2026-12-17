@@ -2,7 +2,7 @@
 
 In your first week of college, almost everyone is new and looking for friends, so simple openers work: "Hi, I'm Sam. Which floor are you on?" or "What are you studying?" The key is to turn a chat into a small plan on the spot ("A few of us are getting dinner at six, want to come?") and to say yes to invitations. Friendships come from seeing the same people again, so pick a couple of places to keep showing up.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/first-week-of-college/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/first-week-of-college/
 
 ## The first week is the easiest time to meet people
 

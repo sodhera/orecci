@@ -2,7 +2,7 @@
 
 Bu soruda şirketi değil, işin kendisini anlat: bu rolün günlük işinde seni çeken bir iki şeyi söyle, geçmişinde bunu zaten sevdiğini gösteren bir örnek ver ve bu pozisyonda ne yapmak istediğinle bitir. “Kendimi geliştirmek istiyorum” yerine işin hangi parçasını sevdiğini adıyla söyle.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-do-you-want-this-job/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-do-you-want-this-job/
 
 ## Şirket mi, iş mi?
 

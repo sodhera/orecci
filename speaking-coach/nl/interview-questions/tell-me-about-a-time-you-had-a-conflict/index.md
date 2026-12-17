@@ -2,7 +2,7 @@
 
 Kies een echt meningsverschil over werk, niet over iemands karakter, en vertel het met STAR: de situatie, wat er op het spel stond, wat jij deed om het uit te praten en hoe het afliep, ook voor de samenwerking. Laat horen dat je de ander begreep. Rond af met wat je ervan leerde; dat is de R van STARR die veel Nederlandse interviewers verwachten.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Wat de interviewer wil horen
 

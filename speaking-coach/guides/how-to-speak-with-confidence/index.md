@@ -2,7 +2,7 @@
 
 You sound confident in everyday conversation when you speak at a volume people don't have to lean in for, finish your sentences with your voice going down, say your point without a pile of hedges in front of it, and are comfortable pausing. None of this needs you to feel confident first; the habits change how you sound, and how you feel follows.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-speak-with-confidence/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-speak-with-confidence/
 
 ## What "confident" actually sounds like
 

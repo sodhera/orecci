@@ -2,7 +2,7 @@
 
 Spiega in una frase cosa fai quando ricevi una critica (ascolti fino in fondo, fai domande per capire, chiedi tempo se serve) e poi racconta un episodio vero: la critica che hai ricevuto, cosa hai cambiato e cosa è migliorato. Non dire «accetto sempre le critiche»: senza un esempio non lo crede nessuno.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-do-you-handle-criticism/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-do-you-handle-criticism/
 
 ## Cosa c'è dietro
 

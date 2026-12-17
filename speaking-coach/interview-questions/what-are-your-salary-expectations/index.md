@@ -2,7 +2,7 @@
 
 Research the market rate for the role first, then give a range whose bottom is a number you'd genuinely accept, based on the job rather than your current pay. In an early screen you can ask for their budget or give a broad range; in later rounds, name a tighter range and say what it's based on.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-your-salary-expectations/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-your-salary-expectations/
 
 ## Why they ask
 

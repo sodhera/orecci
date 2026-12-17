@@ -2,7 +2,7 @@
 
 Pour remettre un prix, dites ce qu'il récompense, montrez pourquoi cette personne l'a mérité avec un ou deux exemples précis, puis annoncez son nom distinctement et lancez les applaudissements. Une minute à une minute et demie suffit. Si c'est une surprise, gardez le nom pour la toute fin.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/award-presentation-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/speeches/award-presentation-speech/
 
 ## Votre rôle : que ce moment soit le sien
 

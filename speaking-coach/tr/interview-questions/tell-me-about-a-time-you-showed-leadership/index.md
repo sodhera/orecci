@@ -2,7 +2,7 @@
 
 Kimse istemeden bir grubu ileri taşıdığın bir anı seç: kimsenin sahiplenmediği bir şeyi gördün, bir yön önerdin, insanları buna ikna ettin ve sonuç iyileşti. Bunu STAR yapısıyla yaklaşık 90 saniyede anlat; sürenin çoğunu insanları yanına almak için ne söylediğine ve ne yaptığına ayır, somut bir sonuçla bitir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Yönetici değilken liderlik ne demek
 

@@ -2,7 +2,7 @@
 
 Rozmowa toczy się dalej, gdy z każdej odpowiedzi wyciągasz jeden szczegół i o niego dopytujesz albo dokładasz do niego coś od siebie. Zadawaj pytania otwarte („jak”, „co”, „dlaczego”), nie zamknięte, i nie bój się trzech sekund ciszy, bo to normalna pauza, a nie porażka. Gdy wątek naprawdę się wyczerpie, wróć do czegoś, co padło wcześniej.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/
 
 ## Szukaj nitki w każdej odpowiedzi
 

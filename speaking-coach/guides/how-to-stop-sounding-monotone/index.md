@@ -2,7 +2,7 @@
 
 To stop sounding monotone, vary three things on purpose: pitch (go up and down on the words that matter), pace (slow down for key points, speed up for background) and volume (louder or quieter for emphasis). Mark your key words before you speak, drill them out loud, and record yourself, because most people sound flatter than they think.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-stop-sounding-monotone/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-stop-sounding-monotone/
 
 ## Why voices go flat
 

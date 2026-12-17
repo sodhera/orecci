@@ -2,7 +2,7 @@
 
 Busca la combinación de experiencias, habilidades o conocimientos que tienes tú y que pocos candidatos para ese puesto tendrán, como un sector anterior más una habilidad técnica o un idioma. Nómbrala en una frase, da un ejemplo de cuándo esa mezcla te sirvió y explica para qué le sirve al puesto. Evita rasgos de personalidad que todo el mundo dice tener.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-makes-you-unique/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-makes-you-unique/
 
 ## Por qué un rasgo de personalidad no basta
 

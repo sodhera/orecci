@@ -2,7 +2,7 @@
 
 If you forget someone's name, the simplest fix is a short, honest admission: "I'm so sorry, I've just blanked on your name." Say it early and lightly, then use their name straight away. If you'd rather not admit it, introduce them to someone else so they say their own name, or ask for their contact details. Everyone forgets names; the awkward part is pretending for too long.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/forgot-someones-name/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/forgot-someones-name/
 
 ## The honest way is usually best
 

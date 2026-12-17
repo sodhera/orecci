@@ -2,7 +2,7 @@
 
 Responde a «¿Por qué deberíamos contratarte?» uniendo las dos cosas que más necesita el puesto con una prueba breve de que ya las has hecho, y cierra diciendo qué harías con ellas en los primeros meses. Habla de lo que necesita la empresa, no de lo que el trabajo haría por ti, y no repitas tu CV.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-should-we-hire-you/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-should-we-hire-you/
 
 ## Qué te están pidiendo
 

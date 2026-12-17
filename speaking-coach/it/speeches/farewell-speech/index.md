@@ -2,7 +2,7 @@
 
 Il saluto ai colleghi quando cambi lavoro dura meno di 3 minuti e fa quattro cose: ringrazia per il momento, ricorda una cosa vissuta insieme, ringrazia una o due persone per nome e dice come restare in contatto. Non spiegare perché te ne vai, non parlare del nuovo stipendio e non criticare nessuno: l'ultimo ricordo che lasci è quello che resta.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/farewell-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/farewell-speech/
 
 ## Il contesto: l'aperitivo, la torta, la stanza delle riunioni
 

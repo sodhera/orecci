@@ -2,7 +2,7 @@
 
 Pindutin ang Simulan magsalita, magsalita nang isang minuto tungkol sa kahit ano, tapos pindutin ang Itigil: ipapakita ng counter kung ilang filler words ang nagamit mo at ima-highlight ang bawat isa sa transcript. Puwede ka ring mag-paste ng transcript. Gumagana ito sa browser mo at walang sign-up.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/filler-word-counter/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/filler-word-counter/
 
 ## Paano gamitin
 

@@ -2,7 +2,7 @@
 
 School counselor interviews focus on four situations: what you do when a student tells you something serious, how you guide students toward college or careers, how you explain the limits of confidentiality, and how you handle a parent who disagrees with you. Answer each with your steps in order, the words you'd actually say to the student or parent, and how you'd follow your school's procedures.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/school-counselor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/school-counselor/
 
 ## What the panel needs to trust
 

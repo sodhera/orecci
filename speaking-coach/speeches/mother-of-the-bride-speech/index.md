@@ -2,7 +2,7 @@
 
 A mother of the bride speech is usually 2 to 4 minutes: thank everyone for coming, share one or two warm memories of your daughter, welcome her partner and their family by name, and finish with a short toast. If the father of the bride is also speaking, agree beforehand who covers the welcome and thanks, so you can spend your time on your daughter and the new family.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/mother-of-the-bride-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/mother-of-the-bride-speech/
 
 ## Where the mother of the bride fits
 

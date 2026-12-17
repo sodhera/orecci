@@ -2,7 +2,7 @@
 
 It depends on why you're looking. For another AI language course, Speak is the closest match; for open English conversation, Loora. For pronunciation scores, ELSA Speak; for IELTS speaking, Stimuler. If you already speak the language and want to rehearse real situations like interviews, presentations or meeting people, Speaking Coach plays the other person and never rates your accent. For a person, Cambly.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/compare/praktika-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/compare/praktika-alternatives/
 
 ## What Praktika is, as of November 2026
 

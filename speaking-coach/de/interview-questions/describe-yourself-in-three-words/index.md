@@ -2,7 +2,7 @@
 
 Wähl drei Wörter, die zur Stelle passen und unterschiedliche Seiten von dir zeigen, zum Beispiel eins zur Arbeitsweise, eins zum Umgang mit Menschen und eins zur Haltung. Sag die drei Wörter zuerst, ohne Umschweife, und belege danach jedes in einem Satz.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/describe-yourself-in-three-words/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/describe-yourself-in-three-words/
 
 ## Warum die Frage so knapp ist
 

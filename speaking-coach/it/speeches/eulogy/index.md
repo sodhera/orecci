@@ -2,7 +2,7 @@
 
 Un elogio funebre dura di solito 3–5 minuti, o meno se lo leggi in chiesa alla fine della messa: chiedi prima al sacerdote o al celebrante quanto tempo hai. Segui quattro passi: chi era per te, due o tre ricordi concreti che mostrano com'era, cosa lascia a chi resta e un saluto finale rivolto a lei o a lui. Scrivilo per intero, stampalo in grande e provalo ad alta voce finché le frasi più difficili diventano familiari.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/eulogy/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/eulogy/
 
 ## Prima di tutto: dove e quando parlerai
 

@@ -2,7 +2,7 @@
 
 Nazwij dwa, trzy warunki, w których naprawdę pracujesz najlepiej, na przykład jasne cele, szybką informację zwrotną albo czas na pracę w skupieniu przeplatany współpracą, i poprzyj jeden z nich krótkim przykładem. Wybierz te, które ta firma faktycznie oferuje, na podstawie ogłoszenia i tego, co usłyszałeś na rozmowie, i dodaj, że potrafisz się dostosować, gdy warunki są inne.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-is-your-ideal-work-environment/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-is-your-ideal-work-environment/
 
 ## O co naprawdę pyta rekruter
 

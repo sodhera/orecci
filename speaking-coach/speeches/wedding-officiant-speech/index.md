@@ -2,7 +2,7 @@
 
 A wedding officiant says, in order: a welcome, the couple's story, the declaration of intent ("Do you take...?"), the vows in short repeat-after-me phrases, the ring exchange wording, the pronouncement, "You may kiss" and the presentation of the couple. A short ceremony takes about 5 minutes. A personal one with a story and a reading takes 15 to 25 minutes, and the officiant speaks for about half of that.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/speeches/wedding-officiant-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/speeches/wedding-officiant-speech/
 
 Asked to officiate a wedding? Start with the full script below: replace everything in [square brackets], time it out loud and send it to the couple. It is example wording that works for any couple, with no religious content.
 

@@ -2,7 +2,7 @@
 
 Choose a real situation where doing the right thing had a cost, such as pressure from a manager, a customer or a friend, but where you acted well and nobody's privacy is at risk. Tell it in STAR form, spending most of the time on how you weighed the options and what you actually did. End with the outcome and the principle you'd apply again.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-faced-an-ethical-dilemma/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-faced-an-ethical-dilemma/
 
 ## What the interviewer is listening for
 

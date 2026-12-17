@@ -2,7 +2,7 @@
 
 A product demo stays interesting when it follows one realistic user through one job they care about, showing the outcome first and only the clicks needed to get there. Plan three to five 'wow moments' tied to problems the customer told you about, narrate what matters rather than every click, check in after each one, and have a recorded or screenshot backup ready for when the live demo breaks.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/product-demo/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/product-demo/
 
 ## Why demos get boring
 

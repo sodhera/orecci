@@ -2,7 +2,7 @@
 
 Eleştiriyi nasıl karşıladığını tek cümleyle söyle, sonra bunu gerçek bir örnekle kanıtla: aldığın eleştiri, o anki tepkin, yaptığın somut değişiklik ve neyin düzeldiği. Biraz canını sıkmış ama haklı bir eleştiri seç; eleştiren kişiyi suçlamadan, sakin ve olgun bir tonla anlat.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-do-you-handle-criticism/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-do-you-handle-criticism/
 
 ## Mülakatçı ne duymak istiyor
 

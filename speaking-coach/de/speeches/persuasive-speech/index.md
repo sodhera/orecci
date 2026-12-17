@@ -2,7 +2,7 @@
 
 Eine Überzeugungsrede braucht eine klare These, zwei bis drei Argumente, die jeweils aus Behauptung, Begründung und Beispiel bestehen, eine kurze Antwort auf das stärkste Gegenargument und am Ende einen konkreten Appell: Was soll das Publikum tun oder denken? Der Fünfsatz gibt dir dafür das Gerüst. Für 3 bis 5 Minuten reichen 400 bis 700 Wörter.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/persuasive-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/persuasive-speech/
 
 ## Der Fünfsatz als Gerüst
 

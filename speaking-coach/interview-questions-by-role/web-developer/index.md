@@ -2,7 +2,7 @@
 
 Web developer interviews, especially at agencies and small companies, ask you to walk through a site you built, explain how you made it fast and accessible, describe handling a client's late change requests, and explain a technical idea to someone who isn't a developer. Answer with what the site was for, the decisions you made, and numbers you measured.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/web-developer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/web-developer/
 
 ## Who is interviewing you changes the answer
 

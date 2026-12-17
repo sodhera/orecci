@@ -2,7 +2,7 @@
 
 Real estate agent and brokerage interviews ask how you'll generate leads, what happened when a deal fell through, how you negotiate for a client, and whether you're ready for commission-only income. Answer with a weekly lead plan with numbers, a lost deal you learned from, a negotiation where you got your client something besides price, and a realistic budget for your first months.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/real-estate-agent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/real-estate-agent/
 
 ## What the broker is listening for
 

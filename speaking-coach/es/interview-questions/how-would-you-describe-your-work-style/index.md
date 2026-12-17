@@ -2,7 +2,7 @@
 
 Elige dos rasgos de cómo trabajas que encajen con el puesto (por ejemplo, planificas por adelantado y avisas pronto cuando algo se tuerce), explica cómo se ven en un día normal y da un ejemplo breve. Termina diciendo cómo te adaptas cuando la situación pide lo contrario: demuestra que conoces tu estilo y que no es rígido.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-would-you-describe-your-work-style/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-would-you-describe-your-work-style/
 
 ## Qué quieren saber
 

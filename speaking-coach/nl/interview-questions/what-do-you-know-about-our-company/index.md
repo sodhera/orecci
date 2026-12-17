@@ -2,7 +2,7 @@
 
 Noem drie dingen die je echt hebt uitgezocht: wat de organisatie doet en voor wie, iets wat er nu speelt, en waarom dat jou aanspreekt. Koppel het aan de functie en sluit eventueel af met een vraag. Na een uur gericht zoeken kun je dat in 45 seconden zeggen, zonder de homepage op te dreunen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-do-you-know-about-our-company/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-do-you-know-about-our-company/
 
 ## Waarom ze dit vragen
 

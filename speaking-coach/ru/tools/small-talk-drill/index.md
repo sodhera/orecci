@@ -2,7 +2,7 @@
 
 Прочитайте фразу, с которой к вам обратился незнакомец, ответьте вслух, как будто он стоит рядом, и нажмите «Стоп». Хороший ответ в светской беседе состоит из трёх частей: короткий ответ, маленькая деталь о себе и встречный вопрос. Так собеседнику есть за что зацепиться.
 
-Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ru/tools/small-talk-drill/
+Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/ru/tools/small-talk-drill/
 
 ## Как тренироваться
 

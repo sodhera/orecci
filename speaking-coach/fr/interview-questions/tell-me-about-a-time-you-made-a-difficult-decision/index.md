@@ -2,7 +2,7 @@
 
 Choisissez une décision qui vous revenait, où chaque option avait un vrai coût et où vous n'aviez pas toutes les informations. Dites quelles étaient les options, ce que vous saviez et ce que vous ignoriez, comment vous avez tranché et ce qui s'est passé. Assumez ensuite le résultat, y compris ce qui a mal tourné : le recruteur juge votre raisonnement dans l'incertitude, pas votre chance.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Ce qui rend une décision « difficile » aux yeux du recruteur
 

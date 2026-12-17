@@ -2,7 +2,7 @@
 
 Pick one time you tried a new idea or approach because the usual way wasn't working, not a time you were artistic. Say what the old way was costing, what you tried instead and why, how you tested it, and the measured difference it made. Creativity in an interview means a useful idea you put into practice, so the result matters as much as the idea.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-were-creative/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-were-creative/
 
 ## What "creative" means to an interviewer
 

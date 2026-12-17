@@ -2,7 +2,7 @@
 
 The Ice Breaker is your first prepared Toastmasters speech: 4 to 6 minutes introducing yourself to the club. Don't tell your whole life story. Pick one theme, tell two or three stories that show it, and end by connecting it to why you joined. About 500 to 750 words fits the time.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/icebreaker-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/icebreaker-speech/
 
 ## What the Ice Breaker is
 

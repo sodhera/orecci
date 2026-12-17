@@ -2,7 +2,7 @@
 
 Racontez un vrai échec dont vous étiez responsable, de taille moyenne : un projet qui n'a pas abouti, un objectif manqué, un concours raté. Dites-le sans détour, expliquez en une phrase pourquoi c'est arrivé, puis passez l'essentiel du temps sur ce que vous avez changé depuis, avec la preuve que ça marche.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-failed/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Pourquoi on vous pose cette question
 

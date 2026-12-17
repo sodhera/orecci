@@ -2,7 +2,7 @@
 
 Dê uma resposta específica, a partir do seu aviso prévio: "Preciso cumprir 30 dias de aviso, então conseguiria começar na segunda, dia 3." Se quiser uma pausa curta entre os empregos, inclua na mesma frase, como plano, e não como pedido de permissão. Mostre que está animado, mas não se ofereça para sair sem cumprir o aviso, porque isso mostra como você trataria a empresa nova.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/when-can-you-start/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/when-can-you-start/
 
 ## O que a pergunta quer dizer
 

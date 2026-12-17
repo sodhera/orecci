@@ -2,7 +2,7 @@
 
 Säg ärligt vilken typ av situation som brukar stressa dig, beskriv konkret vad du gör då och ge ett kort exempel från jobbet där det fungerade. Visa att du känner igen stress och hanterar den, inte att du aldrig blir stressad. 45–75 sekunder är lagom.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-do-you-handle-stress-and-pressure/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Vad frågan handlar om
 

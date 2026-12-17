@@ -2,7 +2,7 @@
 
 Chaque consigne vous place au milieu d'une conversation : relancer avec une question, partager quelque chose de vous ou prendre congé poliment. Vous répondez à voix haute, puis l'outil affiche vos mots de remplissage, vos longs silences, votre débit et la transcription, pour vérifier que votre réponse fait avancer l'échange.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/conversation-drill/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/conversation-drill/
 
 ## Comment l'utiliser
 

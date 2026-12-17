@@ -2,7 +2,7 @@
 
 Prepare for an internal interview as seriously as an external one: the panel may know your name but not your work, so bring full examples with results. Use what you know from inside, such as the team's projects, tools and problems, to show you understand the new role, tell your current manager before they hear it elsewhere, and answer 'why move?' with what draws you to the new team, not what pushes you from the old one.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/internal-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/internal-interview/
 
 ## The two traps of an internal interview
 

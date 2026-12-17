@@ -2,7 +2,7 @@
 
 Hoş geldiniz konuşması salonu selamlar, herkesin neden orada olduğunu söyler, insanların bilmesi gereken pratik bilgileri verir ve sözü ilk konuşmacıya ya da ilk etkinliğe bırakır. Çoğu etkinlik için iki ile dört dakika yeterlidir. Uzun bir isim listesine teşekkürle değil, selamla ve etkinliğin amacıyla başla.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/welcome-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/welcome-speech/
 
 ## Açılış konuşmasının işi
 

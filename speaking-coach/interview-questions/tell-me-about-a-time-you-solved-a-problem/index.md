@@ -2,7 +2,7 @@
 
 Choose a problem where the cause wasn't obvious, then walk the interviewer through your thinking: what you noticed, what you suspected first, how you tested it, what you ruled out, and the fix that worked. End with the result and what you changed so it wouldn't happen again. The reasoning is the answer; the fix is only the last line.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-solved-a-problem/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-solved-a-problem/
 
 ## Why the reasoning matters more than the fix
 

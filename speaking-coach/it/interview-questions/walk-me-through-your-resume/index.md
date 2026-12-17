@@ -2,7 +2,7 @@
 
 Racconta il CV in ordine cronologico, dal punto di partenza a oggi, in meno di due minuti: per ogni tappa una o due frasi su cosa facevi e un risultato, e soprattutto il motivo di ogni passaggio. Non leggere il CV riga per riga: spiega il filo che unisce le tappe e chiudi con il ruolo per cui sei lì.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/walk-me-through-your-resume/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/walk-me-through-your-resume/
 
 ## In cosa è diversa da «Mi parli di sé»
 

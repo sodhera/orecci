@@ -2,7 +2,7 @@
 
 اختر سؤالًا من 12 سؤالًا شائعًا في المقابلات، واضغط «ابدأ الكلام»، وأجب بصوت عالٍ كأن المحاور يجلس أمامك. عند الإيقاف سترى عدد كلماتك في الدقيقة، وكلمات الحشو، والوقفات الطويلة، ونص إجابتك، فتعيد الإجابة وتقارن بين المحاولتين.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/interview-answer-review/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/interview-answer-review/
 
 ## طريقة الاستخدام
 

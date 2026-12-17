@@ -2,7 +2,7 @@
 
 Wybierz sytuację, w której powiedziałeś koledze albo osobie z twojego zespołu coś, czego nie chciała usłyszeć, w ważnej sprawie zawodowej. Powiedz, dlaczego nie mogłeś tego zostawić, jak się przygotowałeś, jakich słów dokładnie użyłeś (konkretne zachowanie, jego skutek i pytanie), jak ta osoba zareagowała i co się potem zmieniło. To, że przytaczasz własne słowa, sprawia, że odpowiedź brzmi wiarygodnie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Co sprawdza rekruter
 

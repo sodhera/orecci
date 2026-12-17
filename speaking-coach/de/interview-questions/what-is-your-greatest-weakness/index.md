@@ -2,7 +2,7 @@
 
 Nenn eine echte Schwäche, die für die Stelle nicht zentral ist, beschreib in einem Satz, woran man sie merkt, und erzähl dann ausführlicher, was du konkret dagegen tust und was sich schon verbessert hat. Verzichte auf getarnte Stärken wie „Ich bin zu perfektionistisch“; die erkennt jeder Personaler sofort.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-is-your-greatest-weakness/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-is-your-greatest-weakness/
 
 ## Warum die Frage gestellt wird
 

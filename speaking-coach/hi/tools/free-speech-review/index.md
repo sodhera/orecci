@@ -2,7 +2,7 @@
 
 बोलना शुरू करें दबाइए, अपनी स्पीच या प्रेज़ेंटेशन का एक हिस्सा बोलिए और रोकें दबाइए: आपको शब्द प्रति मिनट, कितने फ़िलर वर्ड, कितने लंबे ठहराव और हर फ़िलर पर निशान लगा ट्रांसक्रिप्ट दिखेगा। यह ब्राउज़र में चलता है, साइन-अप नहीं माँगता, और यह AI फ़ीडबैक नहीं है: यह नापता है, राय नहीं देता।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/free-speech-review/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/free-speech-review/
 
 ## इस्तेमाल कैसे करें
 

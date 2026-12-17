@@ -2,7 +2,7 @@
 
 Lee la frase que te dice un desconocido, pulsa Empezar a hablar y respóndela en voz alta en 10 a 20 segundos: contesta, añade un detalle tuyo y devuelve una pregunta. Al parar verás tu ritmo, tus muletillas y la transcripción, y podrás pasar a otra frase.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/small-talk-drill/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/small-talk-drill/
 
 ## Cómo usar el ejercicio
 

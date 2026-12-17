@@ -2,7 +2,7 @@
 
 Na event networkingowy idź z małym celem: trzy prawdziwe rozmowy, a nie trzydzieści wizytówek. Przyjdź wcześnie, stań przy kawie, zagaduj o prelekcję albo sam event i przygotuj zdanie o tym, czym się zajmujesz, na 10 sekund. Wymień się kontaktem tylko z tymi, z którymi rozmowa się kleiła, i napisz do nich w ciągu dwóch dni.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/networking-event/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/networking-event/
 
 ## Zmień cel, a zmieni się cały wieczór
 

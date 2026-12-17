@@ -2,7 +2,7 @@
 
 Scegli un solo risultato che c'entra con il lavoro per cui ti candidi, spiega in poche frasi da dove partivi e cosa hai fatto tu, e misuralo con un numero vero: tempo, soldi, persone, errori. Se sei al primo lavoro, va benissimo un risultato da tesi, tirocinio, lavoro stagionale o volontariato.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-is-your-greatest-achievement/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-is-your-greatest-achievement/
 
 ## Cosa misura questa domanda
 

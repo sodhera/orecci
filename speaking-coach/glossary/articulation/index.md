@@ -2,7 +2,7 @@
 
 Articulation is how clearly you form the sounds of words with your lips, tongue, teeth and jaw, especially consonants and word endings. Clear articulation keeps "next Tuesday" as two distinct words; slurred articulation runs them into "nexTuesday". When you speak to a group or on a call, it decides whether people catch your names, numbers and key words the first time, and it is about clarity, not accent.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/articulation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/articulation/
 
 ## Meaning
 

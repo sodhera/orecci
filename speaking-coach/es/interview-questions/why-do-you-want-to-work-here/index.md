@@ -2,7 +2,7 @@
 
 Da una o dos razones que solo valgan para esta empresa, sacadas de lo que has investigado sobre su producto, sus clientes o su forma de trabajar, y únelas con algo que tú ya haces o quieres hacer. Evita los elogios que valen para cualquiera, como «es una empresa líder» o «tiene buen ambiente».
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-do-you-want-to-work-here/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-do-you-want-to-work-here/
 
 ## Qué te están preguntando
 

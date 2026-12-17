@@ -2,7 +2,7 @@
 
 Tick that it's your own voice, press start and give your speech, toast or talk out loud (up to 3 minutes). You get free AI feedback that quotes your words: one thing to keep, one change and one sentence said more clearly, plus your pace in words per minute, filler words and long pauses. English only, two free reviews a day, no sign-up. Below it, a second checker runs entirely in your browser and works in 20 languages.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/tools/free-speech-review/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/tools/free-speech-review/
 
 ## How to use it
 

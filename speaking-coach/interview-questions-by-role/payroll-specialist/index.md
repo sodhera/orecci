@@ -2,7 +2,7 @@
 
 Payroll interviews ask about a payroll error you fixed, how you keep pay data confidential, how you track tax filing and deposit deadlines, and how you handle an employee who is upset about their pay. Answer with how you found the error, how fast the employee was paid correctly, and the check you added so it couldn't happen again.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/payroll-specialist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/payroll-specialist/
 
 ## What the interviewer is listening for
 

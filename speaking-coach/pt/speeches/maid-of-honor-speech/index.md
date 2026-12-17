@@ -2,7 +2,7 @@
 
 O discurso da madrinha funciona melhor curto, de 2 a 4 minutos: abra dizendo quem você é para a noiva, conte uma única história que mostre quem ela é, vire para o casal e fale com os dois diretamente, e termine chamando todo mundo para o brinde. Uma história bem contada emociona mais que uma lista de qualidades.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/maid-of-honor-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/maid-of-honor-speech/
 
 ## O que o salão espera de você
 

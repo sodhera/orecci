@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## हम कौन हैं
 
-Speaking Coach को Sodhera Intelligence Private Limited बनाती है, जो कुछ और ऐप भी पब्लिश करती है; उनकी लिस्ट [apps.sodhera.com](/) पर है। ऐप [App Store](https://apps.apple.com/app/id6767124039) और [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) पर है, और ChatGPT के अंदर एक फ़्री वॉइस रिव्यू के रूप में भी।
+Speaking Coach को Sodhera Intelligence Private Limited बनाती है, जो कुछ और ऐप भी पब्लिश करती है; उनकी लिस्ट [orecci.com](/) पर है। ऐप [App Store](https://apps.apple.com/app/id6767124039) और [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) पर है, और ChatGPT के अंदर एक फ़्री वॉइस रिव्यू के रूप में भी।
 
 ## हिंदी में Speaking Coach
 

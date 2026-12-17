@@ -2,7 +2,7 @@
 
 An anecdote is a short, true account of one small incident, told to make a point concrete, human or funny. In a speech, an interview or a conversation it usually runs 20 to 60 seconds, covers a single moment and ends on one clear point. It is shorter than a full story, which has a longer arc of problem, turning point and change.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/anecdote/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/anecdote/
 
 ## What anecdote means
 

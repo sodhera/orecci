@@ -2,7 +2,7 @@
 
 Cybersecurity analyst interviews ask you to walk through an incident step by step, respond to a reported phishing email, explain a risk to a non-technical executive, and show how you keep up with new threats. Answer with a clear sequence of what you check and why, what you contain first, and the business impact in plain words.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/cybersecurity-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/cybersecurity-analyst/
 
 ## What security interviewers are scoring
 

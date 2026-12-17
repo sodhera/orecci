@@ -2,7 +2,7 @@
 
 Speaking Coach ti aiuta a provare ad alta voce le conversazioni che contano, prima che succedano. Qui trovi guide gratuite sulle domande più comuni ai colloqui, sui discorsi e sulle conversazioni di tutti i giorni, strumenti gratuiti per misurare velocità e intercalari, e l'app Speaking Coach, in cui un partner IA fa la parte dell'altro e ti mostra una cosa da cambiare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/
 
 ## Allenati a voce, non nella tua testa
 

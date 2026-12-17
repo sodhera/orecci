@@ -2,7 +2,7 @@
 
 Elige un solo logro, reciente y relacionado con lo que hará en el puesto, y cuéntalo en este orden: qué había que conseguir, qué hiciste tú y qué cambió, con una cifra. Si tienes poca experiencia laboral, vale un logro de tus estudios, unas prácticas, un voluntariado o un trabajo de verano, siempre que muestre algo que el puesto necesita.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-is-your-greatest-achievement/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-is-your-greatest-achievement/
 
 ## Qué buscan con esta pregunta
 

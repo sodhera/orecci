@@ -2,7 +2,7 @@
 
 Plan on about one to three minutes of small talk before a sales or client call, then less if they're clearly busy and more if they lead it. Open with something specific to them, not the weather, and move to business with a clear bridge line that confirms the time and the agenda. Let the client set the length; your job is to notice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/sales-call-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/sales-call-small-talk/
 
 ## How long to chat
 

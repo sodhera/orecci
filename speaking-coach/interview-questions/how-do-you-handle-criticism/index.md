@@ -2,7 +2,7 @@
 
 Say how you take criticism in one sentence, then prove it with one real example: the feedback you got, how you reacted in the moment, the specific change you made, and what improved. Pick feedback that stung a little but was fair, and keep the tone calm and matter-of-fact, without blaming the person who gave it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-handle-criticism/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-handle-criticism/
 
 ## What the interviewer wants to hear
 

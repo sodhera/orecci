@@ -2,7 +2,7 @@
 
 Stell dich am ersten Arbeitstag in drei Teilen vor: Name und Rolle, woher du kommst, und ein kleines persönliches Detail. „Hallo, ich bin Lea, ich bin die neue Werkstudentin im Marketing. Vorher war ich in Mannheim an der Uni, und ich bin gerade erst nach Köln gezogen.“ Dann stell Fragen, merk dir Namen und sag Ja, wenn dich jemand zum Mittagessen mitnimmt.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/first-day-at-work/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/first-day-at-work/
 
 ## Die Vorstellung in 20 Sekunden
 

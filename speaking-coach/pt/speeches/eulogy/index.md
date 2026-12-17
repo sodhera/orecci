@@ -2,7 +2,7 @@
 
 Uma homenagem de despedida dura de 3 a 5 minutos e segue uma linha simples: diga quem você era para a pessoa, escolha uma ou duas lembranças que mostrem quem ela foi, diga o que ela deixou em vocês e termine se despedindo diretamente dela. Escreva em letra grande, marque onde respirar e combine com alguém próximo para terminar a leitura se você não conseguir.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/eulogy/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/eulogy/
 
 ## Onde e quando a homenagem acontece
 

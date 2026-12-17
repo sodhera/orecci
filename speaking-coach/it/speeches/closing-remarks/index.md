@@ -2,7 +2,7 @@
 
 Un discorso di chiusura dura da due a cinque minuti: riprendi due o tre momenti dell'evento, ringrazia relatori, organizzatori, sponsor e pubblico, di' cosa succede adesso e chiudi con un'ultima frase chiara. Non riassumere tutti gli interventi: scegli i momenti che la gente racconterà uscendo.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/speeches/closing-remarks/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/speeches/closing-remarks/
 
 ## A cosa serve il discorso di chiusura
 

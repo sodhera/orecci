@@ -2,7 +2,7 @@
 
 Ledarskap betyder inte att du hade en titel. Välj en situation där du tog initiativ, fick andra med dig och nådde ett resultat: att du organiserade arbetet när chefen var borta, introducerade nya kollegor eller drev ett projekt i en förening. Berätta med STAR och lägg mest tid på hur du fick med dig de andra.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Vad de menar med ledarskap
 

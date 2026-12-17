@@ -2,7 +2,7 @@
 
 Vet tech and vet assistant interviews check three things: that you keep people and animals safe when an animal is scared or aggressive, that you can stay kind and steady with grieving owners, and that you can keep a busy clinic moving without cutting corners. Answer with a real patient, say exactly what you did with your hands and your words, and end with how it turned out.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/veterinary-technician/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/veterinary-technician/
 
 ## What a clinic is really hiring for
 

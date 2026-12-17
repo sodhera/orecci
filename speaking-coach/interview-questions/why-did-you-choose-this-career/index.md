@@ -2,7 +2,7 @@
 
 Tell a short, true origin story in four beats: the moment you first got interested, how you tested that interest, what keeps you in the field now, and where you want to take it next. Keep it to about a minute, make the first moment specific, and end on the future, so the story points toward this job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-did-you-choose-this-career/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-did-you-choose-this-career/
 
 ## What the interviewer is really asking
 

@@ -2,7 +2,7 @@
 
 En una primera cita habla de lo que a la otra persona le entusiasma, de planes, comida, viajes y pequeñas historias, no de su currículum. Cambia las preguntas de ficha («¿A qué te dedicas?») por preguntas que piden una historia («¿Qué es lo mejor de tu trabajo?»), cuenta algo tuyo después de cada respuesta para que no parezca un interrogatorio y deja para más adelante las exparejas, el dinero y la política.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/first-date-conversation/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/first-date-conversation/
 
 ## Los primeros cinco minutos
 

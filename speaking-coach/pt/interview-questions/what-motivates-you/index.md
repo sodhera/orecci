@@ -2,7 +2,7 @@
 
 Escolha uma motivação verdadeira que o próprio trabalho oferece, como resolver o problema do cliente, ver um paciente melhorar ou bater uma meta difícil, e prove com uma situação em que ela te fez ir além. Evite motivações que a vaga não entrega ou que soam só como interesse no pacote, como salário, home office ou estabilidade.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-motivates-you/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-motivates-you/
 
 ## Por que essa pergunta importa
 

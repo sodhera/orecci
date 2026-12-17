@@ -2,7 +2,7 @@
 
 For a hard conversation coming up this week, use an app where the AI plays the other person out loud and pushes back. Speaking Coach has ready scenes for asking for a raise, giving tough feedback, saying no, setting a boundary and delivering bad news, in 20 languages. iGrow covers salary talks and feedback in English, with 3 free conversations. Persway focuses on persuasion and negotiation, and Yoodli suits companies training managers.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-ai-role-play-apps-for-difficult-conversations/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-ai-role-play-apps-for-difficult-conversations/
 
 ## Why rehearse a conversation at all
 

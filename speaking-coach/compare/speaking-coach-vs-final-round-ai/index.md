@@ -2,7 +2,7 @@
 
 They answer different questions. Final Round AI, as of October 2026, is built around a live copilot that listens to your real interview and privately shows suggested answers; it also has practice interviews. Speaking Coach is only for practice: an AI interviewer who reads your CV and follows up, before the day. If you want to get better at interviews, practice. If you're considering a copilot, read the risks first.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-final-round-ai/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-final-round-ai/
 
 ## Two different jobs
 

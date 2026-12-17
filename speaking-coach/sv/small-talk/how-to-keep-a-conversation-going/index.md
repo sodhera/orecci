@@ -2,7 +2,7 @@
 
 Du håller igång ett samtal genom att lyssna efter trådar, alltså ord i den andras svar som du kan fråga vidare om, och genom att själv ge svar med något i i stället för ett ja eller nej. Blanda frågor med egna kommentarer, så att det inte blir ett förhör. Och låt en kort tystnad vara: tre sekunder känns långt för dig men inte för den andra.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/
 
 ## Lyssna efter trådar
 

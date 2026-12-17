@@ -2,7 +2,7 @@
 
 To present at school without notes, don't memorise a script: learn three or four key points in order, put one keyword or picture per slide as your prompt, and practice saying it out loud in different words each time. Memorise only your first and last sentences, look at your classmates rather than the teacher, and go slower than feels normal.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/school-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/school-presentation/
 
 ## Why reading your notes goes wrong
 

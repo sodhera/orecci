@@ -2,7 +2,7 @@
 
 A mock interview is a practice interview that copies a real one: someone plays the interviewer, asks the questions you're likely to get, follows up on your answers and gives you feedback afterwards. It matters because answers that sound fine in your head often run long or go vague once you say them out loud under pressure, and a mock interview shows you that before it counts.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/mock-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/mock-interview/
 
 ## Meaning
 

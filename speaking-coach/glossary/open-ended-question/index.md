@@ -2,7 +2,7 @@
 
 An open-ended question is one that can't be answered with yes, no or a single word: it invites the other person to explain, describe or tell a story. Open questions usually start with how, what, why or "tell me about", for example "What got you into teaching?" rather than "Do you like teaching?"
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/open-ended-question/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/open-ended-question/
 
 ## Closed versus open
 

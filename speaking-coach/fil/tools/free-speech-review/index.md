@@ -2,7 +2,7 @@
 
 Pindutin ang Simulan magsalita, sabihin nang malakas ang speech o talk mo, tapos pindutin ang Itigil. Makikita mo ang salita kada minuto, ang filler words mo gaya ng "ano" at "parang", ang mahahabang hinto at ang transcript. Sinusukat nito kung paano mo sinabi, hindi kung maganda ang laman.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/free-speech-review/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/free-speech-review/
 
 ## Paano gamitin
 

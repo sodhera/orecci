@@ -2,7 +2,7 @@
 
 Digite o número de palavras do seu texto para ver quanto tempo ele leva para ser falado, ou digite os minutos que você tem para ver quantas palavras cabem. A calculadora usa três ritmos: lento (110 palavras por minuto), médio (140) e rápido (170). Em ritmo médio, 5 minutos são cerca de 700 palavras.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/speech-length-calculator/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/speech-length-calculator/
 
 ## Tabela de referência
 

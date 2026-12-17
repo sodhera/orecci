@@ -2,7 +2,7 @@
 
 Een slotwoord duurt twee tot vijf minuten: noem twee of drie momenten van de dag, bedank sprekers, organisatie, sponsors en publiek, zeg wat er nu gebeurt en eindig met één duidelijke laatste zin. Vat niet elke sessie samen; kies de momenten waar mensen het straks bij de borrel nog over hebben.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/closing-remarks/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/speeches/closing-remarks/
 
 ## Waar een slotwoord voor is
 

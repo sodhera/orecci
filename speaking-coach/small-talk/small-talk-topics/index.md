@@ -2,7 +2,7 @@
 
 Safe small talk topics are things almost anyone can answer without risk: the place or event you're at, weekend plans, food, travel, work in general, hobbies, films and shows. Avoid politics, religion, money, health, weight and looks with people you don't know well. Use the weather to start, then move to plans or a story within a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-topics/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-topics/
 
 ## Topics that work almost anywhere
 

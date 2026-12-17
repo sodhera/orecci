@@ -2,7 +2,7 @@
 
 Describe your style in one plain sentence, such as 'I set clear goals and then give people room to decide how to reach them', then prove it with one real moment where you led that way and what happened. Add how you adjust your style for different people or situations. A label alone means nothing; the example is what convinces.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-leadership-style/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-leadership-style/
 
 ## What the interviewer is listening for
 

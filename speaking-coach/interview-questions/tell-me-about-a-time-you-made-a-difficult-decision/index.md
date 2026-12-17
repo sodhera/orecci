@@ -2,7 +2,7 @@
 
 Pick a decision that was yours to make, where every option had a real cost and you didn't have all the facts. Say what the options were, what you knew and didn't know, how you chose, and what happened. Then own the outcome, including any part that went badly. Interviewers are judging your reasoning under uncertainty, not whether you got lucky.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## What makes a decision "difficult" in the interviewer's eyes
 

@@ -2,7 +2,7 @@
 
 Donnez la raison de votre départ en une ou deux phrases neutres (fin de contrat, démission pour un projet, rupture conventionnelle, poste supprimé, déménagement), sans critiquer l'employeur. Ajoutez ce que vous en retirez, puis revenez à ce que vous cherchez maintenant. Toute la réponse tient en 30 secondes.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-did-you-leave-your-last-job/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-did-you-leave-your-last-job/
 
 ## Vous êtes déjà parti : ça change la réponse
 

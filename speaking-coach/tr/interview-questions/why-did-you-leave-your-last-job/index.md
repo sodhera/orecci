@@ -2,7 +2,7 @@
 
 Gerçek sebebi tek ve tarafsız bir cümleyle söyle, aradan zaman geçtiyse o sürede ne yaptığını ekle, sonra bu işin neden sana uyduğuna geç. “Sözleşmem bitti”, “… için istifa ettim”, “Şehir değiştirdik” gibi sade ifadeler kullan, eski işvereni asla eleştirme ve cevabın tamamını 30 saniyenin altında tut.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-did-you-leave-your-last-job/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-did-you-leave-your-last-job/
 
 ## Zaten ayrıldıysan soru neden farklı
 

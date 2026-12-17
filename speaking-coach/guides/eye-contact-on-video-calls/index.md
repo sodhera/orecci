@@ -2,7 +2,7 @@
 
 To make eye contact on a video call, look at the camera lens, not at the person's face on screen. Raise the camera to eye level, move the video window right under the lens, and put any notes beside it. Look into the camera when you speak, especially for key points, and at faces when you're listening.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/eye-contact-on-video-calls/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/eye-contact-on-video-calls/
 
 ## Why you look away even when you're looking at them
 

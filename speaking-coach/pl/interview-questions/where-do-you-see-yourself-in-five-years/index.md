@@ -2,7 +2,7 @@
 
 Pokaż kierunek, nie konkretne stanowisko: powiedz, w czym chcesz być za pięć lat dużo lepszy, jaką odpowiedzialność chcesz wtedy mieć i jak ta praca cię do tego prowadzi. Rekruter sprawdza, czy zostaniesz dłużej niż rok i czy twoje plany pasują do tego, co firma może dać.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/where-do-you-see-yourself-in-five-years/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Czego obawia się rekruter
 

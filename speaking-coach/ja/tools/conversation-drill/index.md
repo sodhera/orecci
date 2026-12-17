@@ -2,7 +2,7 @@
 
 各お題には、相手がいま言った一言と、あなたがすべきこと（掘り下げる質問をする、自分の話を少し足す、感じよく会話を切り上げる）が書かれています。声に出して返し、文字起こしを見て、お題どおりのことができたか確かめてください。ほとんどの会話は、この3つの動きで続いていきます。
 
-Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ja/tools/conversation-drill/
+Sodhera Intelligence の Speaking Coach チーム. 更新日 2026-10-22. Source: https://www.orecci.com/speaking-coach/ja/tools/conversation-drill/
 
 ## 練習のしかた
 

@@ -2,7 +2,7 @@
 
 Bu işin istediği bir beceriyi gösteren, senin payının net olduğu ve sonucunu ölçebildiğin bir başarı seç. Önce ne kadar zor olduğunu bir iki cümleyle göster, sonra ne yaptığını ve neyin değiştiğini anlat; ekip başarısıysa kendi payını açıkça söyle. 60–90 saniye yeterli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-is-your-greatest-achievement/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-is-your-greatest-achievement/
 
 ## Mülakatçı ne öğrenmek istiyor
 

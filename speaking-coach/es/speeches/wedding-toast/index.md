@@ -2,7 +2,7 @@
 
 Un brindis de invitado dura de 1 a 2 minutos, unas 130 a 260 palabras, y cabe en cuatro frases: quién eres y de qué conoces a los novios, un detalle concreto de uno de ellos o de la pareja, un deseo para los dos y la invitación a levantar las copas con sus nombres. No intentes un discurso: lo largo y lo emotivo les toca a padres y amigos íntimos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/wedding-toast/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/wedding-toast/
 
 ## Cuándo te toca brindar sin ser del cortejo
 

@@ -2,7 +2,7 @@
 
 Gelinin babası konuşması 2–4 dakikadır: misafirlere ve damadın ailesine hoş geldin, kızının küçüklüğünden onu anlatan tek bir anı, damadı aileye kabul eden içten bir cümle ve çifte bir dilek. Teşekkür listesini kısa tut, kızının çocukluğunu baştan sona anlatma ve “kızımızı size emanet ediyoruz” gibi kalıpları kullanacaksan çiftin bundan hoşlanıp hoşlanmadığını önceden sor.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/father-of-the-bride-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/father-of-the-bride-speech/
 
 ## Babanın konuşması ne işe yarar
 

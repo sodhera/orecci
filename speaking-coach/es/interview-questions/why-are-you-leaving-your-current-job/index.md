@@ -2,7 +2,7 @@
 
 Cuenta tu cambio como un paso hacia algo, no como una huida: di en una frase lo que has aprendido en tu trabajo actual y después qué buscas que allí no puedes tener y este puesto sí ofrece. No critiques a tu empresa ni a tu jefe, aunque tengas motivos; quien te entrevista se imagina que algún día hablarás así de ellos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-are-you-leaving-your-current-job/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Qué les preocupa cuando lo preguntan
 

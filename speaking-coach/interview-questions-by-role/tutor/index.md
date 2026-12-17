@@ -2,7 +2,7 @@
 
 Tutor interviews check whether you can explain one idea in more than one way, keep a student working who doesn't want to be there, show parents measurable progress and run a good session online. Expect to explain a concept on the spot. Answer with one subject you teach, show both explanations, and say how you'd know the student understood.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/tutor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/tutor/
 
 ## What tutoring interviews look like
 

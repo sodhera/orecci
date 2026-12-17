@@ -2,7 +2,7 @@
 
 Outside the coding rounds, software engineer interviews ask you to explain a project you built, a bug you tracked down, a tradeoff you made and a disagreement in code review. Answer each with your own part in it, the options you weighed and a result you can measure, in about two minutes, and expect follow-up questions that go one level deeper.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/software-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/software-engineer/
 
 ## The rounds where you talk, not type
 

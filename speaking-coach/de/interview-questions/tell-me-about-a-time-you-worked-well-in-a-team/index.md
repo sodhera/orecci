@@ -2,7 +2,7 @@
 
 Erzähl eine Geschichte über einen gemeinsamen Erfolg, aber mach klar, was du darin beigetragen hast. Nutz die STAR-Methode: ein Satz zu Team und Ziel, deine konkrete Aufgabe, zwei oder drei Dinge, mit denen du anderen geholfen hast, und das gemeinsame Ergebnis. Sag „ich“ für dein Handeln und „wir“ für das Ergebnis, und bleib bei etwa 90 Sekunden.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Das Problem der meisten Antworten zur Teamarbeit
 

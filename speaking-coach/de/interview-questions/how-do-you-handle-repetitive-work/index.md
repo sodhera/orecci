@@ -2,7 +2,7 @@
 
 Sag ehrlich, dass du mit Routine gut zurechtkommst, und zeig dann, wie du dabei genau bleibst (Kontrollen, ein festes System, kurze Pausen zwischen den Durchgängen) und wie du bei der Sache bleibst (eigene Ziele, kleine Verbesserungen). Schließ mit einem Beispiel, in dem du einen eintönigen Ablauf verbessert hast, und nenn die gesparte Zeit oder die vermiedenen Fehler. Sag nie, dass du so etwas langweilig findest, aber behaupte auch nicht, dass du jede Minute davon liebst.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-do-you-handle-repetitive-work/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Warum das gefragt wird
 

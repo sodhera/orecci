@@ -2,7 +2,7 @@
 
 Nurse practitioner interviews test whether you think like a provider. Expect to talk through how you reach a diagnosis, how you decide what to prescribe (and what not to), how you work with physicians, and how you've made the jump from RN to NP. Answer case questions out loud step by step, so the interviewer can follow your reasoning, not just your conclusion.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/nurse-practitioner/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/nurse-practitioner/
 
 ## What the interviewer is listening for
 

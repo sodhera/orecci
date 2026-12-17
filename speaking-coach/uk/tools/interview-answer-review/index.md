@@ -2,7 +2,7 @@
 
 Відкрийте типове питання зі співбесіди, дайте відповідь уголос і натисніть «Стоп»: ви побачите, скільки ви говорили, з яким темпом, скільки було слів-паразитів, де ви замовкали довше ніж на дві секунди і що розпізнав браузер. Добра відповідь на більшість питань триває від 45 секунд до двох хвилин.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/interview-answer-review/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/interview-answer-review/
 
 ## Як тренуватися
 

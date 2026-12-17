@@ -2,7 +2,7 @@
 
 General manager interviews test whether you can run a whole business unit: own the P&L line by line, turn around a site that's losing money, lead managers rather than frontline staff, and set a clear plan for your first 90 days. Answer with real figures, one location or decision per story, and show how you got results through your managers.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/general-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/general-manager/
 
 ## What owners and regional leaders want to hear
 

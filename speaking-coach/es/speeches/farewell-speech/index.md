@@ -2,7 +2,7 @@
 
 Para despedirte de un trabajo basta con 1 a 3 minutos y cuatro pasos: da las gracias al equipo y a quien te enseñó, cuenta un recuerdo que compartisteis, di cómo pueden seguir en contacto contigo y cierra con una frase buena para quienes se quedan. No expliques por qué te vas ni cuánto vas a ganar, y no ajustes cuentas con nadie: la gente recuerda la última impresión.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/farewell-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/farewell-speech/
 
 ## Cuándo y dónde se dice
 

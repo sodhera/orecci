@@ -2,7 +2,7 @@
 
 Sag, dass du mit beidem gut zurechtkommst, und sei dann ehrlich, wozu du eher neigst, und zeig, dass das zur Stelle passt. Gib je ein kurzes Beispiel: etwas, das du allein gut gemacht hast, und etwas, das dir mit anderen gelungen ist. Lies vorher die Stellenanzeige genau, denn eine Stelle mit viel konzentrierter Einzelarbeit braucht eine andere Gewichtung als eine, die fast nur aus Abstimmung besteht.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Warum „beides“ richtig ist, aber nicht reicht
 

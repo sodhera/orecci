@@ -2,7 +2,7 @@
 
 Split a group presentation by sections of the argument, not by slides, and give each person a part that plays to their strengths. Write a one-sentence handoff for every change of speaker that names the next person and their topic, rehearse the whole thing together at least twice, and agree before the day who answers which kinds of questions so you don't talk over each other.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/group-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/group-presentation/
 
 ## Why group presentations feel disjointed
 

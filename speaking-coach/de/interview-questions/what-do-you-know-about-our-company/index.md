@@ -2,7 +2,7 @@
 
 Nenn drei Dinge: was die Firma macht und für wen, etwas Aktuelles (ein neues Produkt, ein Standort, eine Übernahme) und was davon deine künftige Abteilung betrifft. Sag zu einem der drei Punkte, warum er dich interessiert, und hör nach etwa einer Minute auf; ein Referat über die Firmengeschichte will niemand hören.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-do-you-know-about-our-company/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-do-you-know-about-our-company/
 
 ## Was die Frage prüft
 

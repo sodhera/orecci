@@ -2,7 +2,7 @@
 
 Prepare a thesis defense as two separate tasks: a short presentation that states your research question, method, main findings and contribution in about 20–45 minutes (check your department's rules), and a longer rehearsal of the committee's likely questions. Spend at least as much time practicing answers as practicing slides, because the questions are where the committee tests whether the work is really yours.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/thesis-defense/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/thesis-defense/
 
 ## What the committee is actually checking
 

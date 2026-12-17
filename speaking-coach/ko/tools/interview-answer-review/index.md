@@ -2,7 +2,7 @@
 
 질문을 하나 고르고 말하기 시작을 누른 뒤 실제 면접처럼 소리 내어 답하세요. 멈추기를 누르면 분당 단어 수, 군말, 긴 멈춤, 인식된 답변이 나와요. 대부분의 답변은 45초~1분 30초, 1분 자기소개는 60초 안쪽을 목표로 잡으세요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/interview-answer-review/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/interview-answer-review/
 
 ## 사용 방법
 

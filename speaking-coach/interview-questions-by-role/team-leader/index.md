@@ -2,7 +2,7 @@
 
 Team leader interviews ask how you get people to follow you without being their boss, how you spread work fairly, how you'd handle two teammates in conflict, and what you'd do in your first 30 days. Strong answers name a real team, a specific action and a result, and show you still do the work alongside the people you lead.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/team-leader/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/team-leader/
 
 ## The core of every team leader question
 

@@ -2,7 +2,7 @@
 
 Premi «Inizia a parlare», di' il tuo discorso o una parte e premi «Stop»: vedi le parole al minuto, gli intercalari come «ehm», «cioè» e «tipo», le pause lunghe e la trascrizione. Funziona nel browser, senza registrazione. È una misurazione, non un feedback dell'IA: i consigli che citano le tue parole li trovi nell'app Speaking Coach e, solo in inglese, nella versione gratuita in ChatGPT.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/free-speech-review/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/free-speech-review/
 
 ## Come si usa
 

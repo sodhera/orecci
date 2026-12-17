@@ -2,7 +2,7 @@
 
 Drück auf Start, halte deine Rede oder einen Teil davon laut und drück auf Stopp: Du siehst deine Wörter pro Minute, deine Füllwörter, lange Pausen und ein Transkript dessen, was der Browser verstanden hat. Das Tool misst, es urteilt nicht. Feedback mit Tipps, die deine eigenen Sätze zitieren, gibt es in der Speaking-Coach-App und kostenlos auf Englisch in ChatGPT.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/free-speech-review/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/free-speech-review/
 
 ## So funktioniert es
 

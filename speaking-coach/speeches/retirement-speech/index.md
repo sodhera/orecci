@@ -2,7 +2,7 @@
 
 In your own retirement speech, thank the people who made the work good, tell one story from your career that shows what it meant to you, say briefly what's next, and close with a toast or a final thank-you. Keep it to 3 to 5 minutes and resist the urge to walk through every role you've held: people remember one good story, not a résumé.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/retirement-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/retirement-speech/
 
 ## What the room wants from you
 

@@ -2,7 +2,7 @@
 
 Elige algo concreto que de verdad te importe, sea parte de tu trabajo o de tu vida, y cuenta qué haces con ello, no solo que te gusta. Cierra con una frase que muestre qué dice eso de ti y por qué sirve en el puesto. La sinceridad pesa más que la conexión: una afición real contada con detalle convence más que una pasión inventada por el producto de la empresa.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-are-you-passionate-about/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-are-you-passionate-about/
 
 ## Por qué lo preguntan
 

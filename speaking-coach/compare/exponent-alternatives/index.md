@@ -2,7 +2,7 @@
 
 Exponent is now Aced (tryexponent.com redirects to aced.io). For alternatives, choose by role: Hello Interview for system design and coding courses with live practice, interviewing.io for paid mocks with experienced engineers, Huru for free AI mocks in any role, and an AI speaking partner such as Speaking Coach for the behavioral and product-sense talking.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/exponent-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/exponent-alternatives/
 
 ## Exponent is now Aced
 

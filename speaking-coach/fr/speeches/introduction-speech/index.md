@@ -2,7 +2,7 @@
 
 Une bonne présentation d'intervenant dure 30 à 60 secondes et répond à trois questions : pourquoi ce sujet compte pour ce public, pourquoi cette personne est la mieux placée pour en parler, et ce que la salle va en retirer. Dites son nom en dernier, lancez vous-même les applaudissements et restez au pupitre jusqu'à ce qu'il vous rejoigne.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/introduction-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/speeches/introduction-speech/
 
 ## Votre rôle en une phrase
 

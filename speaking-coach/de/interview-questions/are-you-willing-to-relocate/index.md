@@ -2,7 +2,7 @@
 
 Sag deine ehrliche Haltung in einem Satz: ja, nein oder ja unter bestimmten Bedingungen. Wenn du unsicher bist, sag, dass du offen bist, und nenn die ein, zwei Dinge, die du wissen müsstest, etwa wann und wohin. Nach Unterstützung beim Umzug fragst du als praktische Frage, wie das bei der Firma läuft, nicht als Forderung; die Einzelheiten verhandelst du erst, wenn ein Angebot da ist.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/are-you-willing-to-relocate/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/are-you-willing-to-relocate/
 
 ## Warum danach gefragt wird
 

@@ -2,7 +2,7 @@
 
 El padre de la novia habla como anfitrión, entre 3 y 5 minutos: da la bienvenida a los invitados y a la familia de la otra parte, agradece a quien vino de lejos y a quien ayudó, cuenta un solo recuerdo de la infancia de su hija, da la bienvenida a su pareja a la familia y termina con un brindis por los dos. El recuerdo es el corazón del discurso; todo lo demás cabe en pocas frases.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/father-of-the-bride-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/father-of-the-bride-speech/
 
 ## Tu papel: anfitrión y padre
 

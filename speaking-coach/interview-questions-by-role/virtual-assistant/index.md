@@ -2,7 +2,7 @@
 
 Virtual assistant interviews ask how you work remotely across time zones, how you manage several clients without dropping anything, which tools you use and how a client can trust you with their inbox, calendar and passwords. Answer with your working hours and response times, the system you use to track tasks for each client, and the specific security habits you follow.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/virtual-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/virtual-assistant/
 
 ## What the client is listening for
 

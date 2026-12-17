@@ -2,7 +2,7 @@
 
 Escolha uma vez em que você disse a um colega ou a alguém da sua equipe algo que ele não queria ouvir, sobre um trabalho que importava. Conte por que não dava para deixar passar, como você se preparou, as palavras que usou (um comportamento específico, o efeito dele e uma pergunta), como a pessoa reagiu e o que mudou depois. Citar as suas próprias palavras é o que torna a resposta crível.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## O que o entrevistador quer checar
 

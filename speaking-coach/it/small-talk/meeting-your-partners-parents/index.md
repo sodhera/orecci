@@ -2,7 +2,7 @@
 
 Quando conosci i genitori del partner, parti dal Lei finché non ti propongono il tu, porta qualcosa (paste, fiori, una bottiglia), fai domande su di loro e sulla loro casa invece di parlare solo di te, e fai un complimento sincero al cibo. Evita politica, soldi, religione e racconti sul passato del partner. Chiedi prima al tuo partner tre cose: argomenti sicuri, argomenti da evitare e cosa piace ai suoi.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/meeting-your-partners-parents/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/meeting-your-partners-parents/
 
 ## Prima di andare: fai tre domande al tuo partner
 

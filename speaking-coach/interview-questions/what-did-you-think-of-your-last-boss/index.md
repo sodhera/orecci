@@ -2,7 +2,7 @@
 
 Name one genuine thing your last boss did well and what you learned from it, then, if needed, describe what you work best with as a preference, not a complaint. Even with a bad manager, stick to facts about style ('he was very hands-on') rather than judgments ('he was a micromanager'). Interviewers are checking whether you'll talk about them that way one day.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-did-you-think-of-your-last-boss/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-did-you-think-of-your-last-boss/
 
 ## Why it's a trap, and why it's fair
 

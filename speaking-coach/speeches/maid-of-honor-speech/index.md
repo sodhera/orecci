@@ -2,7 +2,7 @@
 
 A maid of honor speech works best at 2 to 4 minutes, about 260 to 520 words: introduce yourself, tell one story that shows who the bride is, turn to the couple and speak to her partner directly, then raise the glass. One well-told story beats a list of memories, and the speech should be about the bride and her marriage, not about your friendship.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/speeches/maid-of-honor-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/speeches/maid-of-honor-speech/
 
 ## The four-part structure
 

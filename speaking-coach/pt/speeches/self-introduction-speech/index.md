@@ -2,7 +2,7 @@
 
 Para se apresentar em um minuto, use cinco partes: seu nome, de onde você vem ou o que faz, um detalhe concreto que ninguém esperaria, o que te trouxe até ali e uma frase de fechamento clara. São umas oito frases curtas. Termine com algo como "É isso, prazer!", e não com "…e é isso aí" se apagando.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/self-introduction-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/self-introduction-speech/
 
 ## Quando você vai precisar disso
 

@@ -2,7 +2,7 @@
 
 Give viewers a reason to stay in the first two minutes by saying what they'll get and when, then change something every five to seven minutes: a poll, a chat question, a demo, a new voice. Talk to the camera lens as if it's one person, speak with slightly more energy than feels natural, and have a moderator collect chat questions so you can answer the best ones in a planned Q&A block.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/webinar/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/webinar/
 
 ## Why people leave webinars
 

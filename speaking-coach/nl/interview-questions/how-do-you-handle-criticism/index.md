@@ -2,7 +2,7 @@
 
 Zeg in één zin hoe je met kritiek omgaat, en bewijs het meteen met een echt voorbeeld: welke feedback je kreeg, hoe je reageerde en wat je daarna anders deed. Laat zien dat je eerst luistert en doorvraagt voordat je reageert. Sluit af met hoe je nu zelf om feedback vraagt; dat maakt het geloofwaardig.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-do-you-handle-criticism/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-do-you-handle-criticism/
 
 ## Wat de interviewer wil weten
 

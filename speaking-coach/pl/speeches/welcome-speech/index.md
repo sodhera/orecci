@@ -2,7 +2,7 @@
 
 Przemówienie powitalne wita publiczność, mówi, po co wszyscy się zebrali, podaje najważniejsze informacje organizacyjne i oddaje głos pierwszemu prelegentowi albo przechodzi do programu. Na większości wydarzeń wystarczą dwie do czterech minut. Zacznij od powitania i celu spotkania, a nie od długiej listy podziękowań.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/welcome-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/speeches/welcome-speech/
 
 ## Co musi zrobić powitanie
 

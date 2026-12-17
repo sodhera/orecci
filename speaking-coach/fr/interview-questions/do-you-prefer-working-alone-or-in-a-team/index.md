@@ -2,7 +2,7 @@
 
 Dites que vous êtes à l'aise dans les deux cas, puis indiquez honnêtement vers quoi vous penchez et montrez que cela correspond au poste. Donnez un court exemple de chaque : une chose que vous avez bien faite seul, une autre avec d'autres. Lisez l'offre avant : un poste fait surtout de concentration en solo et un poste fait surtout de collaboration n'appellent pas le même accent.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Pourquoi « les deux » est juste, mais ne suffit pas
 

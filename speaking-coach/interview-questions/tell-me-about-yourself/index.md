@@ -2,7 +2,7 @@
 
 Answer 'Tell me about yourself' with a 60 to 90 second pitch in three parts: what you do now, the past experience that got you here, and why this role is your next step. Include only the parts of your story that matter for this job, and end on the role so the interviewer has an easy follow-up.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-yourself/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-yourself/
 
 ## What the opener is really for
 

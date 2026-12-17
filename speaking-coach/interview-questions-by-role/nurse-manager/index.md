@@ -2,7 +2,7 @@
 
 Nurse manager and charge nurse interviews test whether you can run a unit, not just care for patients: how you cover a short shift safely, how you handle a nurse who is struggling, how you resolve a patient complaint and which unit goals you would chase. Answer with one real shift or situation, say what you decided and why, and end with what changed on the unit.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/nurse-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/nurse-manager/
 
 ## What changes when you interview for leadership
 

@@ -2,7 +2,7 @@
 
 Open with the bottom line: the decision you need, or the one thing they must know, in your first sentence. Then give only the two or three facts that support it, a clear recommendation and the risks, and be ready to be interrupted at any point. Plan for half your time to become questions, and answer each one in a sentence before adding detail.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/board-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/board-presentation/
 
 ## Why executives want it differently
 

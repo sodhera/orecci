@@ -2,7 +2,7 @@
 
 A TED-style talk explains one idea, and only one, in 18 minutes or less, which is the length TEDx rules describe as typical. Write the idea as a single sentence, build the talk as a path from what the audience already believes to your idea, open with a specific moment rather than an introduction, and rehearse until you know it well enough to say it naturally, whether or not you memorise every word.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/ted-style-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/ted-style-talk/
 
 ## Find the one idea
 

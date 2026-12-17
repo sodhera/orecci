@@ -2,7 +2,7 @@
 
 Una buona presentazione di un relatore dura 30–60 secondi e risponde a tre domande: perché questo tema conta per questo pubblico, perché è proprio questa persona a parlarne e cosa porterà a casa chi ascolta. Di' il nome alla fine, fai partire tu l'applauso e resta al leggio finché il relatore non arriva.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/speeches/introduction-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/speeches/introduction-speech/
 
 ## Il tuo compito in una frase
 

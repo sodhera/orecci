@@ -2,7 +2,7 @@
 
 Przemówienie na zakończenie powinno trwać od dwóch do pięciu minut: przypomnij dwa, trzy momenty z wydarzenia, podziękuj prelegentom, organizatorom, sponsorom i publiczności, powiedz, co dalej, i zakończ jednym wyraźnym zdaniem. Nie streszczaj każdego wystąpienia, tylko wybierz momenty, które ludzie będą potem powtarzać.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/closing-remarks/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/speeches/closing-remarks/
 
 ## Do czego służy zakończenie
 

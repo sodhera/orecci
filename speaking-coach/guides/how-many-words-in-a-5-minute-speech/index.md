@@ -2,7 +2,7 @@
 
 A 5-minute speech is about 700 words at an average speaking pace of 140 words per minute, and between 550 words (slow) and 850 words (fast). For a speech with pauses, laughs or slides, write about 560 to 630 words, which is 80 to 90 percent of 700. That is enough for one message and three short points.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/guides/how-many-words-in-a-5-minute-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/guides/how-many-words-in-a-5-minute-speech/
 
 ## The word count for 5 minutes
 

@@ -2,7 +2,7 @@
 
 Det som gör dig unik är sällan en enda egenskap utan en kombination: två erfarenheter, kunskaper eller bakgrunder som sällan finns hos samma person och som båda är användbara i jobbet. Säg kombinationen, ge ett exempel där den gjorde skillnad och säg vad den betyder för arbetsgivaren.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-makes-you-unique/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-makes-you-unique/
 
 ## Varför frågan känns svår
 

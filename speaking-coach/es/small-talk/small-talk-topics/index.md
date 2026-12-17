@@ -2,7 +2,7 @@
 
 Los mejores temas para una charla casual son los que cualquiera puede contestar y a casi todo el mundo le gustan: el sitio o el evento donde estáis, planes del fin de semana o de vacaciones, comida, viajes, series, deporte y aficiones. Evita al principio la política, la religión, el dinero, la salud y el físico de nadie. Más que el tema, importa la pregunta: «¿Qué tal el finde?» da menos juego que «¿Hiciste algo chulo el finde?».
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/small-talk-topics/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/small-talk-topics/
 
 ## Cómo elegir un tema en tres segundos
 

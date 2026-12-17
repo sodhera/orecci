@@ -2,7 +2,7 @@
 
 At a language exchange, agree on how you'll split the time (for example 20 minutes in each language), then stick to concrete, everyday topics you have words for: where you're from, your day, food, plans and why you're learning. Keep a few rescue phrases ready like "How do you say…?" and "Can you say that more slowly?", and ask your partner how they'd like to be corrected.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/language-exchange/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/language-exchange/
 
 ## How a language exchange works
 

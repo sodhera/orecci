@@ -2,7 +2,7 @@
 
 Server and waitress interviews test how you handle the four moments of a shift that go wrong or get busy: a wrong order, a packed section, selling the specials and keeping things smooth with the kitchen. Answer with what you'd actually say at the table and to the cooks, and show you stay calm, own mistakes and keep every table looked after.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/server/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/server/
 
 ## What a restaurant manager is hiring for
 

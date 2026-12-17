@@ -2,7 +2,7 @@
 
 Lleva preparadas cinco preguntas y haz dos o tres, elegidas según con quién hablas: con Recursos Humanos, sobre el proceso y el equipo; con tu futuro responsable, sobre el trabajo real y cómo se mide el éxito; con dirección, sobre hacia dónde va el área. Nunca respondas «no, todo claro» y evita preguntar por vacaciones o cosas que están en su web.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/do-you-have-any-questions-for-us/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/do-you-have-any-questions-for-us/
 
 ## Por qué esta pregunta cuenta
 

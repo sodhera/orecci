@@ -2,7 +2,7 @@
 
 Spiega il tuo criterio in una frase (per esempio: prima ciò che ha una scadenza vicina e un impatto alto, poi il resto), come lo applichi ogni giorno e cosa fai quando due richieste si scontrano: chiedi a chi decide, invece di scegliere da solo. Poi dimostralo raccontando una settimana piena e come l'hai gestita.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/
 
 ## Cosa vuole capire il selezionatore
 

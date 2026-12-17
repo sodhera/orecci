@@ -2,7 +2,7 @@
 
 Een overtuigend betoog heeft vier delen: een duidelijk standpunt in één zin, twee of drie argumenten met bewijs, een tegenargument dat je eerlijk noemt en weerlegt, en een oproep die zegt wat het publiek moet doen of denken. Bij de voordracht overtuig je door rustig te praten, je publiek aan te kijken en na elk argument even te pauzeren.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/persuasive-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/persuasive-speech/
 
 ## Wat je docent beoordeelt
 

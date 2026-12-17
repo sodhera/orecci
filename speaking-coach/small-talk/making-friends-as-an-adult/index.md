@@ -2,7 +2,7 @@
 
 Adult friendships rarely start in one conversation. They grow from seeing the same person repeatedly, remembering what they told you, and then making one small, specific invite such as "I'm going to that market on Saturday, want to come?". The invite is the step most people skip, so make it, keep it low-stakes, and follow up once if they say yes but nothing happens.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/making-friends-as-an-adult/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/making-friends-as-an-adult/
 
 ## Why it feels harder than it used to
 

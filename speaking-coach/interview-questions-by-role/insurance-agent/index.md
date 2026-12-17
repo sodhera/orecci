@@ -2,7 +2,7 @@
 
 Insurance agent interviews ask how you'd find prospects, how you'd explain a policy in plain words, how you'd handle objections like "it's too expensive", and where you are with licensing. Answer with a weekly prospecting plan with numbers, a 30-second plain-language explanation, and an objection you answer with a question instead of pressure.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/insurance-agent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/insurance-agent/
 
 ## What the agency owner is listening for
 

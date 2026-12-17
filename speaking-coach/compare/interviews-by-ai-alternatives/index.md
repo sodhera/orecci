@@ -2,7 +2,7 @@
 
 If you've hit Interviews by AI's 3 free questions a month, Huru is the most generous free alternative: a live AI interviewer with follow-ups, free for job seekers. For a phone app that reads your CV and the job post and follows up in 20 languages, Speaking Coach. Big Interview suits people who want video lessons, and the free voice review on this site checks two spoken answers a day without an account.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/compare/interviews-by-ai-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/compare/interviews-by-ai-alternatives/
 
 ## What Interviews by AI does, as of November 2026
 

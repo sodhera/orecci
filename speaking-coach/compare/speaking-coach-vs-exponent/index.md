@@ -2,7 +2,7 @@
 
 They mostly do different jobs. Exponent, now called Aced, teaches what to say in tech and product interviews: courses for PM, software, system design, data and more, a question bank, peer mocks and paid coaches. Speaking Coach (our app) trains how you say it: a voice interviewer that reads your CV and follows up, for behavioral and 'tell me about yourself' answers. For a tech interview, learn the content on Aced and rehearse the spoken answers with Speaking Coach.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-exponent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-exponent/
 
 ## First: Exponent is now called Aced
 

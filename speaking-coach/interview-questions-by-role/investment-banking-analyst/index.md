@@ -2,7 +2,7 @@
 
 Investment banking analyst interviews mix fit and technical questions: why banking, walk me through a DCF, tell me about a deal you've followed, and are you ready for the hours. Answer "why banking" with a specific reason tied to your experience, walk through a DCF in about 60 to 90 seconds in a fixed order, and pick one deal you can explain from rationale to risks.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/investment-banking-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/investment-banking-analyst/
 
 ## What bankers are listening for
 

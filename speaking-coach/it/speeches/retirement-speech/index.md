@@ -2,7 +2,7 @@
 
 Al tuo saluto per la pensione bastano 3–4 minuti: apri ringraziando per la festa, racconta una sola storia della tua carriera che dice qualcosa di te e del posto, ringrazia per nome due o tre persone e per gruppi tutte le altre, di' in una frase cosa farai adesso e chiudi con un augurio a chi resta. Non serve ripercorrere ogni ufficio e ogni incarico: i colleghi ricordano una storia, non un curriculum.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/retirement-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/retirement-speech/
 
 ## Il problema dei discorsi di pensionamento
 

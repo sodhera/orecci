@@ -2,7 +2,7 @@
 
 An engagement party toast is short and warm: one to two minutes. Welcome or thank the hosts, tell how the couple met or a moment that shows they fit, say what you wish for them, and raise your glass. Save the big stories for the wedding speeches.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/engagement-party-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/engagement-party-toast/
 
 ## Keep it short and save the best for later
 

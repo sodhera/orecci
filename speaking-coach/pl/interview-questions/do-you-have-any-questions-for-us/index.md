@@ -2,7 +2,7 @@
 
 Zawsze miej dwa, trzy pytania, które dotyczą tej konkretnej pracy: jak wygląda pierwszy miesiąc, po czym przełożony pozna, że dobrze sobie radzisz, i jakie są kolejne etapy rekrutacji. „Nie, wszystko jasne” brzmi jak brak zainteresowania, a pytania o urlop i premię na pierwszym etapie odciągają uwagę od tego, co umiesz.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/do-you-have-any-questions-for-us/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/do-you-have-any-questions-for-us/
 
 ## Dlaczego to pytanie się liczy
 

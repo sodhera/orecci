@@ -2,7 +2,7 @@
 
 Read the opener, press start and reply out loud as if a stranger just said it to you, then press stop to see your words, pace, filler words and transcript. A reply that keeps small talk going answers the opener, adds one detail and hands a question back, in about 10 to 20 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tools/small-talk-drill/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/tools/small-talk-drill/
 
 ## How to use it
 

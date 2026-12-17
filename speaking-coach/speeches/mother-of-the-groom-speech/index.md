@@ -2,7 +2,7 @@
 
 A mother of the groom speech usually does three things: shares one story about her son that shows who he is, welcomes his new spouse and their family warmly by name, and ends with a toast to the couple. Two to four minutes is right, whether you speak at the rehearsal dinner or the reception.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/mother-of-the-groom-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/mother-of-the-groom-speech/
 
 ## When the mother of the groom speaks
 

@@ -2,7 +2,7 @@
 
 Kies twee kenmerken van hoe je werkt, bijvoorbeeld hoe je plant en hoe je samenwerkt, en laat ze zien met een gewone werkdag of een concreet project. Noem ook de keerzijde en wat je eraan doet. Zo hoort de interviewer hoe je als collega bent, en niet alleen welke woorden in de vacature stonden.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-would-you-describe-your-work-style/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-would-you-describe-your-work-style/
 
 ## Waar deze vraag over gaat
 

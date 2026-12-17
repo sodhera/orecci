@@ -2,7 +2,7 @@
 
 Descreva o tipo de profissional que você quer ser em cinco anos, com habilidades e responsabilidades que esta vaga ajuda a construir, sem prometer um cargo específico. Mostre que o caminho passa pela empresa, não por fora dela. Evite planos que indiquem saída, como concurso, intercâmbio ou negócio próprio.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/where-do-you-see-yourself-in-five-years/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## O que a pergunta realmente quer saber
 

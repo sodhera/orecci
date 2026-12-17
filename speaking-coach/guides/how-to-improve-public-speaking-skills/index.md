@@ -2,7 +2,7 @@
 
 You improve at public speaking by speaking out loud often, in short focused drills, and reviewing a recording. A good plan works one skill at a time: record a baseline talk on day 1, spend about 10 minutes a day on pace, fillers, structure, voice, body and thinking on your feet, then record the same talk on day 30 and compare.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-improve-public-speaking-skills/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-improve-public-speaking-skills/
 
 ## How the plan works
 

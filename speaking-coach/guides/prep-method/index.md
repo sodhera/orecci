@@ -2,7 +2,7 @@
 
 PREP stands for Point, Reason, Example, Point. State your answer in one sentence, give the main reason, back it with one short example, then repeat the point in fresh words. It fits opinion and 'what do you think' questions in meetings, class or interviews, and takes about 30 to 45 seconds; for behavioral 'tell me about a time' stories, use STAR or CAR instead.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/prep-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/prep-method/
 
 ## The four parts and their timing
 

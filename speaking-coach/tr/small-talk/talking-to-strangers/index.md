@@ -2,7 +2,7 @@
 
 İkinizin de gördüğü bir şey hakkında tek cümlelik bir yorumla başla: bekleyiş, hava, bir köpek. Karşılığında bir gülümsemeden fazlasını bekleme. Tek kelimeden uzun cevap verir ya da sana da bir şey sorarsa sohbete açıktır; vermezse hiçbir şey kaybetmedin. Bunu sık yapmak, tuhaf hissettirmesini zamanla bitirir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/talking-to-strangers/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/talking-to-strangers/
 
 ## Çıtayı düşür: hedefin sohbet değil, tek bir cümle
 

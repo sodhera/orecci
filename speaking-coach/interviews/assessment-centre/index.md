@@ -2,7 +2,7 @@
 
 An assessment centre is a half or full day where an employer, often for a graduate scheme, watches you in several exercises: usually a group exercise, a presentation, a role-play, a competency interview and sometimes written tasks. Each is typically scored against the same list of competencies, so prepare for each format separately, pace your energy across the day, and don't let one weak exercise affect the next.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/assessment-centre/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/assessment-centre/
 
 ## How the day is usually laid out
 

@@ -2,7 +2,7 @@
 
 Speaking Coach helps you practice the conversations that matter, out loud, before they happen. Here you'll find free guides to common interview questions, speeches and small talk, free tools to check your pace and filler words, and the Speaking Coach app, where an AI partner plays the other side and shows you one thing to change.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/
 
 ## Practice out loud, not in your head
 

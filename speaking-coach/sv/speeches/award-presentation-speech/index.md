@@ -2,7 +2,7 @@
 
 När du delar ut ett pris säger du vad priset står för, visar med ett eller två konkreta exempel varför vinnaren har förtjänat det, och säger sedan namnet tydligt och drar igång applåden. Sextio till nittio sekunder räcker. Är vinnaren en överraskning sparar du namnet till allra sist.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/award-presentation-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/speeches/award-presentation-speech/
 
 ## Ditt jobb: gör ögonblicket till deras
 

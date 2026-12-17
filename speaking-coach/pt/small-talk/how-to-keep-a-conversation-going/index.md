@@ -2,7 +2,7 @@
 
 Para manter uma conversa, escute uma palavra do que a pessoa disse e pergunte sobre ela, conte algo seu ligado ao assunto e devolva a vez. Cada frase da outra pessoa traz dois ou três fios; você só precisa puxar um. Quando o assunto acabar, volte a algo que ela disse antes.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/
 
 ## Toda frase tem fios
 

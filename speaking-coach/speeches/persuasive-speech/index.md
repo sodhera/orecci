@@ -2,7 +2,7 @@
 
 A persuasive speech makes one clear claim, backs it with two or three reasons supported by evidence, answers the strongest objection out loud, and ends with a specific call to action. Deliver it like you'd argue with a friend you respect: steady pace, eye contact on your key points, and a pause before the ask.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/persuasive-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/persuasive-speech/
 
 ## Choose a claim you can defend
 

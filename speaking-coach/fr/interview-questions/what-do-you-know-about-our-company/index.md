@@ -2,7 +2,7 @@
 
 Préparez la question en 15 minutes : le site de l'entreprise, ses dernières actualités, sa page LinkedIn et l'offre d'emploi. Le jour J, ne récitez pas une fiche ; citez deux ou trois faits précis (activité, clients, projet récent) et reliez au moins l'un d'eux au poste que vous visez. Une minute suffit.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-do-you-know-about-our-company/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-do-you-know-about-our-company/
 
 ## Pourquoi cette question tombe presque toujours
 

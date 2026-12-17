@@ -2,7 +2,7 @@
 
 Eine gute Abirede dauert 5 bis 8 Minuten, also etwa 700 bis 1.100 Wörter, und hängt an einem einzigen roten Faden, etwa einem Gegenstand, einem Satz oder einem Ort, den alle aus der Schulzeit kennen. Erzähl Erinnerungen, die der ganze Jahrgang teilt, dank Eltern, Lehrkräften und den Menschen im Hintergrund konkret und ende mit einem Gedanken für die Zukunft, nicht mit einem Zitat aus dem Internet.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/graduation-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/graduation-speech/
 
 ## Warum die meisten Abireden gleich klingen
 

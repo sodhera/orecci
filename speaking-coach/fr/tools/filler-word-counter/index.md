@@ -2,7 +2,7 @@
 
 Appuyez sur Commencer à parler, parlez une minute de n'importe quoi, puis appuyez sur Arrêter : le compteur affiche combien de mots de remplissage vous avez utilisés et les surligne dans ce que vous avez dit. Vous pouvez aussi coller une transcription. Tout se passe dans votre navigateur, sans inscription.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/filler-word-counter/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/filler-word-counter/
 
 ## Comment l'utiliser
 

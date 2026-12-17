@@ -2,7 +2,7 @@
 
 Yöntemini bir iki cümleyle anlat; örneğin işleri teslim tarihine ve etkisine göre sıraladığını, öncelikler çatıştığında yöneticine danıştığını söyle. Sonra bunu gerçek bir yoğun haftayla kanıtla: masana ne geldi, önce neyi yaptın, neyi ertelettin ve kime haber verdin. Ne olduğunu söyleyerek bitirmek, yöntemini inandırıcı kılar.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-do-you-prioritize-your-work/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-do-you-prioritize-your-work/
 
 ## Mülakatçı neyi ölçüyor
 

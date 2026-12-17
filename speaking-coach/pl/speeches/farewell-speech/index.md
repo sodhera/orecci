@@ -2,7 +2,7 @@
 
 Przemowa pożegnalna przy zmianie pracy trwa minutę, najwyżej dwie: podziękuj, że przyszli, przywołaj jedną wspólną chwilę, podziękuj z imienia dwóm, trzem osobom, powiedz jednym zdaniem, dokąd idziesz, i zostaw drzwi otwarte. Nie tłumacz, dlaczego odchodzisz, i nie wyliczaj, co tu było źle, nawet jeśli było.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/farewell-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/farewell-speech/
 
 ## Jak to zwykle wygląda
 

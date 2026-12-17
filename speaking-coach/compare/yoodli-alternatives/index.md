@@ -2,7 +2,7 @@
 
 If you are one person practicing for yourself, pick by goal: Orai or Speeko for solo delivery drills on a phone, PowerPoint's free Speaker Coach for slide rehearsals, Huru for free interview mocks, and Speaking Coach for a voice partner that talks back in 20 languages. As of October 2026 Yoodli's site is aimed mainly at companies, though it still has free and paid plans for individuals on the web.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/yoodli-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/yoodli-alternatives/
 
 ## What changed with Yoodli
 

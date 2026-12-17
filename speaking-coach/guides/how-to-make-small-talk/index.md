@@ -2,7 +2,7 @@
 
 Start small talk with a comment or easy question about something you both share right now: the place, the event, the food, the week. When they answer, add a small detail about yourself and ask a follow-up about what they said. Skip money, politics, health and complaints about people who aren't there.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-make-small-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-make-small-talk/
 
 ## Small talk has a simple shape
 

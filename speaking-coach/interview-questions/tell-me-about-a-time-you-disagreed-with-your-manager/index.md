@@ -2,7 +2,7 @@
 
 Tell a real, work-focused disagreement where you raised your view privately and early, backed it with evidence, proposed an alternative, and then fully committed once your manager decided, whichever way it went. The interviewer is checking that you speak up and that you can disagree and still carry out the decision.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-disagreed-with-your-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-disagreed-with-your-manager/
 
 ## What the interviewer wants to find out
 

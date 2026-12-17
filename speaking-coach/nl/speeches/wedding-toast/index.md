@@ -2,7 +2,7 @@
 
 Een toost als gast duurt 1 tot 2 minuten, zo'n 120 tot 250 woorden. Zeg wie je bent en hoe je het stel kent, vertel één kort moment of één ding dat je aan ze ziet, geef een wens mee en hef het glas op hun namen. Meer hoeft niet: de getuigen en ouders houden de lange speeches.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/wedding-toast/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/wedding-toast/
 
 ## Een toost is geen speech
 

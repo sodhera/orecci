@@ -2,7 +2,7 @@
 
 El discurso del mejor amigo o del hermano del novio dura de 3 a 5 minutos, unas 400 a 650 palabras, y tiene cinco partes: quién eres, una o dos historias que muestren cómo es el novio, qué cambió cuando apareció su pareja, unas palabras para los dos y el brindis. Las bromas, con cariño y sin exparejas ni anécdotas de la despedida de soltero; y ensáyalo en voz alta al menos cinco veces.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/best-man-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/best-man-speech/
 
 ## Quién da este discurso en una boda hispana
 

@@ -2,7 +2,7 @@
 
 Die Rede der Trauzeugin dauert 3 bis 5 Minuten, also etwa 400 bis 700 Wörter. Sie erzählt, wie du die Braut kennengelernt hast, zeigt sie in einem konkreten Moment, sagt, woran du gemerkt hast, dass ihr Partner der Richtige ist, und endet mit einem Wunsch und dem Trinkspruch. Ein ehrlicher Satz über eure Freundschaft wirkt stärker als jedes Zitat aus dem Internet.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/maid-of-honor-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/maid-of-honor-speech/
 
 ## Was die Gäste von dir hören wollen
 

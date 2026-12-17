@@ -2,7 +2,7 @@
 
 Conte um erro específico e real de trabalho, em quatro passos: o que você errou, como percebeu, o que fez para corrigir e a verificação que você criou para não repetir. Assuma o erro logo na primeira frase, sem culpar ninguém. Erros de tarefa, como uma fórmula errada ou um dado trocado, funcionam melhor que falhas grandes de projeto.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## O que essa pergunta procura
 

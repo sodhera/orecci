@@ -2,7 +2,7 @@
 
 Financial advisor interviews ask how you'll build a client book, what you'd say to a client who panics in a market downturn, what putting the client's interest first means in practice, and how you handle rejection. Answer with a specific prospecting plan, the actual words you'd use on that call, and a time you recommended something that earned you less.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/financial-advisor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/financial-advisor/
 
 ## What the hiring manager is listening for
 

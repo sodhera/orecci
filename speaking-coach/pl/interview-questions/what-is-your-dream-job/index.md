@@ -2,7 +2,7 @@
 
 Opisz wymarzoną pracę jako rodzaj zadań, które lubisz, i wpływ, jaki chcesz mieć, a nie jako konkretne stanowisko czy inną firmę. Potem połącz to z tą rolą: wskaż dwie, trzy rzeczy w tej pracy, które już są takim zajęciem albo do niego prowadzą. Rekruter chce usłyszeć, że to stanowisko pasuje do kierunku, w którym idziesz.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-is-your-dream-job/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-is-your-dream-job/
 
 ## Dlaczego to podchwytliwe pytanie
 

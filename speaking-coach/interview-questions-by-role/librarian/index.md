@@ -2,7 +2,7 @@
 
 Librarian interviews test how you find out what someone really needs, how you plan programs people actually come to, how you handle a disruptive patron calmly and fairly, and how you help people with e-books, databases and devices. Answer with one real patron, program or shift, show the steps you took and say what happened next.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/librarian/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/librarian/
 
 ## What library panels want
 

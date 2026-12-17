@@ -2,7 +2,7 @@
 
 Leg in één of twee zinnen uit hoe je bepaalt wat voorgaat, bijvoorbeeld op deadline en op wie erop wacht, en laat het zien met een echte drukke dag. Zeg ook wat je doet als het niet allemaal past: je stemt af met je leidinggevende of de aanvrager, in plaats van stilletjes over te werken. Dat laatste is wat de interviewer het liefst hoort.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-do-you-prioritize-your-work/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-do-you-prioritize-your-work/
 
 ## Wat de interviewer wil horen
 

@@ -2,7 +2,7 @@
 
 Use a STAR story where the audience matters: who needed to understand, what they needed to decide or do, how you adapted the explanation (dropping jargon, using an analogy, leading with the decision), and how you checked they understood. End with what they did differently because of it. The result is proof that your explanation worked.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## What this question really tests
 

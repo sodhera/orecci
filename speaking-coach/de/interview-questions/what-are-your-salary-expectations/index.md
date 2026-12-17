@@ -2,7 +2,7 @@
 
 Nenn ein Bruttojahresgehalt als Spanne von etwa 5.000 Euro, deren Untergrenze du wirklich akzeptieren würdest, und begründe sie in einem Satz mit deiner Erfahrung und der Recherche. Sag die Zahl ruhig, ohne Entschuldigung, und hör dann auf zu reden.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-are-your-salary-expectations/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-are-your-salary-expectations/
 
 ## Wann die Frage kommt
 

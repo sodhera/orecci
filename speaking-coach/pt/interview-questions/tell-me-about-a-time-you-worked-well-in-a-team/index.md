@@ -2,7 +2,7 @@
 
 Conte uma história sobre um resultado do grupo, mas deixe claro o que você fez dentro dele. Use o STAR: uma frase sobre a equipe e o objetivo, a sua parte específica, as duas ou três coisas que você fez para os outros conseguirem fazer a deles e o resultado conjunto. Diga "eu" para as suas ações e "nós" para o resultado, em cerca de um minuto e meio.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## O problema da maioria das respostas
 

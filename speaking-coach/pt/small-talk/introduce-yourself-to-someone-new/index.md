@@ -2,7 +2,7 @@
 
 Para se apresentar numa conversa, diga seu nome, o que liga você àquela pessoa ou lugar e um pequeno gancho sobre o qual ela possa perguntar, e depois pergunte o nome dela. Por exemplo: "Oi, eu sou o Marcos. Acabei de me mudar para o apartamento de cima, vim de BH. Acho que a gente ainda não se conhece?" Leva cinco segundos e dá à pessoa uma resposta fácil.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/introduce-yourself-to-someone-new/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/small-talk/introduce-yourself-to-someone-new/
 
 ## Isso não é um discurso
 

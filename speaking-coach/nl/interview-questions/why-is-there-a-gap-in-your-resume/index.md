@@ -2,7 +2,7 @@
 
 Leg een gat in je cv uit in drie korte zinnen: waarom je stopte of niet werkte, wat je in die tijd deed, en waarom je nu klaar bent voor deze functie. Wees eerlijk, maar je hoeft geen details te geven over gezondheid of privé. Noem het zelf, rustig en zonder verontschuldiging, en ga dan door naar wat je nu te bieden hebt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-is-there-a-gap-in-your-resume/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Waarom ze ernaar vragen
 

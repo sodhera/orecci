@@ -2,7 +2,7 @@
 
 Les sujets les plus sûrs pour faire la conversation sont ceux que tout le monde peut aborder sans se dévoiler : le lieu où vous êtes, les projets du week-end ou des vacances, la nourriture, les séries et les sorties, le quartier. Évitez au début le salaire et l'argent, la politique, la religion, le physique et les questions sur la vie privée comme « Et le bébé, c'est pour quand ? ». Pour dépasser la météo, reliez-la à une question sur ce que l'autre fait : « Avec ce soleil, vous avez prévu quelque chose ce week-end ? »
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/small-talk-topics/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/small-talk-topics/
 
 ## Les sujets sûrs, selon le contexte
 

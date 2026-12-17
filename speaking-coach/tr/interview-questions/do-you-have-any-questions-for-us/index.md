@@ -2,7 +2,7 @@
 
 Evet de ve iki üç soru sor: işin ilk aylarına, ekibe ve bir sonraki adıma dair. En iyi sorular görüşmede duyduğun bir şeye dayanır; “Yok, her şey açık” demek ya da ilk görüşmede yalnızca izin günlerini ve maaşı sormak ilgisizlik gibi görünür.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/do-you-have-any-questions-for-us/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/do-you-have-any-questions-for-us/
 
 ## Bu soru bir formalite değil
 

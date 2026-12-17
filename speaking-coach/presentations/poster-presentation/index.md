@@ -2,7 +2,7 @@
 
 Prepare two spoken versions: a 30-second version that gives the question, the main finding and why it matters, and a 2-minute version that adds the method and your key figure. Greet people who stop, ask about their background so you can choose the right version, point to the poster as you talk, and finish by inviting a question rather than reading the panels aloud.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/poster-presentation/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/poster-presentation/
 
 ## How a poster session actually works
 

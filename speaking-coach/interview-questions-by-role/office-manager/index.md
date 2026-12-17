@@ -2,7 +2,7 @@
 
 Office manager interviews ask how you run facilities and vendors, how you manage and save on an office budget, how you onboard new people, and how you kept the office calm when something went wrong. Answer with the systems you set up and the results, like a cost you cut or a first week you redesigned, and show you can handle many requests without dropping any.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/office-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/office-manager/
 
 ## What the hiring manager wants
 

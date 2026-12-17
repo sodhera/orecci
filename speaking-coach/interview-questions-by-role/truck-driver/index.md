@@ -2,7 +2,7 @@
 
 CDL truck driver interviews focus on safety and reliability. Expect questions about your driving and inspection record, how you plan around hours of service, what you'd do if you broke down on the road, and how you handle time away from home. Answer with specific numbers (years, miles, clean inspections) and show you'd never run illegal hours to make a delivery.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/truck-driver/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/truck-driver/
 
 ## What the recruiter or safety manager wants to hear
 

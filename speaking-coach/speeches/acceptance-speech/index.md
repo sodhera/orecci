@@ -2,7 +2,7 @@
 
 A good acceptance speech lasts 1 to 2 minutes: thank the people giving the award, name two or three people who made it possible and group everyone else, say in one or two sentences what the honour means to you, and close with a line of thanks or a look ahead. Prepare it even if you don't expect to win, and never read a list of 30 names.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/acceptance-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/acceptance-speech/
 
 ## The four-part acceptance speech
 

@@ -2,7 +2,7 @@
 
 Physical therapist interviews test your clinical reasoning and how you work with real patients and real schedules. Expect a case walk-through, a patient who stopped progressing, how you get people to do their home exercises, and how you handle productivity targets. Answer with a specific patient, kept anonymous, and explain why you made each decision.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/physical-therapist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/physical-therapist/
 
 ## What the interviewer is listening for
 

@@ -2,7 +2,7 @@
 
 Kendi cümlelerinle kısa bir özet ver: şirket ne yapıyor ve kimin için, son dönemdeki bir iki gelişme ve bunun başvurduğun pozisyonla bağlantısı. Doğru yerlere bakarsan 15 dakikalık odaklı bir araştırma yeterli; önemli olan cevabı bilgiyle değil, işle kurduğun bağla bitirmek.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-do-you-know-about-our-company/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-do-you-know-about-our-company/
 
 ## Mülakatçı aslında ne soruyor
 

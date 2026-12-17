@@ -2,7 +2,7 @@
 
 Speaking Coach helpt je de gesprekken die ertoe doen hardop te oefenen, voordat ze plaatsvinden. Hier vind je gratis gidsen over veelgestelde sollicitatievragen, speeches en small talk, gratis tools om je tempo en stopwoordjes te meten, en de Speaking Coach-app, waarin een AI-partner de andere kant speelt en je laat zien wat je kunt verbeteren.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/
 
 ## Oefen hardop, niet in je hoofd
 

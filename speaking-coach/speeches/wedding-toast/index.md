@@ -2,7 +2,7 @@
 
 A guest wedding toast should be 1 to 2 minutes, about 130 to 260 words: say who you are and how you know the couple, share one specific thing you've seen in them, offer a wish, and raise your glass. Check with the couple before you stand up, keep it shorter than the official speeches, and leave out anything only you would understand.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/speeches/wedding-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/speeches/wedding-toast/
 
 ## When guests give toasts
 

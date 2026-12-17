@@ -2,7 +2,7 @@
 
 Bấm Bắt đầu nói, nói khoảng một phút về bất cứ chuyện gì rồi bấm Dừng: công cụ cho biết bạn dùng bao nhiêu từ đệm, từ nào lặp lại nhiều nhất, và đánh dấu từng từ trong bản chép lời. Bạn cũng có thể dán một đoạn chép lời. Công cụ chạy trong trình duyệt và không cần đăng ký.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/filler-word-counter/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/filler-word-counter/
 
 ## Cách dùng
 

@@ -2,7 +2,7 @@
 
 Occupational therapist interviews ask how you set goals with clients, a case you're proud of, how you plan discharge, and why you want this setting. The thread through all of them is occupation: what the person needs and wants to do in daily life. Answer with a real client, kept anonymous, and show how their goals shaped your decisions.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/occupational-therapist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/occupational-therapist/
 
 ## What the interviewer is listening for
 

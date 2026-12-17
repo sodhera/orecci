@@ -2,7 +2,7 @@
 
 Dê um ou dois motivos específicos daquela empresa, algo que você leu, usou ou viu, e ligue cada um ao seu trabalho ou ao que você quer fazer. 'Empresa sólida, referência no mercado' serve para qualquer lugar e por isso não convence. Pesquise 15 minutos antes e cite algo que só vale para eles.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-do-you-want-to-work-here/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-do-you-want-to-work-here/
 
 ## Por que a resposta genérica não funciona
 

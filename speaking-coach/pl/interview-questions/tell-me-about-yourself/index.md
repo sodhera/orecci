@@ -2,7 +2,7 @@
 
 Odpowiedz w trzech krokach: czym zajmujesz się teraz, dwa lub trzy etapy z przeszłości, które prowadzą do tego stanowiska, i dlaczego ta praca jest dla ciebie naturalnym następnym krokiem. Zmieść się w 60–90 sekundach i pomiń wiek, miejsce urodzenia i całą historię od liceum.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-yourself/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-yourself/
 
 ## Czego naprawdę szuka rekruter
 

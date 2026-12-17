@@ -2,7 +2,7 @@
 
 Un discurso de clausura dura de dos a cinco minutos: recuerda dos o tres momentos del evento, da las gracias a ponentes, organización, patrocinadores y público, explica qué pasa ahora y termina con una frase final clara. No resumas todas las ponencias; elige los momentos que la gente va a comentar a la salida.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/speeches/closing-remarks/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/speeches/closing-remarks/
 
 ## Para qué sirven unas palabras de clausura
 

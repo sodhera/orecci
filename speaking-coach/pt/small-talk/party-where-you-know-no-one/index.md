@@ -2,7 +2,7 @@
 
 Numa festa onde você não conhece ninguém, chegue no começo, quando os grupos ainda são pequenos, cumprimente o anfitrião e peça que ele te apresente a uma pessoa. Fique perto da comida, da churrasqueira ou da cozinha, onde a conversa começa sozinha, e ofereça ajuda. A pergunta que funciona em qualquer festa é: "De onde você conhece o anfitrião?".
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/party-where-you-know-no-one/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/party-where-you-know-no-one/
 
 ## Antes de sair de casa
 

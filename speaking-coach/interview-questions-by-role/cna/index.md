@@ -2,7 +2,7 @@
 
 CNA interviews in nursing homes and long-term care ask how you run a shift, what changes in a resident you would report to the nurse, how you handle a combative resident, and how you cope when you have more residents than time. Answer with the steps you actually take, put safety first, and show you tell the nurse quickly and specifically.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/cna/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/cna/
 
 ## What the director of nursing is checking
 

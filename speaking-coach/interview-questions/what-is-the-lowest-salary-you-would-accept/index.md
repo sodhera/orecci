@@ -2,7 +2,7 @@
 
 Avoid naming your true minimum, because whatever number you say tends to become the offer. Instead, redirect to a researched range for the role, say you're looking at the whole package, and ask what range they have budgeted. Know your floor privately, so you can decline an offer below it, but don't hand it over.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-the-lowest-salary-you-would-accept/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-the-lowest-salary-you-would-accept/
 
 ## Why naming your minimum is a bad idea
 

@@ -2,7 +2,7 @@
 
 Kies drie woorden die passen bij de functie, die je met een voorbeeld kunt onderbouwen en die samen een beeld geven: één over hoe je werkt, één over hoe je met mensen omgaat en één over wat je drijft. Noem elk woord met één zin bewijs erbij. Zo ben je in 30 tot 45 seconden klaar en klink je niet als elk ander cv.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/describe-yourself-in-three-words/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/describe-yourself-in-three-words/
 
 ## Waarom ze om precies drie woorden vragen
 

@@ -2,7 +2,7 @@
 
 Choose a real, specific work mistake that was yours, caught in time and fixable, not a disaster. Say what you got wrong in one sentence, how you noticed, what you did to fix it, and the check or habit you added afterwards. Spend most of the answer on the fix and the check, and keep it to about a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## What the interviewer is checking
 

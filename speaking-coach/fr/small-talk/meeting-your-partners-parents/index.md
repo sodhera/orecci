@@ -2,7 +2,7 @@
 
 Pour une première rencontre avec les parents de votre copain ou de votre copine, vouvoyez-les jusqu'à ce qu'ils vous proposent le tutoiement, apportez un petit présent, et posez des questions sur ce qu'ils aiment : leur maison, leur région, une recette, un souvenir de leur enfant. Complimentez le repas avec un détail précis. Évitez la politique, l'argent, vos ex et toute critique de leur famille, même pour plaisanter.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/meeting-your-partners-parents/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/meeting-your-partners-parents/
 
 ## Avant d'y aller : trois questions à votre moitié
 

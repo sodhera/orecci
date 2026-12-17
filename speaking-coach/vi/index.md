@@ -2,7 +2,7 @@
 
 Speaking Coach giúp bạn luyện thành tiếng những cuộc nói chuyện quan trọng trước khi chúng diễn ra. Ở đây có hướng dẫn miễn phí về câu hỏi phỏng vấn, bài phát biểu và chuyện xã giao, công cụ miễn phí để đo tốc độ nói và đếm từ đệm, và ứng dụng Speaking Coach, nơi một bạn luyện AI đóng vai người đối diện rồi chỉ cho bạn một điểm nên sửa.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/
 
 ## Luyện thành tiếng, đừng chỉ tập trong đầu
 

@@ -2,7 +2,7 @@
 
 Baca kalimat pembuka yang muncul, misalnya "Macet nggak tadi di jalan?", tekan Mulai bicara, lalu jawab seperti sedang ngobrol sungguhan: jawab, tambahkan satu detail, lalu tanya balik. Setelah berhenti kamu akan melihat kecepatan, kata pengisi, jeda, dan transkrip jawabanmu.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/small-talk-drill/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/small-talk-drill/
 
 ## Cara memakainya
 

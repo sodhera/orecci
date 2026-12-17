@@ -2,7 +2,7 @@
 
 Teaching assistant and paraprofessional interviews ask how you would support one pupil with additional needs, how you would work under the class teacher's direction, how you would handle a behavior moment, and what you would do if a child told you something worrying. Show patience, show you build independence rather than doing the work for the child, and show you follow the school's safeguarding policy.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/teaching-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/teaching-assistant/
 
 ## What schools look for in a TA or paraprofessional
 

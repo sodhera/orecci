@@ -2,7 +2,7 @@
 
 Rozmowa z nieznajomym przestaje być dziwna, gdy jest krótka i dotyczy czegoś, co oboje właśnie widzicie: opóźnionego pociągu, kolejki, psa, pogody na szlaku. Zacznij od jednego zdania, daj drugiej osobie łatwą możliwość odpowiedzi albo milczenia i szanuj sygnały typu słuchawki w uszach. Oswajaj się stopniowo: najpierw „dzień dobry” i jedno pytanie, potem dłuższe rozmowy.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/talking-to-strangers/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/talking-to-strangers/
 
 ## Dlaczego to wydaje się dziwne
 

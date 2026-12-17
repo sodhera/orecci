@@ -2,7 +2,7 @@
 
 Management trainee and graduate scheme interviews ask why this scheme, a time you led without a title, how you'd handle moving between rotations, and how you work under pressure, often alongside assessment centre tasks like a group exercise, an in-tray and a presentation. Answer with specific student, part-time job or society examples, show you can influence people without authority, and show you want breadth, not just a fast promotion.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/management-trainee/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/management-trainee/
 
 ## How these schemes usually assess you
 

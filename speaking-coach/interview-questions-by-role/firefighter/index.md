@@ -2,7 +2,7 @@
 
 Firefighter oral boards ask why you want to join the fire service, how you'll fit into station life, what you'd do in an ethics scenario involving the chain of command, and how you serve your community. Boards score how honest, humble and specific you are. Use real stories, keep each answer to about two minutes, and in ethics scenarios, start at the lowest level of the chain of command.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/firefighter/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/firefighter/
 
 ## How the oral board works
 

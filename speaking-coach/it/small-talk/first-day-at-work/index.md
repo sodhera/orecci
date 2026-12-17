@@ -2,7 +2,7 @@
 
 Il primo giorno ti serve una presentazione di 15 secondi (nome, ruolo, da dove arrivi e un dettaglio personale), da ripetere a ogni collega che incontri, e tre o quattro domande pronte: sul lavoro del team, su come funzionano le cose, sui posti dove si mangia. Con il tuo responsabile chiedi cosa si aspetta da te nelle prime settimane. Ascolta più di quanto parli, e ripeti i nomi.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/first-day-at-work/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/first-day-at-work/
 
 ## La presentazione da 15 secondi
 

@@ -2,7 +2,7 @@
 
 Medical assistant interviews check whether you can room a patient step by step, switch between the front desk and clinical tasks without dropping either, protect patient privacy in everyday moments and keep a nervous patient calm. Answer by walking through what you actually do, in order, and give one real example of each.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/medical-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/medical-assistant/
 
 ## What a clinic is hiring for
 

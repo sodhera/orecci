@@ -2,7 +2,7 @@
 
 To change the subject smoothly, acknowledge what was just said in a few words, then bridge to a new topic, ideally one linked to something already mentioned: "That sounds stressful. Speaking of the move, did you find a new gym?" For sensitive topics, you can be direct and kind: "I'd rather not get into that today. How's your sister doing?"
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-change-the-subject/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-change-the-subject/
 
 ## Why some subject changes feel rude
 

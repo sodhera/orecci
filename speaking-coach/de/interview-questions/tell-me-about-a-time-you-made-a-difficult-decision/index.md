@@ -2,7 +2,7 @@
 
 Wähl eine Entscheidung, die wirklich bei dir lag, bei der jede Option etwas gekostet hat und du nicht alle Fakten kanntest. Sag, welche Optionen es gab, was du wusstest und was nicht, wie du dich entschieden hast und was passiert ist. Steh dann zum Ergebnis, auch zu dem Teil, der schiefging. Bewertet wird, wie du bei Unsicherheit abwägst, nicht ob du Glück hattest.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Was eine Entscheidung „schwierig“ macht
 

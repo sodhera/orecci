@@ -2,7 +2,7 @@
 
 Manager interviews ask how you lead people, not how good you are at the work: your management style, how you handled someone underperforming, a decision your team didn't like and what you delegate. Answer with real people and real outcomes, say what you did when it got uncomfortable, and show that you can be both kind and clear.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/manager/
 
 ## The shift interviewers listen for
 

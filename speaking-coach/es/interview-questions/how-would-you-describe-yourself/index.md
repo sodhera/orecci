@@ -2,7 +2,7 @@
 
 Describe dos o tres rasgos tuyos que importen para el puesto y añade a cada uno una prueba corta de cómo se nota en tu trabajo. Es una respuesta de 30 a 60 segundos sobre cómo eres, no un repaso de tu trayectoria; para eso está «Háblame de ti».
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-would-you-describe-yourself/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-would-you-describe-yourself/
 
 ## En qué se diferencia de otras preguntas parecidas
 

@@ -2,7 +2,7 @@
 
 Brudens pappa håller traditionellt det första talet på middagen. Det är 3–5 minuter och har sex delar: välkomna gästerna, ett minne från när din dotter var liten, vem hon är som vuxen, ett varmt välkommen till hennes partner, en önskan till paret och skålen. Gör det personligt i stället för att gå igenom hela hennes liv, och låt det gärna vara känslosamt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/father-of-the-bride-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/father-of-the-bride-speech/
 
 ## Varför du ofta talar först
 

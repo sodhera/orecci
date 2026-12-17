@@ -2,7 +2,7 @@
 
 Para presentarte ante una clase o un grupo en 60 segundos usa cinco piezas: tu nombre, qué haces o estudias, de dónde vienes o un dato concreto de ti, algo curioso que la gente pueda recordar y qué esperas de este curso o equipo. Son unas 120 a 150 palabras. Memoriza la primera frase y termina con algo que invite a hablar contigo después.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/self-introduction-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/self-introduction-speech/
 
 ## La fórmula de 60 segundos
 

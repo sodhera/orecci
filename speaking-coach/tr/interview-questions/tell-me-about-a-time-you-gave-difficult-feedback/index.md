@@ -2,7 +2,7 @@
 
 Bir iş arkadaşına ya da yönettiğin birine, önemli bir iş hakkında duymak istemediği bir şeyi söylediğin bir anı seç. Neden susamadığını, nasıl hazırlandığını, kullandığın gerçek cümleleri (somut bir davranış, etkisi ve bir soru), nasıl tepki verdiğini ve sonrasında neyin değiştiğini anlat. Kendi cümlelerinden alıntı yapmak bu cevabı inandırıcı kılan şeydir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
 
 ## Mülakatçı neyi kontrol ediyor
 

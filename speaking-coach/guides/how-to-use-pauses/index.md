@@ -2,7 +2,7 @@
 
 Pause before your key point (about 1 second) and after it (2 to 3 seconds), after asking the audience a question (3 to 5 seconds), between sections (about 2 seconds) and once before your first word. Mark pauses in your script with / for short and // for long, and count them silently in rehearsal. A pause always feels longer to you than to the audience.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-use-pauses/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-use-pauses/
 
 ## The pause types, with timings
 

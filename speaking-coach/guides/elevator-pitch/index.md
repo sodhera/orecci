@@ -2,7 +2,7 @@
 
 A personal elevator pitch answers three things in 30 to 60 seconds: who you are, one specific thing you've done that proves it, and what you're looking for from this person. Build it from short blocks you can drop or add, end with a question, and practice it out loud until you can say it a slightly different way each time.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/elevator-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/elevator-pitch/
 
 ## Write it as blocks, not a script
 

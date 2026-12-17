@@ -2,7 +2,7 @@
 
 Säkra ämnen för småprat är sådant nästan alla kan svara på utan risk: platsen eller tillställningen ni är på, helgplaner, mat, resor, jobbet i stora drag, fritidsintressen, filmer och serier. Undvik politik, religion, pengar, hälsa, vikt och utseende med folk du inte känner väl. Börja gärna med vädret, men gå vidare till planer eller en historia inom en minut.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/small-talk-topics/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/small-talk-topics/
 
 ## Ämnen som fungerar nästan överallt
 

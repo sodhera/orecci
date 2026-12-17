@@ -2,7 +2,7 @@
 
 An informative speech teaches your audience one topic clearly. Narrow the topic until you can cover it in three main points, open with something that makes people curious, preview the points, signpost each one as you go, summarise at the end, and speak from keyword notes rather than a script so it sounds explained, not read.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/informative-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/informative-speech/
 
 ## Informative vs persuasive
 

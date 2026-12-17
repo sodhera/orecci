@@ -2,7 +2,7 @@
 
 Uma boa apresentação de palestrante dura de 30 a 60 segundos e responde a três perguntas: por que esse tema importa para este público, por que essa pessoa é quem deve falar dele e o que a plateia vai levar. Diga o nome do palestrante por último, puxe os aplausos e espere no púlpito até ele chegar.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/introduction-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/speeches/introduction-speech/
 
 ## O seu papel numa frase
 

@@ -2,7 +2,7 @@
 
 Om jezelf losjes voor te stellen, zeg je je naam, wat jou verbindt met deze persoon of plek en één klein haakje waar de ander naar kan vragen, en daarna vraag je naar de naam van de ander. Bijvoorbeeld: ‘Hoi, ik ben Joris. Ik ben net boven jullie komen wonen, vanuit Maastricht. Volgens mij hebben we elkaar nog niet ontmoet?’ Dat duurt vijf seconden en geeft de ander een makkelijk antwoord.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/introduce-yourself-to-someone-new/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/small-talk/introduce-yourself-to-someone-new/
 
 ## Dit is geen speech
 

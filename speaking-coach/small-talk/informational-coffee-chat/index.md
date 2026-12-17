@@ -2,7 +2,7 @@
 
 Run a coffee chat in four parts: thank them and give a 30-second intro of who you are and why you reached out, ask three or four specific questions about their path and their work, make one small ask near the end ("Is there anyone else you'd suggest I talk to?"), and finish on time. Then send a thank-you within a day that mentions something they said.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/informational-coffee-chat/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/informational-coffee-chat/
 
 ## What a coffee chat is, and isn't
 

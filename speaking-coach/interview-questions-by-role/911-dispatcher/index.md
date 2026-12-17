@@ -2,7 +2,7 @@
 
 911 dispatcher interviews ask why you want the job, how you stay calm under pressure, how you'd handle several calls and radio traffic at once, what you'd do with a hysterical caller, and how you'd cope with nights, weekends and difficult calls. Show a steady voice, short clear wording, firm control of the call, strict protocol, and a realistic plan for your own stress.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/911-dispatcher/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/911-dispatcher/
 
 ## What makes this interview different
 

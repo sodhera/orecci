@@ -2,7 +2,7 @@
 
 Fast food crew interviews are short, often ten to fifteen minutes, and the manager mainly wants to know three things: that you'll show up for the shifts you say, that you can stay quick and accurate when it's busy, and that you'll stay friendly when an order goes wrong. Answer simply and honestly, with an example from school, sport or any job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/fast-food-crew-member/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/fast-food-crew-member/
 
 ## What the manager is deciding
 

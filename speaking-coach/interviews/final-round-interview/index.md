@@ -2,7 +2,7 @@
 
 The final round is usually a shorter conversation with senior leaders who already know you can do the job; they're deciding between finalists on judgement, fit and how much they trust you. Prepare a 30-second case for yourself that ties together every round, honest answers to fit and values questions, sharp questions for leaders, and a researched salary range in case the offer conversation starts.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/final-round-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/final-round-interview/
 
 ## Who you meet and what they're deciding
 

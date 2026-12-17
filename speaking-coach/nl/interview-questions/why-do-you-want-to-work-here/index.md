@@ -2,7 +2,7 @@
 
 Geef twee redenen die alleen voor dit bedrijf gelden, zoals een project, een klantgroep of een manier van werken, en koppel elke reden aan iets wat jij al gedaan hebt of wilt doen. Algemene complimenten als ‘een mooi bedrijf met een goede sfeer’ passen bij elke werkgever en zeggen daardoor niets.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
 
 ## Waarom deze vraag zo vaak misgaat
 

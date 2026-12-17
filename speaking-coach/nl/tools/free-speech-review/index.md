@@ -2,7 +2,7 @@
 
 Druk op start, spreek je speech of praatje uit en druk op stop: je ziet je tempo in woorden per minuut, je stopwoordjes, het aantal lange pauzes en wat je browser heeft verstaan. Het is een meting, geen AI-feedback; voor tips die je eigen zinnen citeren heb je de Speaking Coach-app nodig, of de gratis Engelstalige versie in ChatGPT.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/free-speech-review/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/free-speech-review/
 
 ## Zo werkt het
 

@@ -2,7 +2,7 @@
 
 Décrivez le métier de vos rêves comme un type de travail que vous aimez et un impact que vous voulez avoir, pas comme un intitulé de poste ou une autre entreprise. Reliez-le ensuite au poste : citez deux ou trois aspects de ce poste qui correspondent déjà à ce travail, ou qui vous en rapprochent. Le recruteur veut entendre que ce poste va dans la direction que vous visez.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-is-your-dream-job/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-is-your-dream-job/
 
 ## Pourquoi la question est piégeuse
 

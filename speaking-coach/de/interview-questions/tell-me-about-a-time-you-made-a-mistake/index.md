@@ -2,7 +2,7 @@
 
 Erzähl einen echten, überschaubaren Fehler aus dem Job und sag ohne Ausreden, dass er von dir kam. Der Hauptteil gehört dem, was danach passierte: wie du ihn bemerkt, gemeldet und behoben hast und was du seitdem tust, damit er nicht wieder passiert. Ein Fehler, der Menschen gefährdet hat oder den du vertuscht hast, gehört nicht hierher.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Warum nach Fehlern gefragt wird
 

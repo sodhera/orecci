@@ -2,7 +2,7 @@
 
 İlanın istediği şeylerle eşleşen iki, en fazla üç güçlü yön seç ve her birini kısa, gerçek bir örnekle kanıtla. “Çalışkanım, dürüstüm” gibi herkesin söylediği sıfatlar yerine ne yaptığını anlatan kelimeler kullan; cevap 45–75 saniye sürsün.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-are-your-strengths/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-are-your-strengths/
 
 ## Mülakatçı neyi dinliyor
 

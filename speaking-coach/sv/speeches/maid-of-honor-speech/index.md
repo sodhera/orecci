@@ -2,7 +2,7 @@
 
 Ett tal som brudtärna eller maid of honor är 3–5 minuter och har en röd tråd: vem du är, en egenskap hos bruden som du visar med ett eller två konkreta minnen, hur den egenskapen syns i hennes relation, några ord direkt till partnern och skålen. Välj en egenskap och bygg allt kring den, i stället för att rada upp tio minnen utan riktning.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/maid-of-honor-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/maid-of-honor-speech/
 
 ## Tärna, maid of honor eller bästa vän
 

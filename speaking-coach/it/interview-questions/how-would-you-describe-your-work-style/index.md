@@ -2,7 +2,7 @@
 
 Descrivi il tuo modo di lavorare in tre momenti: come pianifichi (la giornata, la settimana, un progetto), come comunichi con colleghi e responsabile, e come porti a termine e controlli il lavoro. Per ognuno, un'abitudine concreta. Chiudi con il legame con il ruolo, in meno di un minuto e mezzo.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/
 
 ## Cosa vuole sapere il selezionatore
 

@@ -2,7 +2,7 @@
 
 Physician job and residency interviews ask the same handful of things: why this specialty, how you handled a difficult patient, a mistake you made or saw, and how you work with nurses and colleagues. Answer each with one real case told without identifying details, say what you thought, did and learned, and keep it to about 90 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/doctor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/doctor/
 
 This page covers residency, fellowship and attending job interviews. It is not about medical school admissions.
 

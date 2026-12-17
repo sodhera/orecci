@@ -2,7 +2,7 @@
 
 Liderança não depende de cargo. Conte uma situação em que você tomou a iniciativa, organizou outras pessoas em torno de um objetivo e chegou a um resultado, num projeto, com colegas, na faculdade ou na comunidade. Use o método STAR, deixe claro o que você fez para mobilizar os outros e feche com o resultado e com o que o grupo conseguiu.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Você não precisa ter sido chefe
 

@@ -2,7 +2,7 @@
 
 Describe two or three concrete habits you use when pressure builds, such as how you prioritise, how you keep people informed and how you reset, then prove them with one short story where the pressure was real. Don't claim you never feel stressed; show that you stay effective while you do.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-do-you-handle-stress-and-pressure/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## What the interviewer wants to hear
 

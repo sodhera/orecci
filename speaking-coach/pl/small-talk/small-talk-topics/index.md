@@ -2,7 +2,7 @@
 
 Najlepsze tematy do small talku to te, o których każdy ma coś do powiedzenia, a nikt nie musi się bronić: weekend i plany, jedzenie, podróże, seriale i książki, praca od strony tego, co ktoś lubi, oraz miejsce, w którym właśnie jesteście. Unikaj zarobków, polityki, religii, zdrowia, wyglądu i pytań w stylu „kiedy ślub?” albo „kiedy dziecko?”, dopóki ktoś sam ich nie poruszy.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/small-talk-topics/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/small-talk-topics/
 
 ## Tematy, które prawie zawsze działają
 

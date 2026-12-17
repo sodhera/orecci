@@ -2,7 +2,7 @@
 
 Pick Yoodli if you practice at a computer, want feedback tied to real meetings, or your company is rolling out roleplay training; its individual plans start free with 5 sessions. Pick Speaking Coach if you want to practice on your phone with a voice partner who plays the other side (an interviewer who has read your CV, an audience, a stranger) in any of 20 languages. We make Speaking Coach, so we've tried to be specific about where Yoodli is better.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-yoodli/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-yoodli/
 
 ## The difference in one line each
 

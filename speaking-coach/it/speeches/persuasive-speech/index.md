@@ -2,7 +2,7 @@
 
 Un discorso persuasivo segue cinque passi: un'apertura che fa sentire il problema, la tua tesi detta in una frase, due o tre prove concrete, l'obiezione più forte con la tua risposta e un invito preciso a fare qualcosa. È lo schema del testo argomentativo che si studia a scuola, ma detto a voce: frasi corte, una prova alla volta, pause prima dei punti chiave.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/persuasive-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/persuasive-speech/
 
 ## Dal testo argomentativo al discorso
 

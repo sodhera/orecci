@@ -2,7 +2,7 @@
 
 Não tente provar que você é uma pessoa especial. Mostre uma combinação: duas habilidades ou experiências que raramente aparecem juntas e que a vaga aproveita, como 'enfermeira que sabe montar indicadores' ou 'vendedor que fala espanhol e conhece o agro'. Diga a combinação, dê uma prova curta e explique por que ela serve para esse cargo.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-makes-you-unique/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-makes-you-unique/
 
 ## Por que traços de personalidade não funcionam aqui
 

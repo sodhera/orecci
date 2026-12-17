@@ -2,7 +2,7 @@
 
 Pesquise antes uma faixa realista para o cargo e a cidade, e responda com ela em valor bruto mensal, dizendo se é CLT ou PJ: 'Minha pretensão fica entre R$ 6.500 e R$ 7.500 brutos, no regime CLT'. Coloque o número que você realmente quer perto do início da faixa. Na triagem, pode perguntar antes qual é a faixa da vaga; nas fases finais, responda com o número.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-are-your-salary-expectations/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-are-your-salary-expectations/
 
 ## Por que a pergunta aparece tão cedo
 

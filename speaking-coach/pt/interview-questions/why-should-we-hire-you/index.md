@@ -2,7 +2,7 @@
 
 Diga quais são as duas coisas de que a vaga mais precisa, prove que você tem cada uma com um exemplo curto e real, e feche contando o que você faria com isso nos primeiros meses. Não repita o currículo: o recrutador já leu. Fale do problema deles, não da sua vontade de conseguir o emprego, e fique abaixo de um minuto.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-should-we-hire-you/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-should-we-hire-you/
 
 ## O que o entrevistador quer ouvir
 

@@ -2,7 +2,7 @@
 
 Glossophobia is the fear of public speaking: strong nerves, dread or avoidance when you have to speak in front of an audience. It can show up as a racing heart and a shaky voice before a talk, or as turning down chances to speak at all. It is an everyday name, not a diagnosis; if the fear is severe or gets in the way of work or study, a doctor or mental health professional can help.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/glossophobia/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/glossophobia/
 
 ## Meaning and where the word comes from
 

@@ -2,7 +2,7 @@
 
 Nomina una motivazione che questo lavoro può darti davvero (risolvere problemi, vedere un risultato concreto, aiutare persone, imparare) e dimostrala con un episodio breve in cui ti ha fatto lavorare meglio. Evita motivazioni che il ruolo non offre o che parlano solo di te, come lo stipendio o il posto fisso detti da soli.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-motivates-you/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-motivates-you/
 
 ## Cosa vuole capire chi te lo chiede
 

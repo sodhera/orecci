@@ -2,7 +2,7 @@
 
 Scegli tre aggettivi che servono al ruolo e che sai dimostrare, dilli e accompagna ognuno con una frase di prova: un fatto, non un altro aggettivo. Evita i soliti «solare, dinamico, determinato»: non sono sbagliati, ma li dicono tutti e nessuno li ricorda.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/describe-yourself-in-three-words/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/describe-yourself-in-three-words/
 
 ## Perché te la fanno
 

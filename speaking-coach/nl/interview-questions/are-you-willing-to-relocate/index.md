@@ -2,7 +2,7 @@
 
 Geef in één zin je eerlijke standpunt: ja, nee, of ja onder bepaalde voorwaarden. Twijfel je, zeg dan dat je ervoor openstaat en noem de een of twee dingen die je moet weten, zoals waar en wanneer. Vraag naar hulp bij de verhuizing als praktische vraag over hoe het werkt, niet als eis, en bewaar het echte onderhandelen voor als je een aanbod hebt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/are-you-willing-to-relocate/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/are-you-willing-to-relocate/
 
 ## Waarom ze het vragen
 

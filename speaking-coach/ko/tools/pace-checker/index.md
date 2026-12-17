@@ -2,7 +2,7 @@
 
 말하기 시작을 누르고 1분 이상 말한 뒤 멈추기를 누르거나, 원고의 단어 수와 걸린 시간을 넣으면 분당 단어 수가 나와요. 영어는 대화에서 분당 120~160단어가 흔히 인용되지만, 한국어는 띄어쓰기 단위로 세기 때문에 숫자가 더 낮게 나오기 쉬워요. 그래서 남의 기준보다 내 평소 대화 속도와 비교하는 게 가장 정확해요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/pace-checker/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/pace-checker/
 
 ## 속도를 재는 두 가지 방법
 

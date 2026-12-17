@@ -2,7 +2,7 @@
 
 Ett avslutningstal tar två till fem minuter: lyft två eller tre ögonblick från dagen, tacka talare, arrangörer, sponsorer och publiken, säg vad som händer härnäst och avsluta med en tydlig sista mening. Sammanfatta inte varje pass. Välj de ögonblick som folk kommer att prata om efteråt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/closing-remarks/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/speeches/closing-remarks/
 
 ## Vad avslutningstalet ska göra
 

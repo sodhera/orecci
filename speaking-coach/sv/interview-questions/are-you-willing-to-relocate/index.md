@@ -2,7 +2,7 @@
 
 Säg ditt ärliga besked i en mening: ja, nej eller ja på vissa villkor. Är du osäker, säg att du är öppen för det och nämn de en eller två saker du behöver veta, som när och vart. Fråga om hjälp med flytten som en praktisk fråga om hur det brukar gå till, inte som ett krav, och spara detaljerna till efter ett erbjudande.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/are-you-willing-to-relocate/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/are-you-willing-to-relocate/
 
 ## Varför de frågar
 

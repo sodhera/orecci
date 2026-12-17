@@ -2,7 +2,7 @@
 
 Na pierwszym spotkaniu z rodzicami partnera mów „proszę pana/pani”, dopóki sami nie zaproponują przejścia na ty, chwal konkretnie jedzenie i dom i pytaj o rzeczy, o których chętnie opowiadają: ich miasto, ogród, pracę, dzieciństwo twojego partnera. Polityka, pieniądze i plany ślubne poczekają. Wcześniej ustal z partnerem trzy tematy, które działają, i jeden, którego trzeba unikać.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/meeting-your-partners-parents/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/meeting-your-partners-parents/
 
 ## Przed wizytą: pięć minut rozmowy z partnerem
 

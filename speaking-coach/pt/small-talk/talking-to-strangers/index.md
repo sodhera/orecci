@@ -2,7 +2,7 @@
 
 Para se sentir à vontade com desconhecidos, comece pequeno: cumprimentar, depois comentar algo da situação, depois fazer uma pergunta, sempre em lugares onde conversar é normal, como filas, cafés e parques. Use frases que a pessoa pode responder em uma palavra ou continuar se quiser, leia a resposta dela e encerre com leveza se ela não quiser papo. O desconforto diminui com repetição, não com coragem.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/talking-to-strangers/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/talking-to-strangers/
 
 ## Por que parece tão estranho
 

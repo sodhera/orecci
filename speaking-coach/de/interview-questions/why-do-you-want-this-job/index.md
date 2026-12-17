@@ -2,7 +2,7 @@
 
 Nimm zwei konkrete Aufgaben aus der Stellenanzeige und sag zu jeder, warum sie dich reizt und was du dafür schon gemacht hast. Ende mit einem Satz, was du in der Stelle erreichen möchtest. Über die Firma als Ganzes sprichst du bei dieser Frage nur am Rand.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-do-you-want-this-job/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-do-you-want-this-job/
 
 ## Stelle, nicht Firma
 

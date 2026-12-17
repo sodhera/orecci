@@ -2,7 +2,7 @@
 
 Airline pilot interviews ask why this airline, how you handle crew resource management problems, what you would do if you disagreed with the captain, how you make decisions under pressure, and technical questions you must answer out loud. Show that you speak up clearly and early, use the whole crew, follow procedures, and can explain technical points simply without rushing.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/pilot/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/pilot/
 
 ## What the panel is listening for
 

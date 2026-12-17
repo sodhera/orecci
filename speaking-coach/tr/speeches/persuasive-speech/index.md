@@ -2,7 +2,7 @@
 
 İkna edici bir konuşmayı beş adımda kur: dikkat çeken somut bir açılış, dinleyicinin kendi yaşadığı bir sorun, net bir çözüm önerisi, çözüm uygulanınca neyin değişeceğinin resmi ve dinleyiciden istediğin tek bir eylem. En güçlü itirazı karşı taraf dile getirmeden sen cevapla ve konuşmayı “Ne düşünüyorsunuz?” ile değil, ne yapmalarını istediğini söyleyerek bitir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/persuasive-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/persuasive-speech/
 
 ## İkna edici konuşma ne zaman karşına çıkar
 

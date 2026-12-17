@@ -2,7 +2,7 @@
 
 Pulsa Empezar a hablar, habla un minuto y pulsa Parar para ver tus palabras por minuto, o escribe cuántas palabras tiene tu texto y cuántos minutos tardaste. Como referencia, para el inglés se suele citar entre 120 y 160 palabras por minuto en una conversación y entre 130 y 150 en una presentación; la herramienta marca como lento lo que baja de 110 y como rápido lo que pasa de 170.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/pace-checker/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/pace-checker/
 
 ## Dos formas de medir tu ritmo
 

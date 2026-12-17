@@ -2,7 +2,7 @@
 
 Speaking Coach, önemli konuşmaları daha gerçekleşmeden sesli olarak çalışmana yardım eder. Burada sık sorulan mülakat soruları, düğün ve veda konuşmaları, gündelik sohbet için ücretsiz rehberler; hızını ve dolgu kelimelerini ölçen ücretsiz araçlar ve karşı tarafı bir yapay zekâ partnerinin oynadığı, sonunda değiştirmen gereken tek bir şeyi gösteren Speaking Coach uygulaması var.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/
 
 ## Kafanda değil, sesli çalış
 

@@ -2,7 +2,7 @@
 
 Active listening means giving the speaker your full attention and showing that you understood them: you listen without planning your reply, check what you heard, and respond to what they actually said. In conversation it sounds like short reflections, specific follow-up questions and summaries, not just nodding.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/active-listening/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/active-listening/
 
 ## The parts of active listening
 

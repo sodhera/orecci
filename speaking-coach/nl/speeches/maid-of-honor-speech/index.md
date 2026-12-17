@@ -2,7 +2,7 @@
 
 Een speech als getuige, zus of beste vriendin van de bruid duurt 2 tot 4 minuten. Open met wie je bent en hoe je haar kent, vertel één verhaal dat laat zien wie ze is, draai je dan naar het stel en spreek ze rechtstreeks aan, en eindig met een toost op hun namen. Eén goed verhaal werkt beter dan vijf korte herinneringen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/maid-of-honor-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/maid-of-honor-speech/
 
 ## De vier bewegingen van je speech
 

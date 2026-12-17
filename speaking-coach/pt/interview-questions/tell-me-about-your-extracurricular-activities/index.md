@@ -2,7 +2,7 @@
 
 Escolha uma ou duas atividades em que você teve um papel de verdade e conte uma história específica de cada: pelo que você era responsável, o que fez e o que mudou. Depois diga que habilidade isso mostra e como ela se liga à vaga. Trate empresa júnior, atlética e voluntariado como experiência profissional, porque, para quem ainda estuda, é o que mais se parece com ela.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-your-extracurricular-activities/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Por que o recrutador pergunta
 

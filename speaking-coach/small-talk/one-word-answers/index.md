@@ -2,7 +2,7 @@
 
 When someone gives one-word answers, switch from yes/no questions to open ones ("What's keeping you busy?" instead of "Busy week?"), share something about yourself first so they have something to respond to, and pick up any small detail they offer. If two or three tries still get one-word replies, they may be shy, tired or not in the mood, so end warmly and don't take it personally.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/one-word-answers/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/one-word-answers/
 
 ## First, check your questions
 

@@ -2,7 +2,7 @@
 
 Opisz swoją metodę w jednym, dwóch zdaniach, na przykład: kolejność według terminu i liczby osób, których dotyczy zadanie, a przy konflikcie priorytetów rozmowa z przełożonym. Potem pokaż ją na prawdziwym, gorącym tygodniu: co spadło na ciebie naraz, co zrobiłeś najpierw, co przesunąłeś i komu o tym powiedziałeś. Dopiero zakończenie, czyli to, jak się to skończyło, sprawia, że metoda brzmi wiarygodnie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/how-do-you-prioritize-your-work/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/how-do-you-prioritize-your-work/
 
 ## Co sprawdza rekruter
 

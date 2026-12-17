@@ -2,7 +2,7 @@
 
 Ekibin elde ettiği bir sonucu anlatan tek bir hikâye seç, ama o hikâyede senin ne yaptığın net olsun. STAR'ı kullan: ekip ve hedef için bir cümle, senin özel görevin, başkalarının işini kolaylaştıran iki üç adımın ve ortak sonuç. Kendi yaptıkların için “ben”, sonuç için “biz” de; cevabı yaklaşık 90 saniyede bitir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Çoğu ekip cevabındaki sorun
 

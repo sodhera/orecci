@@ -2,7 +2,7 @@
 
 Choisissez une ou deux activités où vous aviez un vrai rôle, et racontez pour chacune une histoire précise : ce dont vous étiez responsable, ce que vous avez fait, ce qui a changé. Dites ensuite quelle compétence cela montre et en quoi elle sert le poste. Traitez l'association, le sport, le bénévolat ou le job étudiant comme une expérience professionnelle : pour un étudiant, c'est ce qui s'en rapproche le plus.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-your-extracurricular-activities/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Pourquoi le recruteur pose la question
 

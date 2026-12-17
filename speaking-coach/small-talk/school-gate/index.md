@@ -2,7 +2,7 @@
 
 At school pickup, start with what you share: the kids and the school. Ask 'Which class is yours in?' or comment on a school event, then introduce yourself as 'Maya's mum' or 'Leo's dad' and give your own name too. Small, regular chats over a few weeks, plus one invitation like a playdate or coffee, are how pickup acquaintances become friends.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/school-gate/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/school-gate/
 
 ## Why the school gate is easier than it looks
 

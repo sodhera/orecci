@@ -2,7 +2,7 @@
 
 Respiratory therapist interviews test what you do when breathing is at stake: how you troubleshoot a ventilator alarm, what you do first at a rapid response, how you teach a patient to use an inhaler or home oxygen, and how you work with nurses and physicians in the ICU. Answer with a real patient, say what you assessed first, and finish with how the patient did.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/respiratory-therapist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/respiratory-therapist/
 
 ## What the respiratory care manager is listening for
 

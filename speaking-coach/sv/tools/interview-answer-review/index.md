@@ -2,7 +2,7 @@
 
 Låt verktyget visa en vanlig intervjufråga, svara högt och tryck på Stopp. Du ser hur länge och hur fort du pratade, hur många utfyllnadsord du använde, var du stannade upp i mer än två sekunder och vad webbläsaren uppfattade. Ett bra svar på de flesta frågor tar mellan 45 sekunder och två minuter.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/interview-answer-review/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/interview-answer-review/
 
 ## Så övar du
 

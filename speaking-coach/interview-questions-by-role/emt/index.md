@@ -2,7 +2,7 @@
 
 EMT interviews for entry-level jobs ask why you want to work in EMS, how you'd handle a first call, how you work with a partner, and how you'd manage bystanders and family. Most interviewers know you're new, so they're listening for honesty, a safe step-by-step approach and a calm voice, not years of experience.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/emt/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/emt/
 
 ## What they expect from a new EMT
 

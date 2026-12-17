@@ -2,7 +2,7 @@
 
 Set a small goal, like three real conversations, and arrive early while groups are still forming. Approach people standing alone first, open with the event itself, and answer 'What do you do?' in one sentence plus a detail they can ask about. Swap contacts only when you have a reason to follow up, then leave the conversation politely.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/networking-event/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/networking-event/
 
 ## Change the goal
 

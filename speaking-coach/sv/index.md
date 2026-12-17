@@ -2,7 +2,7 @@
 
 Med Speaking Coach övar du på samtalen som betyder något, högt, innan de händer. Här hittar du gratis guider till vanliga intervjufrågor, tal och småprat, gratis verktyg som mäter ditt tempo och dina utfyllnadsord, och Speaking Coach-appen, där en AI-partner spelar motparten och visar dig en sak att ändra.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/
 
 ## Öva högt, inte i huvudet
 

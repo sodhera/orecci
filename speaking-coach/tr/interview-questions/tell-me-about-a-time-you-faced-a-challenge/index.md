@@ -2,7 +2,7 @@
 
 STAR tekniğini kullan: Durumu iki cümlede kur, Görevini tek cümlede söyle, cevabın büyük kısmını kendi yaptığın Eylemlere ayır ve mümkünse rakamlı bir Sonuçla bitir. Gerçekten zor olan ama senin çözdüğün bir durum seç; toplam 90–120 saniye yeterli.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Yetkinlik bazlı sorular nasıl çalışır
 

@@ -2,7 +2,7 @@
 
 Premi «Inizia a parlare», parla per un minuto di qualsiasi cosa e premi «Stop»: il contatore ti dice quanti intercalari hai usato, quali tornano più spesso e li evidenzia nella trascrizione. Puoi anche incollare un testo, per esempio i sottotitoli di una videochiamata. Funziona nel browser, senza registrazione.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/filler-word-counter/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/filler-word-counter/
 
 ## Come si usa
 

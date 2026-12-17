@@ -2,7 +2,7 @@
 
 Say you wouldn't quietly pick one manager and let the other down. You'd tell both what's on your plate and when each task could be done, suggest an order based on deadlines and impact, and ask them to agree it, together if possible. Then you'd confirm the plan in writing and keep both updated.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-if-two-managers-give-conflicting-tasks/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-if-two-managers-give-conflicting-tasks/
 
 ## Why they ask
 

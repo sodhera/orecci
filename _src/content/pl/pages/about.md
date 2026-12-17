@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Kim jesteśmy
 
-Speaking Coach tworzy Sodhera Intelligence Private Limited, która wydaje też inne aplikacje wymienione na [apps.sodhera.com](/). Aplikacja jest dostępna w [App Store](https://apps.apple.com/app/id6767124039) i [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), działa w 20 językach, w tym po polsku. W ChatGPT jest też darmowa analiza głosu, ale tylko po angielsku.
+Speaking Coach tworzy Sodhera Intelligence Private Limited, która wydaje też inne aplikacje wymienione na [orecci.com](/). Aplikacja jest dostępna w [App Store](https://apps.apple.com/app/id6767124039) i [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), działa w 20 językach, w tym po polsku. W ChatGPT jest też darmowa analiza głosu, ale tylko po angielsku.
 
 ## Jak powstają te strony
 

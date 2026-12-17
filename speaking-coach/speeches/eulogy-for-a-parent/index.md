@@ -2,7 +2,7 @@
 
 A eulogy for a parent is a child's view of their life: who they were at home, what they taught you, and the small habits the family will miss. Aim for 4 to 6 minutes, coordinate with siblings so you don't repeat stories, choose two or three specific family memories, and prepare to stay composed by printing it large, rehearsing the hardest lines most, and having someone ready to read on if you need to stop.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/eulogy-for-a-parent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/eulogy-for-a-parent/
 
 ## What only a child can say
 

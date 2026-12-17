@@ -2,7 +2,7 @@
 
 Misafir olarak yapacağın düğün konuşması bir dakikayı geçmemeli: kim olduğun ve çifti nereden tanıdığın, onları anlatan tek bir cümlelik anı ya da gözlem, ve bir dilek. Takı sırasında ya da çiftin yanına gittiğinde ise tek bir sıcak cümle yeter; uzun nasihatler, eski hikâyeler ve “sıra sizde” şakaları için o an doğru zaman değil.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/wedding-toast/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/wedding-toast/
 
 ## Misafirin konuşacağı dört an
 

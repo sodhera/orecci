@@ -2,7 +2,7 @@
 
 To introduce yourself casually, say your name, the context that connects you to this person or place, and one small hook they can ask about, then ask their name. For example: 'Hi, I'm Marco. I just moved into the flat upstairs from Lisbon. I don't think we've met?' It takes five seconds and gives them an easy reply.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/introduce-yourself-to-someone-new/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/introduce-yourself-to-someone-new/
 
 ## This is not a speech
 

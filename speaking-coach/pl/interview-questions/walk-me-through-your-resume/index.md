@@ -2,7 +2,7 @@
 
 Idź chronologicznie od najstarszego ważnego etapu do dziś, ale nie po równo: starszym pracom daj po jednym zdaniu, a obecnej lub ostatniej najwięcej czasu. Przy każdej zmianie powiedz jednym zdaniem, dlaczego poszedłeś dalej, i zakończ tym, jak to wszystko prowadzi do tego stanowiska. Całość: 90–120 sekund.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/walk-me-through-your-resume/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/walk-me-through-your-resume/
 
 ## Czym to się różni od autoprezentacji
 

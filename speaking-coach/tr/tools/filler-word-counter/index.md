@@ -2,7 +2,7 @@
 
 Konuşmaya başla düğmesine bas, herhangi bir konuda bir dakika konuş ve Durdur'a bas: sayaç kaç dolgu kelimesi kullandığını gösterir ve her birini söylediklerinin içinde işaretler. Bir döküm de yapıştırabilirsin. Araç tarayıcında çalışır, üyelik istemez.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/filler-word-counter/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/filler-word-counter/
 
 ## Nasıl kullanılır
 

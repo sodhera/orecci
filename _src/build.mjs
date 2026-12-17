@@ -1,7 +1,7 @@
-// Builds the Speaking Coach pages on apps.sodhera.com from _src/content.
+// Builds the Speaking Coach pages on orecci.com from _src/content.
 // Usage: node _src/build.mjs [--check]   (--check validates without writing)
 // No dependencies. Output: speaking-coach/**, sitemap.xml, robots.txt, llms.txt, feed.xml, and every
-// other page on apps.sodhera.com (home, 404, each app's legal pages) from _src/static/<path>.html, wrapped in
+// other page on orecci.com (home, 404, each app's legal pages) from _src/static/<path>.html, wrapped in
 // the same header, footer and styles. Edit those sources, never the generated .html at the root. Documents
 // copied from an app repo (VerseBlock's exports) go in as the <main> content with a <!--static {…} --> header.
 import fs from 'node:fs';
@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.dirname(SRC);
 const OUT = path.join(ROOT, 'speaking-coach');
-const ORIGIN = 'https://apps.sodhera.com';
+const ORIGIN = 'https://www.orecci.com';
 const BASE = '/speaking-coach';
 const CHECK_ONLY = process.argv.includes('--check');
 const FORCE = process.argv.includes('--force'); // write even with errors (drafts only)
@@ -28,7 +28,7 @@ const PLAY = 'https://play.google.com/store/apps/details?id=com.sodhera.speaking
 const CHATGPT = 'https://chatgpt.com/';
 // App Store Connect's provider token (App Analytics → Campaigns). When set, App Store links carry a
 // campaign per page type, so installs from these pages show up by campaign. Empty: plain links;
-// App Store Connect still counts apps.sodhera.com under Web Referrers.
+// App Store Connect still counts orecci.com under Web Referrers.
 const APPLE_PROVIDER_TOKEN = '';
 // PostHog's public project key (Sodhera, project 616125), the same one the apps use.
 const POSTHOG_KEY = 'phc_ALgrnBzj9vrzd5ETJZPS3WSAPMGkBboz9dWHWwvaQmy2';
@@ -322,8 +322,8 @@ function alternates(p) {
   return Object.keys(ui).map((l) => byKey.get(`${l}|${p.section}|${p.slug}`)).filter(Boolean).map((q) => [q.lang, q.url]);
 }
 
-// ---------- shared header and footer (every page on apps.sodhera.com) ----------
-// The apps whose legal documents live on apps.sodhera.com, in the order the home page lists them.
+// ---------- shared header and footer (every page on orecci.com) ----------
+// The apps whose legal documents live on orecci.com, in the order the home page lists them.
 const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock']];
 
 function siteHeader(lang, alts = []) {
@@ -615,7 +615,7 @@ function markdownCopy(p) {
 
 
 
-// ---------- the rest of apps.sodhera.com ----------
+// ---------- the rest of orecci.com ----------
 // The home page, the 404 page and every app's legal pages live in _src/static/<path>.html: a JSON
 // header (title, description, app, document tabs, note) and the page's own content, kept word for
 // word. They get the same header, footer and styles as the Speaking Coach pages.

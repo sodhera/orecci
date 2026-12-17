@@ -2,7 +2,7 @@
 
 Hayalindeki işi bir unvan ya da başka bir şirket olarak değil, sevdiğin iş türü ve yaratmak istediğin etki olarak anlat. Sonra bu pozisyona bağla: bu işin zaten o türden olan ya da seni oraya hazırlayan iki üç parçasını söyle. Mülakatçı bu işin gittiğin yöne uyduğunu duymak ister.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-is-your-dream-job/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-is-your-dream-job/
 
 ## Neden zor bir soru
 

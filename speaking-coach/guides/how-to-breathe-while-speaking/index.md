@@ -2,7 +2,7 @@
 
 You run out of breath mid-sentence when you speak long stretches without topping up, breathe high in the chest, or rush. Fix it by taking a small, quick breath at every phrase break (commas, full stops, after key words), breathing low into your belly, and shortening your sentences. Practice by marking breath points in a paragraph and reading it aloud.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-breathe-while-speaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-breathe-while-speaking/
 
 ## Why you run out of air
 

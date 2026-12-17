@@ -2,7 +2,7 @@
 
 Elige un desacuerdo real con un compañero sobre cómo hacer el trabajo, no sobre personalidades, y cuéntalo así: qué pasaba, cómo lo hablaste en privado escuchando su punto de vista, qué acordasteis y cómo quedó la relación. Lo que quieren ver es calma, que no necesitas que un jefe arbitre y que seguisteis trabajando bien juntos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Qué quieren comprobar
 

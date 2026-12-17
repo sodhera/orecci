@@ -2,7 +2,7 @@
 
 Frag die Eltern nach dem, was ihnen am Herzen liegt: ihr Zuhause, ihr Garten, ihre Reisen und wie dein Partner als Kind war. Bleib beim Sie, bis dir das Du angeboten wird, bring eine Kleinigkeit mit und biete an, beim Abräumen zu helfen. Politik, Geld und Fragen nach Hochzeit oder Enkeln umschiffst du freundlich mit einem Lächeln und einer Gegenfrage.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/meeting-your-partners-parents/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/meeting-your-partners-parents/
 
 ## Vorher mit deinem Partner sprechen
 

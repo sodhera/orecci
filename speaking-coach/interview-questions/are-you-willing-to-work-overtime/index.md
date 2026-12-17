@@ -2,7 +2,7 @@
 
 Answer honestly with what you can actually do: 'Yes, when the work needs it, with some notice' is a common, fair answer. If you have fixed limits, like childcare or a second job, say so calmly and offer what you can. Then ask how often overtime or weekend work really happens, so you both know what you're agreeing to.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/are-you-willing-to-work-overtime/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/are-you-willing-to-work-overtime/
 
 ## What they're really asking
 

@@ -2,7 +2,7 @@
 
 Paramedic interviews test judgment under pressure. Expect to describe a call that went wrong, explain how you keep a scene safe, talk through a scenario where a patient gets worse in front of you, and say how you cope with what you see. Answer calmly and in order, the way you'd give a handover: what you found, what you did, why, and what you learned.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/paramedic/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/paramedic/
 
 ## What the panel is listening for
 

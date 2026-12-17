@@ -2,7 +2,7 @@
 
 Vocal projection, also called voice projection, is making your voice carry clearly to the furthest listener by using steady breath, good posture and a clear aim instead of shouting. A projected voice sounds full and controlled at your normal pitch; a shouted voice sounds tight and often rises in pitch.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/vocal-projection/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/vocal-projection/
 
 ## What vocal projection means
 

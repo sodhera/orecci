@@ -2,7 +2,7 @@
 
 Content writer and copywriter interviews ask how you go from a brief to a finished piece, how you handle edits you disagree with, how you write for search without sounding like a robot and why you made the choices in your samples. Answer with a real piece: the brief, the reader, the decisions you made and the result, in plain spoken words.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/content-writer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/content-writer/
 
 ## Writers are judged on how they talk, too
 

@@ -2,7 +2,7 @@
 
 Konuşmanın kelime sayısını yaz; hesaplayıcı yavaş (dakikada 110 kelime), orta (140) ve hızlı (170) tempoda ne kadar süreceğini gösterir. Ya da elindeki dakikayı yaz, kaç kelime sığdığını gör. Orta tempoda 5 dakikalık bir konuşma yaklaşık 700 kelimedir; Türkçede kelimeler uzun olduğu için kendi hızını ölçüp ona göre hesaplamak daha güvenilirdir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/speech-length-calculator/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/speech-length-calculator/
 
 ## Nasıl kullanılır
 

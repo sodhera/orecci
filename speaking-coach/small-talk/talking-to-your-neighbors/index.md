@@ -2,7 +2,7 @@
 
 Introduce yourself early with your name and which home is yours, then keep later chats short and regular: a greeting, one comment or question, and a friendly exit. Remember one detail each time (a name, a dog, a job) and mention it next time. Small, repeated contact builds a neighbor relationship better than one long conversation.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/talking-to-your-neighbors/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/talking-to-your-neighbors/
 
 ## Neighbors are a long game
 

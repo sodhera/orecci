@@ -2,7 +2,7 @@
 
 Ett välkomsttal hälsar publiken välkommen, säger varför alla är där, tar upp det praktiska folk behöver veta och lämnar över till första talare eller programpunkt. På de flesta event räcker två till fyra minuter. Börja med en hälsning och syftet med dagen, inte med en lång lista över personer att tacka.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/welcome-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/speeches/welcome-speech/
 
 ## Vad ett välkomsttal ska göra
 

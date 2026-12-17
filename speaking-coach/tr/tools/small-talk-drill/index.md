@@ -2,7 +2,7 @@
 
 Tanımadığın birinin sana söylediği cümleyi oku, Konuşmaya başla düğmesine bas ve 10–20 saniyede sesli cevap ver: cevapla, kendinden bir ayrıntı ekle ve bir soruyla topu geri at. Durdurduğunda hızını, dolgu kelimelerini ve dökümü görürsün, sonra başka bir cümleye geçersin.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/small-talk-drill/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/small-talk-drill/
 
 ## Nasıl kullanılır
 

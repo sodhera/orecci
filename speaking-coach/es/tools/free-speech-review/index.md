@@ -2,7 +2,7 @@
 
 Pulsa Empezar a hablar, di tu discurso o un trozo de tu presentación y pulsa Parar: verás tus palabras por minuto, cuántas muletillas usaste, tus pausas largas y la transcripción con cada muletilla marcada. Funciona en tu navegador, no pide registro y no es una valoración con IA: mide, no opina.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/free-speech-review/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/free-speech-review/
 
 ## Cómo usarla
 

@@ -2,7 +2,7 @@
 
 Le leadership n'exige pas un titre de manager. Racontez une situation où vous avez pris une initiative et entraîné d'autres personnes sans autorité sur elles : un projet relancé, des collègues mobilisés, une équipe d'étudiants ou de bénévoles organisée. Montrez comment vous avez convaincu, ce que vous avez décidé et le résultat obtenu ensemble.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Leadership sans titre
 

@@ -2,7 +2,7 @@
 
 Wybierz konflikt o sprawy zawodowe (terminy, priorytety, sposób pracy), a nie o charakter. Opisz drugą stronę uczciwie, powiedz, jak doprowadziłeś do rozmowy, co ustaliliście i jak dziś wygląda wasza współpraca. Rekruter sprawdza, czy rozwiązujesz spory rozmową, a nie skargą do szefa czy unikaniem.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Co sprawdza pytanie o konflikt
 

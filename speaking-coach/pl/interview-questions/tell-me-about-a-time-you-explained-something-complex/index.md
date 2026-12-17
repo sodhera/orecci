@@ -2,7 +2,7 @@
 
 Opowiedz historię metodą STAR, w której najważniejszy jest słuchacz: kto musiał coś zrozumieć, co miał z tą wiedzą zrobić, jak dopasowałeś wyjaśnienie (bez żargonu, z porównaniem, od decyzji zamiast od teorii) i jak sprawdziłeś, że zrozumiał. Zakończ tym, co ta osoba zrobiła inaczej dzięki twojemu wyjaśnieniu, bo to jest dowód, że zadziałało.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Co naprawdę sprawdza to pytanie
 

@@ -2,7 +2,7 @@
 
 Di que te sientes cómodo de las dos maneras, cuenta con sinceridad hacia cuál tiendes y demuestra que encaja con el puesto. Da un ejemplo breve de cada: algo que hiciste bien por tu cuenta y algo que hiciste bien con otros. Lee antes la oferta, porque un puesto de trabajo concentrado en solitario y uno de coordinación constante piden poner el acento en sitios distintos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Por qué «las dos cosas» es correcto, pero no basta
 

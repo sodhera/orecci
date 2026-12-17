@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Quiénes somos
 
-Speaking Coach es un producto de Sodhera Intelligence Private Limited, que también publica otras apps que puedes ver en [apps.sodhera.com](/). La app está disponible en el [App Store](https://apps.apple.com/app/id6767124039) y en [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), y también como revisión de voz gratis dentro de ChatGPT.
+Speaking Coach es un producto de Sodhera Intelligence Private Limited, que también publica otras apps que puedes ver en [orecci.com](/). La app está disponible en el [App Store](https://apps.apple.com/app/id6767124039) y en [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), y también como revisión de voz gratis dentro de ChatGPT.
 
 ## Speaking Coach en español
 

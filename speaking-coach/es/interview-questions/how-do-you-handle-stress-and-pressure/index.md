@@ -2,7 +2,7 @@
 
 Explica dos o tres hábitos concretos que usas cuando hay presión, como ordenar lo urgente, avisar pronto si algo no llega o hacer una pausa breve antes de responder, y cuenta una situación real en la que te funcionaron. No digas que nunca te estresas: lo que quieren saber es qué haces cuando ocurre.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-do-you-handle-stress-and-pressure/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Qué quieren saber
 

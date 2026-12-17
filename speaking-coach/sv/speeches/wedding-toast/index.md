@@ -2,7 +2,7 @@
 
 Som gäst håller du ett kort tal på 1–3 minuter: säg vem du är och hur du känner paret, berätta ett konkret minne eller något du sett hos dem tillsammans, önska dem något och avsluta med en skål. Anmäl talet till toastmastern i förväg. Det blir ofta många tal under en svensk bröllopsmiddag, och det korta talet är det gästerna tackar för.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/wedding-toast/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/wedding-toast/
 
 ## Anmäl talet först
 

@@ -2,7 +2,7 @@
 
 Data engineer interviews ask you to design a pipeline out loud, describe a time bad data reached a dashboard, choose between batch and streaming for a real case, and explain how you work with analysts who depend on your tables. Start every answer from who uses the data and how fresh it must be, then name your choices and their trade-offs.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/data-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/data-engineer/
 
 ## What data engineering interviews look for
 

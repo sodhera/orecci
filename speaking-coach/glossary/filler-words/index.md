@@ -2,7 +2,7 @@
 
 Filler words are sounds, words and short phrases that fill a gap in speech without adding meaning, such as um, uh, like, you know, so, basically and I mean. Everyone uses some: they buy thinking time and signal that you haven't finished. They become a problem in interviews and presentations when there are so many that listeners notice them more than your point.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/filler-words/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/filler-words/
 
 ## Meaning
 

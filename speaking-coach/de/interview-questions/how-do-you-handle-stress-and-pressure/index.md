@@ -2,7 +2,7 @@
 
 Beschreib eine echte Stressphase aus dem Job, sag, was du konkret tust, wenn es eng wird (priorisieren, nachfragen, Pausen planen), und was dabei herauskam. Gib zu, dass Stress auch dich betrifft; „Ich habe nie Stress“ glaubt dir niemand.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-do-you-handle-stress-and-pressure/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Was eigentlich gefragt wird
 

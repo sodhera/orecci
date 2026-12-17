@@ -2,7 +2,7 @@
 
 Pilih salah satu dari 12 pertanyaan wawancara klasik, tekan Mulai bicara, lalu jawab dengan bersuara seperti di depan HRD. Setelah berhenti, kamu akan melihat kata per menit, kata pengisi, jeda panjang, dan transkripnya, sehingga bisa mengulang jawaban yang sama dan membandingkannya.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/interview-answer-review/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/interview-answer-review/
 
 ## Cara memakainya
 

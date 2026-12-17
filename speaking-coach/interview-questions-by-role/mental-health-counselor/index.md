@@ -2,7 +2,7 @@
 
 Counselor and therapist interviews test how you think and how you stay safe: how you describe your theoretical approach in plain words, what you do when a client is in crisis, how you hold boundaries, and how you look after yourself so you can keep doing the work. Answer with a de-identified client example, name what guided your choices, and say when you consulted a supervisor.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/mental-health-counselor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/mental-health-counselor/
 
 ## What a clinical director is listening for
 

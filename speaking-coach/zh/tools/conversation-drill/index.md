@@ -2,7 +2,7 @@
 
 每道题给你对话中间的一个时刻：对方刚说了一件事、你需要分享自己的事，或者你想礼貌地结束。大声把你会说的话讲出来，再点“停止”看语速、口头禅和停顿。练的不是开场，而是开场之后那几个来回，这是大多数人冷场的地方。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/conversation-drill/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/conversation-drill/
 
 ## 怎么练
 

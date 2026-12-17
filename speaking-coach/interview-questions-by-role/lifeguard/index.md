@@ -2,7 +2,7 @@
 
 Lifeguard interviews ask you to talk through a rescue scenario, explain how you'd enforce pool rules with a group of teenagers, describe how you stay alert during a long shift, and show what you know about first aid. Answer scenario questions step by step in the order you'd act, follow your training, and keep rule enforcement short, calm and firm.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/lifeguard/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/lifeguard/
 
 ## What the head guard is listening for
 

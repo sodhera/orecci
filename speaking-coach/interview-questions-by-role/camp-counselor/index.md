@@ -2,7 +2,7 @@
 
 Summer camp counselor interviews ask how you'd comfort a homesick camper, how you'd break up a conflict between kids, how you'd keep campers safe, and what activities you could lead. Answer with the words you'd actually say to a child, a calm step-by-step approach to conflict, safety habits like headcounts, and one activity you could describe and run.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/camp-counselor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/camp-counselor/
 
 ## What the camp director is listening for
 

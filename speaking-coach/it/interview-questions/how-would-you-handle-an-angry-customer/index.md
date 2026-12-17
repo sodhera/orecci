@@ -2,7 +2,7 @@
 
 Spiega al selezionatore dei passi chiari, con le parole esatte che useresti: lasci finire il cliente, riconosci come si sente, ti scusi per il disagio, fai domande per capire il problema, dici cosa farai ed entro quando, poi mantieni la promessa. Aggiungi un breve esempio vero, se ce l'hai, e di' quando coinvolgeresti un responsabile.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-would-you-handle-an-angry-customer/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Cosa cerca il selezionatore
 

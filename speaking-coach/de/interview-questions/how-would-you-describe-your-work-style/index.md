@@ -2,7 +2,7 @@
 
 Beschreib zwei Merkmale, wie du an Aufgaben herangehst, etwa wie du planst, wie du dich abstimmst und wie gründlich du prüfst, und zeig sie an einem konkreten Arbeitsbeispiel. Wähl Merkmale, die der Stelle nützen, und nenn ruhig eine Seite, an der du bewusst arbeitest. Adjektive wie „strukturiert“ oder „teamfähig“ ohne Beispiel bleiben leer.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-would-you-describe-your-work-style/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-would-you-describe-your-work-style/
 
 ## Was gefragt wird
 

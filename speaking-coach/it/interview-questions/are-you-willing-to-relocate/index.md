@@ -2,7 +2,7 @@
 
 Rispondi con la tua posizione sincera in una frase: sì, no, oppure sì a certe condizioni. Se non sei sicuro, di' che sei aperto e nomina le una o due cose che ti servirebbe sapere, come i tempi o la sede. Chiedi di un eventuale aiuto per il trasferimento come una domanda pratica su come funziona, non come una pretesa, e lascia la trattativa vera a dopo la proposta.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/are-you-willing-to-relocate/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/are-you-willing-to-relocate/
 
 ## Perché te lo chiedono
 

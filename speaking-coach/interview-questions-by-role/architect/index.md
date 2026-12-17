@@ -2,7 +2,7 @@
 
 Architect interviews ask you to present a project from your portfolio, describe a client who changed the brief, explain how you worked within code and budget limits, and put your design philosophy into words. Lead each answer with the constraint you faced, then the decision you made and why, and keep a single project walkthrough to about five minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/architect/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/architect/
 
 ## What the partner is listening for
 

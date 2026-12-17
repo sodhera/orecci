@@ -2,7 +2,7 @@
 
 Stel twee of drie vragen over het werk zelf, het team en de volgende stap in de procedure, en neem er vijf mee voor het geval er al een paar zijn beantwoord. Zeg nooit ‘nee, alles is duidelijk’: een goede vraag laat zien dat je nadenkt over hoe je het werk echt zou doen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/do-you-have-any-questions-for-us/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/do-you-have-any-questions-for-us/
 
 ## Waarom deze laatste vraag telt
 

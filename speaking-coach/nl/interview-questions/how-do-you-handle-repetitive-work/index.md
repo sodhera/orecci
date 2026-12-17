@@ -2,7 +2,7 @@
 
 Zeg eerlijk dat routinewerk je goed ligt en laat zien hoe je nauwkeurig blijft (controles, een vaste werkwijze, korte pauzes tussen series) en hoe je scherp blijft (doelen voor jezelf, kleine verbeteringen). Sluit af met één voorbeeld waarin je een terugkerend proces verbeterde, met de tijd die het scheelde of de fouten die verdwenen. Zeg nooit dat je het saai vindt, en doe ook niet alsof je van elke minuut geniet.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-do-you-handle-repetitive-work/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Waarom ze het vragen
 

@@ -2,7 +2,7 @@
 
 बॉक्स में वह लाइन पढ़िए जो कोई अजनबी आपसे कहता है, बोलना शुरू करें दबाइए और 10 से 20 सेकंड में बोलकर जवाब दीजिए: जवाब दीजिए, अपनी तरफ़ से एक बात जोड़िए और एक सवाल लौटाइए। रोकने पर आपको अपनी रफ़्तार, फ़िलर वर्ड और ट्रांसक्रिप्ट दिखेगा, फिर अगली लाइन पर जाइए।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/small-talk-drill/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/small-talk-drill/
 
 ## ड्रिल कैसे करें
 

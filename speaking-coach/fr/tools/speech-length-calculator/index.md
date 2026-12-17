@@ -2,7 +2,7 @@
 
 Entrez le nombre de mots de votre texte pour connaître sa durée à 110, 140 et 170 mots par minute, ou entrez le temps dont vous disposez pour savoir combien de mots écrire. Repère rapide : un discours de 5 minutes fait environ 550 mots à un débit lent, 700 à un débit moyen et 850 à un débit rapide.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/speech-length-calculator/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/speech-length-calculator/
 
 ## Comment l'utiliser
 

@@ -2,7 +2,7 @@
 
 Ge två konkreta skäl som bara gäller den här arbetsgivaren: något om vad de gör eller hur de jobbar som du har tagit reda på, och hur det hänger ihop med vad du själv vill. Visa att du har kollat upp dem och avsluta med vad du vill bidra med. Ett svar på 45–60 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-do-you-want-to-work-here/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-do-you-want-to-work-here/
 
 ## Vad arbetsgivaren vill höra
 

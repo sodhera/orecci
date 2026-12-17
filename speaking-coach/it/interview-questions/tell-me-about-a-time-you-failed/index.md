@@ -2,7 +2,7 @@
 
 Racconta un insuccesso vero, in cui la tua parte di responsabilità è chiara, poi spiega cosa hai imparato e cosa fai diversamente da allora, con un esempio di come il cambiamento ha funzionato. Evita i fallimenti troppo gravi (sicurezza, legge, danni ai clienti) e quelli troppo piccoli per contare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-failed/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Una parola pesante
 

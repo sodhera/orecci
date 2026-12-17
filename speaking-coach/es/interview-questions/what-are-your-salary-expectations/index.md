@@ -2,7 +2,7 @@
 
 Investiga antes un rango realista para el puesto y la ciudad, y da una horquilla cuyo mínimo sea una cifra que aceptarías de verdad, diciendo siempre si es bruta o neta y si es anual o mensual. En una primera llamada puedes preguntar antes por la banda del puesto; en la última ronda da tu rango con seguridad y sin justificarte de más.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-are-your-salary-expectations/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-are-your-salary-expectations/
 
 ## Primero, la investigación
 

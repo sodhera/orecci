@@ -2,7 +2,7 @@
 
 Any toast fits four parts: connect (who you are or why you're speaking), the reason (one specific thing about the person or occasion), the wish (what you hope for them), and the raise (glasses up and their name). Most toasts take 30 to 90 seconds. Stand, wait for quiet, and end on the name.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/how-to-give-a-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/how-to-give-a-toast/
 
 ## The four-part formula
 

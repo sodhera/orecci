@@ -2,7 +2,7 @@
 
 Bartender interviews ask how you would cut off a guest who has had too much, how you run a bar three deep, what you do with an ID you doubt, and how you make a classic drink. Show you protect the license and your guests first, stay fast and friendly under pressure, and can talk through a recipe calmly.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/bartender/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/bartender/
 
 ## What the bar manager is listening for
 

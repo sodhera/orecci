@@ -2,7 +2,7 @@
 
 Kies de één of twee dingen die deze functie het hardst nodig heeft, bewijs met een kort echt voorbeeld dat jij die in huis hebt, en sluit af met wat je daarmee in deze baan zou doen. Houd het onder een minuut en praat over hun behoefte, niet over hoe graag je de baan wilt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-should-we-hire-you/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-should-we-hire-you/
 
 ## Wat er achter de vraag zit
 

@@ -2,7 +2,7 @@
 
 Tekan Mulai bicara, ucapkan pidatomu atau sebagian presentasimu, lalu tekan Berhenti: kamu akan melihat kata per menit, jumlah kata pengisi seperti "eh" dan "anu", jeda panjang, dan transkrip dengan setiap kata pengisi ditandai. Alat ini jalan di browser, tanpa daftar, dan bukan penilaian AI: ia mengukur, bukan memberi pendapat.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/tools/free-speech-review/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/tools/free-speech-review/
 
 ## Cara memakainya
 

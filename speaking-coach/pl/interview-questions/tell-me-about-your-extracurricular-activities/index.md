@@ -2,7 +2,7 @@
 
 Wybierz jedną, dwie aktywności, w których miałeś prawdziwą rolę, i z każdej opowiedz jedną konkretną historię: za co odpowiadałeś, co zrobiłeś i co się dzięki temu zmieniło. Potem powiedz, jaką umiejętność to pokazuje i jak łączy się z tą pracą. Traktuj koło naukowe, sport i wolontariat jak doświadczenie zawodowe, bo na studiach to najbliższa mu rzecz.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-your-extracurricular-activities/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Dlaczego rekruterzy o to pytają
 

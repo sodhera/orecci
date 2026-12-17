@@ -2,7 +2,7 @@
 
 Clique em começar e fale por pelo menos um minuto: o medidor mostra quantas palavras por minuto você falou. Se já sabe o tamanho do texto e quanto tempo levou, digite os dois números e ele faz a conta. Ele marca abaixo de 110 palavras por minuto como devagar e acima de 170 como rápido.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/pace-checker/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/pace-checker/
 
 ## Duas formas de medir
 

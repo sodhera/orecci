@@ -2,7 +2,7 @@
 
 Pick an answer fast, give one reason tied to a real trait, and link that trait to the job with a quick example: 'An octopus, because I juggle a lot at once. In my last role I ran three client launches in the same month.' Curveball questions test how you think on your feet, not the animal, so a calm 20-second answer beats a clever one.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/if-you-were-an-animal-what-would-you-be/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/if-you-were-an-animal-what-would-you-be/
 
 ## Why interviewers ask odd questions
 

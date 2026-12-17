@@ -2,7 +2,7 @@
 
 Para empezar una conversación no necesitas una frase ingeniosa: comenta algo que compartís en ese momento («¿Siempre hay tanta cola aquí?»), observa algo concreto de la persona o del sitio («Qué buena pinta tiene eso, ¿qué es?») o haz una pregunta sencilla («¿De qué conoces a Laura?»). Lo que importa es la segunda frase: escucha la respuesta y pregunta por un detalle.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/how-to-start-a-conversation/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/how-to-start-a-conversation/
 
 ## Tres tipos de frase que funcionan en casi cualquier sitio
 

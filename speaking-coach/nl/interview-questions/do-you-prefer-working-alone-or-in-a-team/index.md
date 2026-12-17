@@ -2,7 +2,7 @@
 
 Zeg dat je allebei goed kunt, wees daarna eerlijk over waar je voorkeur ligt en laat zien dat die bij de functie past. Geef van elk één kort voorbeeld: iets wat je alleen goed deed en iets wat je samen met anderen goed deed. Lees eerst de vacature, want een functie met vooral geconcentreerd werk alleen vraagt een andere nadruk dan een functie die draait om samenwerken.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Waarom ‘allebei’ klopt, maar niet genoeg is
 

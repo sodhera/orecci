@@ -2,7 +2,7 @@
 
 At a reunion, open with a shared memory or a simple "It's so good to see you, what's life like now?", then ask about the parts of their life that aren't on a CV: where they live, what they do for fun, what surprised them. When comparisons or awkward questions come up, answer briefly and turn back to them. If you click with someone, suggest one specific way to stay in touch before you leave.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/school-reunion/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/school-reunion/
 
 ## The odd thing about reunions
 

@@ -2,7 +2,7 @@
 
 With a CEO or senior leader, keep it short, human and positive: say who you are and what you work on in one sentence, then ask them a genuine question, about their week, something they said in a recent meeting, or life outside work. Don't pitch, complain or ask for anything. Thirty seconds to two minutes is plenty, and a warm, clear exit leaves a better impression than a long chat.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/talking-to-senior-leaders/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/talking-to-senior-leaders/
 
 ## What a senior leader actually wants from this chat
 

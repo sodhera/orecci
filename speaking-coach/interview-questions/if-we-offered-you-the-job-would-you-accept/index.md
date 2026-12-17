@@ -2,7 +2,7 @@
 
 Say you're very interested and give one specific reason this role appeals, then say you'd want to review the full written offer before saying a final yes. If you have other processes or a key question still open, mention it briefly and honestly. That answer shows commitment without giving up your chance to look at pay and terms.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/if-we-offered-you-the-job-would-you-accept/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/if-we-offered-you-the-job-would-you-accept/
 
 ## Why they ask it, usually late
 

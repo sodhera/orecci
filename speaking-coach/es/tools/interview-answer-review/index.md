@@ -2,7 +2,7 @@
 
 Elige una de las 12 preguntas clásicas de entrevista, pulsa Empezar a hablar y respóndela en voz alta como lo harías delante de quien te entrevista. Al parar verás tus palabras por minuto, tus muletillas, tus pausas largas y la transcripción, para que repitas la respuesta y compares.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/tools/interview-answer-review/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/tools/interview-answer-review/
 
 ## Cómo usarla
 

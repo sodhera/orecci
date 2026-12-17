@@ -2,7 +2,7 @@
 
 Um discurso persuasivo defende uma tese só e segue cinco passos: um gancho que faça a turma se importar, a tese dita em uma frase, dois ou três argumentos com evidência, a principal objeção respondida e um pedido claro do que você quer que as pessoas façam. Na apresentação, fale devagar, pause antes dos números e repita a tese no final.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/persuasive-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/persuasive-speech/
 
 ## Persuadir não é informar
 

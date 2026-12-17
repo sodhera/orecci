@@ -2,7 +2,7 @@
 
 Wybierz trzy słowa, które pasują do stanowiska i które da się udowodnić, a do każdego dodaj jedno zdanie z przykładem z pracy. Omijaj słowa z co drugiego CV, jak „komunikatywny”, „sumienny” czy „kreatywny”, chyba że masz do nich wyjątkowo mocny dowód. Cała odpowiedź to 30–45 sekund.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/describe-yourself-in-three-words/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/describe-yourself-in-three-words/
 
 ## Po co to pytanie
 

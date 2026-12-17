@@ -2,7 +2,7 @@
 
 Wyróżnia cię zwykle nie jedna cecha, tylko połączenie dwóch rzeczy, które rzadko idą w parze, na przykład księgowość i biegły niemiecki albo praca z dziećmi i znajomość programowania. Nazwij to połączenie, pokaż je na jednym przykładzie i powiedz, co z niego ma ten pracodawca.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/what-makes-you-unique/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/what-makes-you-unique/
 
 ## Dlaczego „jestem pracowity” tu nie zadziała
 

@@ -2,7 +2,7 @@
 
 Recorre tu CV en orden cronológico, de lo más antiguo a lo actual, dedicando unos 20 o 30 segundos a cada etapa importante: dónde estabas, qué hiciste y por qué pasaste a la siguiente. Explica cada cambio en una frase, resume lo que no importa para el puesto y termina en el presente conectándolo con esta oferta, todo en menos de dos minutos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/walk-me-through-your-resume/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/walk-me-through-your-resume/
 
 ## En qué se diferencia de «Háblame de ti»
 

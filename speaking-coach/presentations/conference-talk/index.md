@@ -2,7 +2,7 @@
 
 A good conference talk makes one promise in its abstract and keeps it: build 20–40 minutes around a single takeaway, arranged as a story (the problem, what you tried, what you found, what the audience should do with it). Rehearse out loud at least three times on a schedule, cut to finish a few minutes early, and plan for Q&A by repeating each question into the microphone and answering in under a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/conference-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/conference-talk/
 
 ## Start with the abstract, because it's a promise
 

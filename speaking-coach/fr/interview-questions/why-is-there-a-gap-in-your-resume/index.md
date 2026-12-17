@@ -2,7 +2,7 @@
 
 Expliquez un trou dans votre CV en deux ou trois phrases : la raison, dite simplement, ce que vous avez fait pendant cette période si c'est utile, puis pourquoi vous êtes prêt aujourd'hui. Restez honnête, ne donnez pas de détails médicaux ou familiaux, et revenez vite au poste. Plus l'explication est courte et calme, moins elle pèse.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Ce que le recruteur veut vraiment savoir
 

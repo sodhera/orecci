@@ -2,7 +2,7 @@
 
 Student ambassador and tour guide interviews ask why you chose this school, what you'd tell a nervous applicant, how you'd answer a tough question from a parent and often ask you to give a short mock tour stop. Tell one honest personal story, answer hard questions truthfully without trashing the school, and speak slowly and clearly enough for the back of a group to follow.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/student-ambassador/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/student-ambassador/
 
 ## What this job really is
 

@@ -2,7 +2,7 @@
 
 Kliknij start, wygłoś przemówienie albo jego fragment na głos i kliknij stop: zobaczysz liczbę słów na minutę, wypełniacze w rodzaju „yyy” i „generalnie”, długie pauzy i transkrypcję tego, co usłyszała przeglądarka. Narzędzie mierzy, ale nie ocenia treści. Informację zwrotną ze wskazówkami, które cytują twoje zdania, daje aplikacja Speaking Coach, a za darmo, po angielsku, aplikacja Speaking Coach w ChatGPT.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/free-speech-review/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/free-speech-review/
 
 ## Jak z tego korzystać
 

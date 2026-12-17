@@ -2,7 +2,7 @@
 
 Explica unos pasos claros diciendo las palabras que usarías de verdad: dejar que el cliente termine, reconocer cómo se siente, disculparte por lo que ha vivido, preguntar para entender el problema, decir qué vas a hacer y para cuándo, y cumplirlo. Añade un ejemplo breve si lo tienes y di en qué casos llamarías a tu responsable.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-would-you-handle-an-angry-customer/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Qué busca quien te entrevista
 

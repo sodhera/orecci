@@ -2,7 +2,7 @@
 
 Account manager interviews test whether clients stay and grow with you: how you save a client who wants to leave, how you upsell without pushing, how you run a renewal and what you do when your company misses a promise. Answer with one real account each time, say what the client said, what you did and what the account looked like afterwards.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/account-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/account-manager/
 
 ## What the hiring manager wants to hear
 

@@ -2,7 +2,7 @@
 
 The groom's speech is mostly thank-yous, followed by a few sincere words to your new spouse. A common order is: thank the previous speaker, thank guests for coming, thank both sets of parents, thank the wedding party, remember anyone missing, then speak to your partner and give the toast. Keep it to about 5 minutes and save your best words for your partner, not the list.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/groom-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/groom-speech/
 
 ## What the groom's speech is for
 

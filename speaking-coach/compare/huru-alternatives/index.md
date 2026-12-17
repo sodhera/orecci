@@ -2,7 +2,7 @@
 
 Huru is free and, as of October 2026, already has a live AI interviewer that follows up, so switch only for a specific reason. For more languages or a native Android app, try Speaking Coach (our app, 20 languages, voice only). For lessons, try Big Interview. For human feedback, try Aced peer mocks (free credits) or interviewing.io (paid). For a desktop app, Final Round AI has a spoken practice mode.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/huru-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/huru-alternatives/
 
 ## First, check whether you need to switch
 

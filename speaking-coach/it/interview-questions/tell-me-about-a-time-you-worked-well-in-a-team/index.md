@@ -2,7 +2,7 @@
 
 Racconta una sola storia con un risultato di squadra, ma fai capire bene cosa hai fatto tu. Usa STAR: una frase sul team e sull'obiettivo, il tuo compito preciso, le due o tre cose che hai fatto per aiutare anche gli altri e il risultato comune. Usa «io» per le tue azioni e «noi» per il risultato, e resta sui 90 secondi.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
 
 ## Il problema della maggior parte delle risposte
 

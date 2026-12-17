@@ -2,7 +2,7 @@
 
 Store manager interviews ask how you hit sales targets, staff and schedule a store, control shrink and run a store visit from district leadership. Answer like an owner: name the number, the lever you pulled and what changed. Bring three or four real figures from your store, such as sales against plan, payroll percentage and shrink.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/store-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/store-manager/
 
 ## What the interviewer is listening for
 

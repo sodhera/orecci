@@ -2,7 +2,7 @@
 
 In ascensore bastano un saluto e una frase facile: «Buongiorno, a che piano?» oppure «Giornata piena?». Con un collega, chiedi di qualcosa che sai che sta seguendo. Con uno sconosciuto, un cenno o un commento sul palazzo vanno benissimo. In un ascensore pieno o di primo mattino il silenzio è normale. Quando si aprono le porte, chiudi con «Buona giornata».
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/elevator-small-talk/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/small-talk/elevator-small-talk/
 
 ## Trenta secondi sono pochi
 

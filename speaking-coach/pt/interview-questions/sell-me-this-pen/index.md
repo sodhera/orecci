@@ -2,7 +2,7 @@
 
 Não comece descrevendo a caneta. Faça duas ou três perguntas ao entrevistador sobre como e quando ele usa caneta, encontre uma necessidade, apresente a caneta como a solução para essa necessidade, contorne a objeção que vier e peça o fechamento. O exercício mostra se você vende ouvindo e fechando, e não se você sabe listar características.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/sell-me-this-pen/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/sell-me-this-pen/
 
 ## O que o exercício testa de verdade
 

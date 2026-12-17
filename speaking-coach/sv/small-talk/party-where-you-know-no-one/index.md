@@ -2,7 +2,7 @@
 
 På en fest där du inte känner någon kommer du strax efter starttiden, letar upp värden och ber hen presentera dig för en person. Ställ dig sedan nära maten eller drickat, gå fram till någon som står ensam eller två som står öppet, och börja med ”Hur känner du Moa?” Den frågan fungerar på nästan alla fester.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/party-where-you-know-no-one/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/party-where-you-know-no-one/
 
 ## Kom tidigt, inte sent
 

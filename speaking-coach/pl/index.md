@@ -2,7 +2,7 @@
 
 Speaking Coach pomaga przećwiczyć ważne rozmowy na głos, zanim się wydarzą. Znajdziesz tu darmowe poradniki o typowych pytaniach rekrutacyjnych, przemówieniach i small talku, darmowe narzędzia do sprawdzania tempa i słów-wypełniaczy oraz aplikację Speaking Coach, w której partner AI gra drugą stronę i pokazuje ci jedną rzecz do zmiany.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/
 
 ## Ćwicz na głos, nie w głowie
 

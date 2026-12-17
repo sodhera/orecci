@@ -2,7 +2,7 @@
 
 Consulting interviews pair fit questions, like why consulting and tell me about a time you led a team, with a case where you structure a business problem out loud. Answer fit questions with one detailed story each, told in about two minutes, and open every case by restating the question, asking a few clarifying questions, then laying out your structure before you dive in.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/management-consultant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/management-consultant/
 
 ## What consultants are listening for
 

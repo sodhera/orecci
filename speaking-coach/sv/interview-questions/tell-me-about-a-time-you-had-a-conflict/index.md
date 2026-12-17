@@ -2,7 +2,7 @@
 
 Välj en verklig konflikt om arbetet, inte om personligheter, där du själv tog initiativ till att lösa den. Berätta kort vad oenigheten gällde, hur du tog upp den, vad du lyssnade efter och hur ni landade. Visa respekt för den andra personen och avsluta med vad som blev bättre.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Vad frågan prövar
 

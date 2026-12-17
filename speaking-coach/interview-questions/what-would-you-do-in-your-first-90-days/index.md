@@ -2,7 +2,7 @@
 
 Give a three-stage plan: in the first 30 days, learn the people, tools and priorities; by day 60, take on real work and deliver a first small win; by day 90, own your area and propose one improvement. Tailor each stage to this role using what you've learned from the job post and the interview, and say what you'd want to have achieved by day 90.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-would-you-do-in-your-first-90-days/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-would-you-do-in-your-first-90-days/
 
 ## What the interviewer is checking
 

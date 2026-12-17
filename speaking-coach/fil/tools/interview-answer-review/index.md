@@ -2,7 +2,7 @@
 
 Pumili ng isa sa 12 klasikong tanong sa interview, pindutin ang Simulan magsalita, at sagutin ito nang malakas na parang kaharap mo ang HR. Pagkatapos, makikita mo ang salita kada minuto, filler words, mahahabang hinto at transcript, para maulit mo ang sagot at maikumpara.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/tools/interview-answer-review/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/tools/interview-answer-review/
 
 ## Paano gamitin
 

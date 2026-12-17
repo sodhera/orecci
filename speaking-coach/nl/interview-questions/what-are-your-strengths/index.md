@@ -2,7 +2,7 @@
 
 Noem twee of drie sterke punten die deze functie echt nodig heeft, en geef bij elk een kort bewijs: een situatie, wat je deed en wat het opleverde. Vermijd de woorden die in elke vacature staan, zoals ‘gedreven’ en ‘stressbestendig’, tenzij je ze direct waarmaakt met een voorbeeld.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-are-your-strengths/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-are-your-strengths/
 
 ## Wat de interviewer wil horen
 

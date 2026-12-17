@@ -2,7 +2,7 @@
 
 Déroulez des étapes claires en citant les mots que vous diriez vraiment : laisser le client aller au bout, reconnaître son agacement, vous excuser pour ce qu'il a vécu, poser des questions pour comprendre, dire ce que vous allez faire et dans quel délai, puis tenir parole. Ajoutez un court exemple vécu si vous en avez un, et précisez à quel moment vous feriez appel à un responsable.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-would-you-handle-an-angry-customer/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Ce que le recruteur cherche
 

@@ -2,7 +2,7 @@
 
 Clique em começar, fale seu discurso ou sua apresentação como se fosse para valer e clique em parar. Você vê sua velocidade em palavras por minuto, quantos vícios de linguagem usou, quantas pausas longas fez e a transcrição do que disse. É uma medição, não uma avaliação por IA: ela não julga o conteúdo.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/free-speech-review/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/free-speech-review/
 
 ## Como usar
 

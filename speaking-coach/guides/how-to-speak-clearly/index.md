@@ -2,7 +2,7 @@
 
 Mumbling usually comes from four things: a mouth that barely opens, word endings that get swallowed, low volume and speaking too fast. Fix them with short daily drills: open your jaw more on vowels, sound the last consonant of each word, aim your voice at the far side of the room, and slow down with pauses between phrases.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-speak-clearly/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-speak-clearly/
 
 ## Find your main cause first
 

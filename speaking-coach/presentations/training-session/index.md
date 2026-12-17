@@ -2,7 +2,7 @@
 
 Build a training session in short cycles of teach, show and practice: explain one skill in a few minutes, demonstrate it, then have people try it themselves before moving on. Start from what the group already knows, check understanding with questions that make people do something rather than 'Any questions?', and plan for practice to take at least as long as your explanations.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/training-session/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/training-session/
 
 ## Why training is different from presenting
 

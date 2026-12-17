@@ -2,7 +2,7 @@
 
 Sag in einem Satz, wie du mit Kritik umgehst, und belege es sofort mit einer echten Rückmeldung, die du bekommen hast: was gesagt wurde, wie du reagiert hast und was du seitdem anders machst. Wichtig ist, dass man eine sichtbare Änderung hört, nicht nur „Ich nehme Kritik gern an“.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-do-you-handle-criticism/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-do-you-handle-criticism/
 
 ## Was hinter der Frage steckt
 

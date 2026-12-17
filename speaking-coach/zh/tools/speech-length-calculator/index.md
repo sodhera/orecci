@@ -2,7 +2,7 @@
 
 用讲稿字数除以你的语速：按中速每分钟约 224 字算，1000 字的讲稿大约讲 4 分半，慢一点要 5 分半多。反过来，3 分钟的发言大约写 530 到 820 字。计算器同时给出慢速、中速、快速三种结果；最准的办法，是拿秒表把讲稿大声读一遍。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/speech-length-calculator/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/speech-length-calculator/
 
 ## 怎么用
 

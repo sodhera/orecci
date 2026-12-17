@@ -2,7 +2,7 @@
 
 Don't defend each move one by one. Give the thread that connects them, such as building one skill across different settings, name any moves that weren't your choice in a few words, and then explain specifically why this role is one you'd stay in. End with a commitment signal: what you want to build here over the next few years.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-have-you-changed-jobs-so-often/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-have-you-changed-jobs-so-often/
 
 ## The worry behind the question
 

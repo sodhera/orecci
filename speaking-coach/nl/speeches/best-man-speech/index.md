@@ -2,7 +2,7 @@
 
 Een goede speech als getuige of beste vriend van de bruidegom duurt 3 tot 5 minuten, zo'n 400 tot 600 woorden. Vertel wie je bent, deel één of twee verhalen die laten zien wie hij echt is, maak de overstap naar zijn partner en sluit af met een toost op allebei. Plaag hem gerust, maar alleen met grappen die zijn oma ook leuk vindt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/best-man-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/best-man-speech/
 
 ## De opbouw, met tijden
 

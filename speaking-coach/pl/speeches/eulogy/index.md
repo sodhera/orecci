@@ -2,7 +2,7 @@
 
 Mowa pożegnalna trwa zwykle 3–5 minut, a przy grobie raczej krócej. Powiedz, kim był dla ciebie zmarły, przywołaj dwa lub trzy konkretne wspomnienia, które pokazują, jakim był człowiekiem, nazwij to, co po nim zostaje, i zakończ prostym pożegnaniem. Najpierw ustal z rodziną i księdzem lub zakładem pogrzebowym, kiedy i gdzie możesz mówić.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/eulogy/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/eulogy/
 
 ## Najpierw ustal, gdzie i kiedy będziesz mówić
 

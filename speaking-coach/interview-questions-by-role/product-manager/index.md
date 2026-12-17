@@ -2,7 +2,7 @@
 
 Product manager interviews test product sense, prioritization, influence and metrics: how you would improve a product, how you choose what goes on the roadmap, how you say no to a senior stakeholder and how you'd know a launch worked. Answer by naming the user and the problem before any solution, making your trade-offs explicit and committing to one recommendation.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/product-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/product-manager/
 
 ## What makes a PM interview different
 

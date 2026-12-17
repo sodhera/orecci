@@ -2,7 +2,7 @@
 
 Al entregar un premio, di qué reconoce, demuestra con uno o dos ejemplos concretos por qué lo ha ganado esta persona y después anuncia su nombre con claridad y empieza tú el aplauso. Con 60 a 90 segundos basta. Si el ganador es una sorpresa, guarda el nombre para el final.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/speeches/award-presentation-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/speeches/award-presentation-speech/
 
 ## Tu papel: que el momento sea suyo
 

@@ -2,7 +2,7 @@
 
 Pour répondre à « Pourquoi ce poste ? », choisissez deux missions concrètes de l'offre, montrez que vous les avez déjà faites ou approchées, puis dites ce que ce poste vous permettra de faire de plus. Parlez du travail au quotidien, pas de l'entreprise ni des avantages : c'est la question sur le métier.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/why-do-you-want-this-job/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/why-do-you-want-this-job/
 
 ## Deux questions qui se ressemblent
 

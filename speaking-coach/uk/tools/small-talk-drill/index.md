@@ -2,7 +2,7 @@
 
 Прочитайте фразу, з якою до вас звертаються, відповідайте вголос так, ніби людина стоїть поруч, і натисніть «Стоп». Добра відповідь у смолтоку складається з трьох частин: коротка відповідь, маленька деталь про себе і зустрічне запитання. Так співрозмовник отримує, за що зачепитися.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/small-talk-drill/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/small-talk-drill/
 
 ## Як проходить вправа
 

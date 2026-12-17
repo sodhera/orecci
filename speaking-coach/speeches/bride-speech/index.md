@@ -2,7 +2,7 @@
 
 A bride's speech thanks the guests and the people who made the day happen, says a few words to her new spouse, and gives a line or two to the friends and family who matter most. Two to four minutes is enough. It can stand alone or be a joint speech with your partner.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/bride-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/bride-speech/
 
 ## Should the bride give a speech?
 

@@ -2,7 +2,7 @@
 
 Supply chain analyst interviews ask about a stockout you dealt with, how you forecast demand, how you handled a supplier problem and where you found cost savings. Answer with the product, the numbers (units, weeks of cover, forecast error, dollars saved), what the data showed, and the decision you recommended.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/supply-chain-analyst/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/supply-chain-analyst/
 
 ## What the hiring manager is listening for
 

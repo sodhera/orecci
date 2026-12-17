@@ -2,7 +2,7 @@
 
 Medical receptionist interviews test whether you can run a busy front desk safely: check patients in quickly and accurately, answer insurance questions without guessing, recognize when a phone call needs a nurse right away, and protect patient privacy at a crowded counter. Answer with a real desk situation, the exact words you used, and who you handed it to.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/medical-receptionist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/medical-receptionist/
 
 ## What the practice manager is listening for
 

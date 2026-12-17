@@ -2,7 +2,7 @@
 
 A closed question is one that can be answered with yes, no, or a short fact, like "Did you get the file?" or "Tuesday or Wednesday?" Closed questions are useful for checking facts, getting decisions and confirming agreement; to start or deepen a conversation, open questions usually work better.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/closed-question/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/closed-question/
 
 ## Three kinds of closed question
 

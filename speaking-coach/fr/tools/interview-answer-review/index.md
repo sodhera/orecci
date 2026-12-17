@@ -2,7 +2,7 @@
 
 Choisissez une question d'entretien, appuyez sur Commencer à parler, répondez comme face au recruteur, puis appuyez sur Arrêter : vous voyez votre débit, vos mots de remplissage, vos longs silences, la durée et la transcription de votre réponse. C'est gratuit et sans inscription ; l'outil mesure la forme, pas la qualité du contenu.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/interview-answer-review/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/interview-answer-review/
 
 ## Comment l'utiliser
 

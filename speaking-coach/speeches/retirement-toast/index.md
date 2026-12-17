@@ -2,7 +2,7 @@
 
 A retirement toast for a coworker or boss takes one to three minutes: say how you know them, tell one specific story that shows who they were at work, name what they leave behind, and wish them well in what comes next. Then raise your glass and say their name.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/retirement-toast/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/retirement-toast/
 
 ## This page is for toasting someone else
 

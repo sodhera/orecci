@@ -2,7 +2,7 @@
 
 말하기 시작을 누르고 아무 주제로나 1분 동안 말한 뒤 멈추기를 누르면, 군말을 몇 번 썼는지 세고 인식된 문장에 하나하나 표시해 줘요. 대본을 붙여 넣어도 돼요. 브라우저에서 돌아가고 가입이 필요 없어요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/filler-word-counter/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/filler-word-counter/
 
 ## 사용 방법
 

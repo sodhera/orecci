@@ -2,7 +2,7 @@
 
 Habla del trabajo en sí, no de la empresa: elige dos o tres tareas concretas del puesto, explica por qué se te dan bien o te atraen con algo que ya has hecho, y di qué quieres aprender haciéndolas. Una buena respuesta demuestra que sabes cómo es un día normal en ese puesto y que lo quieres por eso.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/why-do-you-want-this-job/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/why-do-you-want-this-job/
 
 ## La diferencia con «¿Por qué quieres trabajar aquí?»
 

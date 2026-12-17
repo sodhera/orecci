@@ -2,7 +2,7 @@
 
 Pick a time the goal, the owner or the information was unclear and waiting wasn't an option. Explain what was unclear, the questions you asked to narrow it down, the assumptions you made and wrote down, the small first step you took to test them, and how the work ended up. Interviewers want to see you make progress and get clarity, not wait for perfect instructions or guess silently.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-dealt-with-ambiguity/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-dealt-with-ambiguity/
 
 ## What the interviewer wants to hear
 

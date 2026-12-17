@@ -2,7 +2,7 @@
 
 À votre propre pot de départ en retraite, parlez 3 à 5 minutes : répondez au discours de votre chef ou de vos collègues, remerciez par groupes plutôt que par une liste de noms, racontez une seule histoire qui résume votre carrière, dites ce que vous allez faire maintenant, puis levez votre verre à ceux qui restent. Ne retracez pas tous vos postes depuis votre premier jour.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/retirement-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/retirement-speech/
 
 ## Vous parlez en dernier
 

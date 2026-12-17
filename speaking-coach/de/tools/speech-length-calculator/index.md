@@ -2,7 +2,7 @@
 
 Teile die Wortzahl deiner Rede durch dein Tempo: Bei 140 Wörtern pro Minute dauern 700 Wörter etwa fünf Minuten, bei langsamen 110 gut sechs. Umgekehrt passen in drei Minuten etwa 330 bis 510 Wörter. Der Rechner zeigt beides für langsames, mittleres und schnelles Tempo; am genauesten wird es, wenn du deinen Text einmal laut mit Stoppuhr liest.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/speech-length-calculator/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/speech-length-calculator/
 
 ## So nutzt du den Rechner
 

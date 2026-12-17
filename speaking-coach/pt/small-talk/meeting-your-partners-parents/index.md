@@ -2,7 +2,7 @@
 
 Ao conhecer os pais do seu parceiro, pergunte antes a ele o que os pais gostam e o que evitar, chegue com algo simples nas mãos e passe a maior parte do tempo perguntando sobre eles: a cidade, a casa, as receitas, as histórias da família. Elogie algo concreto, ofereça ajuda e deixe política, dinheiro e planos de casamento e filhos para outro dia.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/meeting-your-partners-parents/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/meeting-your-partners-parents/
 
 ## Antes: cinco perguntas para fazer ao seu parceiro
 

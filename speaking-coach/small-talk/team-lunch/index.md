@@ -2,7 +2,7 @@
 
 At lunch with coworkers, aim for easy group topics outside work: food, weekend plans, shows, travel, pets and how people ended up in the job. Ask questions the whole table can answer ("What's the best lunch spot around here?"), bring quieter people in by name, and keep work talk light. Avoid gossip, salary, politics and complaining about the boss.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/team-lunch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/team-lunch/
 
 ## Why lunch is different from other work chats
 

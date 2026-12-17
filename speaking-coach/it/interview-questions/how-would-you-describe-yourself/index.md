@@ -2,7 +2,7 @@
 
 Rispondi con due o tre tratti che servono al ruolo, ognuno seguito da una prova di una frase, in 20–40 secondi. Non è il racconto del tuo percorso («Mi parli di sé»): qui il selezionatore vuole sapere come sei al lavoro, non cosa hai fatto finora.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-would-you-describe-yourself/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-would-you-describe-yourself/
 
 ## Non è la stessa domanda di «Mi parli di sé»
 

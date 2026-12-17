@@ -2,7 +2,7 @@
 
 Baskı arttığında gerçekten kullandığın iki üç somut alışkanlığı anlat: işleri nasıl önceliklendirdiğin, insanlara nasıl erkenden haber verdiğin, kendini nasıl toparladığın. Sonra bunları baskının gerçek olduğu kısa bir hikâyeyle kanıtla. Hiç stres olmadığını söyleme; stresliyken de işini iyi yapmaya devam ettiğini göster.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-do-you-handle-stress-and-pressure/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Mülakatçı ne duymak istiyor
 

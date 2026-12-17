@@ -2,7 +2,7 @@
 
 Akılda kalan bir mezuniyet konuşması 3–5 dakika sürer ve tek bir fikir etrafında kurulur: kısa bir protokol hitabı, sınıfın hepsinin yaşadığı somut bir anı, o anıdan çıkan tek mesaj, ailelere ve hocalara teşekkür, ve geleceğe dönük bir kapanış. Özdeyişlerle açılan, herkese her şeyi söylemeye çalışan konuşmalar unutulur; final haftasındaki kütüphane ya da yemekhanedeki kuyruk gibi herkesin bildiği bir sahne akılda kalır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/graduation-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/graduation-speech/
 
 ## Kim konuşur, ne beklenir
 

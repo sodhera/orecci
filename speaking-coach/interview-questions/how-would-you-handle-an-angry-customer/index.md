@@ -2,7 +2,7 @@
 
 Walk the interviewer through clear steps, saying the actual words you'd use: let the customer finish, acknowledge how they feel, apologise for the experience, ask questions to understand the problem, say what you'll do and by when, then follow through. Add a short real example if you have one, and mention when you'd involve a manager.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/how-would-you-handle-an-angry-customer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## What the interviewer is looking for
 

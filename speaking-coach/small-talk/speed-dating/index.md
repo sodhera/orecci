@@ -2,7 +2,7 @@
 
 In a 3-5 minute speed date, skip the job-and-hometown interview. Open with a quick, warm line, ask one or two questions that invite a story, such as "What's the best thing you did this month?", follow the most interesting detail, and leave 20 seconds to close warmly. You're trying to find out whether you'd enjoy a longer conversation, not to cover their whole life.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/speed-dating/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/speed-dating/
 
 ## What a few minutes is actually for
 

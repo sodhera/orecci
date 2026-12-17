@@ -2,7 +2,7 @@
 
 Pharmacy technician interviews check that you stay accurate when it's busy, can sort out an insurance rejection, keep calm with an upset patient at pickup and know exactly which questions belong to the pharmacist. Answer with the checks you use, the words you say at the counter and a clear line between what you handle and what you refer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/pharmacy-technician/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/pharmacy-technician/
 
 ## What the pharmacist is hiring for
 

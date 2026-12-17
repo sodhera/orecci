@@ -2,7 +2,7 @@
 
 Kies een uitdaging die groot genoeg is om iets te bewijzen maar die je zelf hebt opgelost, en vertel hem met STAR: de situatie, jouw taak, wat jij deed en het resultaat, liefst met een getal. Besteed de meeste tijd aan wat jij deed, en sluit bij een STARR-vraag af met wat je ervan leerde.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Waarom deze vraag een competentievraag is
 

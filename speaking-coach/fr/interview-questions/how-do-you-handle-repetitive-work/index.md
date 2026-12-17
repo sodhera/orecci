@@ -2,7 +2,7 @@
 
 Dites franchement que la routine ne vous dérange pas, puis montrez comment vous restez fiable (vérifications, méthode, pauses entre deux séries) et comment vous restez impliqué (objectifs, petites améliorations). Terminez par un exemple où vous avez amélioré une tâche répétitive, avec le temps gagné ou les erreurs évitées. Ne dites jamais que c'est ennuyeux, et ne prétendez pas non plus adorer chaque minute.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-do-you-handle-repetitive-work/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Pourquoi on vous pose la question
 

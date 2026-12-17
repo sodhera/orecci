@@ -2,7 +2,7 @@
 
 Explique o intervalo em duas ou três frases: o motivo, dito com honestidade e sem detalhes desnecessários, o que você fez ou aprendeu no período, se houver algo, e por que agora você está pronto para voltar. Depois leve a conversa para a vaga. Quanto mais curta e tranquila a explicação, menos o intervalo pesa.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-is-there-a-gap-in-your-resume/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## O que o recrutador realmente quer saber
 

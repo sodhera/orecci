@@ -2,7 +2,7 @@
 
 You don't have to talk to your driver, but a short greeting and a check on the destination is polite. After that, offer one easy opener and let their answer tell you whether they want to chat: full answers mean yes, short ones mean let it be quiet. Never make them feel they owe you conversation.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/uber-driver/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/uber-driver/
 
 ## The polite minimum
 

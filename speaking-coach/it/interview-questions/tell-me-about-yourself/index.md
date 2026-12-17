@@ -2,7 +2,7 @@
 
 Rispondi a «Mi parli di sé» in 60–90 secondi con tre tempi: cosa fai oggi, le due o tre esperienze che ti hanno portato qui e perché questo ruolo è il passo successivo. Non partire da età, città di nascita e scuole superiori: parti dal lavoro che fai o hai appena finito di studiare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-yourself/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-yourself/
 
 ## Perché te la fanno quasi sempre
 

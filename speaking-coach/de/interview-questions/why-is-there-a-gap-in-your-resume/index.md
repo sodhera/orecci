@@ -2,7 +2,7 @@
 
 Erklär die Lücke in einem oder zwei ruhigen Sätzen: was der Grund war, und dass er abgeschlossen ist. Dann sag, was du in der Zeit getan hast oder warum du jetzt bereit bist, und lenk das Gespräch zurück auf die Stelle. Ehrlich und knapp wirkt besser als jede ausführliche Rechtfertigung.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-is-there-a-gap-in-your-resume/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Warum nach Lücken gefragt wird
 

@@ -2,7 +2,7 @@
 
 Explain the switch as a decision you made, not an escape: what drew you to the new field, the concrete steps you've already taken toward it, and two or three skills from your old career that carry straight over. Talk about what you're moving toward rather than what you're leaving, and keep it to about a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-do-you-want-to-change-careers/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-do-you-want-to-change-careers/
 
 ## The worry behind the question
 

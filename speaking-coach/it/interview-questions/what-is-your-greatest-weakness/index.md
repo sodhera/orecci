@@ -2,7 +2,7 @@
 
 Scegli un punto debole vero che non sia centrale per il ruolo, racconta in una frase quando si è visto e spiega cosa stai facendo per migliorare, con un progresso concreto. Evita i falsi difetti come «sono troppo perfezionista»: il selezionatore li ha già sentiti e li legge come una risposta evasiva.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-is-your-greatest-weakness/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-is-your-greatest-weakness/
 
 ## Cosa vuole capire davvero
 

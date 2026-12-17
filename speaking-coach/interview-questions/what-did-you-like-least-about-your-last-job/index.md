@@ -2,7 +2,7 @@
 
 Name one honest dislike about the work itself, such as a structure, a process or a lack of a certain kind of task, that this new job doesn't have. Say it briefly and neutrally, add what you did to make the best of it, and link it to why this role suits you better. Never make the answer about a person.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-did-you-like-least-about-your-last-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-did-you-like-least-about-your-last-job/
 
 ## Why interviewers ask it
 

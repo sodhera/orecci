@@ -2,7 +2,7 @@
 
 Wylosuj typowe pytanie z rozmowy kwalifikacyjnej, odpowiedz na głos i kliknij stop: zobaczysz, jak długo mówiłeś, w jakim tempie, ile było wypełniaczy, gdzie zawiesiłeś się na dłużej niż dwie sekundy i co usłyszała przeglądarka. Dobra odpowiedź na większość pytań trwa od 45 sekund do dwóch minut.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/interview-answer-review/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/interview-answer-review/
 
 ## Jak z tego korzystać
 

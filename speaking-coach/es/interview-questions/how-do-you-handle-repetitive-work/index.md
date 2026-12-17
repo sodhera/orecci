@@ -2,7 +2,7 @@
 
 Di con sinceridad que la rutina no te cuesta y explica cómo mantienes la precisión (revisiones, un método, pausas entre bloques) y cómo sigues con la cabeza en el trabajo (objetivos propios, pequeñas mejoras). Termina con un ejemplo en el que mejoraste un proceso repetitivo, con el tiempo ahorrado o los errores que evitaste. No digas que te aburre, pero tampoco finjas que te encanta cada minuto.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-do-you-handle-repetitive-work/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Por qué te lo preguntan
 

@@ -2,7 +2,7 @@
 
 Caregiver interviews, whether with an agency or a family, ask how you would handle a client who refuses care, how you protect dignity during bathing and toileting, how you respond to confusion from dementia, and whether you will show up. Answer with calm, specific steps, respect the client's choices, and say who you would tell when something changes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/caregiver/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/caregiver/
 
 ## Who is interviewing you, and what they worry about
 

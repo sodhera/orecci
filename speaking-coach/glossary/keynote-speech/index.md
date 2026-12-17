@@ -2,7 +2,7 @@
 
 A keynote speech is the main talk at a conference or event, given by a featured speaker to set the theme for everything that follows. Keynotes often run 20 to 60 minutes and are built around one central idea, carried by stories. Because the whole audience hears it, a keynote has to work for mixed levels and leave people with one line they can repeat.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/keynote-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/keynote-speech/
 
 ## Meaning
 

@@ -2,7 +2,7 @@
 
 To speak up in meetings, prepare one point before you walk in, say something in the first ten minutes, and use a short starter like "Can I add one thing?" to get in. Keep your contribution under 30 seconds: your point, one reason, and a question or next step. The longer you wait, the harder it gets.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-speak-up-in-meetings/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-speak-up-in-meetings/
 
 ## Why it gets harder the longer you wait
 

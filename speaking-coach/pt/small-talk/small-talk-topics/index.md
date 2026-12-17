@@ -2,7 +2,7 @@
 
 Os assuntos mais seguros para bate-papo são os que vocês dividem naquele momento ou que todo mundo tem: o lugar e o evento, comida, viagens, planos do fim de semana ou do feriado, séries, a cidade e o trabalho de um jeito leve. Evite política, religião, dinheiro, aparência e perguntas sobre casamento ou filhos. Para sair do clima, transforme o comentário numa pergunta sobre a pessoa.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/small-talk-topics/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/small-talk-topics/
 
 ## O que faz um assunto ser bom
 

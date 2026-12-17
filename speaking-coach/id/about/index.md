@@ -2,11 +2,11 @@
 
 Speaking Coach adalah aplikasi dari Sodhera Intelligence Private Limited yang membantu orang berlatih wawancara kerja, pidato, dan percakapan dengan bersuara bersama partner AI. Panduan ini ditulis dan diperiksa oleh tim Speaking Coach di Sodhera Intelligence.
 
-Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/id/about/
+Oleh tim Speaking Coach di Sodhera Intelligence. Diperbarui 2026-10-22. Source: https://www.orecci.com/speaking-coach/id/about/
 
 ## Siapa kami
 
-Speaking Coach dibuat oleh Sodhera Intelligence Private Limited, yang juga menerbitkan aplikasi lain yang tercantum di [apps.sodhera.com](/). Aplikasinya tersedia di [App Store](https://apps.apple.com/app/id6767124039) dan [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), dan juga sebagai review suara gratis di dalam ChatGPT.
+Speaking Coach dibuat oleh Sodhera Intelligence Private Limited, yang juga menerbitkan aplikasi lain yang tercantum di [orecci.com](/). Aplikasinya tersedia di [App Store](https://apps.apple.com/app/id6767124039) dan [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), dan juga sebagai review suara gratis di dalam ChatGPT.
 
 ## Speaking Coach dalam bahasa Indonesia
 

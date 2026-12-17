@@ -2,7 +2,7 @@
 
 Börja med något ni båda har framför er: platsen, situationen eller det ni väntar på. Säg en kort kommentar eller ställ en enkel fråga om det, och följ upp med en mening om dig själv. Den bästa öppningen är inte smart utan lätt att svara på. Att du säger något alls betyder mer än exakt vad du säger.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/how-to-start-a-conversation/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/small-talk/how-to-start-a-conversation/
 
 ## Tre sorters öppningar
 

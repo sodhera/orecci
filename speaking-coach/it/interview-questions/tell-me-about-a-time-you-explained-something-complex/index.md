@@ -2,7 +2,7 @@
 
 Racconta una storia STAR in cui conta chi ascoltava: chi doveva capire, cosa doveva decidere o fare, come hai adattato la spiegazione (niente gergo, un paragone, prima la decisione e poi i dettagli) e come hai verificato che avesse capito. Chiudi con quello che ha fatto di diverso grazie alla tua spiegazione: è la prova che ha funzionato.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-explained-something-complex/
 
 ## Cosa vuole capire il selezionatore
 

@@ -2,7 +2,7 @@
 
 Machine learning engineer interviews focus less on algorithms and more on getting models to work in real systems. Expect to describe taking a model to production, how you monitor it for drift, a project that didn't work, and an ML system design question. Answer with the business goal, the simplest baseline, your design choices, and how you measured success after launch.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/machine-learning-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/machine-learning-engineer/
 
 ## What ML engineer interviews test beyond the math
 

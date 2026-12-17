@@ -2,7 +2,7 @@
 
 Gerçek, somut ve sana ait bir iş hatası seç: zamanında fark edilmiş, düzeltilebilmiş, felaketle bitmemiş bir hata. Neyi yanlış yaptığını tek cümleyle söyle, sonra nasıl fark ettiğini, düzeltmek için ne yaptığını ve sonrasında eklediğin kontrolü ya da alışkanlığı anlat. Cevabın çoğunu düzeltmeye ve kontrole ayır, yaklaşık bir dakikada bitir.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Mülakatçı neyi kontrol ediyor
 

@@ -2,7 +2,7 @@
 
 In a group interview, you stand out by contributing early, building on what others say, and helping the group work, not by talking the most. Speak within the first few minutes, keep each point short, use other candidates' names, invite quieter people in, and take a useful role such as timekeeper or summariser.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/group-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/group-interview/
 
 ## What a group interview looks like
 

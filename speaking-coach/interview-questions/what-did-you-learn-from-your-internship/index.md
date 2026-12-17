@@ -2,7 +2,7 @@
 
 Pick one or two things you learned that this employer needs, and prove each with a specific task and result from the internship. Say what you did, what changed because of it, and how you'd use that skill in this job. Skip the task list and the vague 'I learned teamwork': one concrete skill with evidence beats five generic ones.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-did-you-learn-from-your-internship/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-did-you-learn-from-your-internship/
 
 ## What the interviewer is listening for
 

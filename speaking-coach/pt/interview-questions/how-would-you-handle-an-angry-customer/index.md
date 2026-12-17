@@ -2,7 +2,7 @@
 
 Mostre ao entrevistador passos claros, dizendo as palavras que você usaria: deixar o cliente terminar de falar, reconhecer a irritação, pedir desculpas pela experiência, fazer perguntas para entender o problema, dizer o que vai fazer e até quando, e cumprir. Se tiver um exemplo real, conte em poucas frases, e diga em que momento chamaria o gestor.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-would-you-handle-an-angry-customer/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## O que o entrevistador quer ouvir
 

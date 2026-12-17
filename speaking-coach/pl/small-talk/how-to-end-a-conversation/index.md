@@ -2,7 +2,7 @@
 
 Rozmowę kończy się grzecznie w czterech krokach: sygnał („Słuchaj…”), krótkie nawiązanie do tego, o czym mówiliście, powód odejścia i ciepłe pożegnanie. Najlepiej zrobić to w chwili, gdy rozmowa jeszcze się klei, a nie gdy obie strony już szukają wyjścia. Powód nie musi być wielki: kawa, telefon, inna osoba, z którą chcesz się przywitać, w zupełności wystarczą.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/how-to-end-a-conversation/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/how-to-end-a-conversation/
 
 ## Wzór w czterech krokach
 

@@ -2,7 +2,7 @@
 
 When you don't know the answer, say so plainly, then give what you do know, how you'd find out, and when you'll come back. For example: "I don't know the exact figure. What I do know is that costs rose last quarter. I'll check with finance and send it to you by Thursday." Honest and specific sounds far more competent than a guess.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/answer-question-you-dont-know/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/answer-question-you-dont-know/
 
 ## The four-part answer
 

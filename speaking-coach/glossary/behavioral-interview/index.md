@@ -2,7 +2,7 @@
 
 A behavioral interview asks how you actually handled situations in the past, on the idea that past behaviour is a good guide to how you'll act in the job. Questions usually start with "Tell me about a time…" or "Give me an example of…", and you answer with one specific story, often in STAR format.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/behavioral-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/behavioral-interview/
 
 ## How it differs from other formats
 

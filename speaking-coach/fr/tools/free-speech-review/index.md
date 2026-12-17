@@ -2,7 +2,7 @@
 
 Appuyez sur Commencer à parler, dites votre discours ou votre présentation, puis appuyez sur Arrêter : l'outil affiche votre débit en mots par minute, vos mots de remplissage, vos silences de plus de deux secondes et la transcription de ce que vous avez dit. Il mesure, il ne juge pas le fond : pour des conseils qui citent vos phrases, il faut l'app Speaking Coach ou sa version gratuite dans ChatGPT, en anglais.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/free-speech-review/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/free-speech-review/
 
 ## Comment l'utiliser
 

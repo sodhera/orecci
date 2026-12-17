@@ -2,7 +2,7 @@
 
 Barista interviews are short and friendly, but they check four things: how you'd cope with a rush, what you'd do when a drink is wrong, how you'd treat regulars, and why you want to work with coffee. Keep answers to 30–45 seconds, sound warm, and show you'd fix problems quickly without fuss. No coffee experience is fine if you show you'll learn.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/barista/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/barista/
 
 ## What a cafe manager looks for
 

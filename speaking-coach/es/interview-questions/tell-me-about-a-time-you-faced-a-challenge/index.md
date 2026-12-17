@@ -2,7 +2,7 @@
 
 Elige un reto real de los últimos dos o tres años en el que tú hiciste algo decisivo, y cuéntalo con el método STAR: la situación y la tarea en 20 segundos, tus acciones en un minuto y un resultado con un dato concreto. El reto no debe ser ni un problema trivial ni una crisis personal, y la mayor parte del tiempo tiene que ir a lo que hiciste tú.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Qué es una pregunta por competencias
 

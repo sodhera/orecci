@@ -2,7 +2,7 @@
 
 Praten met vreemden voelt minder raar als je klein begint: groet, maak één opmerking over de situatie en laat de ander bepalen of er meer komt. Spreek mensen aan die stilstaan, wachten of hetzelfde meemaken als jij, en laat mensen met een koptelefoon of haast met rust. Bouw het op in stappen, van een groet tot een gesprek van een paar minuten.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/talking-to-strangers/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/talking-to-strangers/
 
 ## Waarom het zo raar voelt
 

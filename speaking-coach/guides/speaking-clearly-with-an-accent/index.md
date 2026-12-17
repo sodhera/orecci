@@ -2,7 +2,7 @@
 
 An accent isn't a problem to fix; being understood is the goal, and it usually depends more on pace, stress and clear word endings than on your accent. Slow down a little, stress the key word in each phrase, finish the last sound of each word, pause between ideas, and spell or write names and numbers. Check understanding with a quick question instead of hoping.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/speaking-clearly-with-an-accent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/speaking-clearly-with-an-accent/
 
 ## Your accent isn't the problem
 

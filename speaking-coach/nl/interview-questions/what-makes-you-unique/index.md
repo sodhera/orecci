@@ -2,7 +2,7 @@
 
 Uniek zijn betekent in een sollicitatiegesprek niet dat je een zeldzaam talent hebt, maar dat je een combinatie hebt die andere kandidaten waarschijnlijk missen: een vaardigheid, een achtergrond en een bewijs dat het werkt. Noem die combinatie in één zin, geef één concreet voorbeeld en vertel wat de organisatie eraan heeft. Binnen 45 seconden ben je klaar.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-makes-you-unique/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-makes-you-unique/
 
 ## Wat de interviewer eigenlijk wil weten
 

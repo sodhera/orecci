@@ -2,7 +2,7 @@
 
 Conte um desentendimento real com um colega sobre trabalho, não sobre personalidade, e mostre o que você fez: conversou a sós, ouviu o lado dele, focou no problema e chegou a um acordo. Termine com o resultado e com a relação depois do conflito. Não fale mal do colega e não diga que nunca teve conflito.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## O que o entrevistador quer ver
 

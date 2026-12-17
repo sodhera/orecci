@@ -2,7 +2,7 @@
 
 Speaking Coach measures how you sounded: your pace in words per minute, your filler words, long pauses or freezes, and how quickly you started. It then gives tips that quote something you actually said, with a better way to say it, and it never rates your accent or your personality. The free tools on these pages only count and time your speech in your browser; they are not AI feedback.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/how-we-review/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/how-we-review/
 
 ## Three places you can get feedback
 

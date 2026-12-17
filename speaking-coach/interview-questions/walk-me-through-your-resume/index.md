@@ -2,7 +2,7 @@
 
 Go through your resume in order, from your education or first relevant job to today, giving each step one or two sentences: what you did, one result, and why you moved on. Explain each transition as a choice, end with why this role is the logical next step, and keep the whole walkthrough under two minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/walk-me-through-your-resume/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/walk-me-through-your-resume/
 
 ## How this differs from "Tell me about yourself"
 

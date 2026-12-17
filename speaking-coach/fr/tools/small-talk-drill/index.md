@@ -2,7 +2,7 @@
 
 L'outil affiche une phrase qu'un inconnu pourrait vous dire, par exemple à un afterwork ou dans une file d'attente ; vous répondez à voix haute, puis vous voyez vos mots de remplissage, vos longs silences, votre débit et ce que vous avez dit. Le but : répondre en ajoutant un détail et une question, pour que la conversation continue.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/tools/small-talk-drill/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/tools/small-talk-drill/
 
 ## Comment l'utiliser
 

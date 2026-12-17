@@ -2,7 +2,7 @@
 
 People ramble when they start talking before they know their point, then circle while they look for it. To stop, decide your headline first and check you can say it in one breath, say it in your first sentence, give one reason or example, then land the last sentence with your voice going down and stop talking.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-stop-rambling/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-stop-rambling/
 
 ## Why you ramble
 

@@ -2,7 +2,7 @@
 
 Plumber interviews ask about a job that went wrong, how you behave in customers' homes, how you handle emergency calls, and how you explain costs to a homeowner. Owners hire plumbers customers trust. Answer with real jobs, own your mistakes, and show you can explain a repair and its price in plain words before you start work.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/plumber/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/plumber/
 
 ## What the owner is listening for
 

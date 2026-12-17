@@ -2,7 +2,7 @@
 
 Lawyer and associate interviews ask why this firm, about a matter you worked on, how you explain things to clients and how you perform under deadline pressure. Answer with specific, anonymized work: what the issue was, what you did yourself, the judgment call you made and the outcome, in about 90 seconds. Show you understand the firm's practice, not just its rankings.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/lawyer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/lawyer/
 
 This page is about interviews for lawyer and associate jobs: at law firms, in-house and in government. It doesn't cover law school admissions.
 

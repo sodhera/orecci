@@ -2,7 +2,7 @@
 
 Num evento de networking, defina uma meta pequena, como três conversas boas, e comece por quem está sozinho ou em grupos abertos. Abra com uma pergunta sobre o evento, fale do seu trabalho em 20 segundos com um exemplo concreto, troque LinkedIn quando a conversa tiver engatado e saia com uma frase simples. Mande uma mensagem no dia seguinte citando algo que vocês conversaram.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/small-talk/networking-event/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/small-talk/networking-event/
 
 ## Comece com uma meta pequena
 

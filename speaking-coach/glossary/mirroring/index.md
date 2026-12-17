@@ -2,7 +2,7 @@
 
 Mirroring in communication is subtly matching the person you are talking to: their posture, energy, pace or the words they use. Done lightly, it signals that you're paying attention and helps build rapport. In its verbal form, you repeat a few of their key words back as a question to invite them to say more.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/mirroring/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/mirroring/
 
 ## What mirroring means
 

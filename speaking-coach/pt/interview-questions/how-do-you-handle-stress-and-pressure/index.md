@@ -2,7 +2,7 @@
 
 Descreva dois ou três hábitos concretos que você usa quando a pressão aumenta, como listar o que vence primeiro, avisar cedo sobre riscos e fazer uma pausa curta antes de decidir, e prove com uma situação real. Não diga que não sente estresse nem que adora pressão: soa falso. Mostre que você continua funcionando bem quando ela aparece.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-do-you-handle-stress-and-pressure/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## O que o entrevistador quer saber
 

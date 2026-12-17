@@ -2,7 +2,7 @@
 
 The first 30 seconds of a speech should do three things: catch attention with a hook (a question, short story, surprising number or bold claim), tell the audience why it matters to them, and say where you're going. Skip the apology, the long thank-you list and 'Today I'm going to talk about'; start with the hook itself.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-start-a-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-start-a-speech/
 
 ## What the first 30 seconds must do
 

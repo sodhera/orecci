@@ -2,7 +2,7 @@
 
 IT support and help desk interviews check two things at once: that you can troubleshoot in a logical order, and that you can talk to a stressed, non-technical person while you do it. Expect a frustrated-user scenario, a 'talk me through fixing this' question, a ticket priority question and a request to explain something simply. Answer step by step, out loud, in plain words.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/it-support/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/it-support/
 
 ## Why help desk interviews are partly phone calls
 

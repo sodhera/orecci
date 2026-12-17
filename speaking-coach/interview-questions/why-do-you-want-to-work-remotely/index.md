@@ -2,7 +2,7 @@
 
 Lead with the work, not the perks: say you do your best focused work remotely, then prove you're good at it with evidence. Give one example each of managing your own time, communicating clearly in writing, and staying connected to a team you rarely see. Avoid making the answer about the commute, pyjamas or flexibility for its own sake.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-do-you-want-to-work-remotely/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-do-you-want-to-work-remotely/
 
 ## What remote employers worry about
 

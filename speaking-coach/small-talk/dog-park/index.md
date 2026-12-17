@@ -2,7 +2,7 @@
 
 At the dog park, start with the dog: "What's her name?", "How old is he?" or "What breed is she?" Owners love talking about their dogs, so it's the easiest opener there is. Then move to the person with one question, such as "Do you live nearby?", swap your own names (not just the dogs'), and say hi next time. Regular walk times turn strangers into neighbors.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/dog-park/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/dog-park/
 
 ## Why the dog park is the easiest small talk there is
 

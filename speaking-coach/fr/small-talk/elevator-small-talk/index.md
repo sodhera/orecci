@@ -2,7 +2,7 @@
 
 Dans l'ascenseur, un bonjour et une phrase simple suffisent : « Bonjour, quel étage ? » ou « Grosse journée ? ». Avec un collègue, demandez des nouvelles de quelque chose que vous savez qu'il fait ; avec un inconnu, un bonjour et une remarque sur l'immeuble vont très bien. Le silence est normal dans un ascenseur bondé ou tôt le matin. Quand les portes s'ouvrent, terminez par « Bonne journée ! ».
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/elevator-small-talk/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/small-talk/elevator-small-talk/
 
 ## Trente secondes, c'est court
 

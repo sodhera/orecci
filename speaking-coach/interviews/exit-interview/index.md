@@ -2,7 +2,7 @@
 
 In an exit interview, share a few specific, constructive observations that could help the team, keep personal complaints and anything about individual colleagues out of it, and assume what you say may be shared. Phrase criticism as what happened, its effect, and what would help, and end on genuine thanks, because references and future colleagues may depend on it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/exit-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/exit-interview/
 
 ## What an exit interview is for
 

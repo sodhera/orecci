@@ -2,7 +2,7 @@
 
 Güvenli sohbet konuları hemen herkesin risksiz cevaplayabileceği şeylerdir: bulunduğunuz yer ya da etkinlik, hafta sonu planları, yemek, seyahat, genel olarak iş, hobiler, filmler ve diziler. İyi tanımadığın biriyle siyaset, din, para, sağlık, kilo ve dış görünüş konularını açma. Havayla başla, ama bir dakika içinde planlara ya da bir hikâyeye geç.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/small-talk-topics/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/small-talk-topics/
 
 ## Neredeyse her yerde işe yarayan konular
 

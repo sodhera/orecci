@@ -2,7 +2,7 @@
 
 En bra presentation av en talare tar 30–60 sekunder och svarar på tre frågor: varför ämnet är viktigt för just den här publiken, varför just den här personen ska prata om det och vad publiken får ut av det. Säg namnet sist, börja applåden själv och stanna vid talarstolen tills talaren är framme.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/introduction-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/speeches/introduction-speech/
 
 ## Ditt jobb i en mening
 

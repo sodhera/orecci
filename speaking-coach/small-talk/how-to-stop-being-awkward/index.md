@@ -2,7 +2,7 @@
 
 Feeling awkward usually comes from attention turned inward: worrying how you come across instead of noticing the other person. Fix it with small, specific habits: answer with one detail and a question back, follow up on what they said, let short pauses happen, and use a clear exit line. Practice these out loud in low-stakes moments until they're automatic.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-stop-being-awkward/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-stop-being-awkward/
 
 ## Why conversations feel awkward
 

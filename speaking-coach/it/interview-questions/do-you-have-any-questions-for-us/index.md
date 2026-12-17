@@ -2,7 +2,7 @@
 
 Rispondi sempre con almeno una domanda: «No, è tutto chiaro» sembra disinteresse. Prepara tre o quattro domande adatte alla fase del colloquio (sul ruolo con HR, sul lavoro concreto con il responsabile, sul futuro all'ultimo colloquio) e fanne due, saltando quelle a cui hanno già risposto.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/
 
 ## Perché la domanda conta
 

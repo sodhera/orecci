@@ -2,7 +2,7 @@
 
 A persuasive speech tries to change what the audience believes or does: to agree with a position, support a plan or take an action. Unlike an informative speech, which explains a topic without taking a side, it states a clear claim, backs it with reasons and evidence, answers the main objection and ends with a call to action.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/persuasive-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/persuasive-speech/
 
 ## Persuasive versus informative
 

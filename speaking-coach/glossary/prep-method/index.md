@@ -2,7 +2,7 @@
 
 The PREP method is a four-part structure for a short spoken answer: Point (your answer), Reason (why), Example (proof) and Point again (restate it). It suits opinion questions in meetings, interviews and impromptu speeches, and a full PREP answer takes about 30 to 45 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/prep-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/prep-method/
 
 ## What P-R-E-P stands for
 

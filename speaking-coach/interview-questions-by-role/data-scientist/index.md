@@ -2,7 +2,7 @@
 
 Beyond coding rounds, data scientist interviews ask you to explain a model to someone non-technical, talk through a project that failed, choose the right metric for a product question, and design an experiment. Answer like a case: restate the goal, say your assumptions, give a structure, then commit to a choice and its trade-offs.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/data-scientist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/data-scientist/
 
 ## The spoken rounds matter more than people think
 

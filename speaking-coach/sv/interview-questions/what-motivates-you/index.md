@@ -2,7 +2,7 @@
 
 Nämn en eller två saker som verkligen driver dig i jobbet och som finns i den tjänst du söker, till exempel att lösa problem, att se någon utvecklas eller att nå ett mål. Ge ett kort exempel på när du kände den motivationen och koppla det till vad jobbet erbjuder.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-motivates-you/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-motivates-you/
 
 ## Varför de frågar
 

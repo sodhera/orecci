@@ -2,7 +2,7 @@
 
 Tinutulungan ka ng Speaking Coach na i-practice nang malakas ang mga usapang mahalaga, bago pa ito mangyari. Dito, may libreng gabay sa mga tanong sa interview, speech at small talk, libreng tools para i-check ang bilis mo at filler words mo, at ang Speaking Coach app, kung saan may AI partner na gaganap sa kabilang panig at magpapakita ng isang bagay na puwede mong baguhin.
 
-Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fil/
+Isinulat ng Speaking Coach team sa Sodhera Intelligence. Na-update 2026-10-22. Source: https://www.orecci.com/speaking-coach/fil/
 
 ## Mag-practice nang malakas, hindi lang sa isip
 

@@ -2,7 +2,7 @@
 
 Diga como você recebe uma crítica, ouvindo até o fim, perguntando um exemplo e agradecendo, e prove com uma situação real: qual foi o feedback, o que você mudou e o resultado. Não diga que adora críticas nem que nunca recebeu uma. O entrevistador quer ver que você não se defende no automático e que o feedback vira ação.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
 
 ## O que o entrevistador quer saber
 

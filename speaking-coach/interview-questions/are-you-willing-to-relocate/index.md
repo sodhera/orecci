@@ -2,7 +2,7 @@
 
 Answer with your honest position in one sentence: yes, no, or yes under specific conditions. If you're unsure, say you're open to it and name the one or two things you'd need to know, such as timing or where. Ask about relocation support as a practical question about how it works, not as a demand, and save detailed negotiation for after an offer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/are-you-willing-to-relocate/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/are-you-willing-to-relocate/
 
 ## Why they ask
 

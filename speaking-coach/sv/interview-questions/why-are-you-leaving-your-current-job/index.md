@@ -2,7 +2,7 @@
 
 Säg det verkliga skälet i en kort, saklig mening och lägg sedan tyngden på vad du söker dig till: vad den nya tjänsten ger som du inte kan få i dag. Prata aldrig illa om din chef eller dina kollegor. 30–45 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-are-you-leaving-your-current-job/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Vad frågan egentligen handlar om
 

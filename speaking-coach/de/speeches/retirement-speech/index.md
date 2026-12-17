@@ -2,7 +2,7 @@
 
 Deine eigene Rede zum Ruhestand dauert 3 bis 5 Minuten. Bedank dich zuerst bei denen, die vor dir gesprochen haben, erzähl eine Szene aus deinen Anfängen, sag, was sich seitdem verändert hat und was gleich geblieben ist, dank ein paar Menschen konkret statt allen pauschal, und schließ mit einem Ausblick und der Einladung zum Buffet. Abrechnungen mit der Firma gehören nicht hinein.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/retirement-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/retirement-speech/
 
 ## Wie die Verabschiedung meist abläuft
 

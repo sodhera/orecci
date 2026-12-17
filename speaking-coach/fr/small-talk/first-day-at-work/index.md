@@ -2,7 +2,7 @@
 
 Le premier jour, préparez une présentation de dix secondes (« Bonjour, je suis Marine, j'arrive comme assistante RH, je viens d'une PME de transport ») et répétez-la à chaque nouvelle personne. Écoutez si l'équipe se tutoie ou se vouvoie avant de choisir. Posez plus de questions que vous ne parlez de vous, acceptez l'invitation à déjeuner, et demandez à votre manager ce qu'il attend de vous dans le premier mois.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/first-day-at-work/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/first-day-at-work/
 
 ## Votre présentation de dix secondes
 

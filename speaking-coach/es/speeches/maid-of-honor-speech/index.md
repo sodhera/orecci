@@ -2,7 +2,7 @@
 
 El discurso de la dama de honor, la mejor amiga o la hermana de la novia dura de 3 a 4 minutos y sigue cuatro pasos: empieza diciendo quién eres y desde cuándo la conoces, cuenta una sola historia que muestre cómo es ella, habla a la pareja y no solo a la novia, y termina pidiendo que levanten las copas con sus dos nombres. Una historia concreta vale más que una lista de adjetivos.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/maid-of-honor-speech/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/maid-of-honor-speech/
 
 ## Cómo empezar: la primera frase
 

@@ -2,7 +2,7 @@
 
 Yes. ChatGPT Voice makes a decent mock interviewer if you give it a clear prompt: the role, the question types and an instruction to follow up and wait for you to finish. What it doesn't give you is measured feedback: no words-per-minute, filler counts or pause data from your actual voice. For that, the free Speaking Coach app inside ChatGPT reviews a recording (English, two reviews a day), and the Speaking Coach phone app combines a voice interviewer with that feedback.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-chatgpt-voice-mode/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-chatgpt-voice-mode/
 
 ## Short version
 

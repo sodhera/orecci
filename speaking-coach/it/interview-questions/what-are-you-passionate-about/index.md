@@ -2,7 +2,7 @@
 
 Scegli una passione vera, di cui puoi parlare con dettagli, e raccontala in modo concreto: cosa fai, da quanto, una cosa che ti è riuscita. Poi, se c'è, collega in una frase quello che ti ha insegnato al modo in cui lavori. Non inventare una passione per il settore dell'azienda: si sente, e alla seconda domanda crolla.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-are-you-passionate-about/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-are-you-passionate-about/
 
 ## Perché te lo chiedono
 

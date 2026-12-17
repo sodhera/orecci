@@ -2,7 +2,7 @@
 
 Escolha um desafio de tamanho médio, que você ajudou a resolver e que teve resultado claro, e conte com o método STAR: Situação, Tarefa, Ação e Resultado. Gaste a maior parte do tempo na ação, no que você fez, e feche com um número ou um fato verificável. A resposta inteira cabe em um minuto e meio a dois.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## O que é uma pergunta comportamental
 

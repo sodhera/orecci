@@ -2,7 +2,7 @@
 
 Powiedz prawdziwy powód w neutralnej wersji, a potem przejdź do tego, co przyciąga cię w nowej pracy: „Tam doszedłem do ściany w X, tutaj mogę robić Y”. Nie krytykuj obecnego szefa ani firmy i zmieść się w 30–45 sekundach, bo im dłużej tłumaczysz, tym bardziej brzmi to jak problem.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-are-you-leaving-your-current-job/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Co naprawdę sprawdza rekruter
 

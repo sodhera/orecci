@@ -2,7 +2,7 @@
 
 When you're asked to speak with no warning, pick one quick framework before you open your mouth: past-present-future, PREP (point, reason, example, point) or what-so what-now what. Open with a thank-you or a line about the occasion to buy a few seconds, make one point with one example, and finish with a clear closing line. Aim for about one minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-give-an-impromptu-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-give-an-impromptu-speech/
 
 ## The first five seconds
 

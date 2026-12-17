@@ -2,7 +2,7 @@
 
 Restaurant manager interviews check whether you can protect the guest experience and the margins at the same time. Expect questions on labor cost, a guest complaint that reached you, what you do when two servers don't show up, and how you prepare for a health inspection. Answer with the numbers you managed and the exact steps you took on a real shift.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/restaurant-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/restaurant-manager/
 
 ## What owners and area managers want to hear
 

@@ -2,7 +2,7 @@
 
 Druk op start en praat minstens een minuut, of vul in hoeveel woorden je tekst heeft en hoeveel minuten je erover deed: de tool rekent je tempo uit in woorden per minuut. Voor Engels wordt voor een gesprek vaak zo'n 120 tot 160 woorden per minuut genoemd; deze tool noemt alles onder de 110 langzaam en boven de 170 snel.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/pace-checker/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/pace-checker/
 
 ## Twee manieren om je tempo te meten
 

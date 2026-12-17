@@ -2,7 +2,7 @@
 
 Per presentarti davanti a una classe, un corso o un nuovo team ti bastano 60 secondi divisi in quattro parti: nome e cosa fai lì, da dove vieni o cosa facevi prima, un dettaglio personale che gli altri possano ricordare e una frase su cosa ti aspetti o cosa offri al gruppo. Il dettaglio è la parte che conta: è quello a cui le persone si agganceranno per parlarti dopo.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/speeches/self-introduction-speech/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/speeches/self-introduction-speech/
 
 ## La formula dei 60 secondi
 

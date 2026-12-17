@@ -2,7 +2,7 @@
 
 A 30-second elevator pitch is about 70–80 spoken words in three parts: who you are (your role or field), what you do well (one specific example or result), and what you want from this person (a job lead, a conversation, an introduction). End with a question so the other person can reply, and say it out loud until it sounds like talking, not reciting.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/elevator-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/elevator-pitch/
 
 ## The three parts, in about 75 words
 

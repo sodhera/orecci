@@ -2,7 +2,7 @@
 
 Beskriv ditt drömjobb som den sortens arbete du tycker om och det du vill åstadkomma, inte som en viss titel eller ett annat företag. Knyt det sedan till tjänsten: nämn två eller tre delar av jobbet som redan är det arbetet, eller som leder dit. Intervjuaren vill höra att jobbet passar in i riktningen du är på väg åt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-is-your-dream-job/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-is-your-dream-job/
 
 ## Därför är frågan knepig
 

@@ -2,7 +2,7 @@
 
 An elevator pitch is a short spoken introduction of yourself, an idea or a product, brief enough to finish during a lift ride: usually 30 to 60 seconds, or roughly 65 to 150 words. It says who you are, what you do or offer, why it matters to the listener and what you'd like to happen next.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/elevator-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/elevator-pitch/
 
 ## What goes in one
 

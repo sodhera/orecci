@@ -2,7 +2,7 @@
 
 Name one or two motivators this job genuinely offers, such as solving tricky problems, helping a customer leave happier or hitting a clear target, and prove it with a short example of when that motivation made you do better work. Avoid motivators the role can't give you, and don't lead with money or perks.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-motivates-you/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-motivates-you/
 
 ## What the interviewer is checking
 

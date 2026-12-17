@@ -2,7 +2,7 @@
 
 Choose three words that match what this job needs, say them, then back each one with a single sentence of proof. The whole answer takes about 30 seconds, and specific words like 'steady', 'thorough' or 'curious' land better than 'hard-working' or 'passionate'.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/describe-yourself-in-three-words/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/describe-yourself-in-three-words/
 
 ## Why such a short question matters
 

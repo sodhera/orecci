@@ -2,7 +2,7 @@
 
 A US visa interview is usually a short conversation at an embassy or consulate window, where an officer asks a few questions about your trip and your circumstances. Prepare by knowing your own application well, answering each question truthfully in one or two plain sentences, and following the official rules from the US Department of State (travel.state.gov) and your embassy's website. This page covers speaking tips only, not legal or immigration advice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/us-visa-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/us-visa-interview/
 
 ## What this page does and doesn't cover
 

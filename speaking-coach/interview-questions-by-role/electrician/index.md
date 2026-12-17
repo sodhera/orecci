@@ -2,7 +2,7 @@
 
 Electrician interviews check that you work safely, troubleshoot logically, read drawings, and get on with other trades on site. Expect to describe your lockout/tagout routine, talk through a fault you found, explain how you work from prints, and handle a clash with another trade. Answer step by step, as if you were explaining the job to an apprentice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/electrician/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/electrician/
 
 ## What the interviewer is listening for
 

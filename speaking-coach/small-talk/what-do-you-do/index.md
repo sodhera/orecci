@@ -2,7 +2,7 @@
 
 Answer "What do you do?" in three short parts: what you do in plain words, one specific or surprising detail, and something that hands the conversation back, often a question. For example: "I'm a nurse on a children's ward. Last week a six-year-old taught me a card trick. What about you?" It works whether you have a job title or not.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/what-do-you-do/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/what-do-you-do/
 
 ## Why the usual answer goes nowhere
 

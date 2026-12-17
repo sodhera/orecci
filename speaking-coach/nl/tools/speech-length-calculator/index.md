@@ -2,7 +2,7 @@
 
 Vul het aantal woorden van je speech in en je ziet hoe lang hij duurt bij 110, 140 en 170 woorden per minuut. Of vul je spreektijd in en zie hoeveel woorden erin passen. Een speech van vijf minuten is bij een gemiddeld tempo ongeveer 700 woorden.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/speech-length-calculator/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/speech-length-calculator/
 
 ## Zo gebruik je de calculator
 

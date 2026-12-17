@@ -2,7 +2,7 @@
 
 Hotel front desk interviews test how you sound when a tired guest hears bad news. Expect questions on telling a guest the hotel is overbooked, handling a complaint at check-in, offering a room upgrade without pushing, and working nights alone. Answer by saying the actual words you would use at the desk.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/front-desk-agent/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/front-desk-agent/
 
 ## What the interviewer is listening for
 

@@ -2,7 +2,7 @@
 
 Lies den Satz, mit dem dich jemand anspricht, antworte laut, als stünde die Person vor dir, und drück auf Stopp. Eine gute Smalltalk-Antwort hat drei Teile: eine kurze Antwort, ein kleines Detail von dir und eine Gegenfrage. So bekommt dein Gegenüber etwas, woran es anknüpfen kann.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/small-talk-drill/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/small-talk-drill/
 
 ## So läuft die Übung
 

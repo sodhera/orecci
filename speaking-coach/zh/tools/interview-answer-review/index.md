@@ -2,7 +2,7 @@
 
 看框里的经典面试题，像在面试现场一样大声回答，然后点“停止”：你会看到说了多久、语速多快、用了几次口头禅、哪里卡了超过两秒，以及浏览器听到的内容。大多数面试题，一个好的回答在 45 秒到 2 分钟之间。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/tools/interview-answer-review/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/tools/interview-answer-review/
 
 ## 怎么练
 

@@ -2,7 +2,7 @@
 
 Start with Huru if cost matters or your interview is on video: as of October 2026 it is free for job seekers, records your answers on camera with feedback on eye contact and posture, and has a live AI interviewer in five languages. Choose Speaking Coach (our app) if you want voice-first practice that reads your own CV, works in 20 languages and on a native Android app, and also covers small talk, presentations and hard conversations. It is a paid subscription.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-huru/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-huru/
 
 ## Who we are, and what we checked
 

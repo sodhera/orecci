@@ -2,7 +2,7 @@
 
 Erzähl einen sachlichen Konflikt, zum Beispiel über Prioritäten, Abläufe oder Qualität, beschreib die andere Seite fair und konzentrier dich darauf, wie du das Gespräch gesucht und eine Lösung gefunden hast. Am Ende steht, was sich danach verbessert hat, auch in der Zusammenarbeit.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## Warum nach Konflikten gefragt wird
 

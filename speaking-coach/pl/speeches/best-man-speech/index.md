@@ -2,7 +2,7 @@
 
 Dobra przemowa świadka trwa 3–4 minuty, czyli około 350–500 słów, i ma pięć części: kim jesteś dla pana młodego, jedna historia, która pokazuje, jaki on jest, co się zmieniło, gdy pojawiła się ona, kilka szczerych zdań do obojga i toast. Żartuj tak, żeby babcia panny młodej też się śmiała; byłe dziewczyny i wieczór kawalerski zostaw w domu.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/best-man-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/best-man-speech/
 
 ## Kiedy świadek mówi i co ustalić wcześniej
 

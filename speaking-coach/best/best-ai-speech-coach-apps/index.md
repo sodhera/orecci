@@ -2,7 +2,7 @@
 
 There is no single best AI speech coach app; pick by what you need the AI to do. Yoodli suits roleplays and Q&A on a computer, Orai and Speeko analyze a recording of you speaking alone, Huru plays a free job interviewer, ELSA Speak scores English pronunciation, and the Speaking Coach app plays the other person in any conversation, in 20 languages. Poised, the live meeting coach, posted that it was shutting down on 10/8/2026.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-ai-speech-coach-apps/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-ai-speech-coach-apps/
 
 ## The AI speech coach apps compared
 

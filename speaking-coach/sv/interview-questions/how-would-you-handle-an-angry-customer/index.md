@@ -2,7 +2,7 @@
 
 Gå igenom tydliga steg och säg de faktiska orden du skulle använda: låt kunden prata klart, bekräfta känslan, be om ursäkt för upplevelsen, ställ frågor för att förstå problemet, säg vad du gör och när, och följ sedan upp. Lägg till ett kort exempel från verkligheten om du har ett, och säg när du skulle ta in en chef.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-would-you-handle-an-angry-customer/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Vad intervjuaren letar efter
 

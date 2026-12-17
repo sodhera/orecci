@@ -2,7 +2,7 @@
 
 Välj tre ord som stämmer på dig och passar jobbet, och som inte är de mest uttjatade. Säg orden och lägg till en kort mening om varför för vart och ett, eller vänta på följdfrågan. Ha ett konkret exempel redo för varje ord, för det är där rekryteraren går vidare.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/describe-yourself-in-three-words/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/describe-yourself-in-three-words/
 
 ## Vad frågan är till för
 

@@ -2,7 +2,7 @@
 
 Говоріть вільно приблизно хвилину й натисніть «Стоп» або введіть кількість слів у тексті й виміряний час: інструмент покаже ваш темп у словах за хвилину. Для англійської часто наводять 120–160 слів за хвилину в розмові й 130–150 у виступі; інструмент позначає все, що нижче 110, як повільно, а вище 170 — як швидко.
 
-Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/uk/tools/pace-checker/
+Від команди Speaking Coach у Sodhera Intelligence. Оновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/uk/tools/pace-checker/
 
 ## Два способи дізнатися свій темп
 

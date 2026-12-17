@@ -2,7 +2,7 @@
 
 Si odias el networking, no intentes conocer a todo el mundo: ponte la meta de tener tres conversaciones de verdad. Llega en los primeros 15 minutos, cuando todavía hay gente sola, acércate a quien está sin grupo y abre con algo del evento («¿Qué te ha parecido la charla de la mañana?»). Ten una presentación de 20 segundos que acabe en una pregunta y termina cada conversación con un paso concreto, como conectar en LinkedIn.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/networking-event/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/networking-event/
 
 ## Cambia el objetivo: tres conversaciones, no cincuenta tarjetas
 

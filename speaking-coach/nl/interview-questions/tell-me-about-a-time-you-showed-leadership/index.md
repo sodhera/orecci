@@ -2,7 +2,7 @@
 
 Leiderschap betekent in deze vraag niet dat je een team aanstuurde, maar dat je in actie kwam toen niemand het deed en anderen meekreeg. Kies een moment waarop jij het initiatief nam, vertel met STAR wat je deed en hoe je anderen overtuigde, en noem het resultaat. Een stagiair die een rommelig project vlottrok, heeft een prima antwoord.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-showed-leadership/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-showed-leadership/
 
 ## Wat ze bedoelen met ‘leiding nemen’
 

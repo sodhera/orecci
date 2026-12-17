@@ -2,7 +2,7 @@
 
 Mit Speaking Coach übst du wichtige Gespräche laut, bevor sie stattfinden. Hier findest du kostenlose Ratgeber zu typischen Fragen im Vorstellungsgespräch, zu Reden und zu Smalltalk, kostenlose Tools für Sprechtempo und Füllwörter und die Speaking-Coach-App, in der ein KI-Gesprächspartner die andere Seite spielt und dir eine Sache zeigt, die du ändern kannst.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/
 
 ## Laut üben, nicht im Kopf
 

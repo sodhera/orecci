@@ -2,7 +2,7 @@
 
 Say you're comfortable with both, then be honest about which you lean toward and show it fits the role. Give one short example of each: something you did well alone and something you did well with others. Read the job first, because a role that is mostly solo deep work and one that is mostly collaboration need different emphasis.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Why "both" is right, but not enough
 

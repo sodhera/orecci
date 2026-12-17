@@ -2,7 +2,7 @@
 
 If you want to get better at interviews rather than get answers fed to you during one, pick a practice tool: Huru or Aced's free peer mocks cost nothing, Speaking Coach and Yoodli give you an AI partner who reacts to what you say, and interviewing.io or Aced coaching give you a human interviewer. As of October 2026, Final Round AI's own paid plan centers on a live copilot, so check finalroundai.com for current prices before you renew.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/final-round-ai-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/final-round-ai-alternatives/
 
 ## Why people look for something else
 

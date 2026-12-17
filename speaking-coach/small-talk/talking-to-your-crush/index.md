@@ -2,7 +2,7 @@
 
 Start with something you both share right now, like the class, the shift or the event, then ask one question about them and listen for a detail to follow up on. Keep the first conversation short and light, and end it while it's still going well. Showing interest is mostly remembering what they said and coming back to talk again.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/talking-to-your-crush/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/talking-to-your-crush/
 
 ## Why you freeze, and why it matters less than you think
 

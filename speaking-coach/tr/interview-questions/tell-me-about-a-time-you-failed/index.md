@@ -2,7 +2,7 @@
 
 İşten ya da okuldan, sonucun hedefin açıkça gerisinde kaldığı gerçek bir başarısızlık seç, kendi payını tek ve sade bir cümleyle üstlen, cevabın büyük kısmını da ne öğrendiğine, artık neyi farklı yaptığına ve bunun sonradan işe yaradığının kanıtına ayır. Birine ciddi zarar veren ya da kural ihlali içeren başarısızlıklardan da, sayılmayacak kadar küçük olanlardan da uzak dur.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-failed/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-failed/
 
 ## Mülakatçılar başarısızlığı neden sorar
 

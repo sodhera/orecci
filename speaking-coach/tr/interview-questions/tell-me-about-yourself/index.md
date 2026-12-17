@@ -2,7 +2,7 @@
 
 “Kendinizden bahseder misiniz?” sorusunu üç adımda cevapla: bugün ne yaptığın, seni bu pozisyona getiren iki üç önemli durak ve bu işin neden mantıklı bir sonraki adım olduğu. 60–90 saniyede bitir; yaş, memleket, medeni durum ve lise yıllarını dışarıda bırak.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-yourself/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-yourself/
 
 ## Görüşmeyi yapan kişi aslında neyi dinliyor
 

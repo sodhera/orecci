@@ -2,7 +2,7 @@
 
 Escolha uma das 12 perguntas clássicas de entrevista, clique em começar e responda em voz alta como se o recrutador estivesse na sua frente. Ao parar, você vê palavras por minuto, vícios de linguagem, pausas longas, a duração e a transcrição da sua resposta. Funciona no navegador, sem cadastro.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/tools/interview-answer-review/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/tools/interview-answer-review/
 
 ## Como usar
 

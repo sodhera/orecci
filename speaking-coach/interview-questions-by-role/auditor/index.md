@@ -2,7 +2,7 @@
 
 Auditor interviews, internal or external, ask about a finding management disputed, how you choose and test a sample, how you protect your independence, and how you cope with busy season. Answer with the control or balance you tested, the evidence you gathered, how you raised the issue without making it personal, and how you prioritised when every deadline landed at once.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/auditor/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/auditor/
 
 ## What the interviewer is listening for
 

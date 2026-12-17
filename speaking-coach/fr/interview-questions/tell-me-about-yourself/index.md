@@ -2,7 +2,7 @@
 
 Répondez à « Présentez-vous » en trois temps : ce que vous faites aujourd'hui, les deux ou trois étapes de votre parcours qui mènent à ce poste, puis pourquoi ce poste est la suite logique. Visez 60 à 90 secondes et laissez de côté l'âge, la situation familiale et le récit complet depuis le bac.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-yourself/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-yourself/
 
 ## Ce que le recruteur cherche vraiment
 

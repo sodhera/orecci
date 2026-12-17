@@ -2,7 +2,7 @@
 
 Ne commencez pas par décrire le stylo. Posez au recruteur deux ou trois questions sur quand et comment il utilise un stylo, trouvez un besoin, présentez le stylo comme la réponse à ce besoin, traitez l'objection, puis demandez-lui d'acheter. L'exercice vérifie que vous vendez en écoutant et en concluant, pas que vous savez réciter des caractéristiques.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/sell-me-this-pen/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/sell-me-this-pen/
 
 ## Ce que l'exercice teste vraiment
 

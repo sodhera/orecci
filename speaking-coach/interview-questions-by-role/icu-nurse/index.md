@@ -2,7 +2,7 @@
 
 ICU nurse interviews test critical care judgment: what you saw and did when a patient deteriorated, how you set priorities with two unstable patients, how you care for a dying patient and their family, and how you speak in family meetings. Answer with one real patient, give the numbers and drips that mattered, say who you called and when, and finish with the outcome and what you learned.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/icu-nurse/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/icu-nurse/
 
 ## What an ICU panel is listening for
 

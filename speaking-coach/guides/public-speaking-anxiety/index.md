@@ -2,7 +2,7 @@
 
 Fear of public speaking shrinks with repeated, gradual exposure: speak out loud to one person, then a few, then a small group, then a room, moving up only when the current step feels manageable. On the day, use the last 10 minutes to breathe slowly, say your first lines out loud, and focus on one friendly face rather than the whole room.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/public-speaking-anxiety/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/public-speaking-anxiety/
 
 ## Why avoiding it makes it worse
 

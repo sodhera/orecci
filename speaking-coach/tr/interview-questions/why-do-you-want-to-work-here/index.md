@@ -2,7 +2,7 @@
 
 Şirkete özgü somut bir şeyle başla (bir ürün, bir proje, çalışma biçimi), bunun sana neden önemli olduğunu kendi deneyiminle bağla ve orada neye katkı vereceğini söyle. Her şirkete yapıştırılabilecek “köklü ve büyük bir firma” cümleleri yerine başka hiçbir şirket için söyleyemeyeceğin bir cevap ver.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/why-do-you-want-to-work-here/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/why-do-you-want-to-work-here/
 
 ## Bu soru neyi ölçüyor
 

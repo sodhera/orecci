@@ -2,7 +2,7 @@
 
 Pick two or three strengths the job clearly needs, name each in plain words, and back each one with a short proof: a situation and what came of it. Three strengths with proof beat ten adjectives, and the whole answer should take about a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-your-strengths/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-your-strengths/
 
 ## Start from the job, not from yourself
 

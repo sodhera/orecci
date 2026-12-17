@@ -2,7 +2,7 @@
 
 At a business dinner, keep the first part of the evening personal and light (travel, the city, food, families if they bring them up), and save business for after the main course, or let the most senior client raise it. If you're hosting, your job is to make guests comfortable: introduce people, guide the ordering and bring quiet guests in. Aim to listen more than you talk.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/business-dinner/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/business-dinner/
 
 ## What a business dinner is really for
 

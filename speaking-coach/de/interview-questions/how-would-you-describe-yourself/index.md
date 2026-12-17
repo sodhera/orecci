@@ -2,7 +2,7 @@
 
 Nenn zwei oder drei Eigenschaften, die zur Stelle passen, und belege jede mit einer kurzen Szene aus deinem Arbeitsalltag. Beschreib, wie du arbeitest und mit anderen umgehst, nicht deinen Lebenslauf, und bleib unter einer Minute.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-would-you-describe-yourself/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-would-you-describe-yourself/
 
 ## Was die Frage von „Erzählen Sie etwas über sich“ unterscheidet
 

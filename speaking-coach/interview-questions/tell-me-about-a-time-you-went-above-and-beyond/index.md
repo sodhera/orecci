@@ -2,7 +2,7 @@
 
 Tell one story where you did something beyond what was expected, for a clear reason, with a result someone noticed. Make it obvious that your normal work was still done, that you checked with the right person if needed, and that the extra effort solved a real problem. The best stories are about judgement and care, not just hours.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-went-above-and-beyond/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-went-above-and-beyond/
 
 ## What makes this question tricky
 

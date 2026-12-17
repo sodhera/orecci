@@ -2,7 +2,7 @@
 
 Bir anma konuşmasını dört parçada yaz: onunla bağın, onu anlatan iki üç huy ve her biri için kısa bir anı, sana ve çevresine bıraktıkları, ve bir veda cümlesi. Cenaze sırasında 1–2 dakika, anma töreninde ya da kurumda 3–5 dakika yeter; hayatını kronolojik özetlemek yerine onu tanıyanların başını sallayacağı somut anlara yer ver.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/eulogy/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/speeches/eulogy/
 
 ## Nerede konuşacaksın?
 

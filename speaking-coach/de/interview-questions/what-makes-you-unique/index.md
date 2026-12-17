@@ -2,7 +2,7 @@
 
 Nenn eine Kombination, die selten ist: zwei Erfahrungen oder Fähigkeiten, die man in deinem Feld selten zusammen findet, und zeig mit einem Beispiel, was diese Mischung bei der Arbeit bewirkt. Über andere Bewerber sagst du nichts; du sprichst nur über dich.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/what-makes-you-unique/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/what-makes-you-unique/
 
 ## Die Frage hinter der Frage
 

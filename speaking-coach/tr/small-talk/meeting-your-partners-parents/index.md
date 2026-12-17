@@ -2,7 +2,7 @@
 
 Sevgilinin ailesiyle tanışmadan önce ona onlara nasıl hitap edeceğini, neyle ilgilendiklerini ve nelerden uzak durman gerektiğini sor. O gün sıcak bir selamla başla, sonra onları konuştur: evleri, işleri, memleketleri ve sevgilinin çocukluğuna dair hikâyeler. Seninle ilgili sorulara kısa ve dürüst cevap ver; siyasetten, paradan ve ilişkinizin özel ayrıntılarından uzak dur.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/meeting-your-partners-parents/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/meeting-your-partners-parents/
 
 ## Önce sevgiline beş şey sor
 

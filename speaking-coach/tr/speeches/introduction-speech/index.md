@@ -2,7 +2,7 @@
 
 İyi bir konuşmacı takdimi 30–60 saniye sürer ve üç soruyu cevaplar: bu konu bu salon için neden önemli, bunu anlatacak kişi neden o ve dinleyenler ne kazanacak. Konuşmacının adını en sonda söyle, alkışı sen başlat ve konuşmacı gelene kadar kürsüde bekle.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/introduction-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/introduction-speech/
 
 ## Tek cümleyle işin
 

@@ -2,7 +2,7 @@
 
 Cashier interviews are usually short and practical: can you handle money accurately, stay friendly when the line is long, deal politely with a customer who says the price is wrong and follow the store's rules if you suspect theft. Short, honest answers with one example work best, and examples from school, volunteering or home are fine if this is your first job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/cashier/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/cashier/
 
 ## What the store manager wants to know
 

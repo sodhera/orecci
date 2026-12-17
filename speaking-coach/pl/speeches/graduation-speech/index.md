@@ -2,7 +2,7 @@
 
 Dobre przemówienie absolwenta trwa 3–4 minuty i opiera się na jednym wspólnym wspomnieniu, które zna cała sala, a nie na ogólnikach o „nowym rozdziale”. Zacznij od oficjalnego powitania, opowiedz jedną konkretną historię z tych lat, podziękuj nauczycielom i rodzicom za konkret, a nie ogólnie, i zakończ zdaniem, które wraca do początku. Mów do kolegów, nie do dyrekcji.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/graduation-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/graduation-speech/
 
 ## Kiedy i przed kim mówisz
 

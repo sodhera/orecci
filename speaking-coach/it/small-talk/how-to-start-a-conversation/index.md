@@ -2,7 +2,7 @@
 
 Il modo più semplice per iniziare una conversazione è commentare qualcosa che state vivendo insieme in quel momento: il posto, l'evento, l'attesa. Non serve una frase brillante: serve un'apertura facile a cui rispondere, come un'osservazione seguita da una domanda («È sempre così pieno qui il sabato?»). Se l'altra persona risponde con più di una parola, puoi continuare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/how-to-start-a-conversation/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/how-to-start-a-conversation/
 
 ## Tre tipi di apertura
 

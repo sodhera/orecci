@@ -2,7 +2,7 @@
 
 Geef een concreet antwoord op basis van je opzegtermijn: ‘Mijn opzegtermijn is een maand, dus ik kan per 1 april beginnen.’ Wil je een korte pauze tussen twee banen, noem die dan in dezelfde zin als onderdeel van je planning, niet als vraag om toestemming. Laat zien dat je er zin in hebt, maar bied niet aan om je opzegtermijn over te slaan, want daarmee laat je zien hoe je later met hén zou omgaan.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/when-can-you-start/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/when-can-you-start/
 
 ## Wat de vraag echt betekent
 

@@ -2,7 +2,7 @@
 
 To interrupt politely, wait for a breath or the end of a sentence, say their name, acknowledge their point in a few words, then make yours: "Sam, that's a really good point about the budget. Can I add one thing?" Keep your voice calm and slightly louder, not faster. In meetings, tie the interruption to the meeting's goal or time so it isn't personal.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-politely-interrupt/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-politely-interrupt/
 
 ## Interrupting is sometimes the polite thing
 

@@ -2,7 +2,7 @@
 
 Citez deux ou trois qualités que le poste demande vraiment, et pour chacune donnez une preuve courte : une situation, ce que vous avez fait, le résultat. Une qualité sans exemple ne compte pas ; « rigoureux » ne vaut rien, « zéro écart sur les douze clôtures mensuelles de l'année » vaut beaucoup.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-are-your-strengths/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-are-your-strengths/
 
 ## Ce que le recruteur vérifie
 

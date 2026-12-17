@@ -2,7 +2,7 @@
 
 Scegli una delle 12 domande classiche del colloquio, premi «Inizia a parlare» e rispondi come faresti davanti al selezionatore. Alla fine vedi quanto sei andato veloce, quanti intercalari hai usato, dove ti sei fermato più di 2 secondi e la trascrizione di quello che hai detto. È gratis e funziona nel browser.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/tools/interview-answer-review/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/tools/interview-answer-review/
 
 ## Come si usa
 

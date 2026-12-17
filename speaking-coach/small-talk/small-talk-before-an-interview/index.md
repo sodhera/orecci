@@ -2,7 +2,7 @@
 
 Before the interview, keep small talk short, warm and positive: greet the receptionist by name if you can, answer "Did you find us okay?" with a sentence and a thank-you, and ask one easy question on the walk, such as how long they've been with the company. Avoid complaints about traffic or nerves, and let the interviewer decide when the formal questions start.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/small-talk-before-an-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/small-talk-before-an-interview/
 
 ## Why the first two minutes matter
 

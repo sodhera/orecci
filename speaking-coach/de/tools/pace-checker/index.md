@@ -2,7 +2,7 @@
 
 Sprich eine Minute lang frei und drück auf Stopp, oder gib die Wortzahl deines Textes und die gemessene Zeit ein: Das Tool zeigt dein Tempo in Wörtern pro Minute. Für Englisch werden oft 120 bis 160 Wörter pro Minute im Gespräch und 130 bis 150 im Vortrag genannt; das Tool markiert alles unter 110 als langsam und alles über 170 als schnell.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/pace-checker/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/pace-checker/
 
 ## Zwei Wege zu deinem Tempo
 

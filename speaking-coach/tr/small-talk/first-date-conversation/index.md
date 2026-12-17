@@ -2,7 +2,7 @@
 
 İlk buluşmada karşındakinin nasıl yaşadığını ve nasıl düşündüğünü konuş: boş bir cumartesiyi nasıl geçirdiği, bu yıl neyi heyecanla beklediği, son zamanlarda başından geçen bir şey. Bir soru sor, cevabının üstüne ikinci bir soru ekle, sonra kendinden bir şey anlat; böylece sohbet sorguya değil, karşılıklı bir konuşmaya döner.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/small-talk/first-date-conversation/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/small-talk/first-date-conversation/
 
 ## CV sorularının bir adım ötesine geç
 

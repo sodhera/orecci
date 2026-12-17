@@ -2,7 +2,7 @@
 
 Parlez d'une passion réelle, au travail ou en dehors, avec des détails précis qui montrent que vous la pratiquez vraiment. Puis faites un lien léger avec votre façon de travailler (la persévérance, le goût du collectif, la minutie) sans prétendre qu'elle fait de vous le candidat idéal. Une minute suffit.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/what-are-you-passionate-about/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/what-are-you-passionate-about/
 
 ## Pourquoi on vous pose cette question
 

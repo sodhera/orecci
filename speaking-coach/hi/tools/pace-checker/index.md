@@ -2,7 +2,7 @@
 
 बोलना शुरू करें दबाइए, एक मिनट बोलिए और रोकें दबाइए, या अपने टेक्स्ट के शब्द और लगा समय लिखिए: टूल आपके शब्द प्रति मिनट बता देगा। अंग्रेज़ी के लिए आम बातचीत की रफ़्तार अक्सर 120–160 शब्द प्रति मिनट और प्रेज़ेंटेशन की 130–150 बताई जाती है; यह टूल 110 से कम को धीमा और 170 से ज़्यादा को तेज़ बताता है।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/tools/pace-checker/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/tools/pace-checker/
 
 ## रफ़्तार नापने के दो तरीके
 

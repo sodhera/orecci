@@ -2,7 +2,7 @@
 
 En el ascensor basta con un saludo y una frase fácil: «Buenos días, ¿a qué piso vas?» o «¿Mucho lío hoy?». Con un compañero, pregunta por algo que sepas que está haciendo; con un desconocido o un vecino, un saludo o un comentario sobre el tiempo es suficiente. El silencio es normal en un ascensor lleno o a primera hora. Cuando se abra la puerta, despídete con un «Que vaya bien».
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/elevator-small-talk/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-11-17. Source: https://www.orecci.com/speaking-coach/es/small-talk/elevator-small-talk/
 
 ## Treinta segundos dan para poco
 

@@ -2,7 +2,7 @@
 
 Explica tu método en tres pasos: cómo ves todo lo que tienes pendiente, con qué criterio decides qué va primero (plazo, impacto y quién depende de ti) y qué haces cuando algo no cabe, que es avisar pronto y negociar. Después da un ejemplo real de una semana en la que tuviste que elegir y di qué dejaste para después.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/how-do-you-prioritize-your-work/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/how-do-you-prioritize-your-work/
 
 ## Cómo te la van a preguntar
 

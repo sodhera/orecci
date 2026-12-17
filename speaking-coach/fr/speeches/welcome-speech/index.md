@@ -2,7 +2,7 @@
 
 Un discours de bienvenue salue le public, dit pourquoi tout le monde est là, donne les informations pratiques utiles et passe la parole au premier intervenant ou à la première activité. Pour la plupart des événements, comptez deux à quatre minutes. Commencez par saluer la salle et rappeler le sens de l'événement, pas par une longue liste de remerciements.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/welcome-speech/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-11-17. Source: https://www.orecci.com/speaking-coach/fr/speeches/welcome-speech/
 
 ## Ce que doit faire un discours de bienvenue
 

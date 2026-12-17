@@ -2,7 +2,7 @@
 
 The rule of three is the principle that ideas, examples or words grouped in threes are easier to follow, easier to remember and feel more complete than other numbers. In a speech it can shape the whole talk (three main points) or a single line, such as "faster, cheaper and safer". Three parallel words or phrases in a row are also called a tricolon.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/rule-of-three/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/rule-of-three/
 
 ## What the rule of three means
 

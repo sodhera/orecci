@@ -2,7 +2,7 @@
 
 À un événement de networking, fixez-vous un objectif modeste : trois vraies conversations, pas cinquante cartes de visite. Commencez par les personnes seules, près du buffet ou du bar, avec une question sur l'événement (« Qu'est-ce qui vous amène ce soir ? »). Parlez de votre travail en une phrase concrète plutôt qu'avec votre titre, et proposez d'échanger vos coordonnées seulement quand il y a une raison de se reparler.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/networking-event/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/networking-event/
 
 ## Changez d'objectif
 

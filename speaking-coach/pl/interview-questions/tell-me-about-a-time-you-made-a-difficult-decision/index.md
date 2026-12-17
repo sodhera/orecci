@@ -2,7 +2,7 @@
 
 Wybierz decyzję, która naprawdę należała do ciebie, w której każda opcja miała swoją cenę, a ty nie znałeś wszystkich faktów. Powiedz, jakie były opcje, co wiedziałeś, a czego nie, jak wybrałeś i co się stało. Potem weź odpowiedzialność za wynik, także za to, co poszło gorzej. Rekruter ocenia twój sposób rozumowania w niepewności, a nie to, czy miałeś szczęście.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Kiedy decyzja jest „trudna” w oczach rekrutera
 

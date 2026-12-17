@@ -2,7 +2,7 @@
 
 For small talk practice, use an app where an AI plays the stranger and replies to what you say. The Speaking Coach app has scenes for meeting someone new, the coffee machine, working the room and first dates, in 20 languages. Sociabl and Parla pair spoken AI scenarios with social-skills lessons in English, and Speeko now lists small-talk roleplays. Then take it into real life with one low-stakes chat a day.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-apps-for-small-talk-practice/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-apps-for-small-talk-practice/
 
 ## Small talk practice apps compared
 

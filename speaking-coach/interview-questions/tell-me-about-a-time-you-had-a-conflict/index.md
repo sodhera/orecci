@@ -2,7 +2,7 @@
 
 Pick a disagreement with a peer about work, not personalities, and tell it in STAR: what the conflict was, how you raised it privately and calmly, how you found a solution together, and how the working relationship ended up. The result should show both the problem solved and the relationship kept.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/tell-me-about-a-time-you-had-a-conflict/
 
 ## What the interviewer is listening for
 

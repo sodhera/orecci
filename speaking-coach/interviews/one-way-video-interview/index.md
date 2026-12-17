@@ -2,7 +2,7 @@
 
 In a one-way video interview, a question appears on screen, you get a short time to think, and then you record your answer against a timer, with no live interviewer. Read the instructions on think time, answer length and retakes first, plan each answer to finish before the clock, put the follow-up into the answer since nobody will ask it, and talk to the lens as if a person were behind it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/one-way-video-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/one-way-video-interview/
 
 ## How a one-way interview works
 

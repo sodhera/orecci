@@ -2,7 +2,7 @@
 
 Konuşmaya başla düğmesine bas, bir dakika konuş ve Durdur'a bas; ya da metnindeki kelime sayısını ve kaç dakika sürdüğünü yaz, dakikadaki kelime sayını görürsün. Yaygın olarak alıntılanan rakamlar İngilizce içindir: sohbette dakikada 120–160, sunumda 130–150 kelime. Araç 110'un altını yavaş, 170'in üstünü hızlı olarak işaretler; Türkçede kelimeler uzun olduğu için kendi rahat hızınla karşılaştırmak daha anlamlıdır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/pace-checker/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/pace-checker/
 
 ## Hızını ölçmenin iki yolu
 

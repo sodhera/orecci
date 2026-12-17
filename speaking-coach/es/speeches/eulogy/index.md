@@ -2,7 +2,7 @@
 
 Unas palabras de despedida en un funeral duran de 3 a 5 minutos, unas 400 a 650 palabras, y tienen cuatro partes: quién eres y qué te unía a la persona, dos o tres rasgos suyos contados con un recuerdo concreto, lo que deja en quienes la quisieron y una frase de despedida. Imprímelo en letra grande, marca dónde respirar y pide a alguien de confianza que tenga una copia por si no puedes seguir.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/speeches/eulogy/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/speeches/eulogy/
 
 ## Antes de escribir: dónde y cuándo vas a hablar
 

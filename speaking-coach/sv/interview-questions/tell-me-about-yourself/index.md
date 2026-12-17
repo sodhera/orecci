@@ -2,7 +2,7 @@
 
 Svara i tre steg: vad du gör i dag, två eller tre saker från din bakgrund som leder fram till just den här tjänsten, och varför tjänsten är nästa naturliga steg. Håll dig till 60–90 sekunder och knyt an till det rekryteraren just har berättat om jobbet.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/tell-me-about-yourself/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/tell-me-about-yourself/
 
 ## Vad rekryteraren vill veta
 

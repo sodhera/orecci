@@ -2,7 +2,7 @@
 
 Answer in three short steps: own the grades without excuses, give the real reason in one sentence, and move straight to stronger evidence such as an upward trend, good grades in core subjects, projects, internships or certifications. Keep the explanation to about 20 seconds and spend the rest on proof. Never lie about your GPA or backlogs; they are easy to check.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-is-your-gpa-low/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-is-your-gpa-low/
 
 ## What the interviewer is checking
 

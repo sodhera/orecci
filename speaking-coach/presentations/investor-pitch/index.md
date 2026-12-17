@@ -2,7 +2,7 @@
 
 Open with one sentence that says what your company does and for whom, then cover the problem, your solution, why now, traction, the business model, the team and the ask, in that rough order. Spend the most time on whatever is strongest, usually traction, keep the spoken pitch to the slot you're given, and expect the meeting to turn into questions early: short, direct answers matter more than polished slides.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/investor-pitch/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/investor-pitch/
 
 ## Start with one sentence anyone can repeat
 

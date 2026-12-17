@@ -2,7 +2,7 @@
 
 Wybierz prawdziwy błąd średniej wagi, który popełniłeś ty, a nie zespół. Powiedz krótko, co się stało, jak szybko się przyznałeś i co zrobiłeś, żeby naprawić skutki, a najwięcej czasu daj temu, co zmieniłeś, żeby błąd się nie powtórzył. Rekruter ocenia twoją reakcję, nie sam błąd.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Co rekruter chce usłyszeć
 

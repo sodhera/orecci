@@ -2,7 +2,7 @@
 
 Escolha uma conquista só, ligada ao que a vaga precisa, e conte em menos de dois minutos: o que estava em jogo, o que você fez e o resultado em números ou fatos verificáveis. Ela não precisa ser a maior da sua vida, e sim a mais relevante para o cargo. Quem tem pouca experiência pode usar faculdade, estágio, voluntariado ou um feito pessoal que mostre esforço.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-is-your-greatest-achievement/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-is-your-greatest-achievement/
 
 ## Maior não quer dizer mais impressionante
 

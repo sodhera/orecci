@@ -2,7 +2,7 @@
 
 Wylosuj zagajenie, które mógłby rzucić nieznajomy, na przykład „Też czeka pani na 175?”, odpowiedz na głos i kliknij stop. Dobra odpowiedź ma trzy elementy: krótką reakcję, jeden szczegół od siebie i pytanie zwrotne. Narzędzie pokaże tempo, wypełniacze, pauzy i transkrypcję, żebyś widział, czy dajesz drugiej osobie coś, czego może się chwycić.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/tools/small-talk-drill/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/tools/small-talk-drill/
 
 ## Jak ćwiczyć
 

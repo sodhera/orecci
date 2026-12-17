@@ -2,7 +2,7 @@
 
 Een toespraak op een uitvaart duurt meestal 3 tot 5 minuten, ongeveer 350 tot 600 woorden. Zeg wie je bent, vertel aan de hand van twee of drie kleine verhalen wie de overledene was, zeg wat die persoon voor jou of voor anderen betekende en sluit af met een rechtstreeks afscheid. Print je tekst groot, spreek langzaam en spreek af wie het van je overneemt als het niet lukt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/eulogy/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/eulogy/
 
 ## Voordat je begint met schrijven
 

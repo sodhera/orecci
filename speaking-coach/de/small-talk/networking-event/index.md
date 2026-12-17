@@ -2,7 +2,7 @@
 
 Geh mit einem kleinen Ziel hin, etwa drei echte Gespräche, und komm früh, solange die Gruppen noch klein sind. Sprich Leute an, die allein stehen, frag nach dem, was sie hergeführt hat, und stell dich in 15 Sekunden vor, ohne Visitenkarten-Monolog. Melde dich innerhalb von zwei Tagen mit einer Nachricht, die an euer Gespräch anknüpft.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/small-talk/networking-event/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/small-talk/networking-event/
 
 ## Warum Netzwerken sich so falsch anfühlt
 

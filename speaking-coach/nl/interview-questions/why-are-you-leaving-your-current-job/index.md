@@ -2,7 +2,7 @@
 
 Vertel waar je naartoe wilt in plaats van waar je vandaan wilt: wat je in je huidige baan hebt geleerd, wat daar niet (meer) kan, en waarom deze functie dat wel biedt. Wees eerlijk maar kort, en zeg niets negatiefs over je leidinggevende, collega's of werkgever, ook als dat de echte reden is.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/why-are-you-leaving-your-current-job/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/why-are-you-leaving-your-current-job/
 
 ## Waar de interviewer op let
 

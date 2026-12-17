@@ -2,7 +2,7 @@
 
 Monotone means speaking at nearly the same pitch, pace and volume from start to finish, so every sentence sounds equally important and listeners struggle to tell what matters. A monotone voice often shows up when people read from a script, feel nervous, are tired or are concentrating hard on getting the words right.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/monotone/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/monotone/
 
 ## What monotone means
 

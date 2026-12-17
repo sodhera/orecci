@@ -2,7 +2,7 @@
 
 Give the real reason in one neutral sentence, add what you've done since you left if it's been a while, and turn to why this job fits. Use plain words like "my contract ended", "I resigned to" or "we moved", never criticise your old employer, and keep the whole answer under 30 seconds.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-did-you-leave-your-last-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-did-you-leave-your-last-job/
 
 ## Why this is different if you've already gone
 

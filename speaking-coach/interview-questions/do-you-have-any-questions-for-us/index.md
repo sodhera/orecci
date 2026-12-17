@@ -2,7 +2,7 @@
 
 Always say yes and ask two or three prepared questions, chosen for the interview stage and the person in front of you. Good questions ask about the work, the team and how success is judged. Save pay and holidays for the recruiter or the offer, and never ask something the company's website already answers.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/do-you-have-any-questions-for-us/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/do-you-have-any-questions-for-us/
 
 ## Why "No, I think you've covered everything" hurts
 

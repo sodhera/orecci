@@ -2,7 +2,7 @@
 
 Begin een gesprek met iets dat jullie allebei op dat moment zien of meemaken, gevolgd door een korte vraag: 'Wat een rij, zeg. Sta je hier al lang?' Zo'n opening voelt natuurlijk omdat hij over de situatie gaat en niet over jou. Reageert de ander met meer dan één woord, stel je je voor en vraag je door.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/how-to-start-a-conversation/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/how-to-start-a-conversation/
 
 ## De formule: gedeelde situatie plus vraag
 

@@ -2,7 +2,7 @@
 
 Name one or two hobbies you actually do, give one specific detail about each, and say briefly what you enjoy about them. Keep it to about 30 to 45 seconds. Pick hobbies you can talk about happily for two more minutes, and skip anything risky, private or vague like 'watching movies' with nothing behind it.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-are-your-hobbies/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-are-your-hobbies/
 
 ## Why interviewers ask about hobbies
 

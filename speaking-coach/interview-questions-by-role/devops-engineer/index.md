@@ -2,7 +2,7 @@
 
 DevOps interviews ask you to tell an outage story, design or critique a CI/CD pipeline out loud, describe how you run on-call without burning people out, and explain how you got developers to adopt a new process. Answer with a clear timeline, the trade-offs you weighed, the numbers you tracked, and what changed afterwards so it didn't happen again.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/devops-engineer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/devops-engineer/
 
 ## What DevOps interviewers are really testing
 

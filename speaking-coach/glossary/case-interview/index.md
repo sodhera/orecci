@@ -2,7 +2,7 @@
 
 A case interview is a job interview in which you are given a business problem, such as why a company's profit is falling, and asked to solve it out loud with the interviewer, usually in 20 to 40 minutes. It is used mostly for consulting roles and by some strategy, product and finance teams. Interviewers judge how you structure the problem, handle numbers and explain your thinking, more than whether you reach one right answer.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/case-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/case-interview/
 
 ## What "case" means here
 

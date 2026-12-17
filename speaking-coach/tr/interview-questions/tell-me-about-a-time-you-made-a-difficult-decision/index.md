@@ -2,7 +2,7 @@
 
 Kararın gerçekten sana ait olduğu, her seçeneğin bir bedeli olduğu ve elinde bütün bilgilerin olmadığı bir durum seç. Seçenekleri, ne bilip ne bilmediğini, nasıl seçtiğini ve ne olduğunu anlat. Sonra kötü giden kısmı da dahil sonucu sahiplen; mülakatçı şansının yaver gidip gitmediğine değil, belirsizlik altındaki muhakemene bakıyor.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
 
 ## Mülakatçının gözünde “zor karar” nedir
 

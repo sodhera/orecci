@@ -2,7 +2,7 @@
 
 Scrum master interviews test whether you can help a team improve without becoming its boss. Expect questions on a team that ignores the process, how you remove blockers, what you do when a stakeholder demands new work mid-sprint, and the difference between coaching and controlling. Answer with a real situation, what you asked rather than told, and what changed.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/scrum-master/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/scrum-master/
 
 ## What hiring managers are really asking
 

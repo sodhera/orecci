@@ -2,7 +2,7 @@
 
 A un evento di networking non devi conoscere tutti: punta a tre conversazioni vere. Avvicinati a chi è da solo o a gruppi aperti di tre o più persone, apri con una domanda sull'evento («Cosa ti ha portato qui?»), racconta il tuo lavoro in due frasi semplici e, se c'è sintonia, chiedi il contatto con un motivo preciso. Poi scrivi entro due giorni.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/networking-event/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/networking-event/
 
 ## Cambia obiettivo: tre conversazioni, non trenta biglietti
 

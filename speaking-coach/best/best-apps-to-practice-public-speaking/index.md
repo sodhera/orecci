@@ -2,7 +2,7 @@
 
 If you're very nervous, start alone with an app that analyzes your recording, like Speeko (which now has a free tier) or Orai, then move to a listener who asks questions, like Yoodli on a computer or the Speaking Coach app on your phone. For a realistic room, Ovation and VirtualSpeech offer virtual audiences in the browser or VR. Nothing replaces real people, so add a Toastmasters club when you're ready; guests visit free.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-apps-to-practice-public-speaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-apps-to-practice-public-speaking/
 
 ## Public speaking apps compared
 

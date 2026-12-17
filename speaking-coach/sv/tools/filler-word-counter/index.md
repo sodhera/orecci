@@ -2,7 +2,7 @@
 
 Tryck på Börja prata, prata i en minut om vad som helst och tryck på Stopp: räknaren visar hur många utfyllnadsord du använde och markerar vart och ett i det du sa. Du kan också klistra in en utskrift. Allt körs i webbläsaren och kräver inget konto.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/filler-word-counter/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/filler-word-counter/
 
 ## Så använder du räknaren
 

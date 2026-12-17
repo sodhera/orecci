@@ -2,7 +2,7 @@
 
 Answer "Why should we hire you?" in three parts: name the one or two things the job needs most, prove you have them with a short real example, and say what you would do with them in this role. Keep it under a minute and talk about the employer's needs, not your wish for the job.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-should-we-hire-you/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-should-we-hire-you/
 
 ## What the interviewer is listening for
 

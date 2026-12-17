@@ -2,7 +2,7 @@
 
 Internship interviews ask about you, a class or personal project, why this company, what you want to learn and how you work with others. Nobody expects job experience, so answer with projects, coursework, part-time jobs and clubs, and show one specific reason you picked this company plus a clear idea of what you want to learn there.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/intern/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/intern/
 
 ## What the interviewer is actually judging
 

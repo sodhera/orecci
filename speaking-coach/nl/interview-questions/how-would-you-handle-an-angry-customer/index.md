@@ -2,7 +2,7 @@
 
 Loop in een paar stappen door je aanpak en noem de woorden die je echt zou zeggen: laat de klant uitpraten, benoem de frustratie, bied excuses aan voor wat er gebeurde, stel vragen en vat het probleem samen, zeg wat je gaat doen en wanneer, en kom dat na. Voeg een kort voorbeeld uit de praktijk toe als je dat hebt, en zeg wanneer je een leidinggevende erbij haalt.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/how-would-you-handle-an-angry-customer/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Waar de interviewer naar luistert
 

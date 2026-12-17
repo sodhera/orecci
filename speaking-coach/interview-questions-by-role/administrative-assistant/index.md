@@ -2,7 +2,7 @@
 
 Administrative assistant interviews test how you handle competing requests, double-booked calendars, confidential information and everyday office software. Answer with the system you use, not just a trait: how you decide what comes first, who you check with, what you say, and one real example that shows it working.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/administrative-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/administrative-assistant/
 
 ## What the hiring manager is picturing
 

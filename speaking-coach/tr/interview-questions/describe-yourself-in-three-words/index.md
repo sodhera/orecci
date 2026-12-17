@@ -2,7 +2,7 @@
 
 Bu işin gerektirdiği üç kelimeyi seç, önce üçünü birden söyle, sonra her birini tek cümlelik bir kanıtla destekle. Cevabın tamamı 30 saniye kadar sürer; “titiz”, “sakin” ya da “meraklı” gibi somut kelimeler, “çalışkan” ve “hırslı” gibi herkesin söylediklerinden daha inandırıcıdır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/describe-yourself-in-three-words/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/describe-yourself-in-three-words/
 
 ## Bu kadar kısa bir soru neden önemli
 

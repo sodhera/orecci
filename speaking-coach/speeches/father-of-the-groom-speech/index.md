@@ -2,7 +2,7 @@
 
 The father of the groom usually speaks as host of the rehearsal dinner: welcome the guests, thank those who travelled, tell one short story about your son, welcome his partner and their family, and raise a toast. Keep it to two to four minutes; the reception belongs to the other speeches.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/father-of-the-groom-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/father-of-the-groom-speech/
 
 ## Where the father of the groom fits
 

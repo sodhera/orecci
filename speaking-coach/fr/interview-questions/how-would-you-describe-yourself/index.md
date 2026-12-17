@@ -2,7 +2,7 @@
 
 Répondez en deux ou trois traits de caractère utiles au poste, chacun suivi d'une phrase de preuve tirée de votre expérience. En 20 à 40 secondes, c'est un portrait, pas un parcours : pas de dates, pas de diplômes, seulement la façon dont vous êtes et dont vous travaillez.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-would-you-describe-yourself/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-would-you-describe-yourself/
 
 ## Un portrait, pas un parcours
 

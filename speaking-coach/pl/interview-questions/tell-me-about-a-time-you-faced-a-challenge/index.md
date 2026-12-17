@@ -2,7 +2,7 @@
 
 Wybierz jedną konkretną sytuację, w której to ty coś zrobiłeś, i opowiedz ją metodą STAR: sytuacja, zadanie, działanie, rezultat. Najwięcej czasu daj działaniu (około połowy), zakończ wynikiem z liczbą i jednym zdaniem o tym, czego się nauczyłeś. Całość to 90–120 sekund.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## O co chodzi w pytaniach o przykład
 

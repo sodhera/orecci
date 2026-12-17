@@ -2,7 +2,7 @@
 
 STAR stands for Situation, Task, Action, Result. Spend about 15 seconds setting the scene, 10 on what you had to do, 60 on what you personally did, and 20 on the result and what you learned, for an answer of 90 seconds to two minutes. Most of the time belongs to the Action.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/star-method/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/star-method/
 
 ## How long each part should take
 

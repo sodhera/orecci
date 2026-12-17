@@ -2,7 +2,7 @@
 
 Paraphrasing in conversation means repeating the key points of what someone said back to them, briefly and in your own words, to check you understood. It is an active listening skill: you speak, but only to reflect their message. It is not listening without speaking, nodding in agreement or repeating their words exactly.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/paraphrasing/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/paraphrasing/
 
 ## Meaning
 

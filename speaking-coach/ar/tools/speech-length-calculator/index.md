@@ -2,7 +2,7 @@
 
 اكتب عدد كلمات خطابك فتخبرك الحاسبة كم سيستغرق بسرعة بطيئة (110 كلمات في الدقيقة) ومتوسطة (140) وسريعة (170)، أو اكتب الدقائق المتاحة لك فتخبرك كم كلمة تتسع لها. خطاب من 5 دقائق يساوي نحو 700 كلمة بالسرعة المتوسطة. وفي العربية خذ عمود السرعة البطيئة مرجعًا أقرب، لأن الكلمة العربية المكتوبة تحمل غالبًا أكثر من كلمة منطوقة في الإنجليزية.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/speech-length-calculator/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/speech-length-calculator/
 
 ## طريقة الاستخدام
 

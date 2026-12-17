@@ -2,7 +2,7 @@
 
 Odpowiedz w trzech krótkich częściach: czego konkretnie chcesz się nauczyć, dlaczego ten zespół jest dobrym miejscem, żeby się tego nauczyć, i co możesz wnieść w tych kilka tygodni czy miesięcy. „Chcę zdobyć doświadczenie” powie każdy kandydat. Wyróżnisz się, gdy nazwiesz konkretną pracę zespołu, umiejętność, którą chcesz zdobyć, i zadanie, które możesz wziąć na siebie.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-do-you-want-this-internship/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-do-you-want-this-internship/
 
 ## Co sprawdza rekruter
 

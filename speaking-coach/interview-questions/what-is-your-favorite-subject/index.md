@@ -2,7 +2,7 @@
 
 Name a core subject related to the job that you genuinely understand, give one specific reason you like it, and mention a project or problem where you used it. Then be ready: interviewers often treat your answer as permission to ask technical questions on that subject. Never pick a subject you can't defend for ten minutes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-favorite-subject/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-favorite-subject/
 
 ## This is a technical question in disguise
 

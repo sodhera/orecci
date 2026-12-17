@@ -2,7 +2,7 @@
 
 Bu işin gerçekten sunduğu bir iki motivasyonu söyle (zor bir sorunu çözmek, müşteriyi daha memnun uğurlamak, net bir hedefi tutturmak gibi) ve bu motivasyonun işini daha iyi yapmanı sağladığı kısa bir örnekle kanıtla. Pozisyonun sana veremeyeceği şeylerden bahsetme; maaş ve yan haklarla da başlama.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/what-motivates-you/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/what-motivates-you/
 
 ## Mülakatçı neyi kontrol ediyor
 

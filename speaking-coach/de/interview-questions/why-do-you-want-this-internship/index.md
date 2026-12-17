@@ -2,7 +2,7 @@
 
 Antworte in drei kurzen Teilen: was du konkret lernen willst, warum genau dieses Unternehmen oder Team der richtige Ort dafür ist und was du in den Wochen vor Ort beitragen kannst. „Praxiserfahrung sammeln“ will jeder; ein Projekt des Teams, eine Fähigkeit, die du aufbauen willst, und eine Aufgabe, die du übernehmen kannst, machen die Antwort zu deiner.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-do-you-want-this-internship/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-do-you-want-this-internship/
 
 ## Worauf das Gegenüber achtet
 

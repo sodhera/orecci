@@ -2,7 +2,7 @@
 
 Op een feest waar je niemand kent, begin je bij de gastheer of gastvrouw: feliciteer, vraag of je kunt helpen en laat je voorstellen aan één persoon. Daarna werkt 'Hoe ken jij Sarah?' bijna altijd als openingszin. Zoek mensen die ook alleen staan, ga naar de keuken of de hapjes, en spreek af met jezelf hoelang je blijft.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/party-where-you-know-no-one/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/party-where-you-know-no-one/
 
 ## Het eerste kwartier
 

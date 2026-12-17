@@ -2,7 +2,7 @@
 
 Mülakatçıya net adımlar anlat ve her adımda gerçekten kuracağın cümleyi söyle: müşterinin sözünü bitirmesine izin ver, hissettiğini kabul et, yaşadığı şey için özür dile, sorunu anlamak için sor ve teyit et, ne yapacağını ve ne zaman yapacağını söyle, sonra takip et. Varsa kısa bir gerçek örnek ekle ve ne zaman yöneticiyi devreye sokacağını belirt.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/interview-questions/how-would-you-handle-an-angry-customer/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Mülakatçı ne duymak istiyor
 

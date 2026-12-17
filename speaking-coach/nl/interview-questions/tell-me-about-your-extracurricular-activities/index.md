@@ -2,7 +2,7 @@
 
 Kies een of twee activiteiten waarin je een echte rol had, en vertel bij elk één concreet verhaal: waar je verantwoordelijk voor was, wat je deed en wat er daardoor veranderde. Zeg daarna welke vaardigheid het laat zien en hoe die bij de functie past. Behandel je commissie, sport, vrijwilligerswerk of bijbaan als werkervaring, want voor een student komt het daar het dichtst bij.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/tell-me-about-your-extracurricular-activities/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/tell-me-about-your-extracurricular-activities/
 
 ## Waarom ze ernaar vragen
 

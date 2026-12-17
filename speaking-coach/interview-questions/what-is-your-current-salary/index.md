@@ -2,7 +2,7 @@
 
 You can answer honestly, or politely redirect to what you expect for this role: "I'd rather focus on what this role is worth. Based on my research, I'm looking for $68,000 to $75,000." Redirecting is usually the stronger move, because your next salary should reflect the new job, not the old one. In some places, including California and New York State, employers are generally not allowed to ask about your pay history.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-current-salary/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-current-salary/
 
 ## Why it matters how you answer
 

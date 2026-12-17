@@ -2,7 +2,7 @@
 
 Pick the tool by the gap Warmup left. For follow-up questions, use an AI interviewer that reacts (Huru is free; Speaking Coach reads your CV). For your exact field, use a tool that builds questions from your job post. For pace and filler words, use a measured review such as the free Speaking Coach app in ChatGPT. As of October 2026, Google's old Warmup address redirects to an interview tips article that suggests Gemini Live instead.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/google-interview-warmup-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/google-interview-warmup-alternatives/
 
 ## First: where did Warmup go?
 

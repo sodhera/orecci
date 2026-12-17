@@ -2,7 +2,7 @@
 
 Stage fright is the fear and nervous tension a person feels before or while performing in front of others, such as giving a speech, presenting in class, acting or playing music. Common signs are a racing heart, shaky hands or voice, a dry mouth and a mind that goes blank. For speakers it often peaks just before and in the first minute, then eases once you are talking; glossophobia is the narrower term for fear of public speaking itself.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/stage-fright/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/stage-fright/
 
 ## Meaning
 

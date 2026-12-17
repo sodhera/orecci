@@ -2,7 +2,7 @@
 
 Al primo appuntamento funzionano le domande che chiedono una storia invece di un dato: non «Che lavoro fai?» ma «Cosa ti piace del tuo lavoro, quando va bene?». Fai una domanda, ascolta, racconta qualcosa di tuo sullo stesso tema, poi rilancia. Così eviti l'effetto colloquio, e capisci se c'è interesse da quanto l'altra persona fa domande a te.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/first-date-conversation/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/first-date-conversation/
 
 ## Il rischio più comune: il colloquio di lavoro
 

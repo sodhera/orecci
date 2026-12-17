@@ -2,11 +2,11 @@
 
 Speaking Coach, Sodhera Intelligence Private Limited का ऐप है, जो लोगों को AI पार्टनर के साथ इंटरव्यू, स्पीच और बातचीत की बोलकर प्रैक्टिस करने में मदद करता है। ये गाइड Sodhera Intelligence की Speaking Coach टीम लिखती और जाँचती है।
 
-Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/hi/about/
+Sodhera Intelligence की Speaking Coach टीम की ओर से. अपडेट किया गया 2026-10-22. Source: https://www.orecci.com/speaking-coach/hi/about/
 
 ## हम कौन हैं
 
-Speaking Coach को Sodhera Intelligence Private Limited बनाती है, जो कुछ और ऐप भी पब्लिश करती है; उनकी लिस्ट [apps.sodhera.com](/) पर है। ऐप [App Store](https://apps.apple.com/app/id6767124039) और [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) पर है, और ChatGPT के अंदर एक फ़्री वॉइस रिव्यू के रूप में भी।
+Speaking Coach को Sodhera Intelligence Private Limited बनाती है, जो कुछ और ऐप भी पब्लिश करती है; उनकी लिस्ट [orecci.com](/) पर है। ऐप [App Store](https://apps.apple.com/app/id6767124039) और [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) पर है, और ChatGPT के अंदर एक फ़्री वॉइस रिव्यू के रूप में भी।
 
 ## हिंदी में Speaking Coach
 

@@ -2,7 +2,7 @@
 
 A una festa dove non conosci nessuno, mettiti vicino alla cucina, al buffet o al tavolo delle bevande: lì le persone si fermano e parlare è naturale. Avvicinati prima a chi è da solo o a gruppi aperti di tre o più persone, e apri con la domanda più semplice che esiste a una festa: «Come conosci [nome del padrone di casa]?». Datti un obiettivo piccolo, come tre conversazioni, e poi sei libero di andare.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/party-where-you-know-no-one/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/party-where-you-know-no-one/
 
 ## Prima di entrare
 

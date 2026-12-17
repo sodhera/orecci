@@ -2,7 +2,7 @@
 
 Netwerken wordt draaglijker met een klein doel: drie echte gesprekken, niet dertig visitekaartjes. Kom vroeg, als groepjes nog klein zijn, open met 'Wat brengt jou hier?', heb een antwoord van twee zinnen klaar op 'Wat doe jij?' en rond elk gesprek na tien tot vijftien minuten af. Stuur binnen twee dagen een kort bericht naar wie je wilt onthouden.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/networking-event/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/networking-event/
 
 ## Waarom het zo tegenstaat
 

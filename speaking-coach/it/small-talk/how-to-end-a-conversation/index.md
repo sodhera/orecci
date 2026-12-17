@@ -2,7 +2,7 @@
 
 Per chiudere una conversazione con garbo usa tre passi: un segnale (una pausa, un «Bene…»), una frase che riassume o apprezza («Mi ha fatto piacere sentire del tuo viaggio») e un motivo semplice per andare, seguito da un saluto. Non serve una scusa elaborata: «Vado a salutare Paola» o «Torno alla mia scrivania» bastano, se detti con un sorriso.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/small-talk/how-to-end-a-conversation/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/small-talk/how-to-end-a-conversation/
 
 ## La struttura in tre passi
 

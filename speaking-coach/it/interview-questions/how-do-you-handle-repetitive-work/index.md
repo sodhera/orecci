@@ -2,7 +2,7 @@
 
 Di' con sincerità che la routine non ti pesa, poi spiega come resti preciso (controlli, un metodo, pause tra un blocco e l'altro) e come resti concentrato (obiettivi personali, piccoli miglioramenti). Chiudi con un esempio in cui hai migliorato un'attività ripetitiva, con il tempo risparmiato o gli errori evitati. Non dire mai che ti annoia, ma non fingere nemmeno di adorare ogni minuto.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/how-do-you-handle-repetitive-work/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/how-do-you-handle-repetitive-work/
 
 ## Perché te lo chiedono
 

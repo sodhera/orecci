@@ -2,7 +2,7 @@
 
 Descreva seu estilo em três partes: como você planeja (lista, blocos de tempo, metas da semana), como você se comunica (com que frequência atualiza o gestor e o time) e como você termina o trabalho (revisão, entrega antes do prazo). Dê um exemplo concreto de uma semana ou de um projeto e escolha as características que a vaga valoriza.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/how-would-you-describe-your-work-style/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/how-would-you-describe-your-work-style/
 
 ## O que o entrevistador quer imaginar
 

@@ -2,7 +2,7 @@
 
 Ao entregar um prêmio, diga o que ele representa, mostre por que a pessoa mereceu com um ou dois exemplos específicos e depois anuncie o nome com clareza, puxando os aplausos. De 60 a 90 segundos bastam. Se o vencedor for surpresa, guarde o nome para o final.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/award-presentation-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/speeches/award-presentation-speech/
 
 ## O seu papel: o momento é de quem ganha
 

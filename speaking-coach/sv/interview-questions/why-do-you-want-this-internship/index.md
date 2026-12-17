@@ -2,7 +2,7 @@
 
 Svara i tre korta delar: vad du konkret vill lära dig, varför just den här arbetsplatsen är rätt ställe att lära sig det, och vad du kan bidra med under veckorna du är där. ”För att få erfarenhet” gäller alla sökande. Det som gör svaret ditt är att du nämner deras arbete, en färdighet du vill bygga och en uppgift du kan ta dig an.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-do-you-want-this-internship/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-do-you-want-this-internship/
 
 ## Vad intervjuaren funderar på
 

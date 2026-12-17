@@ -2,7 +2,7 @@
 
 Racontez une erreur précise et réelle, de taille modeste : un chiffre faux, un mail mal adressé, une commande erronée. Dites comment vous l'avez repérée, ce que vous avez fait tout de suite pour la corriger et prévenir les personnes concernées, puis la vérification que vous avez ajoutée depuis. Le garde-fou est la partie la plus importante.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
 
 ## Une erreur, pas un échec
 

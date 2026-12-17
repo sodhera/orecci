@@ -2,7 +2,7 @@
 
 When someone compliments you, say "Thank you" and add one short sentence that keeps it going, such as a detail, a feeling or a question back: "Thanks! It was my grandmother's" or "Thank you, I was nervous about that one." Don't argue with it or play it down. To give a compliment that starts a conversation, praise a specific choice and follow it with a question.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-to-take-a-compliment/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/how-to-take-a-compliment/
 
 ## Why compliments feel awkward
 

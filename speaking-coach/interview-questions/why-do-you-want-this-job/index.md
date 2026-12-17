@@ -2,7 +2,7 @@
 
 Connect two or three parts of the day-to-day work to skills you already use and want to grow. Show you understand what the job actually involves, prove you've enjoyed similar work before, and say where it takes you, all in under a minute.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/why-do-you-want-this-job/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/why-do-you-want-this-job/
 
 ## This question is about the work, not the company
 

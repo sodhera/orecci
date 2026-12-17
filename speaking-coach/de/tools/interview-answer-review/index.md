@@ -2,7 +2,7 @@
 
 Lass dir eine typische Frage aus dem Vorstellungsgespräch zeigen, beantworte sie laut und drück auf Stopp: Du siehst, wie lange du gesprochen hast, wie schnell, wie viele Füllwörter du benutzt hast, wo du länger als zwei Sekunden gestockt hast und was der Browser verstanden hat. Gute Antworten auf die meisten Fragen dauern 45 Sekunden bis zwei Minuten.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/tools/interview-answer-review/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/tools/interview-answer-review/
 
 ## So übst du damit
 

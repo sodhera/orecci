@@ -2,7 +2,7 @@
 
 Scegli una difficoltà vera, di misura media, in cui il tuo intervento ha cambiato le cose, e raccontala con il metodo STAR: Situazione, Compito, Azione, Risultato. Dedica metà del tempo a cosa hai fatto tu e chiudi con un risultato che si può misurare: giorni, euro, errori, persone.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
 
 ## Cosa vuole vedere il selezionatore
 

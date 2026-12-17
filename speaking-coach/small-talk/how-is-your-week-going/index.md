@@ -2,7 +2,7 @@
 
 "How is your week going?" is a midweek check-in. At work it is mostly a polite opener before the real topic, so answer in one line and move on: "Busy but productive, thanks for asking." From a friend or someone you're dating it is an invitation to talk, so add one real detail and ask back.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-is-your-week-going/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/small-talk/how-is-your-week-going/
 
 ## What it means and when people ask it
 

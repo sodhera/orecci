@@ -2,7 +2,7 @@
 
 Kies een sollicitatievraag, druk op start en beantwoord hem hardop alsof de interviewer tegenover je zit. Na het stoppen zie je je tempo in woorden per minuut, je stopwoordjes, je lange pauzes en je antwoord als tekst, zodat je ziet waar je bleef hangen of te lang doorpraatte.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/tools/interview-answer-review/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/tools/interview-answer-review/
 
 ## Zo oefen je
 

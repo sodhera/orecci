@@ -2,7 +2,7 @@
 
 Practice a speech out loud, standing up, about eight to twelve times spread over several days, not all the night before. Start with slow read-throughs, then timed full runs, then targeted drills on the opening, transitions and ending, and finish with one dress rehearsal in conditions close to the real thing.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-practice-a-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-practice-a-speech/
 
 ## A rehearsal schedule you can follow
 

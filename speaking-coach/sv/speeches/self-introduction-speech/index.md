@@ -2,7 +2,7 @@
 
 En presentation inför klassen tar 30–60 sekunder: ditt namn, något om var du kommer ifrån eller vad du gjort tidigare, ett eller två intressen med en konkret detalj och något du ser fram emot i klassen eller kursen. Avsluta med en mening som gör det lätt för andra att prata med dig efteråt, till exempel något ni kan ha gemensamt.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/self-introduction-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/self-introduction-speech/
 
 ## Vad läraren och klassen vill höra
 

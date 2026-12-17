@@ -2,7 +2,7 @@
 
 When you present an award, say what the award stands for, show why this person earned it with one or two specific examples, then announce their name clearly and lead the applause. Sixty to ninety seconds is enough. Keep the winner's name until the end if it's a surprise.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/speeches/award-presentation-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/speeches/award-presentation-speech/
 
 ## Your job: make the moment about them
 

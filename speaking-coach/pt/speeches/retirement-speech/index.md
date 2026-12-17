@@ -2,7 +2,7 @@
 
 No seu discurso de aposentadoria, fale de 3 a 5 minutos: agradeça às pessoas por grupos, conte uma única história que resuma o que o trabalho significou para você, diga em uma ou duas frases o que vem agora e termine com um desejo para quem fica. Não recite o currículo; os colegas querem ouvir quem você foi ali, não os cargos que ocupou.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/speeches/retirement-speech/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/speeches/retirement-speech/
 
 ## O que os colegas querem ouvir
 

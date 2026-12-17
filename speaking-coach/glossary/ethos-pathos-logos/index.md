@@ -2,7 +2,7 @@
 
 Ethos, pathos and logos are the three classic ways to persuade an audience, described by Aristotle: ethos appeals to the speaker's credibility, pathos to the audience's emotions, and logos to logic and evidence. Most persuasive talks use all three, with logos carrying the argument while ethos and pathos make people trust it and care.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/glossary/ethos-pathos-logos/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/glossary/ethos-pathos-logos/
 
 ## The three appeals, with example lines
 

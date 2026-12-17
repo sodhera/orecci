@@ -2,7 +2,7 @@
 
 Begin op een eerste date bij wat er vlak voor je ligt: de plek, de reis ernaartoe, iets uit zijn of haar profiel. Stel daarna open vragen over wat iemand graag doet en waarom, vertel na elke vraag ook iets van jezelf, en bewaar exen, geld en toekomstplannen voor later. Een goede date voelt als een gesprek, niet als een sollicitatie.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/small-talk/first-date-conversation/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/small-talk/first-date-conversation/
 
 ## Het gesprek heeft drie fases
 

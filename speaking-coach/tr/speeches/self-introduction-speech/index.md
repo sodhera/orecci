@@ -2,7 +2,7 @@
 
 Kendini tanıtma konuşması yaklaşık 60 saniye, yani 120–150 kelime sürer. Adını söyle, seni akılda tutacak bir cümle kur, ne okuduğunu ya da ne iş yaptığını söyle, insanların sonra sana soru sorabileceği tek bir somut ayrıntı paylaş ve neyi merakla beklediğini söyleyerek bitir. Tek bir gerçek ayrıntı, hobi listesinden her zaman daha akılda kalır.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/tr/speeches/self-introduction-speech/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-11-17. Source: https://www.orecci.com/speaking-coach/tr/speeches/self-introduction-speech/
 
 ## 60 saniyelik kalıp
 

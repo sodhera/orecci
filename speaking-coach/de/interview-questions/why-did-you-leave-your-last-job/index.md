@@ -2,7 +2,7 @@
 
 Nenn den echten Grund in einem sachlichen Satz, auch wenn dir gekündigt wurde, und sorg dafür, dass er zu Arbeitszeugnis und Lebenslauf passt. Sag dann, was du daraus mitnimmst oder was du seitdem getan hast, und komm schnell auf die neue Stelle. Über den alten Arbeitgeber sprichst du neutral.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/
 
 ## Der Unterschied zur Wechselfrage
 

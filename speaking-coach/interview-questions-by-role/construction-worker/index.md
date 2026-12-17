@@ -2,7 +2,7 @@
 
 Construction laborer interviews ask about site safety, how you take direction from a foreman, whether you can handle hard physical work in heat, cold and rain, and whether you'll turn up every day on time. Keep answers short and concrete: name the PPE you wear, a time you spoke up about a hazard, the toughest site you've worked, and your attendance record.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/construction-worker/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/construction-worker/
 
 ## What the foreman wants to know
 

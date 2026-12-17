@@ -2,7 +2,7 @@
 
 Na zajęciach przedstaw się w 30–60 sekund: imię, skąd jesteś albo co robisz, dlaczego tu jesteś i jeden konkretny szczegół o sobie, o który ktoś może cię potem zapytać. Ten szczegół robi całą robotę: „od trzech lat piekę chleb na zakwasie” zapamiętają, „lubię muzykę i filmy” nie. Jeśli prowadzący daje dwie minuty, dodaj krótką historię albo cel na ten rok.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/speeches/self-introduction-speech/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/speeches/self-introduction-speech/
 
 ## Ile mówić w danej sytuacji
 

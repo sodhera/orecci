@@ -2,7 +2,7 @@
 
 Give your update in three parts: what you finished, what you're doing next, and what's blocking you or what you need, in that order and in under 60 seconds. Lead with the one thing the team most needs to know, use names and dates instead of vague progress words, and say blockers as a clear request so someone can act on them.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/team-meeting-update/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/team-meeting-update/
 
 ## The three-part update
 

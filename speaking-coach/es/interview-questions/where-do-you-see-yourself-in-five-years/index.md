@@ -2,7 +2,7 @@
 
 Responde con una dirección, no con un cargo exacto: en qué te quieres haber vuelto más experto, qué responsabilidad te gustaría tener y cómo este puesto es el primer paso hacia eso. Deja claro que te ves creciendo dentro de la empresa y evita las respuestas que suenan a que te vas a ir, como montar tu negocio o emigrar.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/where-do-you-see-yourself-in-five-years/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/where-do-you-see-yourself-in-five-years/
 
 ## Qué quieren saber en realidad
 

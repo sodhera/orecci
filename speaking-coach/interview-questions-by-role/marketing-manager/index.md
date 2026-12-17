@@ -2,7 +2,7 @@
 
 Marketing manager interviews ask you to walk through a campaign you led and its results, explain how you decided where the budget went, own a campaign that failed, and show how you measure return on spend. Lead each answer with the business goal and the number, then the decisions you made, and be honest about what your data can and can't prove.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/marketing-manager/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/marketing-manager/
 
 ## What the hiring manager wants to hear
 

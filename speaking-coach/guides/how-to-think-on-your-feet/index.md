@@ -2,7 +2,7 @@
 
 When you're put on the spot, buy a few seconds with an honest phrase, pick a simple structure (one point and a reason, or past-present-future), give your answer in under 60 seconds, then stop. It's a skill you can train: daily drills answering random questions out loud make the pause-and-structure reflex automatic.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-think-on-your-feet/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-think-on-your-feet/
 
 ## What happens when you freeze
 

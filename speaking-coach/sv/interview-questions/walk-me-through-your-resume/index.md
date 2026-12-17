@@ -2,7 +2,7 @@
 
 Gå igenom ditt CV i kronologisk ordning, men lägg tid efter relevans: en mening om varje tidig del, mer om de senaste rollerna. Förklara varför du bytte vid varje steg, så att rekryteraren ser en röd tråd, och avsluta med varför den här tjänsten är nästa steg. Håll dig under två minuter.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/walk-me-through-your-resume/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/walk-me-through-your-resume/
 
 ## Bakgrunden är inte samma som presentationen
 

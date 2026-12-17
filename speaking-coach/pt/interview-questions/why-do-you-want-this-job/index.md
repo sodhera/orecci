@@ -2,7 +2,7 @@
 
 Fale do trabalho em si: escolha duas tarefas do dia a dia da vaga, diga por que você é bom nelas ou gosta delas, com um exemplo, e o que você quer desenvolver fazendo esse trabalho. É uma pergunta sobre o cargo, não sobre a empresa. 'Preciso de uma oportunidade' ou 'quero crescer' não respondem.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/why-do-you-want-this-job/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/why-do-you-want-this-job/
 
 ## Vaga e empresa são perguntas diferentes
 

@@ -2,7 +2,7 @@
 
 A presentation story works best when it's short, about 60 seconds, and points straight at your message. Start in a specific moment, show what was at stake, describe the turn, then say in one sentence what it means for your audience. Put it where you need attention most, usually the opening or just before your key data, and cut every detail that doesn't serve the point.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/storytelling-in-presentations/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/storytelling-in-presentations/
 
 ## Why a story helps in a work talk
 

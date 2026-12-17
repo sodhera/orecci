@@ -2,7 +2,7 @@
 
 Elige una debilidad real que no sea imprescindible para el puesto, explícala en una frase y dedica el resto de la respuesta a lo que haces para corregirla y a una prueba de que está funcionando. Evita las falsas debilidades como «soy demasiado perfeccionista»: quien te entrevista las ha oído cientos de veces.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/interview-questions/what-is-your-greatest-weakness/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/interview-questions/what-is-your-greatest-weakness/
 
 ## Qué está comprobando de verdad
 

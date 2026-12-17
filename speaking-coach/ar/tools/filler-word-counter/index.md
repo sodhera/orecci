@@ -2,7 +2,7 @@
 
 اضغط «ابدأ الكلام» وتكلّم دقيقة عن أي موضوع ثم اضغط «إيقاف»: يُظهر لك العدّاد عدد كلمات الحشو التي قلتها، مثل «يعني» و«طيب» و«اللي هو»، ويميّز كل واحدة منها في نص كلامك. ويمكنك أيضًا لصق نص مكتوب. الأداة تعمل في متصفحك ولا تحتاج إلى تسجيل.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/filler-word-counter/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/filler-word-counter/
 
 ## طريقة الاستخدام
 

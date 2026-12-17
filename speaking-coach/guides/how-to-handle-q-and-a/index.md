@@ -2,7 +2,7 @@
 
 Handle Q&A in three moves: repeat or rephrase the question so everyone hears it, answer it in about 30 seconds, then bridge back to your main message. Prepare by listing the ten questions you're most likely to get and practicing the three hardest out loud. Never let the last question end your talk: close with a 20-second summary after Q&A.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/how-to-handle-q-and-a/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-handle-q-and-a/
 
 ## Before the talk: predict the questions
 

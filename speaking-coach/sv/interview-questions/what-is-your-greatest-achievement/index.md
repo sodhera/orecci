@@ -2,7 +2,7 @@
 
 Välj en prestation som visar något tjänsten behöver, där din egen insats var avgörande. Berätta kort om utgångsläget, vad du gjorde och vad det ledde till, gärna med en verklig siffra, och säg varför du är stolt. 60–90 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/what-is-your-greatest-achievement/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/what-is-your-greatest-achievement/
 
 ## Vad rekryteraren vill höra
 

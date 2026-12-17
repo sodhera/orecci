@@ -2,7 +2,7 @@
 
 Durumu oku, Konuşmaya başla düğmesine bas ve ne diyeceksen sesli söyle: durumun istediğine göre bir devam sorusu, kendinden bir şey ya da kibar bir veda. Durdurduğunda hızını, dolgu kelimelerini ve dökümü görürsün; böylece karşındakine cevap verebileceği bir şey bırakıp bırakmadığını kontrol edersin.
 
-Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/tr/tools/conversation-drill/
+Hazırlayan: Sodhera Intelligence bünyesindeki Speaking Coach ekibi. Son güncelleme: 2026-10-22. Source: https://www.orecci.com/speaking-coach/tr/tools/conversation-drill/
 
 ## Alıştırma nasıl yapılır
 

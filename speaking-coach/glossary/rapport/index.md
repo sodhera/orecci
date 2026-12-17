@@ -2,7 +2,7 @@
 
 Rapport is a relationship of ease and mutual understanding with someone, in which you both feel comfortable and communicate well. When you speak, it makes people more willing to listen, trust you and say what they really think. You build it through attention and small, genuine signals: remembering what they said, matching their energy and finding real common ground.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/rapport/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/rapport/
 
 ## Meaning
 

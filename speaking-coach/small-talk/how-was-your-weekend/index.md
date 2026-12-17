@@ -2,7 +2,7 @@
 
 Answer "How was your weekend?" with a one-word mood plus one specific detail, then ask back: "Good, actually. I finally fixed my bike and rode to the coast. How about yours?" Even a quiet weekend has a detail worth naming, like a meal, a show or a long sleep. The detail gives the other person something to ask about.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/small-talk/how-was-your-weekend/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/small-talk/how-was-your-weekend/
 
 ## What the question is really for
 

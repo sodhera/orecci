@@ -2,7 +2,7 @@
 
 Graphic designer interviews are mostly you talking through your portfolio, so the real test is whether you can explain your thinking, not just show finished work. Expect to walk through two or three projects, describe feedback you disagreed with, explain how you read a brief, and talk about juggling deadlines. Lead each project with the problem, then your choices.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/graphic-designer/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/graphic-designer/
 
 ## The portfolio talk is the interview
 

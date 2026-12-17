@@ -2,7 +2,7 @@
 
 Kies één ding waar je echt tijd in steekt, in of buiten je werk, en vertel het concreet: hoe vaak, wat je precies doet en één detail dat laat zien dat het echt is. Een korte zin over wat het over jou zegt mag, maar forceer geen link met de functie. Echt enthousiasme overtuigt meer dan het woord ‘passie’.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/what-are-you-passionate-about/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/what-are-you-passionate-about/
 
 ## Wat de interviewer met deze vraag zoekt
 

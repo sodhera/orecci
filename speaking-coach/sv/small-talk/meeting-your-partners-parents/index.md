@@ -2,7 +2,7 @@
 
 Innan du träffar din partners föräldrar, fråga din partner vad de är intresserade av, vad de redan vet om dig och vad du ska undvika. På plats hälsar du varmt och frågar sedan om dem: huset, jobbet, orten och hur din partner var som barn. Svara enkelt och ärligt på deras frågor om dig, och håll dig borta från politik, pengar och det privata i ert förhållande.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/meeting-your-partners-parents/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/meeting-your-partners-parents/
 
 ## Fråga din partner fem saker först
 

@@ -2,7 +2,7 @@
 
 Record yourself on your phone for two to three minutes, speaking the way you would in the real situation. Then review in separate passes: once listening for pace and fillers, once watching with the sound off, and once noting your opening and ending. Pick one thing to change, record again, and compare. The cringe at hearing your own voice fades after a few sessions.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/record-yourself-speaking/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/record-yourself-speaking/
 
 ## Why recordings work
 

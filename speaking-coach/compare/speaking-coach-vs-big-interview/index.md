@@ -2,7 +2,7 @@
 
 Pick Big Interview if you are new to interviewing or your university career center already gives you access: as of October 2026 it pairs 170 video lessons with recorded practice and AI feedback. Pick Speaking Coach (our app) if you already know the basics and want spoken reps with a voice interviewer that reads your CV and job post, follows up on what you said, and works in 20 languages. Many people do best with the lessons first, then live practice.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-big-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-big-interview/
 
 ## The short version
 

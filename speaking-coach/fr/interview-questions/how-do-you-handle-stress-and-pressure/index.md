@@ -2,7 +2,7 @@
 
 Ne dites pas que vous ne stressez jamais. Décrivez deux ou trois habitudes concrètes que vous appliquez quand la pression monte (faire une liste, prioriser, prévenir tôt, couper deux minutes), puis prouvez-les par une situation réelle où elles ont marché. Adaptez l'exemple au type de pression du poste.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/interview-questions/how-do-you-handle-stress-and-pressure/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/interview-questions/how-do-you-handle-stress-and-pressure/
 
 ## Ce que le recruteur veut entendre
 

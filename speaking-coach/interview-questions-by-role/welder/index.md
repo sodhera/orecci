@@ -2,7 +2,7 @@
 
 Welder interviews ask which processes and positions you can weld, how you read blueprints and weld symbols, what happened when a weld failed a test, and how you stay safe in the shop. Be exact about what you can do: name the process, the material, the thickness and the position. Most shops will also ask you to run a weld test, so your answers need to match your hands.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/welder/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/welder/
 
 ## What the shop is listening for
 

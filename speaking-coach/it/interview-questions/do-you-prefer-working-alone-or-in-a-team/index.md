@@ -2,7 +2,7 @@
 
 Di' che ti trovi bene in tutti e due i modi, poi ammetti con sincerità verso quale tendi e mostra che va bene per il ruolo. Porta un breve esempio per ciascuno: una cosa che hai fatto bene da solo e una che hai fatto bene con altri. Prima leggi bene l'annuncio: un ruolo fatto soprattutto di lavoro concentrato in autonomia e uno fatto di collaborazione continua chiedono accenti diversi.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/do-you-prefer-working-alone-or-in-a-team/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-11-17. Source: https://www.orecci.com/speaking-coach/it/interview-questions/do-you-prefer-working-alone-or-in-a-team/
 
 ## Perché «entrambi» è giusto, ma non basta
 

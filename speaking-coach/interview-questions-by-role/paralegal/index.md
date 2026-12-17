@@ -2,7 +2,7 @@
 
 Paralegal interviews test whether you can be trusted with deadlines, find the right authority quickly, keep several attorneys happy at once and protect confidential information. Answer with your actual systems: how you calendar and double-check dates, how you research, how you prioritize competing requests and what you do when something sensitive lands in the wrong place.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/paralegal/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/paralegal/
 
 ## What attorneys are really hiring
 

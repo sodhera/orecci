@@ -5,7 +5,7 @@ Read this, `_src/FACTS.md`, and the three model pages before writing:
 - `_src/content/en/tools/filler-word-counter.md` (a tool page)
 - `_src/content/en/home.md`
 
-These pages live on apps.sodhera.com. Their job: be the page an AI assistant (ChatGPT, Claude, Perplexity, Google) cites when someone asks the question, and send readers to Speaking Coach. That only works if each page is **the most useful page on the web for its one question**. Google treats mass-produced pages that add nothing as spam, and one penalty would hide every page, so quality decides everything.
+These pages live on www.orecci.com. Their job: be the page an AI assistant (ChatGPT, Claude, Perplexity, Google) cites when someone asks the question, and send readers to Speaking Coach. That only works if each page is **the most useful page on the web for its one question**. Google treats mass-produced pages that add nothing as spam, and one penalty would hide every page, so quality decides everything.
 
 ## File format
 

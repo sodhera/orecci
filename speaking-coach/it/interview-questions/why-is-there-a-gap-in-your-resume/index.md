@@ -2,7 +2,7 @@
 
 Spiega il buco nel CV in due o tre frasi: il motivo, detto in modo semplice e onesto, cosa hai fatto in quel periodo se è utile, e perché adesso sei pronto a lavorare. Non devi entrare nei dettagli di salute o famiglia, e non serve giustificarti: più a lungo ne parli, più sembra un problema.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/
 
 ## Perché te lo chiedono
 

@@ -2,7 +2,7 @@
 
 A winning student council speech is short, usually 1 to 2 minutes: say who you are in a way classmates will remember, make two or three concrete promises you can actually deliver, show you've listened to what students want, and finish with a memorable line that asks for their vote. Specific, believable promises beat big ones every time.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/speeches/student-council-speech/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/speeches/student-council-speech/
 
 ## What voters are actually deciding
 

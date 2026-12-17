@@ -2,7 +2,7 @@
 
 Żeby przedstawić się swobodnie, powiedz imię, to, co łączy cię z tą osobą albo miejscem, i jeden drobny szczegół, o który może dopytać, a potem zapytaj o jej imię. Na przykład: „Dzień dobry, jestem Marek. Właśnie wprowadziłem się piętro wyżej, przyjechałem z Gdańska. Chyba się jeszcze nie znamy?”. To pięć sekund, a druga osoba od razu ma na co odpowiedzieć.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/introduce-yourself-to-someone-new/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/small-talk/introduce-yourself-to-someone-new/
 
 ## To nie jest przemówienie
 

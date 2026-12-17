@@ -2,7 +2,7 @@
 
 Begin niet met de pen te beschrijven. Stel de interviewer eerst twee of drie vragen over hoe en wanneer die een pen gebruikt, ontdek een behoefte, presenteer de pen als antwoord op die behoefte, vang een bezwaar op en vraag om de deal. De opdracht test of je verkoopt door te luisteren en af te sluiten, niet of je eigenschappen kunt opsommen.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/nl/interview-questions/sell-me-this-pen/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-11-17. Source: https://www.orecci.com/speaking-coach/nl/interview-questions/sell-me-this-pen/
 
 ## Wat de opdracht echt test
 

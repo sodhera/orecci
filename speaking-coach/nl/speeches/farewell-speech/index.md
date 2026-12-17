@@ -2,7 +2,7 @@
 
 Op je afscheidsborrel spreek je twee tot drie minuten. Reageer kort op de speech of het cadeau, zeg in één zin waarom je vertrekt zonder kritiek op het bedrijf, vertel één herinnering aan het team, bedank per groep en sluit af met een toost. Over je nieuwe baan zeg je hooguit één zin.
 
-Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/nl/speeches/farewell-speech/
+Door het Speaking Coach-team van Sodhera Intelligence. Bijgewerkt 2026-10-22. Source: https://www.orecci.com/speaking-coach/nl/speeches/farewell-speech/
 
 ## Hoe een afscheidsborrel meestal loopt
 

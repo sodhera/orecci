@@ -2,7 +2,7 @@
 
 Descreva o trabalho dos seus sonhos pelo tipo de atividade que você gosta e pelo impacto que quer ter, e não por um cargo específico ou outra empresa. Depois ligue isso à vaga: cite duas ou três partes deste trabalho que já são esse tipo de atividade ou que preparam você para ela. O entrevistador quer ouvir que esta vaga combina com o caminho que você quer seguir.
 
-Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pt/interview-questions/what-is-your-dream-job/
+Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-11-17. Source: https://www.orecci.com/speaking-coach/pt/interview-questions/what-is-your-dream-job/
 
 ## Por que essa pergunta é traiçoeira
 

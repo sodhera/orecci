@@ -2,7 +2,7 @@
 
 Start with a one-line comment about something you're both seeing, like the wait, the weather or a dog, and expect nothing more than a smile back. If they answer with more than a word or ask something back, they're open to chatting; if not, you've lost nothing. Doing this often is what makes it stop feeling weird.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/small-talk/talking-to-strangers/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/small-talk/talking-to-strangers/
 
 ## Lower the stakes: aim for one line, not a conversation
 

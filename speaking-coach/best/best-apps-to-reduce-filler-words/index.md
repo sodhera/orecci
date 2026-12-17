@@ -2,7 +2,7 @@
 
 To be warned the moment you say "um", use an app that flags fillers live: Speeko (which now has a free tier), PowerPoint Speaker Coach, or The Um Detector, which vibrates your phone. To see patterns afterwards, Orai and Yoodli report fillers after a solo talk, Huru after a free mock interview, and the Speaking Coach app after a real back-and-forth conversation, in 20 languages. The free AI voice review on this site counts fillers in English, two reviews a day.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/best/best-apps-to-reduce-filler-words/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-apps-to-reduce-filler-words/
 
 ## Filler word apps compared
 

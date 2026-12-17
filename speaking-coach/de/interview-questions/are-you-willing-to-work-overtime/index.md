@@ -2,7 +2,7 @@
 
 Antworte ehrlich mit dem, was du wirklich leisten kannst: „Ja, wenn es die Arbeit erfordert und ich etwas Vorlauf habe“ ist eine gängige, faire Antwort. Wenn du feste Grenzen hast, etwa die Kita-Abholung oder einen zweiten Job, sag das ruhig und biete an, was geht. Frag dann, wie oft Überstunden oder Wochenendarbeit tatsächlich vorkommen, damit beide Seiten wissen, worauf sie sich einlassen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/are-you-willing-to-work-overtime/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/are-you-willing-to-work-overtime/
 
 ## Was eigentlich gefragt wird
 

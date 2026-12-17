@@ -2,7 +2,7 @@
 
 Podaj prawdziwy powód w jednym neutralnym zdaniu, dodaj, co robisz od odejścia, jeśli minęło już trochę czasu, i przejdź do tego, dlaczego pasuje ci ta praca. Używaj prostych słów, jak „skończyła mi się umowa”, „złożyłam wypowiedzenie, żeby…” albo „przeprowadziliśmy się”, nie krytykuj byłego pracodawcy i zmieść całą odpowiedź w 30 sekundach.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/why-did-you-leave-your-last-job/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/why-did-you-leave-your-last-job/
 
 ## Dlaczego to inne pytanie, gdy już odszedłeś
 

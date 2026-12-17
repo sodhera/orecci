@@ -2,7 +2,7 @@
 
 Najłatwiej zacząć rozmowę od czegoś, co oboje widzicie albo przeżywacie właśnie teraz: kolejki, pogody za oknem, prelekcji, którą słyszeliście. Drugie dobre otwarcie to prośba o radę („Co tu warto zamówić?”), trzecie to konkretny komplement. Ważniejsze od pierwszego zdania jest drugie: krótkie pytanie, które zaprasza do odpowiedzi dłuższej niż „tak”.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/pl/small-talk/how-to-start-a-conversation/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-22. Source: https://www.orecci.com/speaking-coach/pl/small-talk/how-to-start-a-conversation/
 
 ## Trzy rodzaje pierwszych zdań
 

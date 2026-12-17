@@ -2,7 +2,7 @@
 
 Führ dein Gegenüber durch klare Schritte und sag dabei die Sätze, die du wirklich verwenden würdest: ausreden lassen, den Ärger anerkennen, dich für das Erlebnis entschuldigen, nachfragen, sagen, was du tust und bis wann, und dann dranbleiben. Ergänz ein kurzes echtes Beispiel, wenn du eins hast, und sag, wann du die Vorgesetzte oder den Vorgesetzten dazuholst.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/interview-questions/how-would-you-handle-an-angry-customer/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/interview-questions/how-would-you-handle-an-angry-customer/
 
 ## Was das Gegenüber hören will
 

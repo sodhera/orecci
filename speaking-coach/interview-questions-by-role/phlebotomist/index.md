@@ -2,7 +2,7 @@
 
 Phlebotomist interviews test safety and calm: how you identify patients and label tubes, what you do when you can't find a vein, how you respond when a patient faints, and how you help someone terrified of needles. Answer each with a real draw, say the steps in order and mention when you stopped and asked for help.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/phlebotomist/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/phlebotomist/
 
 ## What the lab supervisor is listening for
 

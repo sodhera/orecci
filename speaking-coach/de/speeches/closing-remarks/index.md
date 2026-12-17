@@ -2,7 +2,7 @@
 
 Ein Schlusswort dauert zwei bis fünf Minuten: Greif zwei oder drei Momente der Veranstaltung auf, dank Referenten, Organisationsteam, Sponsoren und Publikum, sag, wie es weitergeht, und ende mit einem klaren letzten Satz. Fass nicht jeden Programmpunkt zusammen; nimm die Momente, über die die Leute hinterher noch reden.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/de/speeches/closing-remarks/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-11-17. Source: https://www.orecci.com/speaking-coach/de/speeches/closing-remarks/
 
 ## Wofür das Schlusswort da ist
 

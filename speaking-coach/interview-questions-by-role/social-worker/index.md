@@ -2,7 +2,7 @@
 
 Social worker interviews ask you to talk through a hard case, explain how you make safeguarding decisions when the picture is incomplete, describe how you work with clients who don't want you there, and show how you keep boundaries and avoid burnout. Answer with your reasoning, not just your actions: what you weighed, who you consulted, and how you kept the client's voice in the decision.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/social-worker/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/social-worker/
 
 ## How social work interviews are run
 

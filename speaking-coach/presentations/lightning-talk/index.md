@@ -2,7 +2,7 @@
 
 A lightning talk is a short talk, often 5 minutes, so it has room for exactly one point: say it in the first 20 seconds, back it with one example or demo, and end on what the audience should try. If the slides auto-advance, as in the Ignite format of 20 slides at 15 seconds each, script each slide to about 35 words and rehearse with the timer running until the slides and your words land together.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/presentations/lightning-talk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/presentations/lightning-talk/
 
 ## What makes a lightning talk different
 

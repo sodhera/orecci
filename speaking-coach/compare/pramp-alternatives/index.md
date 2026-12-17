@@ -2,7 +2,7 @@
 
 Pramp's free peer mock interviews didn't disappear: as of October 2026, pramp.com says all new Pramp sessions have been hosted on Aced Practice since July 2024, and Aced is the new name of Exponent. Aced's peer mocks are still free with monthly credits. For other free practice, interviewing.io has a free AI interviewer for coding and system design, Huru offers free AI behavioral mocks, and Hello Interview has free learning tracks.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/pramp-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/pramp-alternatives/
 
 ## What happened to Pramp
 

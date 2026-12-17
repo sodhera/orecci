@@ -2,7 +2,7 @@
 
 Data entry interviews ask how you balance accuracy with speed, how you stay focused on repetitive work, how you catch your own mistakes and how you keep data confidential. Answer with your typing speed if you know it, the specific checks you use before submitting, a real error you caught, and simple habits that keep sensitive records private.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/data-entry-clerk/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/data-entry-clerk/
 
 ## What the supervisor is listening for
 

@@ -2,7 +2,7 @@
 
 Välj två eller tre egenskaper som både stämmer på dig och spelar roll i jobbet, och ge ett kort exempel på hur varje egenskap syns i vardagen. Avsluta med vad det betyder för den här tjänsten. 45–60 sekunder räcker.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/how-would-you-describe-yourself/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/how-would-you-describe-yourself/
 
 ## Vad som skiljer den här frågan från ”Berätta om dig själv”
 

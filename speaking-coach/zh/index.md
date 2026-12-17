@@ -2,7 +2,7 @@
 
 Speaking Coach 帮你在重要对话发生之前，先把它大声练一遍。这里有常见面试问题、演讲致辞和闲聊的免费指南，有测语速、数口头禅的免费工具，还有 Speaking Coach App：AI 对练伙伴扮演对面的人，练完告诉你下次最该改的一件事。
 
-作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/zh/
+作者：Sodhera Intelligence 的 Speaking Coach 团队. 更新于 2026-10-22. Source: https://www.orecci.com/speaking-coach/zh/
 
 ## 要练出声，别只在脑子里过
 

@@ -2,7 +2,7 @@
 
 Speaker notes are the private notes attached to each slide in presentation software such as PowerPoint, Keynote or Google Slides. The audience sees only the slide; you see the notes on your own screen in Presenter View. Good speaker notes are short cues, three to five lines of key words and numbers, not a script. They are also called speaking notes, presenter notes or presentation notes.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://apps.sodhera.com/speaking-coach/glossary/speaker-notes/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: https://www.orecci.com/speaking-coach/glossary/speaker-notes/
 
 ## Meaning
 

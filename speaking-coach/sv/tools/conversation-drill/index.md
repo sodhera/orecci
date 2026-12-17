@@ -2,7 +2,7 @@
 
 Övningen ger dig en kort situation, till exempel en kollega som just kommit hem från fjällen, och du svarar högt som om personen stod framför dig. Övningarna tränar tre saker: att ställa en följdfråga, att dela något eget och att avsluta artigt. Efteråt ser du tempo, utfyllnadsord, pauser och vad du faktiskt sa.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/conversation-drill/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/conversation-drill/
 
 ## Så fungerar övningen
 

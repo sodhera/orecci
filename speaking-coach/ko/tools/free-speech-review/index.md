@@ -2,7 +2,7 @@
 
 말하기 시작을 누르고 발표나 축사의 한 부분을 말한 뒤 멈추기를 누르면, 분당 단어 수, 군말 개수, 긴 멈춤, 군말이 표시된 인식 문장을 볼 수 있어요. 브라우저에서 돌아가고 가입이 필요 없어요. AI가 내용을 평가하는 도구가 아니라 숫자를 재는 도구예요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/free-speech-review/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/free-speech-review/
 
 ## 사용 방법
 

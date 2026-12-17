@@ -2,7 +2,7 @@
 
 Dela antalet ord med ditt tempo: vid 140 ord per minut tar 700 ord ungefär fem minuter, vid långsamma 110 drygt sex. Åt andra hållet ryms ungefär 330–510 ord på tre minuter. Kalkylatorn visar båda för långsamt, normalt och snabbt tempo, men säkrast blir det om du läser talet högt en gång med stoppur.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/tools/speech-length-calculator/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/tools/speech-length-calculator/
 
 ## Så använder du kalkylatorn
 

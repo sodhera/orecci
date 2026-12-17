@@ -2,7 +2,7 @@
 
 اضغط «ابدأ الكلام» وألقِ خطابك أو جزءًا من عرضك ثم اضغط «إيقاف»: سترى عدد كلماتك في الدقيقة، وعدد كلمات الحشو مثل «يعني» و«طيب»، والوقفات الطويلة، ونص كلامك مع تمييز كل كلمة حشو. الأداة تعمل في متصفحك ومن دون تسجيل، وهي قياس لا تقييم بالذكاء الاصطناعي: تَعُدّ ولا تعلّق على المحتوى.
 
-بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ar/tools/free-speech-review/
+بقلم فريق Speaking Coach في Sodhera Intelligence. آخر تحديث 2026-10-22. Source: https://www.orecci.com/speaking-coach/ar/tools/free-speech-review/
 
 ## طريقة الاستخدام
 

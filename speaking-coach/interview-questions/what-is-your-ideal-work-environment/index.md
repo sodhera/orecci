@@ -2,7 +2,7 @@
 
 Name two or three conditions where you genuinely do your best work, such as clear goals, quick feedback or a mix of focus time and collaboration, and back one with a short example. Choose the ones this employer actually offers, based on the job post and what you've heard in the interview, and add that you can adapt when things are different.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/what-is-your-ideal-work-environment/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/what-is-your-ideal-work-environment/
 
 ## What the interviewer is really asking
 

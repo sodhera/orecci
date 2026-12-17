@@ -2,7 +2,7 @@
 
 Apprenticeship interviews ask why you want this trade or company, what you already know about the work, how you learn best, how you would balance college days with work, and how you show you are reliable. Back each answer with something real, like a hands-on hobby, a part-time job or a school project, and show you expect to start at the bottom and learn.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/apprentice/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/apprentice/
 
 ## What employers want from an apprentice
 

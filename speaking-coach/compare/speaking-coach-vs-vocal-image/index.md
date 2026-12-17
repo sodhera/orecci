@@ -2,7 +2,7 @@
 
 Choose Vocal Image if the problem is your voice itself: as of October 2026 it offers voice analysis, warm-ups, breathing, articulation drills, intonation practice and accent work. Choose Speaking Coach (our app) if the problem shows up in conversation: you ramble when asked a question, freeze when someone pushes back, or can't keep small talk going. Its partner plays the other side and gives feedback on what you said. It never rates your accent.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/compare/speaking-coach-vs-vocal-image/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-vocal-image/
 
 ## Who we are, and what we checked
 

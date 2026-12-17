@@ -2,7 +2,7 @@
 
 Powiedz w jednym zdaniu, jakie jest twoje uczciwe stanowisko: tak, nie albo tak, pod konkretnymi warunkami. Jeśli nie masz pewności, powiedz, że jesteś otwarty, i nazwij jedną, dwie rzeczy, które musisz wiedzieć, na przykład kiedy i dokąd. O pomoc przy przeprowadzce pytaj jak o sprawę praktyczną, a nie jak o żądanie, a szczegóły negocjuj dopiero po otrzymaniu oferty.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/are-you-willing-to-relocate/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/are-you-willing-to-relocate/
 
 ## Dlaczego rekruter o to pyta
 

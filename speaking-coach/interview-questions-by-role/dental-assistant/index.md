@@ -2,7 +2,7 @@
 
 Dental assistant interviews ask how you support the dentist chairside, how you calm an anxious patient, what your infection control routine is between patients, and how you handle moving between assisting and the front desk. Walk through your steps in order, show you never cut corners on sterilization, and show you can be warm and fast at the same time.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/dental-assistant/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/dental-assistant/
 
 ## Who's interviewing you and what they need
 

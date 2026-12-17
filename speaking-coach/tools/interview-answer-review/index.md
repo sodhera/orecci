@@ -2,7 +2,7 @@
 
 Answer 'Tell me about yourself' out loud (up to 2 minutes) and get free AI feedback that quotes your words: one thing to keep, one change and one sentence said more clearly, plus your pace, filler words and long pauses. English only, two free reviews a day, no sign-up. Below it, 12 classic questions run in a browser-only checker that shows your pace, fillers and transcript.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/tools/interview-answer-review/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/tools/interview-answer-review/
 
 ## How to use it
 

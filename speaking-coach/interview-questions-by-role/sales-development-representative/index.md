@@ -2,7 +2,7 @@
 
 SDR and BDR interviews test three things: can you pick up the phone to a stranger, can you hear no forty times a day and keep going, and do you really want a sales career. Expect a mock cold call, answer rejection questions with a real story from any part of your life, and explain why sales with a specific reason, not 'I like people'.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions-by-role/sales-development-representative/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions-by-role/sales-development-representative/
 
 ## What the hiring manager is screening for
 

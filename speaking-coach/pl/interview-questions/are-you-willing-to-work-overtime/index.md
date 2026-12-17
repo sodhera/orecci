@@ -2,7 +2,7 @@
 
 Odpowiedz uczciwie, ile naprawdę możesz: „Tak, kiedy praca tego wymaga, jeśli wiem trochę wcześniej” to częsta i uczciwa odpowiedź. Jeśli masz stałe ograniczenia, na przykład odbiór dziecka albo drugą pracę, powiedz o nich spokojnie i zaproponuj to, co możesz. Potem zapytaj, jak często nadgodziny i praca w weekendy naprawdę się zdarzają, żeby obie strony wiedziały, na co się umawiają.
 
-Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/pl/interview-questions/are-you-willing-to-work-overtime/
+Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-11-17. Source: https://www.orecci.com/speaking-coach/pl/interview-questions/are-you-willing-to-work-overtime/
 
 ## O co naprawdę chodzi w tym pytaniu
 

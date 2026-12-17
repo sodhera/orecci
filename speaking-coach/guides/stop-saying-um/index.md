@@ -2,7 +2,7 @@
 
 You say um and uh when your mouth is ready to speak before your next thought is. To cut them, learn to pause silently instead: count your fillers in a one-minute recording, practice replacing each one with a short silent pause, and repeat weekly. The goal is fewer fillers, not zero; a few sound natural.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/guides/stop-saying-um/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/stop-saying-um/
 
 ## Why um and uh happen
 

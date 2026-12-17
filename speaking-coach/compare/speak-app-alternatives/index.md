@@ -2,7 +2,7 @@
 
 Praktika is the closest Speak alternative and usually cheaper, with more languages to learn. Loora suits people who only want English conversation, ELSA Speak suits pronunciation work, and Cambly gives you a human tutor. If you've finished the lessons and want to use the language in a real situation, such as an interview, a presentation or meeting someone new, Speaking Coach plays the other person in 20 languages.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://apps.sodhera.com/speaking-coach/compare/speak-app-alternatives/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/compare/speak-app-alternatives/
 
 ## Speak in one paragraph
 

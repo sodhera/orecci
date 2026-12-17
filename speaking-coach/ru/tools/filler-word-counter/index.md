@@ -2,7 +2,7 @@
 
 Нажмите «Начать говорить», поговорите минуту о чём угодно и нажмите «Стоп»: счётчик покажет, сколько слов-паразитов вы произнесли, и подсветит каждое в расшифровке. Можно и вставить готовый текст. Всё работает в браузере, регистрация не нужна.
 
-Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ru/tools/filler-word-counter/
+Авторы: команда Speaking Coach в Sodhera Intelligence. Обновлено 2026-10-22. Source: https://www.orecci.com/speaking-coach/ru/tools/filler-word-counter/
 
 ## Как пользоваться
 

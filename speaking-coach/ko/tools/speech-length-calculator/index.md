@@ -2,7 +2,7 @@
 
 원고의 단어 수를 넣으면 분당 110, 140, 170단어 속도로 각각 몇 분 걸리는지 나오고, 주어진 시간을 넣으면 몇 단어를 쓸 수 있는지 나와요. 보통 속도(분당 140단어) 기준으로 3분이면 약 420단어, 5분이면 약 700단어예요. 한국어는 띄어쓰기 단위로 세기 때문에, 내 원고 일부를 직접 읽어 재 본 속도로 계산하면 더 정확해요.
 
-Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/ko/tools/speech-length-calculator/
+Sodhera Intelligence의 Speaking Coach 팀 작성. 업데이트 2026-10-22. Source: https://www.orecci.com/speaking-coach/ko/tools/speech-length-calculator/
 
 ## 사용 방법
 

@@ -2,7 +2,7 @@
 
 Prepara una forbice di RAL (retribuzione annua lorda) basata su annuncio, contratto collettivo e confronto con persone del settore, con il minimo che accetteresti nella parte bassa. Ai primi colloqui puoi chiedere prima la fascia prevista; se insistono, di' la forbice in una frase, in lordo annuo, senza giustificarti.
 
-A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/it/interview-questions/what-are-your-salary-expectations/
+A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10-22. Source: https://www.orecci.com/speaking-coach/it/interview-questions/what-are-your-salary-expectations/
 
 ## Prima cosa: si parla di RAL, non di netto
 

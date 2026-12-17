@@ -2,7 +2,7 @@
 
 Pour mettre fin à une conversation poliment, suivez trois temps : un signal (« Bon… »), une phrase qui résume ou remercie (« Ça m'a fait plaisir d'avoir de tes nouvelles »), puis la sortie avec une raison simple (« Je vais saluer Paul avant qu'il parte »). Dites-le en souriant, sur un ton qui monte plutôt que qui s'excuse, et partez vraiment après l'avoir dit.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/small-talk/how-to-end-a-conversation/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/small-talk/how-to-end-a-conversation/
 
 ## La sortie en trois temps
 

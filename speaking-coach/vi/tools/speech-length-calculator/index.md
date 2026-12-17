@@ -2,7 +2,7 @@
 
 Nhập số từ trong bài, máy tính cho biết bài dài bao lâu ở tốc độ chậm (110 từ mỗi phút), vừa (140) và nhanh (170); hoặc nhập số phút bạn có để biết nên viết bao nhiêu từ. Ở tốc độ vừa, bài 5 phút khoảng 700 từ. Với tiếng Việt, mỗi tiếng được tính là một từ, nên đo tốc độ của chính bạn sẽ cho kết quả sát hơn.
 
-Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/vi/tools/speech-length-calculator/
+Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập nhật 2026-10-22. Source: https://www.orecci.com/speaking-coach/vi/tools/speech-length-calculator/
 
 ## Cách dùng
 

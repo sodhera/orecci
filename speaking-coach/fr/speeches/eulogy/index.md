@@ -2,7 +2,7 @@
 
 Un éloge funèbre dure en général 3 à 5 minutes, soit environ 350 à 550 mots lus lentement. Il présente la personne en une phrase, raconte deux ou trois souvenirs précis qui la montrent telle qu'elle était, dit ce qu'elle laisse aux vivants, puis lui adresse un dernier mot. Pour tenir jusqu'au bout, imprimez le texte en gros caractères, lisez-le à voix haute plusieurs fois avant la cérémonie et prévoyez un proche prêt à prendre le relais.
 
-Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/fr/speeches/eulogy/
+Par l'équipe Speaking Coach de Sodhera Intelligence. Mis à jour le 2026-10-22. Source: https://www.orecci.com/speaking-coach/fr/speeches/eulogy/
 
 ## Avant d'écrire : trois questions pratiques
 

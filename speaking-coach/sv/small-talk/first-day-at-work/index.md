@@ -2,7 +2,7 @@
 
 Första dagen räcker det med en kort presentation som du använder överallt: ditt namn, din roll och en personlig detalj, följt av en fråga om den andra. Till exempel: ”Hej, jag heter Elin och är ny projektledare här. Jag har precis flyttat från Göteborg. Hur länge har du jobbat här?” Lyssna sedan mer än du pratar, och skriv upp namnen.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/sv/small-talk/first-day-at-work/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-11-17. Source: https://www.orecci.com/speaking-coach/sv/small-talk/first-day-at-work/
 
 ## Din presentation på tio sekunder
 

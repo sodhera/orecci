@@ -2,7 +2,7 @@
 
 A situational interview is a job interview that asks hypothetical questions about what you would do in a situation the job is likely to bring, such as "What would you do if a customer demanded a refund you couldn't give?" It tests your judgement and priorities, so a good answer walks through your first steps in order and says why. Behavioral questions ask what you did in the past; situational questions ask what you would do.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://apps.sodhera.com/speaking-coach/glossary/situational-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: https://www.orecci.com/speaking-coach/glossary/situational-interview/
 
 ## Meaning
 

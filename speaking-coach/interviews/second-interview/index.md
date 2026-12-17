@@ -2,7 +2,7 @@
 
 A second interview usually goes deeper than the first: more detailed questions about your experience, meeting the people you'd work with, and sometimes a task or short presentation. Prepare by reviewing what you said in round one, fixing your weakest answer, bringing new examples rather than repeating old ones, and asking sharper questions about the team and the work.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interviews/second-interview/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interviews/second-interview/
 
 ## How round two differs from round one
 

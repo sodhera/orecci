@@ -2,7 +2,7 @@
 
 Be honest about where you are, keep it general, and bring it back to this job: say whether you're interviewing elsewhere and at what stage, without naming companies, then say why this role is high on your list. If you have an offer or a deadline, mention it plainly so they can plan, not as a threat.
 
-By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/interview-questions/are-you-interviewing-with-other-companies/
+By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/interview-questions/are-you-interviewing-with-other-companies/
 
 ## Why they ask
 

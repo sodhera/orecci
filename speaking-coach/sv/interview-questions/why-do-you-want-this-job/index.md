@@ -2,7 +2,7 @@
 
 Välj två arbetsuppgifter från annonsen som du verkligen vill göra, visa att du har gjort något liknande förut och säg vad du vill utvecklas inom i rollen. Svaret ska handla om själva jobbet, inte om arbetsgivaren i allmänhet. Sikta på 45–60 sekunder.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/interview-questions/why-do-you-want-this-job/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/interview-questions/why-do-you-want-this-job/
 
 ## Jobbet, inte arbetsgivaren
 

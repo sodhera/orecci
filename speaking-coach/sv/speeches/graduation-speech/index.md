@@ -2,7 +2,7 @@
 
 Ett bra studenttal är 3–5 minuter och bygger på saker hela klassen har varit med om: ett eller två gemensamma minnen, en ärlig mening om hur det faktiskt var, ett tack till lärare och familjer och en tanke att ta med ut. Konkreta detaljer från just er skola gör mer än stora ord om framtiden.
 
-Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/sv/speeches/graduation-speech/
+Av Speaking Coach-teamet på Sodhera Intelligence. Uppdaterad 2026-10-22. Source: https://www.orecci.com/speaking-coach/sv/speeches/graduation-speech/
 
 ## Vem talar, och när?
 

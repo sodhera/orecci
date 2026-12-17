@@ -2,7 +2,7 @@
 
 Eine gute Rede als Trauzeuge dauert 3 bis 5 Minuten, also etwa 400 bis 700 Wörter, und hat fünf Teile: wer du bist, ein oder zwei Geschichten über den Bräutigam, was sich mit seiner Partnerin verändert hat, ein ernst gemeinter Satz an das Paar und der Trinkspruch. Witze dürfen sein, solange sie liebevoll sind und Oma mitlachen kann; Ex-Freundinnen und Geschichten vom Junggesellenabschied bleiben draußen.
 
-Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/de/speeches/best-man-speech/
+Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. Source: https://www.orecci.com/speaking-coach/de/speeches/best-man-speech/
 
 ## Wann die Rede dran ist und was du vorher klären solltest
 

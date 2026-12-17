@@ -2,7 +2,7 @@
 
 Para mantener viva una conversación usa tres técnicas: pregunta por un detalle de lo que acaban de decir en vez de cambiar de tema, cuenta algo tuyo relacionado antes de volver a preguntar, y cuando se apague, retoma un hilo anterior («Antes has dicho que…»). Escucha para encontrar la siguiente pregunta, no para esperar tu turno, y no temas a dos o tres segundos de silencio.
 
-Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://apps.sodhera.com/speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
+Por el equipo de Speaking Coach en Sodhera Intelligence. Actualizado el 2026-10-22. Source: https://www.orecci.com/speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
 
 ## Por qué se mueren las conversaciones
 
