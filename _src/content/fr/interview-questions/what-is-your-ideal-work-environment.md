@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/fr/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/fr/interview-questions/what-motivates-you/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Une question de compatibilité
 
@@ -75,7 +76,7 @@ Exemples inventés, chacun pensé pour un type d'employeur.
 
 ## Préparez-vous
 
-Dites votre réponse à voix haute et écoutez si elle sonne comme une liste d'exigences. Si oui, reformulez chaque « je ne supporte pas » en « je donne le meilleur quand ». Le chronomètre de votre téléphone vous aide à vérifier la durée. Cette réponse se rapproche de celle sur [votre façon de travailler](/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/) : gardez-les cohérentes.
+Dites votre réponse à voix haute et écoutez si elle sonne comme une liste d'exigences. Si oui, reformulez chaque « je ne supporte pas » en « je donne le meilleur quand ». L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous aide à vérifier la durée. Cette réponse se rapproche de celle sur [votre façon de travailler](/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/) : gardez-les cohérentes.
 
 ## Les questions qu'on se pose
 

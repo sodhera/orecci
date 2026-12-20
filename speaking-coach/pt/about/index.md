@@ -6,7 +6,7 @@ Pela equipe do Speaking Coach na Sodhera Intelligence. Atualizado em 2026-10-22.
 
 ## Quem somos
 
-O Speaking Coach é feito pela Sodhera Intelligence Private Limited, que também publica outros apps listados em [orecci.com](/). O app está disponível na [App Store](https://apps.apple.com/app/id6767124039) e no [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) e funciona em 20 idiomas, incluindo português do Brasil.
+O Speaking Coach é feito pela Sodhera Intelligence Private Limited, que também publica outros apps listados em [orecci.com](/). O app está disponível na [App Store](https://apps.apple.com/app/id6767124039) e no [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), funciona em 20 idiomas, incluindo português do Brasil, e também existe como avaliação de voz grátis dentro do ChatGPT, só em inglês.
 
 ## Como estas páginas são escritas
 
@@ -17,6 +17,10 @@ Cada página responde a uma pergunta que as pessoas fazem de verdade, como "Como
 - **Exemplo é exemplo.** Respostas e discursos de exemplo mostram uma estrutura. Não são falas de pessoas reais, e você deve trocar os detalhes pelos seus.
 - **Dizemos o que vendemos.** O Speaking Coach é o nosso produto. Quando o comparamos com outras ferramentas, deixamos isso claro e dizemos onde outra opção pode servir melhor.
 - **Com data e revisão.** Cada página mostra quando foi atualizada pela última vez, e revisamos as páginas regularmente.
+
+## O que as ferramentas grátis fazem
+
+As [ferramentas grátis](/speaking-coach/pt/tools/) deste site rodam no seu navegador. Quem transforma a sua fala em texto é o serviço de voz do próprio navegador, e o Speaking Coach não recebe nada. Elas medem coisas como palavras por minuto e vícios de linguagem, mas não são feedback de IA. O feedback que cita o que você disse fica no app e no ChatGPT.
 
 ## Como falar com a gente
 

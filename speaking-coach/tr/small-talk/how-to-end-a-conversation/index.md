@@ -85,7 +85,7 @@ Görüntülü toplantılarda başta kaçta çıkman gerektiğini söylemek sorun
 
 ## Ayrılma cümlesini sesli dene
 
-Ayrılma cümleleri kafanda gayet iyi duyulur, ilk kez sesli söylediğinde ise tutuk çıkar. İnsanlar bu yüzden onları kullanmaktan kaçınır. En sevdiğin iki üç cümleyi birkaç kez sesli söyle ki rahatça çıksın. Kendini telefonuna kaydedip dinlemek, hangisinin doğal çıktığını anlamanın hızlı bir yolu. Karşında bir partner istersen, durumu Speaking Coach'a anlat; yapay zekâ partner susmak bilmeyen kişiyi oynar, sen de çıkışını denersin.
+Ayrılma cümleleri kafanda gayet iyi duyulur, ilk kez sesli söylediğinde ise tutuk çıkar. İnsanlar bu yüzden onları kullanmaktan kaçınır. En sevdiğin iki üç cümleyi birkaç kez sesli söyle ki rahatça çıksın. [Sohbet alıştırması](/speaking-coach/tr/tools/conversation-drill/) bir soruya ya da duruma sesli cevap vermeyi çalışmanın hızlı bir yolu. Karşında bir partner istersen, durumu Speaking Coach'a anlat; yapay zekâ partner susmak bilmeyen kişiyi oynar, sen de çıkışını denersin.
 
 ## Sık sorulan sorular
 

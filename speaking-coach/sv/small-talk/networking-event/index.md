@@ -96,7 +96,7 @@ Den sista, att presentera dem för någon annan, är den generösaste avslutning
 - **Ställ dig där folk passerar,** som nära baren, så att de kommer till dig.
 - **Gå dit med ett mål och gå hem när det är uppnått.**
 
-Vill du öva innan kan du säga dina öppningar högt hemma eller spela in dig med mobilen. I Speaking Coach finns en scen för att mingla, där en AI-partner spelar någon du träffar på en träff och svarar på det du faktiskt säger.
+Vill du öva innan kan du svara högt på vanliga öppningar i [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/). I Speaking Coach finns en scen för att mingla, där en AI-partner spelar någon du träffar på en träff och svarar på det du faktiskt säger.
 
 ## Vanliga frågor
 

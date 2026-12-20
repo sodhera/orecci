@@ -87,7 +87,7 @@ Then say what you learned in one sentence. "I learned to ask for help on day one
 1. Pick two projects and write the four beats for each.
 2. Write one "why this company" reason that would not work for any other employer.
 3. Prepare two questions to ask them, such as "What did last year's interns work on?"
-4. Say every answer out loud and time it. Aim for 60–90 seconds, about 140 to 210 words at a normal speaking pace.
+4. Say every answer out loud and time it. Aim for 60–90 seconds; the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) shows how many words that is.
 5. Practice once with follow-ups. Speaking Coach can play the interviewer, read your CV and ask about your real projects, so you get used to "and what did you do?"
 
 ## Questions people ask

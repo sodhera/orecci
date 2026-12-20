@@ -67,7 +67,7 @@ Gaat een stap mis, met een kort antwoord of een rare blik, dan doe je die stap d
 
 ## Oefenen zonder vreemden
 
-Als zelfs dag 1 te veel voelt, oefen dan eerst thuis. Zeg je openingszin hardop en reageer op wat iemand terug zou kunnen zeggen, zoals "Heb jij ook vertraging?". Speaking Coach heeft een gesprek waarin een vreemde hallo zegt en jij het gaande houdt, zodat je merkt hoe je klinkt voordat je het op het perron doet. De [openingszinnen per situatie](/speaking-coach/nl/small-talk/how-to-start-a-conversation/) helpen bij de eerste zin.
+Als zelfs dag 1 te veel voelt, oefen dan eerst thuis. Zeg je openingszin hardop en reageer op wat iemand terug zou kunnen zeggen. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) heeft zinnen als "Heb jij ook vertraging?" om op te reageren. Speaking Coach heeft een gesprek waarin een vreemde hallo zegt en jij het gaande houdt, zodat je merkt hoe je klinkt voordat je het op het perron doet. De [openingszinnen per situatie](/speaking-coach/nl/small-talk/how-to-start-a-conversation/) helpen bij de eerste zin.
 
 ## Veelgestelde vragen
 

@@ -30,7 +30,7 @@ What to know: like Pramp, quality depends on your partner. Some peers are excell
 | interviewing.io human mocks | Coding, system design, ML, behavioral, management | From $179 per interview | One high-quality session before onsites |
 | Hello Interview | Free learning tracks; paid plans with live practice | Free tracks; paid from $47 a month or $89 a year | System design study plus live practice |
 | Huru | AI mock interviews with follow-ups, any role | Free for job seekers, per its site | Behavioral and general rounds |
-| Speaking Coach | AI voice partner for behavioral and communication rounds | Subscription | Saying your stories out loud, under follow-ups |
+| Speaking Coach | AI voice partner for behavioral and communication rounds | Subscription; free limited review in ChatGPT | Saying your stories out loud, under follow-ups |
 | A friend in your field | Whatever you ask | Free | Honest feedback from someone you trust |
 
 ## The round Pramp users often under-practice

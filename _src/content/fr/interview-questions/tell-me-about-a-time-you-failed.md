@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/fr/interview-questions/how-do-you-handle-criticism/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Pourquoi on vous pose cette question
 
@@ -72,7 +73,7 @@ Exemples inventés pour montrer la structure.
 
 Racontez l'échec comme vous raconteriez un projet réussi : calmement, au passé, avec des faits. Vous en parlez parce que vous l'avez digéré. Si l'émotion revient en le racontant, c'est peut-être qu'il est trop récent : choisissez-en un autre.
 
-Dites votre histoire à voix haute plusieurs fois. Sur ce sujet, beaucoup de gens accélèrent et multiplient les « enfin » et les « bon ». Enregistrez-vous sur votre téléphone et réécoutez-vous pour repérer votre débit et vos mots de remplissage. La relance classique, « Que feriez-vous autrement ? », se prépare aussi : Speaking Coach vous la pose quand vous vous entraînez avec le recruteur IA.
+Dites votre histoire à voix haute plusieurs fois. Sur ce sujet, beaucoup de gens accélèrent et multiplient les « enfin » et les « bon ». L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous montre votre débit et vos mots de remplissage. La relance classique, « Que feriez-vous autrement ? », se prépare aussi : Speaking Coach vous la pose quand vous vous entraînez avec le recruteur IA.
 
 ## Les questions qu'on se pose
 

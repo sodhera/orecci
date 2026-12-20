@@ -9,6 +9,8 @@ practice_heading: "Lisez l'hommage à voix haute, à votre rythme"
 practice_prompt: "Écoute l'hommage que je vais lire aux obsèques de mon grand-père et dis-moi si je vais trop vite et où je devrais faire une pause."
 related:
   - /speaking-coach/fr/speeches/retirement-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
+  - /speaking-coach/fr/tools/pace-checker/
   - /speaking-coach/fr/speeches/
 ---
 ## Avant d'écrire : trois questions pratiques
@@ -31,7 +33,7 @@ Cette trame convient à un parent, un grand-parent, un ami ou un collègue. Elle
 | Ce qu'elle laisse | Ce qu'on garde d'elle, ce qu'elle nous a appris | 30 à 45 secondes | 55 à 80 |
 | Le dernier mot | Une phrase qui s'adresse à elle | 10 à 20 secondes | 15 à 35 |
 
-Les nombres de mots supposent un débit lent, autour de 110 mots par minute. Lors d'obsèques, on lit plus lentement que d'habitude, et c'est bien ainsi. Une fois le texte écrit, divisez son nombre de mots par 110 pour savoir où vous en êtes.
+Les nombres de mots supposent un débit lent, autour de 110 mots par minute. Lors d'obsèques, on lit plus lentement que d'habitude, et c'est bien ainsi. Le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) vous dit où vous en êtes une fois le texte écrit.
 
 ## Écrire l'hommage, étape par étape
 
@@ -74,7 +76,7 @@ Personne ne vous reprochera d'être ému. Mais si vous voulez aller au bout de v
 | Regarder la famille au premier rang | Regarder le fond de la salle, ou un visage ami un peu plus loin |
 | Enchaîner sans respirer | Écrire « pause » ou « respirer » dans la marge avant les phrases difficiles |
 | Avoir peur de ne pas finir | Donner une copie à un proche, prêt à continuer la lecture si vous lui faites signe |
-| Se presser pour en finir | Viser un débit lent. Vérifiez-le en enregistrant une répétition sur votre téléphone |
+| Se presser pour en finir | Viser un débit lent. Vérifiez-le pendant une répétition avec le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/) |
 
 Si la voix casse : arrêtez-vous, buvez une gorgée d'eau, respirez deux fois, et reprenez à la phrase où vous étiez. Ce silence-là, toute la salle le comprend.
 

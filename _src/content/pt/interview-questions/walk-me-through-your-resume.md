@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/interview-questions/tell-me-about-yourself/
   - /speaking-coach/pt/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/pt/interview-questions/why-did-you-leave-your-last-job/
+  - /speaking-coach/pt/tools/speech-length-calculator/
 ---
 ## Trajetória não é a mesma coisa que "fale sobre você"
 
@@ -52,7 +53,7 @@ Exemplo com detalhes inventados, de uma candidata a coordenadora administrativa:
 
 > "Eu me formei em Administração em 2015 e comecei como assistente administrativa numa transportadora em Contagem. Lá eu tirei o controle de notas de frete do papel e passei para uma planilha, o que acabou com as multas por atraso de documento. Em 2018 fui para uma rede de laboratórios, porque queria uma empresa maior e com processo mais organizado. Entrei como analista, cuidava de compras e contratos de 15 unidades, e negociei o contrato de limpeza que reduziu o custo em cerca de 12%. Em 2021 fui promovida a supervisora e hoje tenho uma equipe de quatro pessoas. Agora estou buscando a coordenação porque quero cuidar da área administrativa inteira, não só de compras, e a vaga de vocês tem esse escopo, numa empresa que está abrindo novas filiais."
 
-Isso leva pouco menos de dois minutos falado. Se quiser conferir quanto texto cabe no seu tempo, leia em voz alta com o cronômetro do celular.
+Isso leva pouco menos de dois minutos falado. Se quiser conferir quanto texto cabe no seu tempo, a [calculadora de tempo de fala](/speaking-coach/pt/tools/speech-length-calculator/) ajuda.
 
 ## Como explicar as transições difíceis
 

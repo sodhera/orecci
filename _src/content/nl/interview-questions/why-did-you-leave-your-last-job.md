@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/nl/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/nl/interview-questions/walk-me-through-your-resume/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom deze vraag anders is als je al weg bent
 

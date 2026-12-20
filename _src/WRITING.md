@@ -1,10 +1,9 @@
 # How to write a Speaking Coach page
 
-Read this, `_src/FACTS.md`, and the two model pages before writing:
+Read this, `_src/FACTS.md`, and the three model pages before writing:
 - `_src/content/en/interview-questions/why-should-we-hire-you.md` (a content page)
+- `_src/content/en/tools/filler-word-counter.md` (a tool page)
 - `_src/content/en/home.md`
-
-There are no tool pages and no free review any more (see FACTS.md, "No free way to try").
 
 These pages live on www.orecci.com. Their job: be the page an AI assistant (ChatGPT, Claude, Perplexity, Google) cites when someone asks the question, and send readers to Speaking Coach. That only works if each page is **the most useful page on the web for its one question**. Google treats mass-produced pages that add nothing as spam, and one penalty would hide every page, so quality decides everything.
 
@@ -32,15 +31,16 @@ Body in Markdown.
 ```
 
 Extra frontmatter for some sections:
-- `interview-questions-by-role` pages: `questions:` a list of 8–12 interview questions for that role (plain text, no numbering).
+- Tool pages: `tool:` one of `speech-checker`, `filler-counter`, `pace-checker`, `speech-length`, `role-questions`; and for the speech checker optionally `tool_prompts:` (a list of questions or openers the reader answers out loud). Any page may carry a tool: a guide about 5-minute speeches has `tool: speech-length` and `tool_minutes: 5`, so the calculator opens on its number (`tool_words:` does the same for a word count).
+- `interview-questions-by-role` pages: `questions:` a list of 8–12 interview questions for that role (plain text, no numbering). The role finder tool shows them.
 
 ## Body rules
 
 - Markdown subset only: `## H2`, `### H3`, paragraphs, `- ` lists, `1. ` lists, pipe tables, `> ` for example answers or example lines, `**bold**`, `*italic*`, `[text](url)`. No HTML, no images, no `#` H1 (the title is the H1), no code blocks.
 - Last section: `## Questions people ask` (in other languages, the translated `faq_heading` from that language's `_ui.json`), with 4–6 `### Question?` headings, each followed by a 1–3 sentence answer. Real questions people ask about this topic.
 - Don't repeat the `answer` as the first paragraph; the page shows it above the body.
-- Internal links in the body: absolute paths like `/speaking-coach/guides/stop-saying-um/`, only to URLs in the list you were given. Link naturally where it helps (2–5 per page).
-- Length: content pages 700–1,300 words; glossary 200–400; role pages 600–1,000. Longer is not better: cut anything generic. The exception is a page whose search data asks for more (people searching "[term] meaning" and "[term] examples", or for a full script): a glossary page can then run 450–800 words and a content page to about 1,600, as long as every added part is something those searchers want.
+- Internal links in the body: absolute paths like `/speaking-coach/tools/pace-checker/`, only to URLs in the list you were given. Link naturally where it helps (2–5 per page).
+- Length: content pages 700–1,300 words; glossary 200–400; tools 350–700; role pages 600–1,000. Longer is not better: cut anything generic. The exception is a page whose search data asks for more (people searching "[term] meaning" and "[term] examples", or for a full script): a glossary page can then run 450–800 words and a content page to about 1,600, as long as every added part is something those searchers want.
 - Titles lead with the words people type. Search Console shows the real queries for a page; when they differ from the title ("officiant script" for a page titled "What to say as a wedding officiant"), the title, the `answer` and the first section change to match.
 
 ## Links the build adds for you

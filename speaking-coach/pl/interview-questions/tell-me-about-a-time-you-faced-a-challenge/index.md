@@ -19,7 +19,7 @@ Nie ocenia samego wyzwania. Słucha, czy umiesz opowiedzieć historię po kolei,
 | A, działanie | Co zrobiłeś, krok po kroku | 45–60 s | „My” zamiast „ja” |
 | R, rezultat | Jak się skończyło, najlepiej z liczbą, i czego się nauczyłeś | 15–20 s | Brak wyniku albo „no i jakoś się udało” |
 
-Całość to 90–120 sekund, czyli około 200–300 słów. Jeśli twoja historia ma 500 słów, tniesz sytuację, nie działanie. Sprawdź długość, mówiąc całość na głos ze stoperem w telefonie.
+Całość to 90–120 sekund, czyli około 200–300 słów. Jeśli twoja historia ma 500 słów, tniesz sytuację, nie działanie. Sprawdź długość w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 ## Jak wybrać dobrą historię
 
@@ -62,7 +62,7 @@ To przykłady pokazujące strukturę. Szczegóły są zmyślone.
 
 1. Zapisz trzy sytuacje z ostatnich dwóch, trzech lat, każdą w czterech punktach STAR.
 2. Powiedz każdą na głos ze stoperem. Policz, ile trwa działanie, a ile tło.
-3. Nagraj się telefonem i odsłuchaj, gdzie robisz długie pauzy. Często to moment, w którym nie wiesz, co dalej, czyli brakujący punkt STAR.
+3. Nagraj się i sprawdź w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/), gdzie robisz długie pauzy. Często to moment, w którym nie wiesz, co dalej, czyli brakujący punkt STAR.
 4. Przygotuj się na dopytanie: „A co by Pan zrobił inaczej?”.
 
 Rekruterzy prawie zawsze dopytują o jedną część historii. Speaking Coach przeprowadza z tobą rozmowę, w której partner AI słucha historii i dopytuje o to, co powiedziałeś, a potem możesz powtórzyć ten fragment jeszcze raz.

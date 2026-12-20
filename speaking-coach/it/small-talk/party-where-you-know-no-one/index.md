@@ -92,7 +92,7 @@ Ancora meglio: porta con te la persona con cui stavi parlando verso un nuovo gru
 
 ## Come prepararti
 
-Le feste fanno paura perché devi parlare subito, senza preparazione. Puoi però allenare il riflesso: rispondere ad alta voce a frasi d'apertura, da solo o con un amico, ti fa trovare le parole più in fretta.
+Le feste fanno paura perché devi parlare subito, senza preparazione. Puoi però allenare il riflesso: rispondere ad alta voce a frasi d'apertura, come nell'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/), ti fa trovare le parole più in fretta.
 
 Con Speaking Coach, che funziona in italiano, puoi allenarti a conoscere qualcuno di nuovo con un partner IA che fa l'invitato sconosciuto e risponde a quello che dici. Dopo vedi una frase che hai detto e come avresti potuto rilanciare.
 

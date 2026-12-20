@@ -97,7 +97,7 @@ Ett kort tack via din partner dagen efter är en fin gest. Och nästa gång ni s
 
 ## Öva högt först
 
-Är du nervös, öva hälsningen, två frågor och ditt svar på ”Vad jobbar du med?” högt. Det gör de första fem minuterna mycket lättare. Öva gärna med din partner, som vet vad föräldrarna brukar fråga. Du kan också beskriva situationen i Speaking Coach, så spelar en AI-partner föräldern och ställer följdfrågor utifrån det du säger.
+Är du nervös, öva hälsningen, två frågor och ditt svar på ”Vad jobbar du med?” högt. Det gör de första fem minuterna mycket lättare. I [samtalsövningen](/speaking-coach/sv/tools/conversation-drill/) kan du öva på att svara högt direkt. Du kan också beskriva situationen i Speaking Coach, så spelar en AI-partner föräldern och ställer följdfrågor utifrån det du säger.
 
 ## Vanliga frågor
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/es/interview-questions/what-are-your-salary-expectations/
   - /speaking-coach/es/interview-questions/why-do-you-want-to-work-here/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Por qué esta pregunta cuenta
 
@@ -93,7 +94,7 @@ Para que tus preguntas sean propias de esa empresa, apóyate en lo que hayas inv
 
 1. Escribe cinco preguntas: dos sobre el trabajo, una sobre el equipo, una sobre el futuro del área y una sobre el proceso.
 2. Adapta al menos una a algo concreto de la empresa.
-3. Dilas en voz alta. Una pregunta leída suena a examen; dicha con naturalidad, a conversación. Grábate con el móvil y escucha si suenan a pregunta o a lectura.
+3. Dilas en voz alta. Una pregunta leída suena a examen; dicha con naturalidad, a conversación. Puedes ensayarlas con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 4. Prepara tu frase de cierre.
 
 ## Preguntas frecuentes

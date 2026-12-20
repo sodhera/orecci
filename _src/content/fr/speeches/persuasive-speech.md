@@ -10,6 +10,8 @@ practice_prompt: "Je dois convaincre ma classe que le CDI devrait ouvrir jusqu'�
 related:
   - /speaking-coach/fr/speeches/graduation-speech/
   - /speaking-coach/fr/speeches/self-introduction-speech/
+  - /speaking-coach/fr/tools/free-speech-review/
+  - /speaking-coach/fr/tools/filler-word-counter/
 ---
 ## Le plan, avec un minutage pour 5 minutes
 
@@ -67,7 +69,7 @@ Reprendre l'image de l'accroche à la fin donne au discours une forme fermée, e
 
 - **Ralentissez sur la thèse et l'appel à agir.** Ce sont les deux phrases à retenir.
 - **Marquez une pause de deux secondes après chaque argument.** Le silence dit « ceci est important ».
-- **Supprimez les mots qui affaiblissent :** « je pense que peut-être », « un peu », « genre ». Enregistrez une répétition sur votre téléphone et comptez vos « du coup » et « en fait » à la réécoute.
+- **Supprimez les mots qui affaiblissent :** « je pense que peut-être », « un peu », « genre ». Le [compteur de mots de remplissage](/speaking-coach/fr/tools/filler-word-counter/) vous montre vos « du coup » et « en fait » pendant une répétition.
 - **Regardez trois points de la salle** : à gauche, au centre, à droite, une phrase chacun.
 - **Gardez les fiches dans une main,** avec un mot-clé par argument, pas des phrases entières.
 
@@ -84,7 +86,7 @@ Reprendre l'image de l'accroche à la fin donne au discours une forme fermée, e
 
 ## Répéter comme un débat
 
-Dites le discours à voix haute trois fois, chronométré, puis faites-vous contredire par un ami ou un parent. Enregistrez-vous sur votre téléphone pour réécouter votre débit et vos silences. Dans l'app Speaking Coach, un partenaire IA peut jouer un public sceptique et rebondir sur vos arguments, ce qui prépare aux questions après l'oral.
+Dites le discours à voix haute trois fois, chronométré, puis faites-vous contredire par un ami ou un parent. L'[analyse gratuite de prise de parole](/speaking-coach/fr/tools/free-speech-review/) vous montre votre débit et vos silences. Dans l'app Speaking Coach, un partenaire IA peut jouer un public sceptique et rebondir sur vos arguments, ce qui prépare aux questions après l'oral.
 
 ## Les questions qu'on se pose
 

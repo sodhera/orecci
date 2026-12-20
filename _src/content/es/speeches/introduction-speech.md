@@ -10,6 +10,7 @@ related:
   - /speaking-coach/es/speeches/welcome-speech/
   - /speaking-coach/es/speeches/closing-remarks/
   - /speaking-coach/es/speeches/award-presentation-speech/
+  - /speaking-coach/es/tools/speech-length-calculator/
 ---
 ## Tu trabajo, en una frase
 
@@ -35,7 +36,7 @@ Después, el nombre, al final, dicho despacio y claro, y un aplauso que empiezas
 | Promesa | Qué se va a llevar el público de los próximos 30 minutos | 5 a 10 segundos |
 | Nombre y cargo | «Por favor, recibamos con un aplauso a… [nombre].» | 5 segundos |
 
-Son de 45 a 60 segundos, unas 100 a 130 palabras. Si escribes para un tiempo fijo, léelo en voz alta con el cronómetro del móvil.
+Son de 45 a 60 segundos, unas 100 a 130 palabras. Si escribes para un tiempo fijo, usa la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 ## Por qué el nombre va al final
 

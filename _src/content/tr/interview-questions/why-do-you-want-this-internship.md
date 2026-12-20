@@ -10,6 +10,7 @@ related:
   - /speaking-coach/tr/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/tr/interview-questions/tell-me-about-your-extracurricular-activities/
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı aslında neyi tartıyor
 
@@ -83,7 +84,7 @@ On beş dakikalık bir araştırma, herkesin söyleyebileceği bir cevabı sana 
 
 ## Yazmakla kalma, sesli söyle
 
-Öğrenciler her şeyi sığdırmaya çalıştığı için staj cevapları çoğu zaman aceleyle çıkar. Cevabını sesli söyle ve süre tut; bir dakikayı geçiyorsa arka plan kısmını kısalt. Kendini telefonuna kaydedip dinlersen hızını da kontrol edebilirsin. Staj mülakatlarında kulüplerin ve gönüllülük çalışmaların da sık sorulur; onun için [ders dışı etkinlikler](/speaking-coach/tr/interview-questions/tell-me-about-your-extracurricular-activities/) sorusuna hazırlan.
+Öğrenciler her şeyi sığdırmaya çalıştığı için staj cevapları çoğu zaman aceleyle çıkar. Cevabını sesli söyle ve süre tut; bir dakikayı geçiyorsa arka plan kısmını kısalt. Hızını [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kontrol edebilirsin. Staj mülakatlarında kulüplerin ve gönüllülük çalışmaların da sık sorulur; onun için [ders dışı etkinlikler](/speaking-coach/tr/interview-questions/tell-me-about-your-extracurricular-activities/) sorusuna hazırlan.
 
 Speaking Coach'ta kısa bir staj mülakatı yapabilirsin: yapay zekâ mülakatçı “katkı verebilirim” dediğin şeyin üstüne soru sorar, sonunda da konuşma hızını gösterir. Böylece acele edip etmediğini görürsün.
 

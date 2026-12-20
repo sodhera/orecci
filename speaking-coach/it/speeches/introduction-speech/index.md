@@ -26,7 +26,7 @@ Poi il nome, per ultimo, detto piano e chiaro, seguito da un applauso che fai pa
 | Promessa | Cosa otterrà il pubblico dai prossimi 30 minuti | 5–10 secondi |
 | Nome e ruolo | «Diamo il benvenuto a… [nome].» | 5 secondi |
 
-Sono 45–60 secondi, cioè circa 100–130 parole. Se devi stare in un tempo preciso, prova il testo ad alta voce con il cronometro del telefono.
+Sono 45–60 secondi, cioè circa 100–130 parole. Se devi stare in un tempo preciso, usa il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/).
 
 ## Perché il nome va alla fine
 
@@ -68,7 +68,7 @@ Sono esempi inventati. Metti i dati veri del tuo relatore e controllali con lui 
 - **Fai partire tu l'applauso** e continua finché il relatore non arriva sul palco.
 - **Resta al leggio** finché non arriva, poi fatti da parte. Un palco vuoto per dieci secondi sembra un'eternità.
 
-Per capire se corri, leggi il testo con il cronometro del telefono: 100–130 parole dovrebbero occuparti 45–60 secondi. Nell'app Speaking Coach, che funziona in italiano, puoi provarla davanti a un pubblico simulato e alla fine vedi la tua velocità e le pause lunghe.
+Per capire se corri, registrati e controlla le parole al minuto con il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/). Nell'app Speaking Coach, che funziona in italiano, puoi provarla davanti a un pubblico simulato e alla fine vedi la tua velocità e le pause lunghe.
 
 ## Gli errori da evitare
 

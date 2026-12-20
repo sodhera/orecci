@@ -1,7 +1,7 @@
 ---
 title: "Google Interview Warmup Alternatives: What to Try After Warmup?"
 description: "Outgrew Google's Interview Warmup, or can't find it? Next-step tools ordered by the gap they fill: follow-up questions, your field, pace and filler feedback."
-answer: "Pick the tool by the gap Warmup left. For follow-up questions, use an AI interviewer that reacts (Huru is free; Speaking Coach reads your CV). For your exact field, use a tool that builds questions from your job post. For pace and filler words, record yourself and count them, or use a tool that measures them after each answer. As of October 2026, Google's old Warmup address redirects to an interview tips article that suggests Gemini Live instead."
+answer: "Pick the tool by the gap Warmup left. For follow-up questions, use an AI interviewer that reacts (Huru is free; Speaking Coach reads your CV). For your exact field, use a tool that builds questions from your job post. For pace and filler words, use a measured review such as the free Speaking Coach app in ChatGPT. As of October 2026, Google's old Warmup address redirects to an interview tips article that suggests Gemini Live instead."
 breadcrumb: "Interview Warmup alternatives"
 updated: 2026-10-22
 order: 10
@@ -10,6 +10,7 @@ practice_prompt: "Ask me 'Tell me about a project you're proud of' for an IT sup
 related:
   - /speaking-coach/compare/speaking-coach-vs-google-interview-warmup/
   - /speaking-coach/best/best-free-interview-practice-tools/
+  - /speaking-coach/tools/interview-questions-by-role/
   - /speaking-coach/glossary/follow-up-question/
 sources:
   - Interview Warmup launch post (Google blog) | https://blog.google/outreach-initiatives/grow-with-google/interview-warmup/
@@ -32,8 +33,8 @@ That was a gentle, private place to start. It also left gaps. We make Speaking C
 | What Warmup didn't do | Why it matters | Tools that fill it, as of October 2026 |
 | --- | --- | --- |
 | Ask follow-up questions | Real interviews dig into your first answer | Huru (free), Speaking Coach, Gemini Live with a good prompt |
-| Cover every field | Most jobs weren't in its question sets | Huru (242+ roles), Speaking Coach (uses your job post), our question lists by role |
-| Measure pace and fillers | Rushing and "um" are what listeners notice | Speaking Coach's feedback after each session, a phone recording you count yourself |
+| Cover every field | Most jobs weren't in its question sets | Huru (242+ roles), Speaking Coach (uses your job post), our [questions by role](/speaking-coach/tools/interview-questions-by-role/) |
+| Measure pace and fillers | Rushing and "um" are what listeners notice | Speaking Coach in ChatGPT (free review), our [pace checker](/speaking-coach/tools/pace-checker/) |
 | Say what to change | Insights showed patterns, not a fix | Huru's rewritten answers, Speaking Coach's quoted tips |
 | Feel like pressure | No one was waiting for you | AI interviewers with pressure levels, peer mocks |
 | Video and body language | Video interviews are judged on more than words | Huru video mode, Big Interview |
@@ -44,10 +45,10 @@ That was a gentle, private place to start. It also left gaps. We make Speaking C
 Huru's site says it is free for job seekers and that its live interviewer adapts to your answers and asks follow-ups, with Supportive, Standard or Demanding pressure. Each answer is scored, with a rewritten version. Speaking Coach, which we make, does the same in voice on iPhone and Android: add your CV or the job post, and the interviewer asks about your real experience and follows up on what you said. Gemini Live can do this too if you tell it the role and ask for one question and one follow-up at a time.
 
 **2. Measured delivery: pace, fillers and pauses.**
-Warmup's "most-used words" was the nearest it came. For actual numbers, Speaking Coach shows your pace in words per minute, filler words and long pauses after each session, with tips that quote what you said. For a free check, record one answer on your phone, count your "um"s, and count the words in one minute to get your pace.
+Warmup's "most-used words" was the nearest it came. For actual numbers, the free Speaking Coach app in ChatGPT reviews a recording in English: measured pace, filler words and pauses, feedback quoting your words and one change to try, two reviews per connection per day. For a quick check with no account, our [free speech review](/speaking-coach/tools/free-speech-review/) runs in your browser.
 
 **3. Your own field.**
-If your job wasn't covered, start from the job post. Tools that read it (Huru, Speaking Coach) ask about what the role needs. Or list the questions your role is most likely to ask and practice those out loud.
+If your job wasn't covered, start from the job post. Tools that read it (Huru, Speaking Coach) ask about what the role needs. Or pick your role in our free [interview questions by role](/speaking-coach/tools/interview-questions-by-role/) finder and practice those out loud.
 
 **4. Human pressure.**
 A real person changes how you speak. Aced (formerly Exponent) runs free peer mock interviews with monthly credits, mainly for tech, product and finance roles. For other fields, a friend with one rule ("always ask me one follow-up") works.
@@ -59,7 +60,7 @@ If you want to learn before you practice, Big Interview offers video lessons and
 
 1. **Day 1:** List the 10 questions your role is most likely to ask.
 2. **Days 2 to 4:** One AI mock a day with follow-ups. After each, rewrite your weakest answer in three lines.
-3. **Day 5:** Record your best answer and count your words per minute and your "um"s. Fix the single biggest issue (pace or fillers).
+3. **Day 5:** One measured review of your best answer. Fix the single biggest issue (pace or fillers).
 4. **Day 6:** A human mock, peer or friend.
 5. **Day 7:** Say your opening answer twice, then rest.
 
@@ -71,7 +72,7 @@ When we checked in October 2026, its old address redirected to a Grow with Googl
 
 ### What is the best free alternative to Interview Warmup?
 
-For a conversation with follow-ups, Huru says it is free for job seekers. For pace and filler words, recording yourself on your phone and counting them costs nothing.
+For a conversation with follow-ups, Huru says it is free for job seekers. For measured pace and filler feedback, the Speaking Coach app in ChatGPT is free with two reviews a day, in English.
 
 ### Can Gemini Live replace Interview Warmup?
 
@@ -79,4 +80,4 @@ Partly. Google's own tips page suggests it for interview practice, and it can as
 
 ### Which alternative works for jobs outside tech?
 
-Tools that read your job post or CV, like Huru and Speaking Coach, work for any role. Our interview questions by role cover nurses, teachers, cashiers, drivers and many more.
+Tools that read your job post or CV, like Huru and Speaking Coach, work for any role. Our [questions by role](/speaking-coach/tools/interview-questions-by-role/) tool covers nurses, teachers, cashiers, drivers and many more.

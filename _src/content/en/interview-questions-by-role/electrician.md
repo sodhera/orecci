@@ -77,7 +77,7 @@ On site, your conduit, their ductwork and the plumber's pipes all want the same 
 | "I'd just reroute it" | Ignores drawings and the chain of approval | Raise it with the foreman |
 | Badmouthing other trades | Suggests site conflicts | Show how you solved one |
 
-Talking through a fault out loud is harder than doing it. Practice your best troubleshooting story until it fits in about two minutes; a phone stopwatch helps with timing. Speaking Coach can play the foreman and ask "then what?" at each step.
+Talking through a fault out loud is harder than doing it. Practice your best troubleshooting story until it fits in about two minutes; the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) helps with timing. Speaking Coach can play the foreman and ask "then what?" at each step.
 
 ## Questions people ask
 

@@ -82,7 +82,7 @@ Bunlar yapıyı göstermek için yazılmış uydurma örneklerdir. Kendi alışk
 
 ## Nasıl çalışırsın
 
-Bu sorunun ironisi şu: zaten biraz baskı altındayken sorulur. Alışkanlıkların her seferinde aynı sırayla çıkana ve kanıt hikâyenin net bir sonu olana kadar sesli çalış. Heyecanlanınca hızlanıyorsan kendini telefonuna kaydet ve hızını dinleyerek kontrol et. Hikâyen için malzeme arıyorsan [karşılaştığınız zor bir durum](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) rehberindeki STAR yapısı burada da işe yarar; işleri nasıl sıraladığını daha ayrıntılı anlatman istenirse [işlerinizi nasıl önceliklendirirsiniz](/speaking-coach/tr/interview-questions/how-do-you-prioritize-your-work/) sorusuna bak.
+Bu sorunun ironisi şu: zaten biraz baskı altındayken sorulur. Alışkanlıkların her seferinde aynı sırayla çıkana ve kanıt hikâyenin net bir sonu olana kadar sesli çalış. Heyecanlanınca hızlanıyorsan hızını [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kontrol et. Hikâyen için malzeme arıyorsan [karşılaştığınız zor bir durum](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) rehberindeki STAR yapısı burada da işe yarar; işleri nasıl sıraladığını daha ayrıntılı anlatman istenirse [işlerinizi nasıl önceliklendirirsiniz](/speaking-coach/tr/interview-questions/how-do-you-prioritize-your-work/) sorusuna bak.
 
 Speaking Coach'ta mülakat baskısı altında düşünmeyi çalıştığın bir sahne var; yapay zekâ mülakatçıyı en zorlu baskı seviyesine getirip sakin kalmayı deneyebilirsin.
 

@@ -10,6 +10,8 @@ practice_prompt: "Écoute mon discours de remise des diplômes en tant que major
 related:
   - /speaking-coach/fr/speeches/persuasive-speech/
   - /speaking-coach/fr/speeches/self-introduction-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
+  - /speaking-coach/fr/tools/pace-checker/
 ---
 ## Qui parle, et ce qu'on attend de vous
 
@@ -33,7 +35,7 @@ Demandez toujours la durée exacte aux organisateurs. Une cérémonie avec 300 d
 | Le tournant | Ce que ces années vous ont appris, en une idée | 45 secondes |
 | L'envoi | La phrase que les diplômés emportent | 20 secondes |
 
-À un débit moyen, 4 minutes représentent environ 550 mots. Chronométrez une lecture à voix haute pour ajuster.
+À un débit moyen, 4 minutes représentent environ 550 mots. Le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) vous aide à ajuster.
 
 ## Choisir un thème, un seul
 
@@ -74,7 +76,7 @@ Exemple inventé, pour montrer le ton.
 ## Le jour de la cérémonie
 
 - **Une seule page en gros caractères**, ou des fiches. Pas votre téléphone sur un pupitre.
-- **Ralentissez, encore.** Dans un amphi avec écho, un débit normal devient bouillie. Enregistrez une répétition sur votre téléphone et visez nettement plus lent qu'en conversation.
+- **Ralentissez, encore.** Dans un amphi avec écho, un débit normal devient bouillie. Mesurez-vous pendant une répétition avec le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/) et visez nettement plus lent qu'en conversation.
 - **Laissez les applaudissements finir** avant de reprendre.
 - **Regardez la promo, pas l'estrade.** C'est à elle que vous parlez.
 

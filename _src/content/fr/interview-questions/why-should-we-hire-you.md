@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/what-are-your-strengths/
   - /speaking-coach/fr/interview-questions/what-makes-you-unique/
   - /speaking-coach/fr/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que la question veut dire
 
@@ -71,7 +72,7 @@ Ces exemples sont inventés. Reprenez la structure avec vos propres faits.
 3. Dites la réponse à voix haute trois fois et chronométrez-vous. Si vous dépassez une minute, coupez le contexte, pas le résultat.
 4. Faites-vous relancer : « Et si ça ne marchait pas ? », « Concrètement, comment ? ». Dans Speaking Coach, le recruteur IA lit l'offre que vous ajoutez et rebondit sur votre réponse.
 
-Pour un premier test sans relance, enregistrez-vous sur votre téléphone et réécoutez-vous.
+Pour un premier test sans relance, utilisez l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/).
 
 ## Les questions qu'on se pose
 

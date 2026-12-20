@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/fr/interview-questions/what-is-your-ideal-work-environment/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur veut entendre
 
@@ -78,7 +79,7 @@ Exemples inventés pour illustrer la structure.
 
 ## Préparez-vous
 
-Le stress se voit dans la voix : on accélère et les « euh » se multiplient. Dites votre réponse à voix haute en vous enregistrant sur votre téléphone, puis réécoutez-vous pour vérifier votre débit et vos « euh ». Pour vous entraîner sous une pression plus réaliste, Speaking Coach vous laisse choisir un recruteur plus exigeant, et mettre la conversation en pause quand vous avez besoin d'un moment.
+Le stress se voit dans la voix : on accélère et les « euh » se multiplient. Dites votre réponse à voix haute et regardez votre débit dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/), ou avec le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/). Pour vous entraîner sous une pression plus réaliste, Speaking Coach vous laisse choisir un recruteur plus exigeant, et mettre la conversation en pause quand vous avez besoin d'un moment.
 
 ## Les questions qu'on se pose
 

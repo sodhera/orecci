@@ -89,7 +89,7 @@ As of November 2026, SalesDojo and CloserCoach are phone apps built for sales ca
 
 ### Is there a free way to practice a sales pitch with AI?
 
-Second Nature's home page offers free role plays for cold calls, discovery and objections after you enter your details, Hyperbound offers a trial without a card, and Yoodli gives 5 free lifetime sessions. Without AI, record your pitch on your phone and listen back: you'll hear your fillers, pauses and pace for free.
+Second Nature's home page offers free role plays for cold calls, discovery and objections after you enter your details, Hyperbound offers a trial without a card, and Yoodli gives 5 free lifetime sessions. The free voice review on this site checks 2 minutes of your pitch for pace, fillers and pauses, and quotes one sentence to rewrite.
 
 ### Can AI practice objection handling with me?
 

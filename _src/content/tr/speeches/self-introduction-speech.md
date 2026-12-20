@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
   - /speaking-coach/tr/small-talk/first-day-at-work/
   - /speaking-coach/tr/small-talk/how-to-start-a-conversation/
+  - /speaking-coach/tr/tools/pace-checker/
 ---
 ## 60 saniyelik kalıp
 
@@ -71,7 +72,7 @@ Ortaokul ve lisede bu tür konuşmalarda öğretmenler genellikle süreye, sesin
 4. **Kapanışta dur.** “Eee, işte… ben buyum” diye ekleme. Son cümleni söyle ve başını hafifçe salla.
 5. **Beş kez sesli prova yap.** Altmış saniye, derse yürürken çalışabileceğin kadar kısa.
 
-Süreni kontrol etmek için kendini telefonuna kaydet ve kaydın kaç saniye sürdüğüne bak. Tepki veren bir partner istersen, Speaking Coach uygulamasında kendini tanıttığın ve karşındakinin bir ek soru sorduğu bir sahne var.
+Süreni kontrol etmek için kendini kaydet ve [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile bak. Tepki veren bir partner istersen, Speaking Coach uygulamasında kendini tanıttığın ve karşındakinin bir ek soru sorduğu bir sahne var.
 
 ## Kaçınılacak hatalar
 

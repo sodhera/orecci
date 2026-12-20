@@ -67,7 +67,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 
 Bu, mülakatta gülümseyip biraz hızlı konuşmanın sorun olmadığı nadir sorulardan biri. Heyecanlanan pek çok aday her cevapta sesini düzleştirir; sonuçta gerçek bir tutku bile bir unvan kadar sıkıcı duyulur.
 
-Bir arkadaşına tutkunu anlatırken kendini kaydet, sonra aynı şeyi mülakat cevabı olarak kaydet. İkincisi daha düz çıktıysa, birincinin enerjisinden biraz geri getir. Kayıtları dinlerken hızına ve duraklamalarına da dikkat et. Speaking Coach'taki yapay zekâ mülakatçı ise verdiğin ayrıntının üstüne bir ek soru sorar; ayrıntının gerçek olup olmadığını anlamak için iyi bir test.
+Bir arkadaşına tutkunu anlatırken kendini kaydet, sonra aynı şeyi mülakat cevabı olarak kaydet. İkincisi daha düz çıktıysa, birincinin enerjisinden biraz geri getir. [Ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) hızını ve duraklamalarını gösterir. Speaking Coach'taki yapay zekâ mülakatçı ise verdiğin ayrıntının üstüne bir ek soru sorar; ayrıntının gerçek olup olmadığını anlamak için iyi bir test.
 
 ## Sık sorulan sorular
 

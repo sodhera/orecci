@@ -84,7 +84,7 @@ Un cuarto de hora de investigación convierte una respuesta genérica en una con
 
 ## Dilo en voz alta, no solo por escrito
 
-Las respuestas para unas prácticas suelen salir atropelladas, porque se intenta meter todo. Di la tuya en voz alta y cronométrala; si pasa del minuto, recorta el contexto. Grábate con el móvil para revisar el tiempo y el ritmo.
+Las respuestas para unas prácticas suelen salir atropelladas, porque se intenta meter todo. Di la tuya en voz alta y cronométrala; si pasa del minuto, recorta el contexto. Puedes medir el tiempo y el ritmo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 
 Si todavía no tienes experiencia laboral, lo que aportas suele salir de la carrera, de un voluntariado o de un trabajo de verano: mira [cómo hablar de tus actividades extracurriculares](/speaking-coach/es/interview-questions/tell-me-about-your-extracurricular-activities/). En Speaking Coach puedes hacer una entrevista de prueba para unas prácticas con un entrevistador de IA que te repregunta por lo que dijiste que podías aportar, y después ver tu ritmo para saber si fuiste demasiado deprisa.
 

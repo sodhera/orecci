@@ -60,7 +60,7 @@ Påhittade exempel som visar upplägget.
 
 ## Säg det med egna ord
 
-Ett svar som bygger på annonsen kan låta som en uppläsning om du inte har övat högt. Försök att säga det med dina egna ord tre gånger utan att titta. Spela in dig med mobilen och lyssna. I Speaking Coach kan du lägga in annonsen, så att intervjuaren frågar om just de arbetsuppgifter som står där och följer upp det du svarar.
+Ett svar som bygger på annonsen kan låta som en uppläsning om du inte har övat högt. Försök att säga det med dina egna ord tre gånger utan att titta. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du lägga in annonsen, så att intervjuaren frågar om just de arbetsuppgifter som står där och följer upp det du svarar.
 
 ## Vanliga frågor
 

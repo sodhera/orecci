@@ -67,7 +67,7 @@ Diga a frase final um pouco mais alto que o resto e pare. O silêncio depois é 
 
 ## Ensaie antes da rodada
 
-Enquanto os outros se apresentam, você não está ouvindo, está ensaiando na cabeça. Melhor resolver isso antes. Fale sua apresentação em voz alta duas ou três vezes no dia anterior. Grave no celular e ouça se você está correndo, o que é comum quando se está nervoso. Para treinar o depois, quando alguém vem conversar no intervalo, ensaie também duas perguntas para devolver. No app Speaking Coach há uma cena para se apresentar, em que um parceiro de IA escuta e faz uma pergunta sobre o que você contou.
+Enquanto os outros se apresentam, você não está ouvindo, está ensaiando na cabeça. Melhor resolver isso antes. Fale sua apresentação em voz alta duas ou três vezes no dia anterior. O [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) mostra se você está correndo, o que é comum quando se está nervoso. Para treinar o depois, quando alguém vem conversar no intervalo, o [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) ajuda. No app Speaking Coach há uma cena para se apresentar, em que um parceiro de IA escuta e faz uma pergunta sobre o que você contou.
 
 ## Perguntas frequentes
 

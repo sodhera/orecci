@@ -73,7 +73,7 @@ Po podaniu kwoty zamilknij. Najczęstszy błąd to dodawanie „ale jestem elast
 
 ## Jak to przećwiczyć
 
-Kwotę łatwo napisać i trudno powiedzieć bez zawahania. Powiedz swoje zdanie na głos dziesięć razy, aż przestanie brzmieć jak pytanie. Nagraj się telefonem: jeśli przed kwotą pojawia się „yyy, no, tak w zasadzie”, rekruter usłyszy niepewność. W Speaking Coach możesz poprosić partnera AI, żeby grał rekrutera, który próbuje zbić kwotę.
+Kwotę łatwo napisać i trudno powiedzieć bez zawahania. Powiedz swoje zdanie na głos dziesięć razy, aż przestanie brzmieć jak pytanie. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/): jeśli przed kwotą pojawia się „yyy, no, tak w zasadzie”, rekruter usłyszy niepewność. W Speaking Coach możesz poprosić partnera AI, żeby grał rekrutera, który próbuje zbić kwotę.
 
 ## Najczęstsze pytania
 

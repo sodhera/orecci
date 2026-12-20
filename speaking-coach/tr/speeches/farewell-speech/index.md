@@ -21,7 +21,7 @@ Türkiye'de bu konuşma genellikle son gün kesilen bir pastanın başında, eki
 | İletişimde kalmak | Sana nasıl ulaşılır, bir davet | 10–15 sn |
 | Kapanış | Ekibe bir dilek | 10 sn |
 
-Bu da aşağı yukarı iki, iki buçuk dakika eder. Hedef üç dakikanın altında kalmak: insanlar ayakta, ellerinde çay ya da pasta tabağı var ve seninle tek tek vedalaşmak istiyorlar. Metnin hazırsa sesli okuyup telefonundaki kronometreyle kaç dakika tuttuğuna bakabilirsin.
+Bu da aşağı yukarı iki, iki buçuk dakika eder. Hedef üç dakikanın altında kalmak: insanlar ayakta, ellerinde çay ya da pasta tabağı var ve seninle tek tek vedalaşmak istiyorlar. Metnin hazırsa [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kaç dakika tuttuğuna bakabilirsin.
 
 ## Ortak anıyı seçmek
 
@@ -78,7 +78,7 @@ Her şey mükemmelmiş gibi davranmak zorunda değilsin. Ama konuşmayı minnett
 
 Uzaktan çalışan ekipler genellikle olağan bir toplantının sonunda vedalaşır. Bir dakikada bitir, kamerayı aç ve teşekkür ederken ekrandaki yüzlere değil, kameranın merceğine bak. Sana nasıl ulaşılacağını sesli söyle, sohbet kutusuna da yaz.
 
-Konuşmayı son günden önce birkaç kez sesli söyle. Kâğıt üstünde iki dakika kısa görünür; sesli söyleyince ne kadar uzun olduğunu fark edersin. Hızına ve dolgu kelimelerine hızlıca bakmak istersen kendini telefonuna kaydedip dinle. Bir dinleyici bulamazsan Speaking Coach'ta konuşmanı bir yapay zekâ dinleyiciye Türkçe söyleyebilir ve hızını, uzun duraklamalarını görebilirsin.
+Konuşmayı son günden önce birkaç kez sesli söyle. Kâğıt üstünde iki dakika kısa görünür; sesli söyleyince ne kadar uzun olduğunu fark edersin. Hızına ve dolgu kelimelerine hızlıca bakmak istersen [ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) ikisini de gösterir. Bir dinleyici bulamazsan Speaking Coach'ta konuşmanı bir yapay zekâ dinleyiciye Türkçe söyleyebilir ve hızını, uzun duraklamalarını görebilirsin.
 
 ## Sık sorulan sorular
 

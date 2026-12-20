@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/it/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/it/interview-questions/what-are-your-salary-expectations/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa c'è dietro la domanda
 
@@ -80,7 +81,7 @@ Esempi con dettagli inventati.
 
 ## Come allenarti
 
-Questa è una risposta in cui la voce tradisce: se sei arrabbiato con l'azienda, si sente. Dilla ad alta voce finché suona tranquilla. Con il cronometro del telefono puoi controllare che stia sotto i 45 secondi. Nell'app Speaking Coach, al livello di pressione più alto, il selezionatore IA insiste: «Sì, ma cosa non funziona esattamente?».
+Questa è una risposta in cui la voce tradisce: se sei arrabbiato con l'azienda, si sente. Dilla ad alta voce finché suona tranquilla. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare che stia sotto i 45 secondi. Nell'app Speaking Coach, al livello di pressione più alto, il selezionatore IA insiste: «Sì, ma cosa non funziona esattamente?».
 
 ## Domande frequenti
 

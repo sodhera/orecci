@@ -87,7 +87,7 @@ Wyjście po angielsku, bez pożegnania, na dużej imprezie bywa akceptowane, ale
 | Za dużo alkoholu na odwagę | Rozmowy stają się chaotyczne | Jeden drink na rozluźnienie, potem woda |
 | „Nikogo tu nie znam” w tonie skargi | Brzmi, jakbyś żałował, że przyszedłeś | „Nikogo tu nie znam, więc ty jesteś pierwszy” |
 
-Pierwsze zdanie i jedno pytanie warto powiedzieć na głos przed wyjściem z domu. Możesz to zrobić przed lustrem albo nagrać się telefonem. W aplikacji Speaking Coach jest też scena, w której ktoś obcy mówi ci „cześć”, a ty prowadzisz rozmowę dalej, po polsku, z partnerem AI, który odpowiada na to, co naprawdę powiesz.
+Pierwsze zdanie i jedno pytanie warto powiedzieć na głos przed wyjściem z domu. Możesz to zrobić w [ćwiczeniu small talku](/speaking-coach/pl/tools/small-talk-drill/). W aplikacji Speaking Coach jest też scena, w której ktoś obcy mówi ci „cześć”, a ty prowadzisz rozmowę dalej, po polsku, z partnerem AI, który odpowiada na to, co naprawdę powiesz.
 
 ## Najczęstsze pytania
 

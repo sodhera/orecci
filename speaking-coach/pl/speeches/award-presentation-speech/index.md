@@ -85,7 +85,7 @@ Nazwisko to moment, do którego wszystko prowadziło. Zadbaj o niego:
 
 - **Patrz na publiczność**, kiedy budujesz napięcie, i na laureata, kiedy mówisz nazwisko.
 - **Miej nagrodę i nazwisko pod ręką.** Jeśli jest koperta, otwórz ją przed rozpoczęciem, chyba że otwarcie jest częścią tej chwili.
-- **Przećwicz raz na głos ze stoperem.** Minuta wydaje się długa, kiedy ją piszesz, i krótka, kiedy ją mówisz.
+- **Przećwicz raz na głos ze stoperem.** Minuta wydaje się długa, kiedy ją piszesz, i krótka, kiedy ją mówisz. Szkic sprawdzisz w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 Jeśli tego samego wieczoru zapowiadasz też prelegentów, ta sama zasada „nazwisko na końcu” działa przy [przedstawianiu prelegenta](/speaking-coach/pl/speeches/introduction-speech/). A gdy nagroda jest pożegnaniem po latach pracy, laureat może potrzebować podpowiedzi, co odpowiedzieć: przyda mu się poradnik o [przemowie na pożegnanie emerytalne](/speaking-coach/pl/speeches/retirement-speech/).
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-yourself/
   - /speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/fr/interview-questions/why-did-you-leave-your-last-job/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Parcours ou présentation ?
 
@@ -76,7 +77,7 @@ Durée à voix haute : un peu moins de deux minutes.
 
 ## Préparez-vous
 
-Écrivez une phrase par transition, puis racontez votre parcours à voix haute avec un chronomètre. Le premier essai dépasse souvent trois minutes ; coupez dans les postes anciens. Enregistrez-vous sur votre téléphone et réécoutez-vous pour repérer les transitions qui traînent. Speaking Coach peut lire votre CV et vous faire présenter votre parcours, avec un recruteur qui vous interrompt sur les transitions.
+Écrivez une phrase par transition, puis racontez votre parcours à voix haute avec un chronomètre. Le premier essai dépasse souvent trois minutes ; coupez dans les postes anciens. Mesurez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) ou calculez le nombre de mots avec le [calculateur de durée de discours](/speaking-coach/fr/tools/speech-length-calculator/). Speaking Coach peut lire votre CV et vous faire présenter votre parcours, avec un recruteur qui vous interrompt sur les transitions.
 
 ## Les questions qu'on se pose
 

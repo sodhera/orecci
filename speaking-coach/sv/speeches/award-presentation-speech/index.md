@@ -93,7 +93,7 @@ Namnet är ögonblicket som allt har byggt upp till. Se till att det blir rätt:
 
 - **Titta på publiken** under uppbyggnaden och på vinnaren när du säger namnet.
 - **Ha priset och namnet redo.** Finns det ett kuvert, öppna det innan du börjar prata, om inte själva öppnandet är en del av ögonblicket.
-- **Öva en gång högt med klocka.** En minut känns lång när du skriver och kort när du säger den.
+- **Öva en gång högt med klocka.** En minut känns lång när du skriver och kort när du säger den. Med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) kan du kolla ditt utkast.
 
 Vill du öva inför någon som lyssnar kan AI-partnern i Speaking Coach spela publiken, och efteråt ser du hur ditt tempo och dina pauser fungerade. Delar du ut flera priser under kvällen och även leder den, läs också om [välkomsttalet](/speaking-coach/sv/speeches/welcome-speech/) och hur du [presenterar en talare](/speaking-coach/sv/speeches/introduction-speech/).
 

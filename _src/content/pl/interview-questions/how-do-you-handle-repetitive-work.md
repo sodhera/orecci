@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pl/interview-questions/what-motivates-you/
   - /speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/pl/interview-questions/are-you-willing-to-work-overtime/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Dlaczego o to pytają
 
@@ -76,7 +77,7 @@ To przykłady ze zmyślonymi szczegółami. Wstaw własne nawyki i prawdziwe usp
 
 Zmieść odpowiedź w około 45 sekundach: jedno szczere zdanie, dwa nawyki, jedno usprawnienie. Potem przećwicz prawdopodobne dopytanie: „A jak Pan pilnuje, żeby nie robić błędów, kiedy jest Pan zmęczony?”. Często pada też pytanie o to, [co Pana motywuje](/speaking-coach/pl/interview-questions/what-motivates-you/), a na magazynie i produkcji o [nadgodziny](/speaking-coach/pl/interview-questions/are-you-willing-to-work-overtime/), więc przygotuj się na cały zestaw.
 
-Odpowiedź możesz nagrać telefonem i sprawdzić, czy mieścisz się w czasie. W aplikacji Speaking Coach możesz dodać ogłoszenie, a rekruter AI zada to pytanie i dopyta o nawyki, o których wspomniałeś, po polsku.
+Odpowiedź możesz nagrać w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdzić, czy mieścisz się w czasie. W aplikacji Speaking Coach możesz dodać ogłoszenie, a rekruter AI zada to pytanie i dopyta o nawyki, o których wspomniałeś, po polsku.
 
 ## Najczęstsze pytania
 

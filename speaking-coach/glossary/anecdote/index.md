@@ -62,7 +62,7 @@ Anecdotes are the most common of the three in speeches, because they fit almost 
 4. **Say the point in one line** right after, so nobody wonders why you told it.
 5. **Keep it true, and say whose it is.** If it happened to a friend, say "A friend told me…". If you change details for privacy, keep the point honest.
 
-Time yours with your phone's stopwatch when you say it out loud.
+The [pace checker](/speaking-coach/tools/pace-checker/) shows how long yours runs when you say it out loud.
 
 ## Questions people ask
 

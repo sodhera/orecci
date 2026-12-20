@@ -62,7 +62,7 @@ Dit zijn verzonnen voorbeelden. Kies een mislukking die jij echt hebt meegemaakt
 
 ## Hardop oefenen
 
-Bij dit antwoord gaan veel mensen zachter of sneller praten, of beginnen ze zich te verontschuldigen. Oefen het hardop tot je het rustig en zakelijk vertelt. Neem jezelf op met je telefoon en luister terug naar je tempo en je stopwoordjes. In Speaking Coach kun je oefenen met een AI-interviewer die doorvraagt, bijvoorbeeld "En wat had jij anders kunnen doen?".
+Bij dit antwoord gaan veel mensen zachter of sneller praten, of beginnen ze zich te verontschuldigen. Oefen het hardop tot je het rustig en zakelijk vertelt. Met de [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo en stopwoordjes. In Speaking Coach kun je oefenen met een AI-interviewer die doorvraagt, bijvoorbeeld "En wat had jij anders kunnen doen?".
 
 ## Veelgestelde vragen
 

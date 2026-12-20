@@ -94,7 +94,7 @@ You will usually be the one who reaches out more at first. That's normal, not ne
 
 ## Practising the awkward part
 
-The hardest moment is usually the switch from chatting to asking, because it feels like a bigger risk than it is. It helps to say your invite out loud a few times before you need it, so the words come easily. You can do that alone, or in the Speaking Coach app, where a partner plays the other person in the "Meet someone new" or "Keep a conversation going" scene and responds to what you actually say.
+The hardest moment is usually the switch from chatting to asking, because it feels like a bigger risk than it is. It helps to say your invite out loud a few times before you need it, so the words come easily. You can do that in the [conversation drill](/speaking-coach/tools/conversation-drill/), or in the Speaking Coach app, where a partner plays the other person in the "Meet someone new" or "Keep a conversation going" scene and responds to what you actually say.
 
 If conversations themselves drain you, the [small talk for introverts](/speaking-coach/small-talk/small-talk-for-introverts/) guide covers how to pace your energy.
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/small-talk/how-to-start-a-conversation/
   - /speaking-coach/it/small-talk/how-to-end-a-conversation/
   - /speaking-coach/it/small-talk/first-day-at-work/
+  - /speaking-coach/it/tools/small-talk-drill/
 ---
 ## Trenta secondi sono pochi
 
@@ -105,7 +106,7 @@ Non usare quei trenta secondi per proporre un'idea o sollevare un problema: mett
 
 ## Allena la frase e l'uscita
 
-Sia l'apertura sia il «Buona giornata» diventano più facili dopo averli detti ad alta voce qualche volta. Chiedi a un amico di dirti qualche apertura a sorpresa e rispondi ad alta voce. In Speaking Coach, che funziona in italiano, puoi descrivere la situazione, per esempio una corsa in ascensore con il responsabile del tuo responsabile, e un partner IA fa la parte di quella persona. Per uscire con eleganza anche da conversazioni più lunghe, leggi [come chiudere una conversazione con garbo](/speaking-coach/it/small-talk/how-to-end-a-conversation/).
+Sia l'apertura sia il «Buona giornata» diventano più facili dopo averli detti ad alta voce qualche volta. L'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/) ti dà delle aperture a cui rispondere ad alta voce. In Speaking Coach, che funziona in italiano, puoi descrivere la situazione, per esempio una corsa in ascensore con il responsabile del tuo responsabile, e un partner IA fa la parte di quella persona. Per uscire con eleganza anche da conversazioni più lunghe, leggi [come chiudere una conversazione con garbo](/speaking-coach/it/small-talk/how-to-end-a-conversation/).
 
 ## Domande frequenti
 

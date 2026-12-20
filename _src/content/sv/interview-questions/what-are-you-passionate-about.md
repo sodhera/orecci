@@ -10,6 +10,7 @@ related:
   - /speaking-coach/sv/interview-questions/what-motivates-you/
   - /speaking-coach/sv/interview-questions/tell-me-about-your-extracurricular-activities/
   - /speaking-coach/sv/interview-questions/how-would-you-describe-yourself/
+  - /speaking-coach/sv/tools/free-speech-review/
 ---
 ## Varför de frågar
 
@@ -72,7 +73,7 @@ Exemplen har påhittade detaljer. Använd ditt eget intresse.
 
 ## Låt engagemanget märkas
 
-Det här är en av få intervjufrågor där det är helt okej att le och prata lite fortare. Många pressar ner rösten på varje svar för att de är nervösa, och då låter det de brinner för lika torrt som en titel. Spela in dig själv när du berättar om ditt intresse för en kompis, och sedan när du säger ditt intervjusvar. Låter det andra plattare, ta tillbaka lite av det första. I Speaking Coach ställer intervjuaren en följdfråga om detaljen du gav, och det är ett bra test på om den håller.
+Det här är en av få intervjufrågor där det är helt okej att le och prata lite fortare. Många pressar ner rösten på varje svar för att de är nervösa, och då låter det de brinner för lika torrt som en titel. Spela in dig själv när du berättar om ditt intresse för en kompis, och sedan när du säger ditt intervjusvar. Låter det andra plattare, ta tillbaka lite av det första. Med [verktyget för gratis talgranskning](/speaking-coach/sv/tools/free-speech-review/) ser du ditt tempo och dina pauser. I Speaking Coach ställer intervjuaren en följdfråga om detaljen du gav, och det är ett bra test på om den håller.
 
 ## Vanliga frågor
 

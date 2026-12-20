@@ -53,7 +53,7 @@ Préparez votre phrase mot pour mot. C'est l'une des rares réponses qu'on peut 
 
 Intégrez la période dans votre récit au bon endroit quand vous présentez votre parcours, sans attendre que le recruteur la remarque. Voyez [comment présenter votre parcours](/speaking-coach/fr/interview-questions/walk-me-through-your-resume/).
 
-Pour vérifier qu'elle sort calmement, sans « euh » ni accélération, enregistrez-vous sur votre téléphone et réécoutez-vous. Dans Speaking Coach, le recruteur IA lit votre CV si vous l'ajoutez, et peut vous poser la question comme le jour J.
+Pour vérifier qu'elle sort calmement, sans « euh » ni accélération, enregistrez-vous dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Dans Speaking Coach, le recruteur IA lit votre CV si vous l'ajoutez, et peut vous poser la question comme le jour J.
 
 ## Les questions qu'on se pose
 

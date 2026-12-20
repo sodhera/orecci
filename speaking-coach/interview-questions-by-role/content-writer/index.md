@@ -54,7 +54,7 @@ Interviewers often pick a sample and ask you to walk through it. Prepare two or 
 - **Two choices you made:** the headline, the structure, an example you chose, something you cut.
 - **The result:** traffic, sign-ups, feedback or what the client did next.
 
-Keep it to about two minutes, roughly 260–300 spoken words, then let them ask. If you can't share results, say what you'd measure.
+Keep it to about two minutes, roughly 260–300 spoken words (the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts it for you), then let them ask. If you can't share results, say what you'd measure.
 
 ## Mistakes to avoid
 

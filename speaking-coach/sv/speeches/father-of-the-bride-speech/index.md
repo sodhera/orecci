@@ -73,7 +73,7 @@ Exemplen är påhittade. Använd dem som startpunkt och fyll i med era egna minn
 
 Många pappor blir rörda, och det är något gästerna minns med värme. Skriv talet i stor stil på papper, och lägg till pauser där du vet att det blir svårt. Läs det högt minst fem gånger hemma, gärna för någon. Första gången du säger din dotters namn högt i talet är den tyngsta, och det är bättre att den gången är i vardagsrummet.
 
-Vill du veta hur lång tid manuset tar, läs det högt och ta tid med mobilen. I Speaking Coach kan du öva talet högt på svenska och få feedback på tempo, utfyllnadsord och pauser, med tips som citerar dina egna formuleringar.
+Vill du veta hur lång tid manuset tar kan du lägga in antalet ord i [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/). I Speaking Coach kan du öva talet högt på svenska och få feedback på tempo, utfyllnadsord och pauser, med tips som citerar dina egna formuleringar.
 
 ## Vanliga frågor
 

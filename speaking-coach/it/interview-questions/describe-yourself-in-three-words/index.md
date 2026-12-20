@@ -74,7 +74,7 @@ Esempi con dettagli inventati.
 
 ## Come allenarti
 
-Scrivi cinque o sei aggettivi possibili e scegli i tre che hanno la prova più forte. Poi di' la risposta ad alta voce: le tre parole devono uscire senza «ehm» in mezzo, perché è lì che si capisce se le hai scelte davvero. Registrati con il telefono e riascoltati: sentirai subito dove esiti. Se il selezionatore poi chiede più dettagli, i tre aggettivi diventano i tuoi [punti di forza](/speaking-coach/it/interview-questions/what-are-your-strengths/). Nell'app Speaking Coach puoi provarla con un selezionatore IA che ti chiede un esempio per ogni parola.
+Scrivi cinque o sei aggettivi possibili e scegli i tre che hanno la prova più forte. Poi di' la risposta ad alta voce: le tre parole devono uscire senza «ehm» in mezzo, perché è lì che si capisce se le hai scelte davvero. Il [contatore di intercalari](/speaking-coach/it/tools/filler-word-counter/) ti mostra dove esiti. Se il selezionatore poi chiede più dettagli, i tre aggettivi diventano i tuoi [punti di forza](/speaking-coach/it/interview-questions/what-are-your-strengths/). Nell'app Speaking Coach puoi provarla con un selezionatore IA che ti chiede un esempio per ogni parola.
 
 ## Domande frequenti
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/small-talk/how-to-start-a-conversation/
   - /speaking-coach/es/small-talk/small-talk-topics/
   - /speaking-coach/es/small-talk/first-date-conversation/
+  - /speaking-coach/es/tools/conversation-drill/
 ---
 ## Por qué se mueren las conversaciones
 
@@ -97,7 +98,7 @@ Responder con un detalle también cuenta: si te preguntan «¿Qué tal el finde?
 
 ## Practícalo antes de necesitarlo
 
-Estas técnicas se aprenden hablando, no leyendo. En la app Speaking Coach puedes practicar con un compañero de IA que responde corto y te obliga a tirar del hilo; después ves tus pausas largas y consejos que citan lo que dijiste.
+Estas técnicas se aprenden hablando, no leyendo. El [ejercicio de conversación](/speaking-coach/es/tools/conversation-drill/) te da frases a las que responder en voz alta para practicar el seguimiento. En la app Speaking Coach puedes practicar con un compañero de IA que responde corto y te obliga a tirar del hilo; después ves tus pausas largas y consejos que citan lo que dijiste.
 
 Si lo que te cuesta es empezar, lee [cómo empezar una conversación](/speaking-coach/es/small-talk/how-to-start-a-conversation/), y para los temas que funcionan según el sitio, [temas para charla casual](/speaking-coach/es/small-talk/small-talk-topics/).
 

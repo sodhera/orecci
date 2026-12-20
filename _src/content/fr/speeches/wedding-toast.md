@@ -10,6 +10,8 @@ practice_prompt: "Écoute le toast d'une minute que je vais faire au mariage de 
 related:
   - /speaking-coach/fr/speeches/best-man-speech/
   - /speaking-coach/fr/speeches/maid-of-honor-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
+  - /speaking-coach/fr/tools/filler-word-counter/
 ---
 ## Votre place dans le programme
 
@@ -26,7 +28,7 @@ Votre force, c'est la brièveté. Après trois discours de cinq minutes, un invi
 | 3. Le vœu | Relier ce détail au couple | « Hugo, tu as épousé quelqu'un qui pense aux autres avant d'y penser elle-même. Prends soin d'elle comme elle prend soin de nous. » |
 | 4. Le toast | Verres levés, prénoms | « Je vous propose de lever vos verres : à Inès et Hugo ! » |
 
-Ces quatre phrases font déjà 30 secondes. Développez la deuxième en petite scène et vous arrivez à 1 minute 30, ce qui suffit. Pour vérifier, lisez votre texte à voix haute avec le chronomètre de votre téléphone.
+Ces quatre phrases font déjà 30 secondes. Développez la deuxième en petite scène et vous arrivez à 1 minute 30, ce qui suffit. Pour vérifier, entrez votre nombre de mots dans le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/).
 
 ## Exemples selon votre lien avec les mariés
 
@@ -69,7 +71,7 @@ Au vin d'honneur ou en fin de repas, il arrive qu'on vous dise : « Allez, un pe
 
 - **Apprenez la première et la dernière phrase par cœur.** Pour le reste, une petite fiche suffit.
 - **Levez-vous**, attendez que la salle se taise, et souriez avant de parler.
-- **Visez la lenteur.** Une minute trente, c'est court ; la tentation est de la dire en quarante secondes. Enregistrez une répétition sur votre téléphone et comptez vos tics de langage : les « du coup » et les « voilà » s'invitent surtout au début et à la fin.
+- **Visez la lenteur.** Une minute trente, c'est court ; la tentation est de la dire en quarante secondes. Comptez vos tics de langage pendant une répétition avec le [compteur de mots de remplissage](/speaking-coach/fr/tools/filler-word-counter/) : les « du coup » et les « voilà » s'invitent surtout au début et à la fin.
 - **Regardez les mariés pour le vœu,** puis la salle pour le toast.
 
 Pour une répétition avec quelqu'un en face, Speaking Coach peut jouer votre public dans l'app et vous montrer ensuite votre débit et vos longs silences.

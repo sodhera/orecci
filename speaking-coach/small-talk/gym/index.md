@@ -94,7 +94,7 @@ More in [how to end a conversation politely](/speaking-coach/small-talk/how-to-e
 
 ## Practise the line first
 
-Saying "Mind if I work in?" out loud feels awkward the first time and normal by the third. Say it a few times on the way there, or record it on your phone and listen back. You can also describe the situation to Speaking Coach and practise with an AI partner who plays the regular on the next bench.
+Saying "Mind if I work in?" out loud feels awkward the first time and normal by the third. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. You can also describe the situation to Speaking Coach and practise with an AI partner who plays the regular on the next bench.
 
 ## Questions people ask
 

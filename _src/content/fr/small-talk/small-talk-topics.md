@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/fr/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/fr/small-talk/meeting-your-partners-parents/
+  - /speaking-coach/fr/tools/small-talk-drill/
 ---
 ## Les sujets sûrs, selon le contexte
 
@@ -90,7 +91,7 @@ Elles laissent l'autre choisir ce qu'il partage.
 
 ## S'entraîner
 
-Avoir les sujets ne suffit pas : il faut aussi les dire avec naturel, sans hésiter. Dites-les à voix haute en vous enregistrant sur votre téléphone, puis réécoutez vos silences et vos mots de remplissage. Dans l'app Speaking Coach, un partenaire IA joue votre collègue ou un inconnu et répond à ce que vous dites, puis vous montre une chose à changer.
+Avoir les sujets ne suffit pas : il faut aussi les dire avec naturel, sans hésiter. L'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance des phrases d'inconnus et vous montre vos silences et vos mots de remplissage. Dans l'app Speaking Coach, un partenaire IA joue votre collègue ou un inconnu et répond à ce que vous dites, puis vous montre une chose à changer.
 
 ## Les questions qu'on se pose
 

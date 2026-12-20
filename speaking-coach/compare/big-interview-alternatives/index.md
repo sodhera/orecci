@@ -17,7 +17,7 @@ What it's not built around is a conversation. You answer a question; you don't g
 | You want | Try | Cost as of October 2026 | Trade-off |
 | --- | --- | --- | --- |
 | An interviewer who reacts and follows up, free | Huru | Free for job seekers, per its site | Web and iOS; no Android app listed |
-| A voice partner that knows your CV and follows up | Speaking Coach | Subscription | No video or body-language feedback |
+| A voice partner that knows your CV and follows up | Speaking Coach | Subscription; free limited review in ChatGPT | No video or body-language feedback |
 | Free practice with a real person | Aced peer mock interviews | Free monthly credits | Mostly tech, product and finance roles |
 | Expert human feedback for tech roles | interviewing.io | From $179 per interview | Expensive across many sessions |
 | Roleplay plus presentation practice | Yoodli | 5 free sessions; paid plans billed annually | Individual product is web based |

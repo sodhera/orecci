@@ -75,7 +75,7 @@ Ejemplos inventados para mostrar la estructura y la duración. Usa tus propios d
 3. **Elige los dos rasgos** que estén en las dos listas.
 4. **Busca el ejemplo** con una cifra o un resultado visible.
 5. **Escribe tu frase de adaptación.**
-6. **Dila en voz alta y cronométrala.** Si pasa de un minuto, recorta el ejemplo. Si te grabas y te escuchas, notarás si vas demasiado deprisa por los nervios.
+6. **Dila en voz alta y cronométrala.** Si pasa de un minuto, recorta el ejemplo. El [medidor de ritmo](/speaking-coach/es/tools/pace-checker/) te dice si vas demasiado deprisa por los nervios.
 
 Una vez la tengas, prepárate para la repregunta típica: «¿Y cómo [priorizas cuando todo es urgente](/speaking-coach/es/interview-questions/how-do-you-prioritize-your-work/)?». Suelen ir juntas.
 

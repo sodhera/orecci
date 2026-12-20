@@ -70,7 +70,7 @@ Estas palabras no son malas, pero se dicen tanto que ya no comunican nada si van
 2. Para cada una, busca un ejemplo real de los últimos dos o tres años.
 3. Quédate con las dos que tengan la mejor prueba.
 4. Dila en voz alta y cronométrate. Si una fortaleza te lleva más de 30 segundos, recorta el contexto.
-5. Grábate con el móvil y, al escucharte, revisa las muletillas al arrancar.
+5. Grábate y revisa las muletillas al arrancar con el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/).
 
 Esta respuesta casi siempre va de la mano de [la pregunta por tu mayor debilidad](/speaking-coach/es/interview-questions/what-is-your-greatest-weakness/). Si te piden solo palabras sueltas, mira cómo [describirte en tres palabras](/speaking-coach/es/interview-questions/describe-yourself-in-three-words/).
 

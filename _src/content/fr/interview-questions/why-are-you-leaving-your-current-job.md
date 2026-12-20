@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/fr/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce qui se joue
 
@@ -75,7 +76,7 @@ Exemples inventés pour montrer la structure.
 
 1. Écrivez toutes vos raisons de partir, même les moins avouables.
 2. Gardez celle qui se résout dans le nouveau poste.
-3. Écrivez les trois phrases, dites-les à voix haute et chronométrez-vous avec votre téléphone.
+3. Écrivez les trois phrases, dites-les à voix haute et chronométrez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/).
 4. Écoutez votre ton : sur cette question, l'agacement passe dans la voix même quand les mots sont neutres. Speaking Coach vous montre après chaque séance votre débit et vos hésitations, et cite une phrase à reformuler.
 
 Si vous avez déjà quitté votre poste, la question est différente : voyez [pourquoi avez-vous quitté votre dernier emploi](/speaking-coach/fr/interview-questions/why-did-you-leave-your-last-job/).

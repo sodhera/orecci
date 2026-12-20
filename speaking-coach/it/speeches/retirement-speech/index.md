@@ -76,7 +76,7 @@ Una o due frasi, leggere. Nessuno vuole un piano dettagliato, ma tutti vogliono 
 
 1. **Scrivi prima la storia**, poi il resto.
 2. **Leggi tutto ad alta voce con il cronometro.** Dopo tanti anni ti emozionerai più di quanto pensi, e con le pause il discorso si allunga: scrivi per 3 minuti se te ne hanno dati 4.
-3. **Controlla il ritmo.** Quando siamo emozionati acceleriamo o rallentiamo troppo; registrati con il telefono e riascoltati per capire dove sei.
+3. **Controlla il ritmo.** Quando siamo emozionati acceleriamo o rallentiamo troppo; il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/) ti dice dove sei.
 4. **Tieni un cartoncino** con le prime parole di ogni parte e i nomi da ringraziare. Dimenticare un nome per l'emozione è la cosa che si teme di più, e un foglietto la risolve.
 
 Se vuoi provarlo con qualcuno che ti ascolta e ti dice cosa tenere, Speaking Coach funziona in italiano: dopo la prova vedi la tua velocità, le pause lunghe e un consiglio che cita una tua frase.

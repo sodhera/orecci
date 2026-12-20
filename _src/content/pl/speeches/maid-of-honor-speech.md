@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/speeches/best-man-speech/
   - /speaking-coach/pl/speeches/wedding-toast/
   - /speaking-coach/pl/speeches/father-of-the-bride-speech/
+  - /speaking-coach/pl/tools/pace-checker/
 ---
 ## Zacznij od jednej myśli, nie od listy zalet
 
@@ -34,7 +35,7 @@ Zamiast tego wybierz **jedną cechę** i znajdź **jedno wspomnienie**, które j
 | 4. Do obojga | Życzenie, które pasuje właśnie do nich | 20–30 s |
 | 5. Toast | Prośba o wstanie i jedno zdanie | 10 s |
 
-Wychodzi około trzech minut, czyli mniej więcej 350 słów. Jeśli mówisz szybko z nerwów, nagraj się telefonem, posłuchaj swojego tempa i dopisz w tekście „PAUZA” po każdej puencie.
+Wychodzi około trzech minut, czyli mniej więcej 350 słów. Jeśli mówisz szybko z nerwów, sprawdź swoje tempo w [pomiarze tempa mówienia](/speaking-coach/pl/tools/pace-checker/) i dopisz w tekście „PAUZA” po każdej puencie.
 
 ## Przykładowa przemowa świadkowej
 

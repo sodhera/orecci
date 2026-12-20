@@ -82,7 +82,7 @@ Un silenzio di qualche secondo è normale, soprattutto mentre arriva il camerier
 
 ## Come prepararti senza sembrare preparato
 
-Non serve un copione. Serve avere tre cose in tasca: due storie brevi su di te (un viaggio, una cosa buffa successa al lavoro) e tre domande aperte. Dille ad alta voce prima di uscire, anche in macchina: sentire come suonano ti fa trovare le parole più in fretta. Se ti registri con il telefono e ti riascolti, senti se le tue risposte lasciano un aggancio.
+Non serve un copione. Serve avere tre cose in tasca: due storie brevi su di te (un viaggio, una cosa buffa successa al lavoro) e tre domande aperte. Dille ad alta voce prima di uscire, anche in macchina: sentire come suonano ti fa trovare le parole più in fretta. Il [drill di conversazione](/speaking-coach/it/tools/conversation-drill/) ti fa rispondere ad alta voce e ti mostra se le tue risposte lasciano un aggancio.
 
 Speaking Coach ha una scena per il primo appuntamento e funziona in italiano: un partner IA fa la persona che incontri, reagisce a quello che dici e alla fine ti mostra un momento della conversazione e come avresti potuto rilanciare.
 

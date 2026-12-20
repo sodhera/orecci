@@ -62,7 +62,7 @@ A made-up example. A slash (/) marks a pause and capitals mark a stressed word.
 5. **Slow down for the key line** and let your voice fall at the end of it.
 6. **Record a two-minute story** and listen for stalls, rushing or a repeating pattern.
 
-See [how to use pauses](/speaking-coach/guides/how-to-use-pauses/) for the pause side in detail. To check the speed side, record one minute and count the words you said: that's your pace in words per minute.
+See [how to use pauses](/speaking-coach/guides/how-to-use-pauses/) for the pause side in detail. The [pace checker](/speaking-coach/tools/pace-checker/) measures the speed side in words per minute.
 
 ## Questions people ask
 

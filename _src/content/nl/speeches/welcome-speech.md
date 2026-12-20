@@ -9,6 +9,8 @@ practice_prompt: "Speel het publiek op ons jaarlijkse partnercongres. Ik houd ee
 related:
   - /speaking-coach/nl/speeches/closing-remarks/
   - /speaking-coach/nl/speeches/introduction-speech/
+  - /speaking-coach/nl/tools/pace-checker/
+  - /speaking-coach/nl/tools/speech-length-calculator/
 ---
 ## Wat een welkomstwoord moet doen
 
@@ -24,7 +26,7 @@ De eerste minuten van een evenement bepalen de sfeer. Mensen zoeken nog een plek
 | 4. Praktische zaken | Wifi, pauzes, nooduitgangen, wijzigingen in het programma, hoe je vragen stelt | 30 seconden |
 | 5. Overdracht | Kondig de eerste spreker of het eerste onderdeel aan | 15 tot 30 seconden |
 
-Samen ongeveer twee tot drie minuten, zo'n 250 tot 400 woorden. Bij een korte vergadering maak je van deel 2, 3 en 4 elk één zin, en ben je binnen een minuut klaar. Lees je tekst hardop voor en meet de tijd, dan weet je hoe lang hij duurt.
+Samen ongeveer twee tot drie minuten, zo'n 250 tot 400 woorden. Bij een korte vergadering maak je van deel 2, 3 en 4 elk één zin, en ben je binnen een minuut klaar. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) reken je je tekst om naar minuten.
 
 ## De eerste zin: ‘Dames en heren’ of ‘Goedemorgen allemaal’?
 
@@ -82,7 +84,7 @@ Dit zijn verzonnen voorbeelden. Vervang de namen, aantallen en details door die 
 4. **Lees de praktische zaken voor.** Je hoeft zaalnummers en tijden niet uit je hoofd te kennen; kijk gerust op je kaartje.
 5. **Vertraag bij de naam van de eerste spreker.** Dat is de zin die iedereen goed moet verstaan. Meer daarover lees je bij [een spreker aankondigen](/speaking-coach/nl/speeches/introduction-speech/).
 
-Zenuwen maken de meeste sprekers in de eerste minuut sneller dan ze denken. Neem jezelf op met je telefoon en luister of je te snel gaat. In Speaking Coach houd je je welkomstwoord voor een AI-publiek dat luistert, en zie je daarna je tempo en je stopwoordjes.
+Zenuwen maken de meeste sprekers in de eerste minuut sneller dan ze denken. Met de [tempometer](/speaking-coach/nl/tools/pace-checker/) zie je hoeveel woorden per minuut je spreekt. In Speaking Coach houd je je welkomstwoord voor een AI-publiek dat luistert, en zie je daarna je tempo en je stopwoordjes.
 
 ## Fouten die je beter kunt vermijden
 

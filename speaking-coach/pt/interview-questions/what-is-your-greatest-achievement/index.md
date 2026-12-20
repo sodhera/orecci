@@ -79,7 +79,7 @@ O critério é o mesmo: você agiu e algo mudou por causa disso.
 
 ## Como treinar
 
-Conte sua conquista em voz alta e cronometre. Dois minutos é o teto. Depois responda às duas perguntas que quase sempre vêm: "como você mediu isso?" e "o que você faria diferente?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre o que você contou, e depois você pode refazer só aquele trecho por 90 segundos para ver o que mudou. Para medir sua fala sozinho, grave no celular e ouça.
+Conte sua conquista em voz alta e cronometre. Dois minutos é o teto. Depois responda às duas perguntas que quase sempre vêm: "como você mediu isso?" e "o que você faria diferente?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre o que você contou, e depois você pode refazer só aquele trecho por 90 segundos para ver o que mudou. Para medir sua fala sozinho, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

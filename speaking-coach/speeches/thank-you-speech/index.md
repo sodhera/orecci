@@ -76,7 +76,7 @@ These are made-up examples. Swap in real details; the details are what make it w
 - **Cut the adjectives.** "Incredible", "amazing", "tireless": the detail already shows it.
 - **Stop when you're done.** Don't add a second round of general thanks at the end.
 
-Say it out loud twice before the event. You'll hear which lines sound natural and which sound read. Our guide to [speaking with confidence](/speaking-coach/guides/how-to-speak-with-confidence/) has tips for sounding relaxed in front of a group. If you're unsure whether you sound stiff, record yourself on your phone and listen back once.
+Say it out loud twice before the event. You'll hear which lines sound natural and which sound read. Our guide to [speaking with confidence](/speaking-coach/guides/how-to-speak-with-confidence/) has tips for sounding relaxed in front of a group. If you're unsure whether you sound stiff, the [free speech review](/speaking-coach/tools/free-speech-review/) shows your pace and filler words, and the free [Speaking Coach app in ChatGPT](/speaking-coach/chatgpt/) reviews a recording with feedback that quotes your own words.
 
 ## Mistakes to avoid
 

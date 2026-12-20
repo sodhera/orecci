@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pt/speeches/closing-remarks/
   - /speaking-coach/pt/speeches/introduction-speech/
   - /speaking-coach/pt/speeches/graduation-speech/
+  - /speaking-coach/pt/tools/pace-checker/
 ---
 ## O que o discurso de boas-vindas precisa fazer
 
@@ -79,7 +80,7 @@ Se você for justamente quem fala em nome da turma, veja o guia de [discurso de 
 2. **Saiba as duas primeiras frases de cor.** O nervosismo chega ao pico nos primeiros segundos; com o começo decorado, o resto flui.
 3. **Fale para a última fileira.** Sala grande engole voz. Projetar a voz importa mais do que uma frase espirituosa.
 4. **Leia os avisos, não decore.** Não tem problema olhar um cartão para números de sala e horários.
-5. **Diminua o ritmo no nome de quem você chama.** É a frase que todo mundo precisa ouvir bem. Se tende a acelerar quando está nervoso, grave um ensaio no celular e ouça essa parte.
+5. **Diminua o ritmo no nome de quem você chama.** É a frase que todo mundo precisa ouvir bem. Se tende a acelerar quando está nervoso, meça seu ritmo no [medidor de velocidade da fala](/speaking-coach/pt/tools/pace-checker/).
 
 ## Erros que esfriam a plateia
 

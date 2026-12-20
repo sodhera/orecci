@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/sv/interview-questions/what-are-your-strengths/
   - /speaking-coach/sv/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad rekryteraren vill höra
 
@@ -71,7 +72,7 @@ Påhittade exempel som visar strukturen.
 
 ## Öva berättelsen
 
-En prestation låter ofta bättre när du har berättat den några gånger. Du hittar rätt detaljer och rätt längd. Spela in dig med mobilen, ta tid och lyssna efter om du tonar ner med ”det var väl inget märkvärdigt”. I Speaking Coach kan du lägga till ditt CV, så frågar intervjuaren om dina verkliga projekt och följer upp med frågor om din egen roll.
+En prestation låter ofta bättre när du har berättat den några gånger. Du hittar rätt detaljer och rätt längd. Ta tid med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter om du tonar ner med ”det var väl inget märkvärdigt”. I Speaking Coach kan du lägga till ditt CV, så frågar intervjuaren om dina verkliga projekt och följer upp med frågor om din egen roll.
 
 ## Vanliga frågor
 

@@ -51,7 +51,7 @@ Most service roles include on-call rotation. Be clear about what you can do.
 - Talking about sales targets more than customer needs.
 - Saying you'd rather not do on-call when the job ad mentions it.
 
-Talk through a no-heat and a no-cool call out loud before the interview, and keep each under two minutes. Record them on your phone and listen for rushing and long pauses. Speaking Coach can play the service manager and ask "what if the flame sensor's fine?" so you practise the next step.
+Talk through a no-heat and a no-cool call out loud before the interview, and keep each under two minutes. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and pauses. Speaking Coach can play the service manager and ask "what if the flame sensor's fine?" so you practise the next step.
 
 ## Questions people ask
 

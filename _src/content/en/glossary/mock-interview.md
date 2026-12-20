@@ -9,6 +9,7 @@ practice_heading: "Run a mock interview now"
 practice_prompt: "Run a 15-minute mock interview for the job I'm applying to, with realistic follow-up questions."
 related:
   - /speaking-coach/best/best-mock-interview-apps/
+  - /speaking-coach/tools/interview-answer-review/
   - /speaking-coach/interview-questions/tell-me-about-yourself/
   - /speaking-coach/glossary/behavioral-interview/
   - /speaking-coach/best/best-free-interview-practice-tools/
@@ -76,7 +77,7 @@ Your interviewer should add a follow-up to each, such as "How did you measure th
 | Paid interview coach | Tailored, expert feedback | Cost |
 | AI practice partner | Any time, as often as you like | Not a human hiring manager |
 
-Speaking Coach is one AI option: you add your CV and the job post, the interviewer asks about your real experience and follows up on what you said, and afterwards you see your pace, filler words and tips that quote your own words. On your own, you can record your answers on your phone and listen back for pace, filler words and long pauses. Other options are compared in [best mock interview apps](/speaking-coach/best/best-mock-interview-apps/).
+Speaking Coach is one AI option: you add your CV and the job post, the interviewer asks about your real experience and follows up on what you said, and afterwards you see your pace, filler words and tips that quote your own words. For a free first run, the [mock interview practice tool](/speaking-coach/tools/interview-answer-review/) shows your pace, filler words and long pauses in your browser. Other options are compared in [best mock interview apps](/speaking-coach/best/best-mock-interview-apps/).
 
 ## Common mistakes
 

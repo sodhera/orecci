@@ -63,7 +63,7 @@ Dit zijn voorbeeldzinnen; vul je eigen bedragen in.
 | Je excuseren voor je bedrag | Klinkt alsof je het zelf te veel vindt | Rustig zeggen en stoppen met praten |
 | Alleen naar het brutosalaris kijken | Je mist pensioen, reiskosten en verlof | Vraag naar het totale pakket |
 
-Het lastigste is vaak de stilte na je bedrag. Oefen de zin hardop tot je hem rustig kunt uitspreken zonder "eh" of een excuus erachteraan. Neem jezelf op met je telefoon, dan hoor je hoe zeker je klinkt.
+Het lastigste is vaak de stilte na je bedrag. Oefen de zin hardop tot je hem rustig kunt uitspreken zonder "eh" of een excuus erachteraan. Met de [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) hoor en zie je hoe zeker je klinkt.
 
 ## Veelgestelde vragen
 

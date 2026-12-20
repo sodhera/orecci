@@ -61,7 +61,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-Den här frågan kan väcka känslor om kritiken var jobbig. Öva tills du kan berätta lugnt. Spela in dig med mobilen och lyssna efter om du låter lugn. Speaking Coach ger dig själv återkoppling efter varje övning: vad du kan behålla och tips som citerar något du faktiskt sa. Det är ett bra sätt att vänja sig vid att få kritik och göra något med den.
+Den här frågan kan väcka känslor om kritiken var jobbig. Öva tills du kan berätta lugnt. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). Speaking Coach ger dig själv återkoppling efter varje övning: vad du kan behålla och tips som citerar något du faktiskt sa. Det är ett bra sätt att vänja sig vid att få kritik och göra något med den.
 
 ## Vanliga frågor
 

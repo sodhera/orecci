@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/de/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Warum nach Lücken gefragt wird
 
@@ -70,7 +71,7 @@ Die folgenden Antworten sind ausgedachte Beispiele.
 
 Typische Nachfragen sind „Und warum hat es so lange gedauert?“ oder „Sind Sie denn wieder voll einsatzfähig?“ Für beides gilt: ein ruhiger Satz, dann zurück zur Stelle. „Ich habe gezielt gesucht, und ja, ich bin voll einsatzfähig. Was mich an Ihrer Stelle besonders interessiert …“
 
-Gerade diese Antwort klingt im Kopf souverän und wird beim Sprechen oft holprig, mit vielen „also“ und „sozusagen“. Sprich sie mehrmals laut, bis sie ruhig klingt, und hör sie dir als Handyaufnahme an. In der Speaking-Coach-App liest ein KI-Interviewer auf Wunsch deinen Lebenslauf und fragt auf Deutsch nach genau den Stellen, die auffallen. Wenn die Lücke durch einen Jobverlust entstand, lies auch [Warum haben Sie Ihre letzte Stelle verlassen?](/speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/).
+Gerade diese Antwort klingt im Kopf souverän und wird beim Sprechen oft holprig, mit vielen „also“ und „sozusagen“. Sprich sie mehrmals laut, bis sie ruhig klingt, und prüf sie mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). In der Speaking-Coach-App liest ein KI-Interviewer auf Wunsch deinen Lebenslauf und fragt auf Deutsch nach genau den Stellen, die auffallen. Wenn die Lücke durch einen Jobverlust entstand, lies auch [Warum haben Sie Ihre letzte Stelle verlassen?](/speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/).
 
 ## Häufige Fragen
 

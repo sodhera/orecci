@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/fr/small-talk/party-where-you-know-no-one/
   - /speaking-coach/fr/small-talk/small-talk-topics/
+  - /speaking-coach/fr/tools/small-talk-drill/
 ---
 ## Visez une phrase, pas une conversation
 
@@ -84,7 +85,7 @@ Tout le reste, une remarque légère, un sourire, une question pratique, est par
 
 Si l'autre répond avec plaisir, utilisez le relais simple : un détail sur vous, puis une question. Voyez les phrases et la méthode de [comment engager la conversation](/speaking-coach/fr/small-talk/how-to-start-a-conversation/). Et si l'échange s'étire et que vous devez partir, une phrase suffit : « Bon, mon tram arrive. Bonne journée ! »
 
-Pour vous entraîner à répondre du tac au tac, demandez à un ami de vous lancer des phrases d'inconnus et répondez à voix haute. Dans l'app Speaking Coach, un partenaire IA joue un inconnu qui vous dit bonjour, et vous devez faire vivre l'échange.
+Pour vous entraîner à répondre du tac au tac, l'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance des phrases d'inconnus auxquelles répondre à voix haute. Dans l'app Speaking Coach, un partenaire IA joue un inconnu qui vous dit bonjour, et vous devez faire vivre l'échange.
 
 ## Les questions qu'on se pose
 

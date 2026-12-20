@@ -65,7 +65,7 @@ Cette dernière erreur est fréquente, et facile à tester : racontez votre hist
 
 ## Entraînez-vous à voix haute
 
-Cette question récompense ceux qui font ce qu'elle demande : si votre réponse est claire, elle prouve la compétence deux fois. Dites-la à voix haute et repérez le jargon que vous n'aviez pas remarqué à l'écrit. Enregistrez-vous sur votre téléphone : à la réécoute, le jargon saute aux oreilles. Dans Speaking Coach, vous pouvez décrire la situation et le partenaire IA joue un non-spécialiste qui rebondit sur ce que vous dites : un bon entraînement pour l'entretien, et pour les vraies explications que vous donnez au travail.
+Cette question récompense ceux qui font ce qu'elle demande : si votre réponse est claire, elle prouve la compétence deux fois. Dites-la à voix haute et repérez le jargon que vous n'aviez pas remarqué à l'écrit. Vous pouvez vous enregistrer avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Dans Speaking Coach, vous pouvez décrire la situation et le partenaire IA joue un non-spécialiste qui rebondit sur ce que vous dites : un bon entraînement pour l'entretien, et pour les vraies explications que vous donnez au travail.
 
 ## Les questions qu'on se pose
 

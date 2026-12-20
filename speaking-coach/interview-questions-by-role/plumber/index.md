@@ -59,7 +59,7 @@ If a customer says your price is too high, don't argue or drop the price on the 
 - Saying you'd start extra work without telling the customer the cost.
 - Agreeing you'd do work that's not to code because the customer asked.
 
-Explaining a quote out loud is a skill. Say one out loud a few times and record it; listening back shows where you hesitate. Speaking Coach can play a homeowner who pushes back on the price, so you can practise staying calm.
+Explaining a quote out loud is a skill. Say one out loud a few times and see how it sounds; the [filler word counter](/speaking-coach/tools/filler-word-counter/) shows where you hesitate. Speaking Coach can play a homeowner who pushes back on the price, so you can practise staying calm.
 
 ## Questions people ask
 

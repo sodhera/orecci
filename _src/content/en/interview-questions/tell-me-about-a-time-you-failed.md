@@ -88,7 +88,7 @@ Made-up examples to show the structure. Use your own real failure.
 
 ## How to practise it
 
-This is an answer where your voice can give you away: people drop their volume, rush the failure and hurry to the lesson. Practise saying the failure sentence slowly and clearly. Then make sure the "what you changed" part is the longest. Speaking Coach has an "Explain a mistake" scene where the other side reacts to how you own it. A recording on your phone shows if you're speeding up.
+This is an answer where your voice can give you away: people drop their volume, rush the failure and hurry to the lesson. Practise saying the failure sentence slowly and clearly. Then make sure the "what you changed" part is the longest. Speaking Coach has an "Explain a mistake" scene where the other side reacts to how you own it, and the free [interview answer review](/speaking-coach/tools/interview-answer-review/) shows if you're speeding up.
 
 ## Questions people ask
 

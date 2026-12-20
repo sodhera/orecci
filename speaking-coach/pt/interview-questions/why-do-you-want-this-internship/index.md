@@ -76,7 +76,7 @@ Quinze minutos de pesquisa transformam uma resposta genérica numa resposta espe
 
 ## Fale, não só escreva
 
-Resposta de estágio costuma sair atropelada, porque o estudante tenta caber tudo num fôlego só. Fale a sua em voz alta e cronometre; se passar de um minuto, corte o histórico. Se a próxima pergunta for sobre o que você faz fora da sala de aula, veja [como falar das suas atividades extracurriculares](/speaking-coach/pt/interview-questions/tell-me-about-your-extracurricular-activities/). No Speaking Coach, um entrevistador de IA faz uma entrevista curta para o seu estágio, pergunta sobre o que você disse que pode fazer pela equipe e, no fim, mostra seu ritmo, para você saber se correu. Para um teste rápido sozinho, grave no celular e ouça.
+Resposta de estágio costuma sair atropelada, porque o estudante tenta caber tudo num fôlego só. Fale a sua em voz alta e cronometre; se passar de um minuto, corte o histórico. Se a próxima pergunta for sobre o que você faz fora da sala de aula, veja [como falar das suas atividades extracurriculares](/speaking-coach/pt/interview-questions/tell-me-about-your-extracurricular-activities/). No Speaking Coach, um entrevistador de IA faz uma entrevista curta para o seu estágio, pergunta sobre o que você disse que pode fazer pela equipe e, no fim, mostra seu ritmo, para você saber se correu. Para um teste rápido sozinho, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

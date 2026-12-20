@@ -52,7 +52,7 @@ Fast speech blurs words together. You don't have to speak slowly, just in clear 
 
 1. Take a paragraph and add a slash where you'd naturally breathe: "When I joined the team / we had no process for returns / so I built one."
 2. Read it, pausing briefly at every slash.
-3. Time yourself. Conversational English is commonly around 120–160 words per minute. If you're well above that and people struggle, aim for the lower end. To measure, record one minute on your phone and count the words.
+3. Time yourself. Conversational English is commonly around 120–160 words per minute. If you're well above that and people struggle, aim for the lower end. The [pace checker](/speaking-coach/tools/pace-checker/) measures it for you.
 
 The full method is in [how to slow down when speaking](/speaking-coach/guides/how-to-slow-down-when-speaking/).
 

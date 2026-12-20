@@ -26,7 +26,7 @@ Potem imię i nazwisko, na końcu, powoli i wyraźnie, a za nimi brawa, które z
 | Obietnica | Co słuchacze dostaną w najbliższych trzydziestu minutach | 5–10 s |
 | Imię, nazwisko i funkcja | „Proszę Państwa, …” | 5 s |
 
-Razem 45–60 sekund, czyli mniej więcej 90–120 słów. Jeśli piszesz pod konkretny czas, przeczytaj tekst na głos ze stoperem w telefonie.
+Razem 45–60 sekund, czyli mniej więcej 90–120 słów. Jeśli piszesz pod konkretny czas, pomoże [kalkulator długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 ## Dlaczego nazwisko na końcu
 

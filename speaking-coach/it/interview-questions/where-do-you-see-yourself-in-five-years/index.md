@@ -58,7 +58,7 @@ Succede, soprattutto al primo lavoro. Non serve inventare un piano. Basta dare u
 
 ## Come allenarti
 
-Questa risposta si sbaglia soprattutto nel tono: chi improvvisa tende a ridere, a dire «boh» o a riempire con «diciamo che…». Dilla ad alta voce due o tre volte, registrati con il telefono e riascolta i primi secondi contando gli intercalari. Collega la risposta a [cosa ti motiva](/speaking-coach/it/interview-questions/what-motivates-you/): le due domande arrivano spesso vicine e devono raccontare la stessa storia. Con l'app Speaking Coach puoi provarla con un selezionatore IA che, se dici «crescere», ti chiede «In che senso, concretamente?».
+Questa risposta si sbaglia soprattutto nel tono: chi improvvisa tende a ridere, a dire «boh» o a riempire con «diciamo che…». Dilla ad alta voce due o tre volte e controlla i primi secondi con il [contatore di intercalari](/speaking-coach/it/tools/filler-word-counter/). Collega la risposta a [cosa ti motiva](/speaking-coach/it/interview-questions/what-motivates-you/): le due domande arrivano spesso vicine e devono raccontare la stessa storia. Con l'app Speaking Coach puoi provarla con un selezionatore IA che, se dici «crescere», ti chiede «In che senso, concretamente?».
 
 ## Domande frequenti
 

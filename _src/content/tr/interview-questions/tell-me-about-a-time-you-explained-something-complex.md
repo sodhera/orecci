@@ -10,6 +10,7 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Bu soru aslında neyi ölçüyor
 
@@ -74,7 +75,7 @@ Son hata çok sık görülür ve test etmeye değer: hikâyeni kendi alanının 
 
 ## Sesli çalış
 
-Bu soru, istediği şeyi yapanı ödüllendirir: cevabın netse beceriyi iki kez kanıtlamış olursun. Hikâyeni sesli söyle ve fark etmediğin terimleri yakala. Kendini telefonuna kaydet, dinlerken söylediklerini yazıya dök; yazıya dökülmüş hâlde jargon hemen göze batar.
+Bu soru, istediği şeyi yapanı ödüllendirir: cevabın netse beceriyi iki kez kanıtlamış olursun. Hikâyeni sesli söyle ve fark etmediğin terimleri yakala. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip dökümü okuyabilirsin; yazıya dökülmüş hâlde jargon hemen göze batar.
 
 Speaking Coach'ta yapay zekâ partner, sen onu kaybettiğinde sözünü kesen, alanın dışından bir dinleyiciyi oynayabilir. Bu hem mülakattaki hikâye hem de işte yaptığın gerçek açıklamalar için iyi bir alıştırma. Hikâyen bir ekip projesinden geliyorsa [ekip çalışmasına bir örnek verir misiniz](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/) rehberine de bak; aynı hikâye iki soruda da işine yarayabilir.
 

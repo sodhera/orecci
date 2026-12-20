@@ -84,7 +84,7 @@ Verzonnen voorbeelden van de opbouw. Gebruik je eigen situatie.
 4. Zoek een getal of een blijvend resultaat.
 5. Vertel het hardop in maximaal twee minuten, en bereid je voor op "Wat zou je nu anders doen?"
 
-Een verhaal over leiderschap moet ook klinken als leiderschap: rustig, met heldere zinnen. Neem jezelf op met je telefoon en luister terug naar je tempo en je stopwoordjes. In Speaking Coach stelt een AI-interviewer je deze vraag en vraagt door op wat je net vertelde, bijvoorbeeld op die ene collega die het niet zag zitten.
+Een verhaal over leiderschap moet ook klinken als leiderschap: rustig, met heldere zinnen. Met de [antwoordcheck voor sollicitatiegesprekken](/speaking-coach/nl/tools/interview-answer-review/) meet je je tempo en je stopwoordjes. In Speaking Coach stelt een AI-interviewer je deze vraag en vraagt door op wat je net vertelde, bijvoorbeeld op die ene collega die het niet zag zitten.
 
 ## Veelgestelde vragen
 

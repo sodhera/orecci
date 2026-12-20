@@ -73,7 +73,7 @@ Gdy cisza się przedłuża, masz trzy sprawdzone wyjścia:
 
 ## Ćwicz na głos
 
-Podtrzymywanie rozmowy to umiejętność, której nie da się nauczyć z czytania. Trzeba ją robić. Zacznij od odpowiadania na głos: nagraj się telefonem i odsłuchaj, jak długo mówisz i ile razy pada „yyy”. Jeśli chcesz rozmówcy, który odpowiada, w aplikacji Speaking Coach jest scena podtrzymywania rozmowy: partner AI mówi po polsku, czasem krótko, i zobaczysz, czy łapiesz jego nitki.
+Podtrzymywanie rozmowy to umiejętność, której nie da się nauczyć z czytania. Trzeba ją robić. Zacznij od [ćwiczenia rozmowy](/speaking-coach/pl/tools/conversation-drill/): odpowiadasz na głos i widzisz, jak długo mówisz i ile razy pada „yyy”. Jeśli chcesz rozmówcy, który odpowiada, w aplikacji Speaking Coach jest scena podtrzymywania rozmowy: partner AI mówi po polsku, czasem krótko, i zobaczysz, czy łapiesz jego nitki.
 
 Gdy rozmowa idzie dobrze, ale trzeba już kończyć, zajrzyj do poradnika [jak grzecznie zakończyć rozmowę](/speaking-coach/pl/small-talk/how-to-end-a-conversation/).
 

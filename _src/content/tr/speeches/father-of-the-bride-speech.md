@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/speeches/best-man-speech/
   - /speaking-coach/tr/speeches/wedding-toast/
   - /speaking-coach/tr/speeches/maid-of-honor-speech/
+  - /speaking-coach/tr/tools/speech-length-calculator/
 ---
 ## Babanın konuşması ne işe yarar
 
@@ -28,7 +29,7 @@ Konuşmanın zamanını düğün organizatörüyle ya da DJ'le önceden belirle.
 | Çifte dilek | Doğrudan ikisine hitap | 20–30 sn |
 | Kapanış | Salonu kadehe ya da alkışa davet | 10 sn |
 
-Toplamı 2,5–3,5 dakika eder. Sakin bir tempoda yaklaşık 300–400 kelime demek. Metnini sesli okuyup telefonundaki kronometreyle süre tutarak kontrol edebilirsin.
+Toplamı 2,5–3,5 dakika eder. Sakin bir tempoda yaklaşık 300–400 kelime demek. Metnini [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kontrol edebilirsin.
 
 ## “Emanet” meselesi
 

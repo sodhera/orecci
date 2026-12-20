@@ -64,7 +64,7 @@ Nicht jeder Einstieg zündet. Wenn die Antwort nur „Ja“ ist und die Person w
 
 ## Laut üben hilft wirklich
 
-Einstiegssätze fühlen sich im Kopf leicht an und kommen im Moment trotzdem nicht raus. Wenn du sie ein paarmal laut gesagt hast, sinkt die Hemmschwelle. Nimm sie mit dem Handy auf und hör, ob sie freundlich und locker klingen. In der Speaking-Coach-App spricht dich ein KI-Gesprächspartner auf Deutsch an, und du übst, das Gespräch weiterzuführen. Danach bekommst du Tipps, die deine eigenen Sätze zitieren.
+Einstiegssätze fühlen sich im Kopf leicht an und kommen im Moment trotzdem nicht raus. Wenn du sie ein paarmal laut gesagt hast, sinkt die Hemmschwelle. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du im Browser laut auf Gesprächseinstiege. In der Speaking-Coach-App spricht dich ein KI-Gesprächspartner auf Deutsch an, und du übst, das Gespräch weiterzuführen. Danach bekommst du Tipps, die deine eigenen Sätze zitieren.
 
 ## Häufige Fragen
 

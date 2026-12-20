@@ -59,7 +59,7 @@ Dit zijn voorbeelden van de vorm. Gebruik je eigen sterke punten en feiten.
 | Overdrijven: "Ik ben de beste in…" | Klinkt onbetrouwbaar | Laat het voorbeeld het werk doen |
 | Hetzelfde voorbeeld voor elk punt | Weinig ervaring | Per sterkte een eigen situatie |
 
-Twijfel je of je bescheidenheid of je zelfvertrouwen goed overkomt? Zeg het antwoord hardop en luister terug. Let daarbij ook op "eigenlijk" en "best wel", twee woordjes die een sterk punt ongemerkt kleiner maken.
+Twijfel je of je bescheidenheid of je zelfvertrouwen goed overkomt? Zeg het antwoord hardop en luister terug. In de [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je ook of je "eigenlijk" of "best wel" gebruikt, twee woordjes die een sterk punt ongemerkt kleiner maken.
 
 ## Veelgestelde vragen
 

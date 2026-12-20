@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/de/interview-questions/what-are-your-strengths/
   - /speaking-coach/de/interview-questions/what-makes-you-unique/
+  - /speaking-coach/de/tools/filler-word-counter/
 ---
 ## Warum die Frage so knapp ist
 
@@ -80,7 +81,7 @@ Ausgedachte Beispiele für den Aufbau.
 
 ## Wie es klingt, wenn du es sagst
 
-Bei dieser Frage hört man jede Unsicherheit, weil die Antwort so kurz ist. Ein „ähm“ vor jedem Wort oder ein „sag ich mal“ dahinter macht aus drei klaren Wörtern drei Fragezeichen. Sprich die Wörter langsam, mit einer kleinen Pause zwischen ihnen, fast wie eine Aufzählung. Nimm dich beim Probesprechen mit dem Handy auf und zähl beim Anhören, ob sich Füllwörter einschleichen. In der Speaking-Coach-App kannst du die Antwort einem Gegenüber sagen, das zu einem Wort nachfragt, so wie es im echten Gespräch passiert.
+Bei dieser Frage hört man jede Unsicherheit, weil die Antwort so kurz ist. Ein „ähm“ vor jedem Wort oder ein „sag ich mal“ dahinter macht aus drei klaren Wörtern drei Fragezeichen. Sprich die Wörter langsam, mit einer kleinen Pause zwischen ihnen, fast wie eine Aufzählung. Zähl mit dem [Füllwortzähler](/speaking-coach/de/tools/filler-word-counter/), ob sich beim Probesprechen Füllwörter einschleichen. In der Speaking-Coach-App kannst du die Antwort einem Gegenüber sagen, das zu einem Wort nachfragt, so wie es im echten Gespräch passiert.
 
 ## Häufige Fragen
 

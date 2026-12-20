@@ -73,7 +73,7 @@ Esa sinceridad funciona mejor que un plan que suene inventado. También ayuda co
 1. Mira cómo han crecido en esa empresa personas que empezaron en tu puesto.
 2. Escribe tu respuesta en tres frases: en qué ser bueno, qué responsabilidad y cómo empieza aquí.
 3. Quita cualquier cargo exacto y cualquier plazo demasiado preciso.
-4. Dila en voz alta en menos de 45 segundos. Mídela con el cronómetro del móvil.
+4. Dila en voz alta en menos de 45 segundos. Puedes medirla con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Prepara la repregunta probable: «¿Y qué harías para llegar ahí?».
 
 ## Preguntas frecuentes

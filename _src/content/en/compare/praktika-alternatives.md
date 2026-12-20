@@ -40,7 +40,7 @@ That's a lot for the price, and for many learners Praktika is the right app. Peo
 | You're preparing for IELTS speaking | Stimuler | Band-score estimate on 60-second answers, AI mock tests | English only; many price tiers |
 | You already speak it, but freeze in real situations | Speaking Coach | Voice partner plays an interviewer, audience, coworker or stranger | Not a course: no grammar or vocabulary lessons |
 | You want a person | Cambly | Human tutors around the clock | Costs more per hour than AI |
-| You want something free | ChatGPT voice | Free conversation | No course, no lesson plan |
+| You want something free | ChatGPT voice or the free voice review here | Free conversation, or two measured reviews a day | No course, no lesson plan |
 
 ## The alternatives, briefly
 
@@ -56,7 +56,7 @@ That's a lot for the price, and for many learners Praktika is the right app. Peo
 
 **Cambly.** Human tutors, "24/7". At the discounted rates shown on its English page, small groups were $12 a month and private lessons from $28 a month. Best for: learners who want someone to explain *why* a sentence sounds wrong.
 
-**Free options.** ChatGPT's voice mode makes a decent conversation partner if you tell it the role and level. To check your pace and filler words, record yourself on your phone and listen back.
+**Free options.** ChatGPT's voice mode makes a decent conversation partner if you tell it the role and level. The [free speech review](/speaking-coach/tools/free-speech-review/) on this site listens to up to 2 minutes of English and gives measured pace, filler words and long pauses, with feedback quoting your words: one thing to keep, one change, one sentence rewritten more clearly. Two per network per day, no account; the audio isn't kept.
 
 ## Where Praktika is still the better pick
 
@@ -73,7 +73,7 @@ Many learners use two tools: a course app for vocabulary and corrections, and a 
 
 ### Is there a free alternative to Praktika?
 
-As of November 2026, Stimuler's App Store page says its core app is free, and ChatGPT's voice mode is free with sign-up. Neither is a full course like Praktika.
+As of November 2026, Stimuler's App Store page says its core app is free, and ChatGPT's voice mode is free with sign-up. The free voice review on this site gives two English reviews a day with no account. None is a full course like Praktika.
 
 ### Is Speak better than Praktika?
 

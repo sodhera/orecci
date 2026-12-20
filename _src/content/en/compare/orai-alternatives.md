@@ -39,7 +39,7 @@ That's a good tool for one job: you speak alone, it measures. If you're looking 
 | Feedback quotes your words | Transcript | Not described | Speaking report | Report | Not described | Yes, "You said … / Try …" |
 | Slides | No | No | Not described | Yes, inside PowerPoint | No | Yes, PDF slides you swipe through |
 | Language of feedback | English | Not stated | Not stated | English | App in 10 languages | 20 languages |
-| Platforms | iOS, Android, web | iOS, Android, Mac, web | Web | Web, Windows, Mac, iOS, Android | iOS, Android, web | iOS, Android |
+| Platforms | iOS, Android, web | iOS, Android, Mac, web | Web | Web, Windows, Mac, iOS, Android | iOS, Android, web | iOS, Android; free review in ChatGPT |
 | Price | $12.99/month or $49.99/year | $29.99/month or $8.33/month yearly | Free start; from $8/month billed yearly | Free preview | Subscription; see App Store | Subscription; see App Store or Google Play |
 
 ## If you want a partner who talks back
@@ -69,7 +69,7 @@ Orai's App Store listing shows English only. Speaking Coach's screens, voice par
 - filler counts and a clarity score motivate you;
 - you like a low annual price and a short daily habit.
 
-Adding one partner session a week to an Orai habit is often better than switching entirely. For the habit side, see [how to stop saying um](/speaking-coach/guides/stop-saying-um/), or record yourself on your phone and count your fillers.
+Adding one partner session a week to an Orai habit is often better than switching entirely. For the habit side, see [how to stop saying um](/speaking-coach/guides/stop-saying-um/), or check your fillers with our free [filler word counter](/speaking-coach/tools/filler-word-counter/).
 
 ## Questions people ask
 
@@ -87,7 +87,7 @@ An app with an interviewer who follows up: Huru (free, per its site) or Speaking
 
 ### What is the cheapest Orai alternative?
 
-PowerPoint Speaker Coach is free in preview for presentations. For checking your speed, your phone's voice recorder and a stopwatch cost nothing.
+PowerPoint Speaker Coach is free in preview for presentations, and our browser-based [pace checker](/speaking-coach/tools/pace-checker/) is free for checking your speed.
 
 ### Can Orai help with presentations?
 

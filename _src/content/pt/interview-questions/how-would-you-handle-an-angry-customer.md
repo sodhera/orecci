@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pt/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
+  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que o entrevistador quer ouvir
 
@@ -79,7 +80,7 @@ Se o cliente ameaçar reclamar no Procon ou no Reclame Aqui, não discuta nem te
 
 ## Treine com raiva de verdade, não com uma versão educada
 
-A parte difícil dessa pergunta não é saber os passos; é dizer as frases com calma enquanto alguém grita com você. Treinar com um amigo que fala baixinho não prepara. No Speaking Coach, há uma cena para lidar com um cliente grosseiro, e você pode escolher o nível de pressão mais duro para treinar manter a voz firme. Para preparar outras respostas sobre manter a cabeça fria, veja [como você lida com pressão e estresse](/speaking-coach/pt/interview-questions/how-do-you-handle-stress-and-pressure/), e para medir seu ritmo, grave uma resposta no celular e ouça.
+A parte difícil dessa pergunta não é saber os passos; é dizer as frases com calma enquanto alguém grita com você. Treinar com um amigo que fala baixinho não prepara. No Speaking Coach, há uma cena para lidar com um cliente grosseiro, e você pode escolher o nível de pressão mais duro para treinar manter a voz firme. Para preparar outras respostas sobre manter a cabeça fria, veja [como você lida com pressão e estresse](/speaking-coach/pt/interview-questions/how-do-you-handle-stress-and-pressure/), e para medir seu ritmo numa resposta gravada, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

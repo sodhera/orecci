@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/pl/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/pl/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Czego naprawdę szuka rekruter
 
@@ -30,7 +31,7 @@ To, co powiesz, ustawia resztę rozmowy, bo rekruter dopyta o to, co wyróżnisz
 | Wcześniej | Dwa, trzy etapy wybrane dlatego, że prowadzą do tej pracy | 30–45 s |
 | Dalej | Dlaczego to stanowisko jest logicznym krokiem, w nawiązaniu do ogłoszenia | 15–20 s |
 
-Razem 60–90 sekund, czyli mniej więcej 150–220 słów. Ile słów zmieścisz w swoim czasie, sprawdzisz, mówiąc odpowiedź na głos ze stoperem w telefonie.
+Razem 60–90 sekund, czyli mniej więcej 150–220 słów. Ile słów zmieścisz w swoim czasie, sprawdzisz w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 „Wcześniej” nie musi iść chronologicznie. Jeśli pierwsza praca nie ma nic wspólnego z tym stanowiskiem, wystarczy pół zdania: „Po dwóch latach w gastronomii…”.
 
@@ -67,7 +68,7 @@ To przykłady pokazujące schemat. Nazwy i liczby są zmyślone, wstaw swoje.
 3. Wybierz dwa wcześniejsze etapy, które pokazują, że te zadania już umiesz.
 4. Napisz zdanie końcowe: „Dlatego to stanowisko…”.
 5. Powiedz całość na głos trzy razy ze stoperem. Jeśli przekraczasz 90 sekund, tnij „wcześniej”, nie „teraz”.
-6. Nagraj się telefonem i policz, ile „yyy” i „generalnie” pojawia się w pierwszych zdaniach.
+6. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, ile „yyy” i „generalnie” pojawia się w pierwszych zdaniach.
 
 W wielu firmach, zwłaszcza w centrach usług wspólnych i w IT, część rozmowy toczy się po angielsku i pada wtedy „Tell me about yourself”. Przygotuj obie wersje osobno, bo tłumaczenie w locie zwykle wydłuża odpowiedź.
 

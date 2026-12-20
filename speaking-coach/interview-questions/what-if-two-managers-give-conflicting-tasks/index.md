@@ -64,7 +64,7 @@ These are examples with made-up details. Change the tasks and roles to fit your 
 
 ## Practice it out loud
 
-The hard part isn't the logic. It's saying "your task will have to wait" to a manager without sounding nervous or apologetic. Practice that one sentence out loud until it sounds calm. Then say the full answer in under a minute. Record it on your phone and listen for rushing and filler words.
+The hard part isn't the logic. It's saying "your task will have to wait" to a manager without sounding nervous or apologetic. Practice that one sentence out loud until it sounds calm. Then say the full answer in under a minute. The [interview answer review](/speaking-coach/tools/interview-answer-review/) can show your pace and filler words while you rehearse.
 
 ## Questions people ask
 

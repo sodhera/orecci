@@ -65,7 +65,7 @@ Non tutti gli uffici organizzano qualcosa, e in smart working l'ultimo giorno pu
 
 - **Scrivi solo il ricordo e i nomi.** Il resto viene da sé.
 - **Dillo ad alta voce due o tre volte**, in macchina o mentre cammini. Un saluto di due minuti si impara facilmente.
-- **Tieni il tempo.** Un minuto e mezzo sembra poco quando lo scrivi e lungo quando lo dici davanti a venti persone in piedi. Provalo con il cronometro del telefono per non sforare.
+- **Tieni il tempo.** Un minuto e mezzo sembra poco quando lo scrivi e lungo quando lo dici davanti a venti persone in piedi. Il [calcolatore della durata](/speaking-coach/it/tools/speech-length-calculator/) ti aiuta a non sforare.
 
 Se vuoi provarlo davanti a qualcuno, Speaking Coach funziona in italiano: descrivi la situazione, un partner IA fa la parte dei colleghi e dopo ti mostra cosa tenere e una frase da cambiare.
 

@@ -78,7 +78,7 @@ Use your own real numbers. Don't quote a percentage you didn't work to.
 - Calling patients "non-compliant" without saying what you did about it.
 - Complaining about productivity without showing how you managed it.
 
-Saying a case out loud is harder than writing it up. Record it once on your phone and listen back for your pace and where you pause. Speaking Coach's interviewer can also ask the "why did you choose that?" follow-ups a clinic director would.
+Saying a case out loud is harder than writing it up. Try it once with the [interview answer review](/speaking-coach/tools/interview-answer-review/) to see your pace and where you pause. Speaking Coach's interviewer can also ask the "why did you choose that?" follow-ups a clinic director would.
 
 ## Questions people ask
 

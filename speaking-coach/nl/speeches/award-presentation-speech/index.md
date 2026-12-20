@@ -87,7 +87,7 @@ De naam is het moment waar alles naartoe werkt. Doe het goed:
 
 - **Kijk naar het publiek** tijdens de opbouw, en naar de winnaar als je de naam zegt.
 - **Houd de prijs en de naam bij de hand.** Is er een envelop, open die dan voordat je begint te praten, tenzij het openen bij het moment hoort.
-- **Oefen het één keer hardop met een timer.** Een minuut voelt lang als je hem schrijft en kort als je hem uitspreekt.
+- **Oefen het één keer hardop met een timer.** Een minuut voelt lang als je hem schrijft en kort als je hem uitspreekt. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) check je je concept.
 
 Wil je oefenen met een publiek dat luistert? In Speaking Coach houd je je speech voor een AI-publiek en zie je daarna hoe je tempo en je pauzes overkwamen. Presenteer je de hele avond, lees dan ook hoe je [een spreker aankondigt](/speaking-coach/nl/speeches/introduction-speech/) en hoe je een [slotwoord](/speaking-coach/nl/speeches/closing-remarks/) houdt.
 

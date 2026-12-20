@@ -16,7 +16,7 @@ Dit verschilt van [‘Vertel eens iets over jezelf’](/speaking-coach/nl/interv
 
 ## Hoeveel tijd per stap
 
-Twee minuten is ongeveer 260 tot 300 woorden bij een gemiddeld spreektempo. Lees je opzet hardop voor met de stopwatch op je telefoon aan, dan weet je of hij in jouw tijd past. Verdeel de tijd niet gelijk: de laatste stappen zijn het belangrijkst.
+Twee minuten is ongeveer 260 tot 300 woorden bij een gemiddeld spreektempo. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) reken je uit hoeveel woorden in jouw tijd passen. Verdeel de tijd niet gelijk: de laatste stappen zijn het belangrijkst.
 
 | Jouw loopbaan | Opleiding en begin | Middelste banen | Huidige of laatste baan | Brug naar deze functie |
 | --- | --- | --- | --- | --- |

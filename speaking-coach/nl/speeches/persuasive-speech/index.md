@@ -70,10 +70,10 @@ Bij Nederlands leer je over drogredenen. Je docent hoort ze meteen, dus vermijd 
 
 Een betoog overtuigt pas als jij overtuigd klinkt. Dat zit vooral in deze dingen:
 
-1. **Praat langzamer dan je denkt.** Zenuwen maken je sneller, en wie snel praat klinkt onzeker. Mik op een rustig tempo en check het door jezelf op te nemen met je telefoon.
+1. **Praat langzamer dan je denkt.** Zenuwen maken je sneller, en wie snel praat klinkt onzeker. Mik op een rustig tempo en check het met de [tempochecker](/speaking-coach/nl/tools/pace-checker/).
 2. **Pauzeer na elk argument.** Twee seconden stilte geeft je klas de tijd om het te laten landen. Het voelt lang, het is het niet.
 3. **Kijk de klas aan, niet je blaadje.** Gebruik spiekbriefjes met trefwoorden in plaats van een volledige tekst.
-4. **Let op je stopwoordjes.** "Eh", "zeg maar" en "gewoon" in elke zin maken een sterk argument zwakker. Neem jezelf bij het oefenen op en tel ze bij het terugluisteren.
+4. **Let op je stopwoordjes.** "Eh", "zeg maar" en "gewoon" in elke zin maken een sterk argument zwakker. Tel ze bij het oefenen met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/).
 5. **Sta stil.** Heen en weer lopen of wiebelen leidt af. Zet je voeten op heupbreedte en blijf staan.
 6. **Eindig sterk.** Na je laatste zin zeg je niet "…ja, dat was het". Je zwijgt, kijkt de klas aan en wacht op het applaus.
 

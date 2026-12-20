@@ -78,7 +78,7 @@ Pieniądze motywują prawie każdego i rekruter o tym wie. Nie udawaj, że nie m
 
 1. Przypomnij sobie trzy dni w pracy, po których wracałeś zadowolony. Co je łączy? To twoja motywacja.
 2. Znajdź w ogłoszeniu zadanie, w którym ta motywacja się pojawi.
-3. Powiedz odpowiedź na głos i nagraj się telefonem. Posłuchaj, czy brzmisz, jakbyś o tym naprawdę myślał. Motywacja wyrecytowana bez emocji przekonuje słabiej niż zdanie powiedziane z uśmiechem.
+3. Powiedz odpowiedź na głos i nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/). Posłuchaj, czy brzmisz, jakbyś o tym naprawdę myślał. Motywacja wyrecytowana bez emocji przekonuje słabiej niż zdanie powiedziane z uśmiechem.
 
 W Speaking Coach rekruter AI dopyta o przykład i o to, co dokładnie robiłeś, a po rozmowie zobaczysz jedną wskazówkę, która cytuje twoje własne słowa.
 

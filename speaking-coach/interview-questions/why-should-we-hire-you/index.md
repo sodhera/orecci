@@ -20,7 +20,7 @@ A weak answer talks about what the job would do for you ("it would be a great op
 2. **The proof.** One short example: what the situation was, what you did, and the result. Use a number if you have a real one.
 3. **The link.** "That's what I'd bring here, starting with …" Name one thing you would do in your first months.
 
-Aim for 45–60 seconds. That is roughly 100–150 words spoken at a normal pace. You can check your timing with a phone stopwatch.
+Aim for 45–60 seconds. That is roughly 100–150 words spoken at a normal pace. You can check your timing with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 ## Example answers
 

@@ -82,7 +82,7 @@ Um sinal sozinho não diz nada; nervosismo também deixa respostas curtas. Repar
 
 Um silêncio de três segundos num barzinho é normal: um gole, um olhar para o cardápio. Não precisa preencher na hora. Se durar mais, volte a algo que a pessoa disse antes: "Você falou da sua irmã. Vocês ainda viajam juntas?" Retomar um assunto mostra que você estava ouvindo.
 
-Se quiser treinar antes, faça em voz alta duas ou três perguntas de retomada como essa. No app Speaking Coach há uma cena de primeiro encontro, em português, com um parceiro de IA que responde ao que você diz e depois mostra uma frase sua para mudar.
+Se quiser treinar antes, o [treino de conversa](/speaking-coach/pt/tools/conversation-drill/) tem situações para responder em voz alta. No app Speaking Coach há uma cena de primeiro encontro, em português, com um parceiro de IA que responde ao que você diz e depois mostra uma frase sua para mudar.
 
 ## Perguntas frequentes
 

@@ -61,7 +61,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 
 1. Napisz swoje trzy zdania: powód, co w tym czasie, gotowość.
 2. Powiedz je na głos tak długo, aż przestaniesz się przy nich zacinać. Przy tym pytaniu najczęściej pojawiają się długie pauzy i „no, bo, yyy, tak wyszło”.
-3. Nagraj się telefonem i sprawdź, czy mieścisz się w 40 sekundach.
+3. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy mieścisz się w 40 sekundach.
 4. Przygotuj odpowiedź na dopytanie: „A czy jest Pani na bieżąco z…?”. Najlepiej z jednym konkretnym przykładem.
 
 Przerwa pojawia się zwykle przy [przejściu przez CV](/speaking-coach/pl/interview-questions/walk-me-through-your-resume/), więc przećwicz obie odpowiedzi razem. W Speaking Coach możesz dodać CV, a rekruter AI zapyta o przerwę tak, jak zrobiłby to na prawdziwej rozmowie.

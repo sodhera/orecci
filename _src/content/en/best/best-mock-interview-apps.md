@@ -33,7 +33,7 @@ A question list is free everywhere. A mock interview app earns its place by doin
 | App | Best for | Free option | Platforms | What the AI does |
 | --- | --- | --- | --- | --- |
 | Huru | Behavioral interviews on no budget | Free for job seekers | Web, iPhone, Chrome extension | Interviews you, follows up, scores each answer out of 100 |
-| Speaking Coach app (ours) | Interviews built from your CV and the job post, on your phone | No free tier; subscription | iPhone, Android | Interviews you from your CV and job post, follows up, quotes your words in its tips |
+| Speaking Coach app (ours) | Interviews built from your CV and the job post, on your phone | No free tier; a free AI voice review on this site | iPhone, Android | Interviews you from your CV and job post, follows up, quotes your words in its tips |
 | Aced peer mocks | PM, coding, system design, finance | Monthly credits | Computer only | A human peer interviews you; AI grading is paid |
 | interviewing.io | Senior engineers before a big-tech loop | Free AI Interviewer | Web | AI simulates coding and system design rounds; paid mocks are human |
 | Big Interview | Learning a method from video lessons | Free iPhone app; site plans are paid | Its site, iPhone | AI feedback on recorded answers: content, communication, body language |
@@ -66,7 +66,7 @@ If you're moving away from one, see our [Final Round AI alternatives](/speaking-
 
 | If your interview is... | Practice with |
 | --- | --- |
-| Behavioral, and money is tight | Huru, plus recording single answers on your phone |
+| Behavioral, and money is tight | Huru, plus the free AI voice review for single answers |
 | Behavioral, and you want questions about your real CV on your phone | The Speaking Coach app |
 | Coding or system design | interviewing.io's AI Interviewer, then a human mock on Aced or interviewing.io |
 | Product management | Aced peer mocks |

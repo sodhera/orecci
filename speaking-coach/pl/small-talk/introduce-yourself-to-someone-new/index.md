@@ -98,7 +98,7 @@ Własne imię to część, którą ludzie najczęściej mówią za szybko, bo po
 
 ## Przećwicz to na głos
 
-Swobodne przedstawienie się ma brzmieć bez wysiłku i właśnie dlatego warto je przećwiczyć. Powiedz na głos swoją wersję na dwie, trzy sytuacje, które czekają cię wkrótce. Nagraj się telefonem i posłuchaj, czy brzmi swobodnie. W aplikacji Speaking Coach są sceny, w których przedstawiasz się i poznajesz kogoś nowego: partner AI odpowiada i o coś cię dopytuje, więc ćwiczysz też to, co dzieje się po pierwszym zdaniu, po polsku.
+Swobodne przedstawienie się ma brzmieć bez wysiłku i właśnie dlatego warto je przećwiczyć. Powiedz na głos swoją wersję na dwie, trzy sytuacje, które czekają cię wkrótce. W [ćwiczeniu small talku](/speaking-coach/pl/tools/small-talk-drill/) odpowiadasz na głos na losowe zagajenia. W aplikacji Speaking Coach są sceny, w których przedstawiasz się i poznajesz kogoś nowego: partner AI odpowiada i o coś cię dopytuje, więc ćwiczysz też to, co dzieje się po pierwszym zdaniu, po polsku.
 
 ## Najczęstsze pytania
 

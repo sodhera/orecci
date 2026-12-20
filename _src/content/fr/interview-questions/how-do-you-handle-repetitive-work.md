@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/
   - /speaking-coach/fr/interview-questions/what-is-your-ideal-work-environment/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Pourquoi on vous pose la question
 
@@ -75,7 +76,7 @@ Ces exemples sont inventés pour montrer la forme. Reprenez vos propres habitude
 
 ## Entraînez-vous à voix haute
 
-Dites votre réponse en 45 secondes environ : une phrase honnête, deux habitudes, une amélioration. Puis préparez la relance la plus probable : « Et quand vous êtes fatigué en fin de journée, comment évitez-vous les erreurs ? » Chronométrez-vous avec votre téléphone et enregistrez-vous pour repérer vos « euh ». Les questions voisines reviennent souvent dans les mêmes entretiens : préparez aussi [ce qui vous motive](/speaking-coach/fr/interview-questions/what-motivates-you/) et [votre façon de travailler](/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/).
+Dites votre réponse en 45 secondes environ : une phrase honnête, deux habitudes, une amélioration. Puis préparez la relance la plus probable : « Et quand vous êtes fatigué en fin de journée, comment évitez-vous les erreurs ? » L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous permet de vous chronométrer et de repérer vos « euh ». Les questions voisines reviennent souvent dans les mêmes entretiens : préparez aussi [ce qui vous motive](/speaking-coach/fr/interview-questions/what-motivates-you/) et [votre façon de travailler](/speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/).
 
 ## Les questions qu'on se pose
 

@@ -67,7 +67,7 @@ Dans votre réponse d'entretien, montrez que vous êtes passé de gauche à droi
 
 ## Préparez-vous
 
-Choisissez une critique réelle et récente, puis racontez-la à voix haute. Écoutez votre ton : l'agacement passé s'entend parfois. Enregistrez-vous sur votre téléphone et réécoutez votre débit et vos hésitations. Après chaque séance, Speaking Coach vous fait lui-même un retour qui cite une phrase que vous avez dite et en propose une autre : une bonne façon de vous habituer aux remarques.
+Choisissez une critique réelle et récente, puis racontez-la à voix haute. Écoutez votre ton : l'agacement passé s'entend parfois. L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous donne votre débit et vos hésitations. Après chaque séance, Speaking Coach vous fait lui-même un retour qui cite une phrase que vous avez dite et en propose une autre : une bonne façon de vous habituer aux remarques.
 
 ## Les questions qu'on se pose
 

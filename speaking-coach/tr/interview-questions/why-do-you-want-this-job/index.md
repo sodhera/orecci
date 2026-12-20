@@ -62,7 +62,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 1. İlandaki görevleri listele. Hangisini gerçekten yapmak istediğine dürüstçe işaret koy.
 2. İşaretlediğin her görev için geçmişinden bir an bul: iş, staj, proje, hatta hobi.
 3. En güçlü eşleşmeyi seç ve üç adımlı cevabı kur.
-4. Sesli söyle. Bu cevapta ses tonu çok şey anlatır; sevdiğin şeyi anlatırken sesin canlanmalı. Telefonuna kaydet ve monoton bir okuma gibi duyulup duyulmadığını dinle.
+4. Sesli söyle. Bu cevapta ses tonu çok şey anlatır; sevdiğin şeyi anlatırken sesin canlanmalı. [Ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) ile kaydet ve monoton bir okuma gibi duyulup duyulmadığını dinle.
 
 Speaking Coach'ta ilanı ekleyip mülakatı başlatabilirsin; yapay zekâ mülakatçı “O beden tablosu meselesini biraz açar mısınız?” gibi senin söylediğin şeyin üstüne gelen sorular sorar.
 

@@ -31,7 +31,7 @@ Convert the time limit into a rough word budget. At a typical presentation pace 
 | 2 minutes | 260–300 words | A STAR story with a lesson learned |
 | 3 minutes | 390–450 words | Two short examples, or one with more detail |
 
-For other limits, multiply the minutes by 130 to 150. Aim to finish 10–15 seconds before the limit. Being cut off mid-sentence leaves a bad last impression; finishing a little early doesn't.
+You can check other lengths with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/). Aim to finish 10–15 seconds before the limit. Being cut off mid-sentence leaves a bad last impression; finishing a little early doesn't.
 
 Glance at the countdown once in the middle, not constantly. If you're past halfway and still on the background, skip to what you did.
 

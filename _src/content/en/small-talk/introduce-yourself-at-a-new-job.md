@@ -40,7 +40,7 @@ Say where you came from if people will wonder about your background, and what yo
 | Senior leaders | Two sentences | Name, team, what you're working on |
 | New manager meeting the team | Under 90 seconds | Background, how you'll start, how you work, a question |
 
-Word counts assume a typical pace of 120 to 160 words per minute. Time your draft with your phone's stopwatch.
+Word counts assume a typical pace of 120 to 160 words per minute. Time your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 ## 11 example introductions
 

@@ -68,7 +68,7 @@ Se sua empresa não sabe que você está procurando emprego, pode pedir sigilo c
 
 O conteúdo dessa resposta costuma estar certo. O problema é o tom: um suspiro, uma risadinha, um "olha..." antes de começar. Grave sua resposta e ouça só o tom, sem prestar atenção nas palavras. Se dá para perceber irritação, treine mais.
 
-Teste também a pergunta seguinte, que vem com frequência: "Mas o que exatamente te incomoda lá?". No Speaking Coach, um recrutador de IA pode insistir assim, e no fim você vê seu ritmo, seus vícios de linguagem e uma frase sua com uma sugestão do que dizer no lugar. Para medir o ritmo sozinho, grave no celular e ouça.
+Teste também a pergunta seguinte, que vem com frequência: "Mas o que exatamente te incomoda lá?". No Speaking Coach, um recrutador de IA pode insistir assim, e no fim você vê seu ritmo, seus vícios de linguagem e uma frase sua com uma sugestão do que dizer no lugar. Para medir o ritmo sozinho, use o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/).
 
 ## Perguntas frequentes
 

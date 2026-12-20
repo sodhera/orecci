@@ -47,7 +47,7 @@ Some panels ask you to explain something technical out loud: an aircraft system,
 | Freezing when you don't know | "I'm not certain. I'd check the manual, but my understanding is…" |
 | Bluffing | Panels probe until bluffs break, and it damages trust |
 
-Practise five technical explanations out loud and time them at about a minute each. Recording them on your phone shows if nerves speed you up.
+Practise five technical explanations out loud and time them at about a minute each. A [pace check](/speaking-coach/tools/pace-checker/) can show if nerves speed you up.
 
 ## Decision-making and mistakes
 

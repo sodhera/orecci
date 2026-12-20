@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer wil weten
 

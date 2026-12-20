@@ -62,7 +62,7 @@ Après le chiffre, taisez-vous. Le silence fait partie de la négociation.
 
 ## Entraînez-vous à le dire
 
-Le chiffre doit sortir sans « euh ». Dites votre phrase à voix haute dix fois, jusqu'à ce qu'elle sorte du même ton que votre prénom. Enregistrez-vous sur votre téléphone pour vérifier votre débit et vos hésitations. Pour le jour de l'offre, entraînez-vous avec quelqu'un qui joue le recruteur et négocie : dans Speaking Coach, la scène où l'on demande une augmentation se prête aussi à ce genre d'échange sur l'argent.
+Le chiffre doit sortir sans « euh ». Dites votre phrase à voix haute dix fois, jusqu'à ce qu'elle sorte du même ton que votre prénom. Vérifiez votre débit et vos hésitations dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Pour le jour de l'offre, entraînez-vous avec quelqu'un qui joue le recruteur et négocie : dans Speaking Coach, la scène où l'on demande une augmentation se prête aussi à ce genre d'échange sur l'argent.
 
 ## Les questions qu'on se pose
 

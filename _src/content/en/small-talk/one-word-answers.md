@@ -11,6 +11,7 @@ related:
   - /speaking-coach/glossary/open-ended-question/
   - /speaking-coach/glossary/closed-question/
   - /speaking-coach/small-talk/awkward-silence/
+  - /speaking-coach/tools/conversation-drill/
 ---
 ## First, check your questions
 
@@ -98,7 +99,7 @@ Next time you see them, try again. Many quiet people open up once you're a famil
 
 ## Practise drawing someone out
 
-Turning closed questions into open ones takes practice, because most of us default to "Good weekend?". In the Speaking Coach app, the "Keep a conversation going" scene gives you a partner who responds to the kind of questions you ask, and the feedback after the session quotes what you said with a suggestion of what to try instead.
+Turning closed questions into open ones takes practice, because most of us default to "Good weekend?". The [conversation drill](/speaking-coach/tools/conversation-drill/) lets you practise keeping a conversation going out loud. In the Speaking Coach app, the "Keep a conversation going" scene gives you a partner who responds to the kind of questions you ask, and the feedback after the session quotes what you said with a suggestion of what to try instead.
 
 ## Questions people ask
 

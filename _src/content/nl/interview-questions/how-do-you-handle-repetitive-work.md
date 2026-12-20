@@ -10,6 +10,7 @@ related:
   - /speaking-coach/nl/interview-questions/what-motivates-you/
   - /speaking-coach/nl/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom ze het vragen
 
@@ -74,7 +75,7 @@ Dit zijn voorbeelden met verzonnen details. Gebruik je eigen gewoontes en, als j
 
 ## Oefen het hardop
 
-Zeg je antwoord in ongeveer 45 seconden: één eerlijke zin, twee gewoontes, één verbetering. Oefen daarna een waarschijnlijke vervolgvraag: "Hoe zorg je dat je geen fouten maakt als je moe bent?" Neem jezelf op met je telefoon: bij het terugluisteren hoor je of je binnen de tijd blijft en hoeveel stopwoordjes je gebruikt. In Speaking Coach stelt een AI-interviewer die vervolgvraag op basis van wat je net zei, in het Nederlands. Vragen ze daarna wat je drijft, bereid dan ook [‘Waar haal je energie uit?’](/speaking-coach/nl/interview-questions/what-motivates-you/) voor.
+Zeg je antwoord in ongeveer 45 seconden: één eerlijke zin, twee gewoontes, één verbetering. Oefen daarna een waarschijnlijke vervolgvraag: "Hoe zorg je dat je geen fouten maakt als je moe bent?" Met de [gratis antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) hoor je of je binnen de tijd blijft en hoeveel stopwoordjes je gebruikt. In Speaking Coach stelt een AI-interviewer die vervolgvraag op basis van wat je net zei, in het Nederlands. Vragen ze daarna wat je drijft, bereid dan ook [‘Waar haal je energie uit?’](/speaking-coach/nl/interview-questions/what-motivates-you/) voor.
 
 ## Veelgestelde vragen
 

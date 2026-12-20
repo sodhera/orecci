@@ -84,7 +84,7 @@ I videomöten är det helt okej att säga i början att du måste gå på slaget
 
 ## Öva avslutningen högt
 
-Avslutningsrepliker låter bra i huvudet och stela första gången man säger dem, och därför undviker många att använda dem. Säg dina två eller tre favoritrepliker högt några gånger så att de sitter. Spela in dig med mobilen och lyssna på om de låter naturliga. Vill du ha någon att öva med kan du beskriva situationen i Speaking Coach, så spelar en AI-partner personen som inte slutar prata.
+Avslutningsrepliker låter bra i huvudet och stela första gången man säger dem, och därför undviker många att använda dem. Säg dina två eller tre favoritrepliker högt några gånger så att de sitter. [Samtalsövningen](/speaking-coach/sv/tools/conversation-drill/) är ett snabbt sätt att öva på att svara högt. Vill du ha någon att öva med kan du beskriva situationen i Speaking Coach, så spelar en AI-partner personen som inte slutar prata.
 
 ## Vanliga frågor
 

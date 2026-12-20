@@ -20,7 +20,7 @@ Dans beaucoup de mariages, les deux parents de la mariée parlent ensemble, ou l
 | La personne qu'elle épouse | Ce que vous avez vu, un mot d'accueil | 45 à 60 secondes | 80 à 110 |
 | Le toast | Un vœu, les verres levés | 20 secondes | 25 à 40 |
 
-Total : environ 3 à 4 minutes, 330 à 450 mots à un débit posé. Vérifiez votre brouillon en le lisant à voix haute avec le chronomètre de votre téléphone.
+Total : environ 3 à 4 minutes, 330 à 450 mots à un débit posé. Vérifiez votre brouillon avec le [calculateur de durée d'un discours](/speaking-coach/fr/tools/speech-length-calculator/).
 
 ## Chaque partie, avec des phrases à reprendre
 

@@ -20,7 +20,7 @@ Wat je hier zegt, bepaalt vaak de vervolgvragen. Noem je een project, dan vragen
 2. **Toen (30–40 seconden).** Twee of drie stappen die verklaren hoe je hier kwam. Niet alles, alleen wat relevant is voor deze baan.
 3. **Straks (15–20 seconden).** Waarom deze functie de logische volgende stap is. Eindig bij hen, niet bij jezelf.
 
-Bij een normaal spreektempo is 60 tot 90 seconden ongeveer 150 tot 220 woorden. Lees je tekst hardop voor met de stopwatch op je telefoon aan, dan weet je of hij in jouw tijd past.
+Bij een normaal spreektempo is 60 tot 90 seconden ongeveer 150 tot 220 woorden. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je hoeveel woorden in jouw tijd passen.
 
 ### Mag er iets persoonlijks in?
 
@@ -57,7 +57,7 @@ Dit zijn voorbeelden van de opbouw, geen teksten om uit je hoofd te leren. Vul j
 1. Schrijf in één zin op wat je nu doet en waar je goed in bent.
 2. Kies twee of drie eerdere stappen die passen bij de vacature. Schrijf bij elke stap één resultaat op.
 3. Lees de vacature opnieuw en schrijf één zin waarom deze functie logisch volgt.
-4. Zeg het geheel hardop en neem het op met je telefoon. Luister terug: hoor je veel "eh" of "eigenlijk"? Tel ze, en probeer het daarna nog een keer.
+4. Zeg het geheel hardop en neem het op met je telefoon. Luister terug: hoor je veel "eh" of "eigenlijk"? Met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/) tel je ze.
 5. Doe het nog twee keer, steeds met andere zinnen maar dezelfde drie punten.
 
 Lastiger dan de vraag zelf is de vervolgvraag. In Speaking Coach kun je je cv en de vacature toevoegen; de AI-interviewer stelt dan vragen over je echte ervaring en vraagt door op wat je net zei.

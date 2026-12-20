@@ -10,6 +10,7 @@ related:
   - /speaking-coach/nl/interview-questions/why-should-we-hire-you/
   - /speaking-coach/nl/interview-questions/how-would-you-handle-an-angry-customer/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-explained-something-complex/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de opdracht echt test
 

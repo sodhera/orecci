@@ -89,7 +89,7 @@ Tu propio nombre es lo que la gente suele decir más deprisa, porque lo has dich
 
 ## Practícalo en voz alta
 
-Una presentación informal tiene que salir sin esfuerzo, y por eso vale la pena ensayarla. Di tu versión en voz alta para dos o tres sitios en los que vas a estar pronto. En Speaking Coach hay escenas para presentarte y para conocer a alguien nuevo, con un compañero de IA que te pregunta algo de vuelta, así que puedes practicar también lo que viene después de la primera frase. Para eso, mira también [cómo mantener una conversación](/speaking-coach/es/small-talk/how-to-keep-a-conversation-going/).
+Una presentación informal tiene que salir sin esfuerzo, y por eso vale la pena ensayarla. Di tu versión en voz alta para dos o tres sitios en los que vas a estar pronto. El [ejercicio de charla casual](/speaking-coach/es/tools/small-talk-drill/) te da frases de apertura para que respondas en voz alta. En Speaking Coach hay escenas para presentarte y para conocer a alguien nuevo, con un compañero de IA que te pregunta algo de vuelta, así que puedes practicar también lo que viene después de la primera frase. Para eso, mira también [cómo mantener una conversación](/speaking-coach/es/small-talk/how-to-keep-a-conversation-going/).
 
 ## Preguntas frecuentes
 

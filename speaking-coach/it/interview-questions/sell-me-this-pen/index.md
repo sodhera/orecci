@@ -109,7 +109,7 @@ Le obiezioni più comuni e come rispondere:
 3. Allenati ad alta voce con un amico che fa il cliente, e chiedigli di obiettare almeno una volta.
 4. Ripeti la chiusura finché non ti esce naturale. Per molti è la frase più difficile da dire.
 
-Qui serve qualcuno che reagisca a quello che dici davvero, perché una proposta solo recitata crolla alla prima risposta diversa dal copione. Se non hai un amico a portata di mano, il partner IA di Speaking Coach, che funziona in italiano, può fare il selezionatore-cliente e rispondere alle tue domande. Per allenare in generale l'ascolto e i rilanci, guarda [come tenere viva una conversazione](/speaking-coach/it/small-talk/how-to-keep-a-conversation-going/). E visto che i colloqui di vendita mettono spesso alla prova anche la calma, leggi come rispondere a [«Come gestirebbe un cliente arrabbiato?»](/speaking-coach/it/interview-questions/how-would-you-handle-an-angry-customer/).
+Qui serve qualcuno che reagisca a quello che dici davvero, perché una proposta solo recitata crolla alla prima risposta diversa dal copione. Se non hai un amico a portata di mano, il partner IA di Speaking Coach, che funziona in italiano, può fare il selezionatore-cliente e rispondere alle tue domande. Per allenare in generale l'ascolto e i rilanci, prova l'[esercizio di conversazione](/speaking-coach/it/tools/conversation-drill/). E visto che i colloqui di vendita mettono spesso alla prova anche la calma, leggi come rispondere a [«Come gestirebbe un cliente arrabbiato?»](/speaking-coach/it/interview-questions/how-would-you-handle-an-angry-customer/).
 
 ## Domande frequenti
 

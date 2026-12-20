@@ -77,7 +77,7 @@ Made-up examples to show the method. Use the real tasks from your job post and y
 
 ## How to practise it
 
-Say your answer out loud, and check you named actual tasks rather than general wishes. A good test is whether a friend could repeat back what the job involves after hearing your answer. Practise with a partner who asks "What part of this job would you find hardest?" because a thoughtful answer to that makes your enthusiasm believable. Speaking Coach's AI interviewer follows up on what you say, then shows your pace and filler words.
+Say your answer out loud, and check you named actual tasks rather than general wishes. A good test is whether a friend could repeat back what the job involves after hearing your answer. Practise with a partner who asks "What part of this job would you find hardest?" because a thoughtful answer to that makes your enthusiasm believable. Speaking Coach's AI interviewer follows up on what you say, and the free [interview answer review](/speaking-coach/tools/interview-answer-review/) checks your pace and filler words.
 
 ## Questions people ask
 

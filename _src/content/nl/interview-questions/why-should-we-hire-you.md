@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/what-are-your-strengths/
   - /speaking-coach/nl/interview-questions/what-makes-you-unique/
   - /speaking-coach/nl/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat er achter de vraag zit
 
@@ -26,7 +27,7 @@ related:
 2. **Het bewijs.** Eén voorbeeld: de situatie, wat jij deed en het resultaat. Met een getal als je er een hebt.
 3. **De bijdrage.** "Dat zou ik hier ook doen, te beginnen met …" Noem iets concreets voor je eerste maanden.
 
-Reken op 45 tot 60 seconden, ongeveer 100 tot 150 woorden. Je timing check je met de stopwatch op je telefoon.
+Reken op 45 tot 60 seconden, ongeveer 100 tot 150 woorden. Je timing check je met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/).
 
 ## Zo vind je de behoefte
 

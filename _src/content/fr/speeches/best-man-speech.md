@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/speeches/maid-of-honor-speech/
   - /speaking-coach/fr/speeches/wedding-toast/
   - /speaking-coach/fr/speeches/father-of-the-bride-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
 ---
 ## La structure, minute par minute
 
@@ -25,7 +26,7 @@ La salle attend trois choses du témoin : rire un peu, apprendre quelque chose d
 | Le vœu | Une phrase sincère pour les deux | 20 à 30 secondes | 40 à 55 |
 | Le toast | Les verres levés, leurs prénoms | 10 secondes | 10 à 20 |
 
-Les nombres de mots supposent un débit lent, autour de 110 mots par minute : c'est celui qu'il faut viser quand on a le trac et qu'on veut laisser la place aux rires. Divisez le nombre de mots de votre brouillon par 110 pour savoir où vous en êtes en minutes.
+Les nombres de mots supposent un débit lent, autour de 110 mots par minute : c'est celui qu'il faut viser quand on a le trac et qu'on veut laisser la place aux rires. Collez le nombre de mots de votre brouillon dans le [calculateur de durée d'un discours](/speaking-coach/fr/tools/speech-length-calculator/) pour savoir où vous en êtes.
 
 ## Si vous êtes plusieurs témoins
 
@@ -82,7 +83,7 @@ Prenez une histoire d'enfance et une de l'âge adulte, pour que la salle voie le
 - **Laissez passer le rire.** Attendez la fin des rires avant la phrase suivante. Enchaîner trop vite tue une bonne chute.
 - **Regardez la salle pour les blagues, le couple pour la partie sincère.**
 
-Répétez debout, un verre à la main, au moins cinq fois, et enregistrez une répétition sur votre téléphone pour repérer vos « euh » et votre débit. Si vous voulez un auditeur qui n'est pas le marié, dites votre discours à Speaking Coach dans l'app : vous voyez ensuite votre débit, vos mots de remplissage et vos longs silences.
+Répétez debout, un verre à la main, au moins cinq fois, et faites une répétition avec l'[analyse gratuite de prise de parole](/speaking-coach/fr/tools/free-speech-review/) pour repérer vos « euh » et votre débit. Si vous voulez un auditeur qui n'est pas le marié, dites votre discours à Speaking Coach dans l'app : vous voyez ensuite votre débit, vos mots de remplissage et vos longs silences.
 
 ## Les questions qu'on se pose
 

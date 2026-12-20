@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/fr/interview-questions/walk-me-through-your-resume/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Vous êtes déjà parti : ça change la réponse
 
@@ -63,7 +64,7 @@ Les éléments clés : un fait, une part de responsabilité assumée, une leçon
 
 ## Préparez-vous
 
-Comme pour un trou dans le CV, vous pouvez apprendre cette réponse presque mot pour mot : elle est courte et sensible. Dites-la à voix haute jusqu'à ce qu'elle sorte sans émotion visible, puis enregistrez-vous sur votre téléphone pour vérifier votre débit et vos hésitations. Si une période sans emploi a suivi votre départ, préparez aussi [comment l'expliquer](/speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/).
+Comme pour un trou dans le CV, vous pouvez apprendre cette réponse presque mot pour mot : elle est courte et sensible. Dites-la à voix haute jusqu'à ce qu'elle sorte sans émotion visible, puis vérifiez votre débit et vos hésitations avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Si une période sans emploi a suivi votre départ, préparez aussi [comment l'expliquer](/speaking-coach/fr/interview-questions/why-is-there-a-gap-in-your-resume/).
 
 ## Les questions qu'on se pose
 

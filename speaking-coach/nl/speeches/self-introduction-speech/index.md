@@ -66,7 +66,7 @@ Op mbo en hbo vragen docenten soms om je sterke en zwakke punten te noemen. Kies
 
 ## Oefenen
 
-Zeg je vier zinnen vijf keer hardop, in de badkamer of op de fiets. Klok de tijd. Als je boven de 40 seconden zit, schrap je het minst concrete stuk. Neem jezelf op met je telefoon: bij het terugluisteren hoor je of je te snel praat en hoe vaak je "eh" of "zeg maar" zegt.
+Zeg je vier zinnen vijf keer hardop, in de badkamer of op de fiets. Klok de tijd. Als je boven de 40 seconden zit, schrap je het minst concrete stuk. Met de [tempometer](/speaking-coach/nl/tools/pace-checker/) zie je of je te snel praat, en de [gratis speechreview](/speaking-coach/nl/tools/free-speech-review/) telt ook je "eh"s en "zeg maar"s.
 
 Wil je oefenen met iemand die echt terugvraagt? In Speaking Coach kun je je voorstellen aan een AI-gesprekspartner die doorvraagt op wat je zei, in het Nederlands.
 

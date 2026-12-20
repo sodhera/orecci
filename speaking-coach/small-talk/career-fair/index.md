@@ -85,7 +85,7 @@ Send a short message or email: who you are, where you met, one thing you talked 
 
 ## Rehearse your intro out loud
 
-Your 20-second intro should sound natural, not memorised. Say it out loud ten times over a few days and time it. In the Speaking Coach app you can describe the situation, and a partner plays the recruiter and follows up on what you say, so you get used to the questions that come after your intro. If the fair leads to interviews, [Tell me about yourself](/speaking-coach/interview-questions/tell-me-about-yourself/) is usually the first question.
+Your 20-second intro should sound natural, not memorised. Say it out loud ten times over a few days and time it. The free [speech length calculator](/speaking-coach/tools/speech-length-calculator/) turns your word count into seconds. In the Speaking Coach app you can describe the situation, and a partner plays the recruiter and follows up on what you say, so you get used to the questions that come after your intro. If the fair leads to interviews, [Tell me about yourself](/speaking-coach/interview-questions/tell-me-about-yourself/) is usually the first question.
 
 ## Questions people ask
 

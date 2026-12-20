@@ -73,7 +73,7 @@ For more on this, see [how to explain a layoff](/speaking-coach/interview-questi
 
 ## Get the delivery right
 
-On this question, people often rush, trail off or add nervous extras like "but it's fine, honestly". Say your answer out loud five times and record the last one. If you hear yourself justify the decision twice, cut the second justification. Listen back to that recording for your pace and filler words too, so you can check you sound settled.
+On this question, people often rush, trail off or add nervous extras like "but it's fine, honestly". Say your answer out loud five times and record the last one. If you hear yourself justify the decision twice, cut the second justification. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words so you can check you sound settled.
 
 For a more realistic run, Speaking Coach's interviewer follows up on your answer, so you can hear whether "it wasn't the right fit" draws a "what do you mean by that?" and practise the reply.
 

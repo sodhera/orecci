@@ -70,7 +70,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 1. Zapisz trzy sytuacje, w których coś się zmieniło, bo ty zacząłeś działać.
 2. Przy każdej zapisz, kto się nie zgadzał i jak go przekonałeś. Wybierz tę, gdzie to zdanie jest najmocniejsze.
 3. Powiedz historię na głos ze stoperem. Część o przekonywaniu powinna trwać najdłużej.
-4. Nagraj się telefonem i odsłuchaj nagranie. Rekruter usłyszy przywództwo także w tym, jak mówisz: spokojne tempo i krótkie pauzy brzmią pewniej niż szybki potok słów.
+4. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/). Rekruter usłyszy przywództwo także w tym, jak mówisz: spokojne tempo i krótkie pauzy brzmią pewniej niż szybki potok słów.
 
 Historię przywództwa najlepiej sprawdzić pod dopytaniem: „A co, gdyby kierownik się nie zgodził?”. W Speaking Coach rekruter AI słucha twojej historii i dopytuje o jej słabe miejsca, tak jak zrobiłby to prawdziwy rekruter.
 

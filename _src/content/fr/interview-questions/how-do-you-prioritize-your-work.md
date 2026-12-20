@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que la question teste
 
@@ -80,7 +81,7 @@ Exemples inventés pour montrer la méthode.
 
 ## Préparez-vous
 
-Reprenez votre agenda des dernières semaines et trouvez une semaine chargée. Notez ce qui est arrivé et vos choix, puis racontez-la à voix haute en moins de deux minutes, avec le chronomètre de votre téléphone. Le recruteur ajoutera souvent une urgence en cours de route (« Et si votre directeur vous appelait à ce moment-là ? ») : c'est le genre de relance que le recruteur IA de Speaking Coach vous fait sur ce que vous venez de dire.
+Reprenez votre agenda des dernières semaines et trouvez une semaine chargée. Notez ce qui est arrivé et vos choix, puis racontez-la à voix haute en moins de deux minutes avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Le recruteur ajoutera souvent une urgence en cours de route (« Et si votre directeur vous appelait à ce moment-là ? ») : c'est le genre de relance que le recruteur IA de Speaking Coach vous fait sur ce que vous venez de dire.
 
 ## Les questions qu'on se pose
 

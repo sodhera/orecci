@@ -24,7 +24,7 @@ Se in chiesa ti danno due minuti, scrivi per due minuti. Il resto puoi dirlo al 
 | Cerimonia laica o sala del commiato | 3–5 minuti | 330–550 |
 | Più persone che parlano | 2–3 minuti a testa | 220–330 |
 
-In un elogio funebre si parla più piano del solito e ci si ferma più spesso. Per questo il conto delle parole va fatto a ritmo lento, circa 110 parole al minuto. Dividi per 110 il numero di parole del testo e hai i minuti.
+In un elogio funebre si parla più piano del solito e ci si ferma più spesso. Per questo il conto delle parole va fatto a ritmo lento, circa 110 parole al minuto. Il [calcolatore della durata](/speaking-coach/it/tools/speech-length-calculator/) fa il conto per te.
 
 ## La struttura in quattro passi
 
@@ -77,7 +77,7 @@ Altri accorgimenti pratici:
 - **Guarda un volto amico** in sala, non la bara né la famiglia più stretta, se ti destabilizza.
 - **Porta un fazzoletto e una bottiglietta d'acqua**, e lasciali sul leggio.
 
-Leggerlo ad alta voce prima serve anche a scoprire dove vai troppo veloce. Per sapere quante parole al minuto fai, leggi per un minuto con il cronometro del telefono e conta le parole lette: per un elogio funebre, stare sulla parte lenta della scala va bene. Se preferisci provarlo con qualcuno che ti ascolta, puoi farlo anche con Speaking Coach, in italiano: dopo vedi la tua velocità, le pause lunghe e una frase da dire in modo diverso.
+Leggerlo ad alta voce prima serve anche a scoprire dove vai troppo veloce. Il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/) ti dice quante parole al minuto stai facendo: per un elogio funebre, stare sulla parte lenta della scala va bene. Se preferisci provarlo con qualcuno che ti ascolta, puoi farlo anche con Speaking Coach, in italiano: dopo vedi la tua velocità, le pause lunghe e una frase da dire in modo diverso.
 
 ## Cosa evitare
 

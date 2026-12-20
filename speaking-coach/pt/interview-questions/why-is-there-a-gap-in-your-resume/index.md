@@ -61,7 +61,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Fale sua explicação em voz alta até ela sair em menos de 30 segundos e sem hesitação. O tom importa mais que as palavras: dito com tranquilidade, o intervalo vira um detalhe. Dito com nervosismo, vira assunto. Grave no celular e escute.
+Fale sua explicação em voz alta até ela sair em menos de 30 segundos e sem hesitação. O tom importa mais que as palavras: dito com tranquilidade, o intervalo vira um detalhe. Dito com nervosismo, vira assunto. Grave e escute no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 Treine também a pergunta seguinte: "e por que demorou tanto para encontrar algo?". No Speaking Coach, você pode treinar com um recrutador de IA, em português, que faz esse tipo de pergunta de continuação.
 

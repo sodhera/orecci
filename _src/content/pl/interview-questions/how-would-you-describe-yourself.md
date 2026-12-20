@@ -76,7 +76,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 1. Zapisz trzy cechy, po jednej na każdą warstwę.
 2. Do każdej dopisz jedną sytuację z ostatniego roku.
 3. Powiedz całość na głos. Jeśli przekraczasz 70 sekund, skróć przykłady, nie cechy.
-4. Nagraj się telefonem i odsłuchaj, czy nie mówisz za szybko. Przy opisywaniu siebie wiele osób przyspiesza, bo czuje się niezręcznie.
+4. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź tempo. Przy opisywaniu siebie wiele osób przyspiesza, bo czuje się niezręcznie.
 
 Najczęstsze dopytanie brzmi: „A czy może Pani podać przykład?”. Jeśli masz go gotowego do każdej cechy, ta część rozmowy przestaje być stresująca.
 

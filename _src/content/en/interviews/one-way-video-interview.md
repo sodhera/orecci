@@ -9,6 +9,7 @@ practice_heading: "Practice timed answers before you record"
 practice_prompt: "Give me a one-way video interview question for a graduate finance role. I have 30 seconds to think and 2 minutes to answer, with no follow-ups."
 related:
   - /speaking-coach/interviews/video-interview/
+  - /speaking-coach/tools/speech-length-calculator/
   - /speaking-coach/guides/record-yourself-speaking/
   - /speaking-coach/guides/eye-contact-on-video-calls/
 ---
@@ -39,7 +40,7 @@ Convert the time limit into a rough word budget. At a typical presentation pace 
 | 2 minutes | 260–300 words | A STAR story with a lesson learned |
 | 3 minutes | 390–450 words | Two short examples, or one with more detail |
 
-For other limits, multiply the minutes by 130 to 150. Aim to finish 10–15 seconds before the limit. Being cut off mid-sentence leaves a bad last impression; finishing a little early doesn't.
+You can check other lengths with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/). Aim to finish 10–15 seconds before the limit. Being cut off mid-sentence leaves a bad last impression; finishing a little early doesn't.
 
 Glance at the countdown once in the middle, not constantly. If you're past halfway and still on the background, skip to what you did.
 

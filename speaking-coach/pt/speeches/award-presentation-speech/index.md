@@ -85,7 +85,7 @@ Tudo o que você disse até ali prepara o nome. Acerte:
 
 - **Olhe para o público** durante a preparação e para o vencedor quando disser o nome.
 - **Tenha o troféu e o nome à mão.** Se houver envelope, abra antes de começar a falar, a não ser que abrir faça parte do momento.
-- **Ensaie uma vez em voz alta, com cronômetro.** Um minuto parece muito quando você escreve e pouco quando você fala.
+- **Ensaie uma vez em voz alta, com cronômetro.** Um minuto parece muito quando você escreve e pouco quando você fala. A [calculadora de tempo de discurso](/speaking-coach/pt/tools/speech-length-calculator/) ajuda a conferir o rascunho.
 
 Se a noite tiver vários prêmios, quem conduz costuma ser o mestre de cerimônias, que chama cada pessoa ao palco. Para essa parte, veja [como apresentar um palestrante](/speaking-coach/pt/speeches/introduction-speech/): a lógica do nome no final é a mesma. E se quiser ensaiar para uma plateia que ouve de verdade, o Speaking Coach pode fazer o papel do público e mostrar como ficaram seu ritmo e suas pausas.
 

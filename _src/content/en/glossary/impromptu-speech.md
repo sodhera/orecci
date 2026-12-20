@@ -99,7 +99,7 @@ Shape: thanks, one specific detail, toast.
 4. Finish with a planned last line, then stop.
 5. Record it and listen once: did you open cleanly, and did you end on purpose?
 
-Count the "um"s on each recording and watch the number drop from one try to the next. For opening lines that buy time, see [how to give an impromptu speech](/speaking-coach/guides/how-to-give-an-impromptu-speech/).
+The [free speech review](/speaking-coach/tools/free-speech-review/) shows your pace and filler words for each try. For opening lines that buy time, see [how to give an impromptu speech](/speaking-coach/guides/how-to-give-an-impromptu-speech/).
 
 ## Questions people ask
 

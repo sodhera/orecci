@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## 私たちについて
 
-Speaking Coach は Sodhera Intelligence Private Limited が開発しています。同社が公開しているほかのアプリは [orecci.com](/) に掲載しています。Speaking Coach は [App Store](https://apps.apple.com/app/id6767124039) と [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) で配信しています。
+Speaking Coach は Sodhera Intelligence Private Limited が開発しています。同社が公開しているほかのアプリは [orecci.com](/) に掲載しています。Speaking Coach は [App Store](https://apps.apple.com/app/id6767124039) と [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) で配信しているほか、ChatGPT の中でも無料の音声レビューとして使えます（ChatGPT 版は英語のみ）。
 
 アプリは日本語を含む20言語に対応しており、画面、AIの相手役、フィードバックのすべてが日本語で使えます。
 
@@ -25,6 +25,8 @@ Speaking Coach は Sodhera Intelligence Private Limited が開発しています
 ## 日本語のページについて
 
 日本語のページは、英語版をそのまま訳したものではありません。新卒の就活と転職の面接、結婚式や送別会での挨拶、懇親会での雑談など、日本で実際にある場面と習慣に合わせて書いています。例に出てくる会社名や人名、エピソードは架空のものです。
+
+無料ツールでは、日本語の話す速さを「文字数÷2.5＝1語」として推定しています。日本語では話す速さを1分あたりの文字数で考えることが多いため、各ツールのページで換算方法を説明しています。
 
 ## お問い合わせ
 

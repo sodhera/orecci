@@ -12,6 +12,7 @@ related:
   - /speaking-coach/small-talk/dinner-party/
   - /speaking-coach/small-talk/awkward-silence/
   - /speaking-coach/small-talk/how-to-keep-a-conversation-going/
+  - /speaking-coach/tools/conversation-drill/
 ---
 ## Ask your partner five things first
 

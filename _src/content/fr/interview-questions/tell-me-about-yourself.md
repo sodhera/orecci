@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/fr/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/fr/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur cherche vraiment
 
@@ -30,7 +31,7 @@ Ce que vous dites ici oriente tout l'entretien : le recruteur rebondira sur ce q
 | Passé | Deux ou trois étapes choisies parce qu'elles mènent à ce poste, pas toutes | 30 à 45 s |
 | Futur | Pourquoi ce poste est la suite logique, en lien avec l'offre | 15 à 20 s |
 
-Au total, 60 à 90 secondes. Si le recruteur vous dit « Prenez quelques minutes », vous pouvez monter à deux minutes, pas plus. Pour vérifier, lisez votre texte à voix haute avec le chronomètre de votre téléphone.
+Au total, 60 à 90 secondes. Si le recruteur vous dit « Prenez quelques minutes », vous pouvez monter à deux minutes, pas plus. Pour savoir combien de mots cela représente, passez votre texte dans le [calculateur de durée de discours](/speaking-coach/fr/tools/speech-length-calculator/).
 
 Le passé n'est pas forcément chronologique. Si votre premier emploi n'a rien à voir avec le poste, une demi-phrase suffit (« Après deux ans dans la restauration, … »).
 
@@ -67,7 +68,7 @@ Ce sont des exemples pour montrer la structure. Les noms et les chiffres sont in
 3. Choisissez deux étapes passées qui prouvent que vous savez faire ces missions.
 4. Écrivez votre phrase de fin : « C'est pour ça que ce poste… ».
 5. Dites-la à voix haute trois fois, en vous chronométrant. Si vous dépassez 90 secondes, coupez dans le passé.
-6. Enregistrez-vous sur votre téléphone et réécoutez-vous pour repérer les « euh » et les « du coup » du début.
+6. Enregistrez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) pour repérer les « euh » et les « du coup » du début.
 
 Le plus dur arrive souvent juste après : « Ah, intéressant, et ce scan mobile, concrètement ? ». Avec Speaking Coach, vous pouvez ajouter votre CV et l'offre : le recruteur IA vous fait vous présenter, puis rebondit sur ce que vous venez de dire.
 

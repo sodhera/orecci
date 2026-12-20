@@ -76,7 +76,7 @@ Notice the direct versions aren't rude. They're shorter, and they still leave ro
 
 People who sound confident are comfortable with a one-second pause. They pause before an important word, after a question, and when they've finished. Nervous speakers fill every gap with "um", "so" or "you know" or keep talking after they've made their point.
 
-Try this: after you finish a point, close your mouth and count "one, two" in your head. If nobody speaks, add one more sentence or ask a question. Record yourself for a minute and count your "um"s to hear how often you fill gaps without noticing.
+Try this: after you finish a point, close your mouth and count "one, two" in your head. If nobody speaks, add one more sentence or ask a question. The [filler word counter](/speaking-coach/tools/filler-word-counter/) shows how often you fill gaps without noticing.
 
 ## A one-week practice plan
 

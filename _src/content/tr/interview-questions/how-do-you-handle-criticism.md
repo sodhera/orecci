@@ -10,6 +10,7 @@ related:
   - /speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı ne duymak istiyor
 
@@ -70,7 +71,7 @@ Burada kelimelerden çok ses tonu önemli. Savunma, küçük ifadelerin arasınd
 | “Biraz sert söylemişti aslında” | “Doğrudan söyledi, bu da işimi kolaylaştırdı.” |
 | “Ben de ne istiyorsa onu yaptım” | “Ben de yazma şeklimi değiştirdim.” |
 
-Cevabını sesli söyle ve eleştiriyi anlattığın kısımda hızlanıp hızlanmadığını, “yani”, “işte”, “şey”lerin birikip birikmediğini dinle. Heyecan tam orada belli olur. Kendini telefonuna kaydedip dinlersen o anı yakalarsın.
+Cevabını sesli söyle ve eleştiriyi anlattığın kısımda hızlanıp hızlanmadığını, “yani”, “işte”, “şey”lerin birikip birikmediğini dinle. Heyecan tam orada belli olur. [Mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) hızını ve dolgu kelimelerini gösterir; böylece o anı yakalarsın.
 
 ## Kaçınılacak hatalar
 

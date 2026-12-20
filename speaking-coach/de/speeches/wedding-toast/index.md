@@ -21,7 +21,7 @@ Wenn die Antwort „Lieber nicht, es ist schon viel geplant“ lautet, ist das k
 | Der Wunsch | Etwas Konkretes, das zur Erinnerung passt | 20–30 Sekunden |
 | Trinkspruch | Alle Gläser hoch, ein klarer Satz | 5–10 Sekunden |
 
-Das ergibt anderthalb bis zwei Minuten, rund 200 bis 280 Wörter. Mehr braucht eine Gastrede nicht. Prüf die Länge deines Entwurfs, indem du ihn laut liest und die Zeit stoppst.
+Das ergibt anderthalb bis zwei Minuten, rund 200 bis 280 Wörter. Mehr braucht eine Gastrede nicht. Prüf die Länge deines Entwurfs mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/).
 
 ## Beispielreden nach Rolle
 
@@ -61,7 +61,7 @@ Das dauert 30 Sekunden und reicht vollkommen.
 
 ## Kurz üben, bevor es zählt
 
-Eine Rede von zwei Minuten klingt harmlos, bis du vor 90 Gästen stehst. Sprich sie drei- bis viermal laut, stopp die Zeit, und lern den ersten und letzten Satz auswendig. Wer am Anfang „Also, ähm, ja“ sagt, verliert die Aufmerksamkeit, bevor die Erinnerung beginnt. Nimm dich mit dem Handy auf, dann hörst du, wie oft dir das passiert.
+Eine Rede von zwei Minuten klingt harmlos, bis du vor 90 Gästen stehst. Sprich sie drei- bis viermal laut, stopp die Zeit, und lern den ersten und letzten Satz auswendig. Wer am Anfang „Also, ähm, ja“ sagt, verliert die Aufmerksamkeit, bevor die Erinnerung beginnt. Mit dem [Füllwörter-Zähler](/speaking-coach/de/tools/filler-word-counter/) siehst du, wie oft dir das passiert.
 
 ## Häufige Fragen
 

@@ -79,7 +79,7 @@ Espere as pessoas levantarem as taças antes de dizer o nome dos noivos. Se voc�
 
 ## Ensaie com o relógio na mão
 
-Leia em voz alta com cronômetro. Se passou de 4 minutos, corte detalhes da história, não a parte do casal. Grave um ensaio no celular e ouça seu ritmo e quantas vezes aparecem "né" e "tipo". No app Speaking Coach, que funciona em português, você pode ensaiar com um parceiro de IA fazendo a plateia e receber uma dica que cita o que você falou.
+Leia em voz alta com cronômetro. Se passou de 4 minutos, corte detalhes da história, não a parte do casal. Grave um ensaio e passe na [avaliação de fala grátis](/speaking-coach/pt/tools/free-speech-review/) para ver seu ritmo e quantas vezes aparecem "né" e "tipo". No app Speaking Coach, que funciona em português, você pode ensaiar com um parceiro de IA fazendo a plateia e receber uma dica que cita o que você falou.
 
 ## Perguntas frequentes
 

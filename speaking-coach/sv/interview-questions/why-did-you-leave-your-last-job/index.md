@@ -75,7 +75,7 @@ Du behöver inte berätta om din hälsa på en intervju. Väljer du att nämna e
 
 ## Få till framförandet
 
-Just den här frågan får många att stressa, tappa slutet på meningen eller lägga till nervösa tillägg som ”men det är lugnt nu, alltså”. Säg svaret högt fem gånger och spela in den sista. Hör du dig själv försvara beslutet två gånger, stryk den andra förklaringen. Lyssna efter tempo och utfyllnadsord på inspelningen, så hör du om du låter lugn.
+Just den här frågan får många att stressa, tappa slutet på meningen eller lägga till nervösa tillägg som ”men det är lugnt nu, alltså”. Säg svaret högt fem gånger och spela in den sista. Hör du dig själv försvara beslutet två gånger, stryk den andra förklaringen. Med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) ser du tempo och utfyllnadsord, så att du kan höra om du låter lugn.
 
 Vill du öva mer realistiskt följer intervjuaren i Speaking Coach upp det du faktiskt sa. Då hör du om ”jobbet passade inte” leder till ett ”hur menar du då?”, och kan öva på svaret.
 

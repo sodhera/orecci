@@ -78,7 +78,7 @@ Räkna med följdfrågor som:
 
 Det ärliga svaret på den sista är ofta ”i stort sett ja, med en ändring”. Det visar att du har reflekterat utan att ångra dig i efterhand. Fastnar du på följdfrågor, ta en kort paus och säg ”Bra fråga, låt mig tänka en sekund”. Det låter eftertänksamt, inte osäkert.
 
-Följdfrågorna är svåra att öva på egen hand. Intervjuaren i Speaking Coach följer upp det du faktiskt sa, och med ”Jag behöver en stund” kan du pausa när du behöver tänka. Vill du först höra hur svaret låter kan du spela in det med mobilen.
+Följdfrågorna är svåra att öva på egen hand. Intervjuaren i Speaking Coach följer upp det du faktiskt sa, och med ”Jag behöver en stund” kan du pausa när du behöver tänka. Vill du först höra hur svaret låter kan du spela in det med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/).
 
 ## Vanliga frågor
 

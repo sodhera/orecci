@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/small-talk/first-date-conversation/
   - /speaking-coach/pl/small-talk/small-talk-topics/
   - /speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/
+  - /speaking-coach/pl/tools/conversation-drill/
 ---
 ## Przed wizytą: pięć minut rozmowy z partnerem
 
@@ -89,7 +90,7 @@ Nie wychodź zaraz po deserze, ale nie zostawaj do kolacji, jeśli nikt nie zapr
 
 > „Bardzo dziękuję za obiad i za gościnę. Było mi naprawdę miło. Mam nadzieję, że do zobaczenia niedługo.”
 
-Jeśli stresujesz się pierwszymi minutami, przećwicz je na głos, sam albo z partnerem. W aplikacji Speaking Coach opiszesz po polsku, kogo poznajesz, a partner AI zagra mamę albo tatę partnera i dopyta o to, co powiesz o sobie. Gdy rozmowa przy stole zacznie przygasać, przydadzą się wskazówki z poradnika [jak podtrzymać rozmowę](/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/).
+Jeśli stresujesz się pierwszymi minutami, przećwicz je na głos w [ćwiczeniu rozmowy](/speaking-coach/pl/tools/conversation-drill/). W aplikacji Speaking Coach opiszesz po polsku, kogo poznajesz, a partner AI zagra mamę albo tatę partnera i dopyta o to, co powiesz o sobie. Gdy rozmowa przy stole zacznie przygasać, przydadzą się wskazówki z poradnika [jak podtrzymać rozmowę](/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/).
 
 ## Najczęstsze pytania
 

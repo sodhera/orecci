@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/what-are-your-strengths/
   - /speaking-coach/tr/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Bu soru neden soruluyor
 
@@ -71,7 +72,7 @@ Bunlar yapıyı göstermek için yazılmış örnekler; ayrıntılar uydurmadır
 
 ## Sesli çalışırken neye dikkat etmeli
 
-Bu soruda insanlar en çok cevabın başında takılır: “Iı… zayıf yönüm… şey, nasıl desem…” Bu duraksama, zayıflığı olduğundan büyük gösterir. İlk cümleni kelimesi kelimesine hazırla ve rahatça söyle. Sonra kendini telefonuna kaydedip dinle; ilk on saniyedeki dolgu sayısına bak.
+Bu soruda insanlar en çok cevabın başında takılır: “Iı… zayıf yönüm… şey, nasıl desem…” Bu duraksama, zayıflığı olduğundan büyük gösterir. İlk cümleni kelimesi kelimesine hazırla ve rahatça söyle. Sonra [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile kaydını dinle; ilk on saniyedeki dolgu sayısına bak.
 
 Mülakatçılar bu soruda neredeyse her zaman ek soru sorar: “Peki bu bir projeyi hiç aksattı mı?” Speaking Coach'taki yapay zekâ mülakatçı, söylediğin zayıflığın üstüne gidip bu ek soruyu sorar; cevabın baskı altında tutup tutmadığını görürsün.
 

@@ -83,7 +83,7 @@ Reconocer lo que no sabes y preguntar funciona mejor que inventar.
 1. Haz la rutina de 15 minutos el día antes.
 2. Elige los dos datos que mejor conecten con el puesto.
 3. Escribe la respuesta con la fórmula dato, por qué te llamó la atención y vínculo.
-4. Dila en voz alta. Debería durar entre 45 y 60 segundos; compruébalo con el cronómetro del móvil.
+4. Dila en voz alta. Debería durar entre 45 y 60 segundos; compruébalo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Guarda los otros datos para [tus preguntas del final](/speaking-coach/es/interview-questions/do-you-have-any-questions-for-us/) o para responder [por qué quieres trabajar allí](/speaking-coach/es/interview-questions/why-do-you-want-to-work-here/).
 
 ## Preguntas frecuentes

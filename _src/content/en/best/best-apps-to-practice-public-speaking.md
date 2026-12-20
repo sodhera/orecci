@@ -9,6 +9,7 @@ order: 4
 practice_heading: "Rehearse in front of a listening audience"
 practice_prompt: "Be the audience for my 3-minute best man speech, then tell me which line got lost and ask me one question a guest might ask."
 related:
+  - /speaking-coach/tools/free-speech-review/
   - /speaking-coach/guides/public-speaking-anxiety/
   - /speaking-coach/guides/how-to-practice-a-speech/
   - /speaking-coach/compare/toastmasters-alternatives/
@@ -41,7 +42,7 @@ Public speaking practice has two parts: getting the words and delivery right, an
 | Ovation | Getting used to a room watching you | 7-day trial | Web, desktop, VR | AI avatars ask questions about what you said |
 | VirtualSpeech | Employer-paid training | None listed | Browser, optional VR | Virtual audience reacts and asks questions |
 | Vocal Image | A voice that shakes or goes flat | Free trial | iPhone, iPad | Voice analysis, diction scores, AI roleplay |
-| Speaking Coach app (ours) | The opening, the Q&A, talks in other languages | No free tier; subscription | iPhone, Android | Plays your audience, asks questions, quotes your words in its tips |
+| Speaking Coach app (ours) | The opening, the Q&A, talks in other languages | No free tier; a free AI voice review on this site | iPhone, Android | Plays your audience, asks questions, quotes your words in its tips |
 
 ## Short verdicts
 
@@ -61,6 +62,8 @@ Public speaking practice has two parts: getting the words and delivery right, an
 
 **The Speaking Coach app (ours).** An AI voice partner plays your audience. The "Open a presentation or toast" scene drills the opening that matters most; for a talk with slides, you add a PDF, swipe through it while you speak, then answer the questions your audience would ask. You get your pace, filler words, long pauses and tips that quote your own words, then retry the moment that slipped. 20 languages; a subscription. **Skip it if** you want a virtual room you can see; Ovation does that.
 
+**Free option on this site:** the [free speech review](/speaking-coach/tools/free-speech-review/) gives you an AI voice review of up to 3 minutes of a speech: measured pace, fillers and long pauses, plus feedback that quotes your words, with one thing to keep, one change and one sentence rewritten more clearly. English only, two reviews per network per day, no account; audio is sent to Speaking Coach's server for transcription and not kept.
+
 ## The non-app option: Toastmasters
 
 A Toastmasters club gives you what no app does: a real room of people, every week or two, who are also nervous. As of November 2026 its site says clubs meet in person, online or hybrid, guests visit free of charge, and membership is $72 every six months plus any club dues and a one-time $25 new-member fee. The cost is time: a fixed evening, every couple of weeks. Our [Toastmasters alternatives](/speaking-coach/compare/toastmasters-alternatives/) page covers other ways to get a live audience.
@@ -77,9 +80,9 @@ If fear is the main issue, read our [guide to public speaking anxiety](/speaking
 
 ## How to practice a specific speech
 
-1. Check the length: say it out loud with your phone's stopwatch running. A 3-minute toast is roughly 390–450 words at a typical pace.
+1. Check the length with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/). A 3-minute toast is roughly 390–450 words at a typical pace.
 2. Say it out loud once without stopping, even if it goes badly.
-3. Record it on your phone, listen back and fix the one thing that stands out most: usually pace or fillers at the start.
+3. Get a review of it and fix the one thing that stands out most: usually pace or fillers at the start.
 4. Practice the opening and closing until they're automatic.
 5. Do one run with a listener, AI or human, who reacts or asks a question.
 
@@ -93,7 +96,7 @@ As of November 2026: Speeko for a daily habit, Orai for a fixed speech, Yoodli f
 
 ### Is there a free app to practice public speaking?
 
-Speeko has a free tier, PowerPoint Speaker Coach is free in preview, and Yoodli gives 5 lifetime sessions.
+Speeko has a free tier, PowerPoint Speaker Coach is free in preview, and Yoodli gives 5 lifetime sessions. The AI voice review on this site gives two free English reviews a day.
 
 ### Does VR public speaking practice work?
 

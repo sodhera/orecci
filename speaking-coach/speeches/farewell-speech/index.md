@@ -76,7 +76,7 @@ You don't have to pretend everything was perfect. You do have to keep the speech
 
 Remote teams often say goodbye at the end of a regular meeting. Keep it to one minute, turn your camera on, and look at the camera lens, not the faces on screen, when you say thank you. Say how to reach you out loud, and post it in the chat as well. Our tips on [eye contact on video calls](/speaking-coach/guides/eye-contact-on-video-calls/) help here.
 
-Say the speech out loud a couple of times before the day. Two minutes feels long until you try it. If you want a quick check of pace and filler words, record yourself on your phone and listen back.
+Say the speech out loud a couple of times before the day. Two minutes feels long until you try it. If you want a quick check of pace and filler words, the [free speech review](/speaking-coach/tools/free-speech-review/) shows both.
 
 ## Questions people ask
 

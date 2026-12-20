@@ -6,7 +6,9 @@ A cura del team di Speaking Coach di Sodhera Intelligence. Aggiornato il 2026-10
 
 ## Chi siamo
 
-Speaking Coach è realizzato da Sodhera Intelligence Private Limited, che pubblica anche altre app elencate su orecci.com. L'app è disponibile su [App Store](https://apps.apple.com/app/id6767124039) e [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) e funziona in 20 lingue, italiano compreso: schermate, partner vocale e feedback.
+Speaking Coach è realizzato da Sodhera Intelligence Private Limited, che pubblica anche altre app elencate su orecci.com. L'app è disponibile su [App Store](https://apps.apple.com/app/id6767124039) e [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) e funziona in 20 lingue, italiano compreso: schermate, partner vocale e feedback. Esiste anche un'analisi vocale gratuita dentro ChatGPT, che però funziona solo in inglese.
+
+In italiano trovi anche alcuni [strumenti gratuiti](/speaking-coach/it/tools/) che funzionano direttamente nel browser, come l'[analisi gratuita del discorso](/speaking-coach/it/tools/free-speech-review/).
 
 ## Come scriviamo queste pagine
 
@@ -21,6 +23,8 @@ Ogni pagina risponde a una domanda che le persone si fanno davvero, come «Cosa 
 ## Come dà il feedback Speaking Coach
 
 Nell'app, un partner vocale IA fa la parte dell'altro: chi ti fa il colloquio, il pubblico, un collega o uno sconosciuto. Dopo ogni sessione vedi come hai parlato (velocità in parole al minuto, intercalari, pause lunghe, quanto ci hai messo a partire), cosa tenere e consigli che citano una frase che hai detto davvero. Speaking Coach non valuta mai il tuo accento né la tua personalità.
+
+Gli strumenti gratuiti di queste pagine invece misurano soltanto: velocità, intercalari, pause e trascrizione. Non sono un feedback dell'IA, e la tua voce non arriva a Speaking Coach.
 
 ## Come contattarci
 

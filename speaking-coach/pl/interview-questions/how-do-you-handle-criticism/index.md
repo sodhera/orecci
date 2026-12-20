@@ -70,7 +70,7 @@ Spokój w tym momencie mówi więcej niż cała przygotowana odpowiedź. Jeśli 
 
 1. Przypomnij sobie trzy uwagi, które dostałeś w ostatnich dwóch latach. Wybierz tę, po której najwięcej zmieniłeś.
 2. Zapisz: co usłyszałeś, co zmieniłeś, jaki był efekt.
-3. Powiedz odpowiedź na głos i nagraj się telefonem. Posłuchaj tonu przy zdaniu z uwagą: czy brzmi spokojnie, czy jeszcze boli?
+3. Powiedz odpowiedź na głos i nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/). Posłuchaj tonu przy zdaniu z uwagą: czy brzmi spokojnie, czy jeszcze boli?
 4. Poproś kogoś, żeby po twojej odpowiedzi powiedział „to mnie nie przekonuje”, i przećwicz reakcję.
 
 W Speaking Coach możesz ustawić wymagający poziom rozmowy, w którym rekruter dopytuje mocniej. Informacja zwrotna po sesji nie ocenia twojego akcentu ani osobowości, tylko to, jak brzmiałeś i co powiedziałeś.

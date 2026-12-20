@@ -75,7 +75,7 @@ This tests whether your store is ready every day or only when someone is watchin
 | Blaming the district or the weather | Sounds like you don't own results | Name what you changed within your control |
 | Describing tasks, not outcomes | Lists of duties don't separate you | Each story ends with a result |
 
-Before the interview, say your turnaround story out loud and keep it near 90 seconds. Record it on your phone and listen for rushing and filler words. Speaking Coach can also play a district manager on the Tough pressure level, who presses on your numbers.
+Before the interview, say your turnaround story out loud and keep it near 90 seconds. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words. Speaking Coach can also play a district manager on the Tough pressure level, who presses on your numbers.
 
 ## Questions people ask
 

@@ -12,6 +12,7 @@ related:
   - /speaking-coach/sv/small-talk/how-to-end-a-conversation/
   - /speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/sv/small-talk/networking-event/
+  - /speaking-coach/sv/tools/small-talk-drill/
 ---
 ## Kom tidigt, inte sent
 
@@ -101,7 +102,7 @@ Om fester tar mycket energi, bestäm i förväg: ”Jag stannar en timme och pra
 
 ## Öva innan du går
 
-Säg dina öppningsrepliker högt på vägen dit, särskilt ”Hur känner du värden?” och ditt eget svar på samma fråga. I Speaking Coach kan du öva scenen där du träffar någon ny, med en AI-partner som svarar som en festgäst skulle.
+Säg dina öppningsrepliker högt på vägen dit, särskilt ”Hur känner du värden?” och ditt eget svar på samma fråga. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) får du öppningar att svara högt på. I Speaking Coach kan du öva scenen där du träffar någon ny, med en AI-partner som svarar som en festgäst skulle.
 
 ## Vanliga frågor
 

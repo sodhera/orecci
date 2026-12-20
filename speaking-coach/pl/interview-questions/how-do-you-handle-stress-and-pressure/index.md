@@ -62,7 +62,7 @@ To pytanie często pada wtedy, gdy już jesteś zestresowany. Kilka rzeczy, któ
 
 1. Zrób pauzę na wdech, zanim zaczniesz. Dwie sekundy ciszy brzmią jak namysł, nie jak panika.
 2. Zacznij od zdania z punktu 1 schematu. Masz je gotowe, więc start będzie płynny.
-3. Mów wolniej, niż ci się wydaje. W stresie większość ludzi przyspiesza. Swoje tempo usłyszysz, kiedy nagrasz się telefonem i odsłuchasz nagranie.
+3. Mów wolniej, niż ci się wydaje. W stresie większość ludzi przyspiesza. Swoje tempo sprawdzisz w [mierniku tempa mówienia](/speaking-coach/pl/tools/pace-checker/).
 
 W Speaking Coach możesz ustawić poziom presji rozmowy, od łagodnego po wymagający, i przećwiczyć tę odpowiedź z rekruterem, który przerywa i dopytuje. Gdy się zatniesz, możesz poprosić o chwilę przerwy albo o zdanie, od którego można zacząć.
 

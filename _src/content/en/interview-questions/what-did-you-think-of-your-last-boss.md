@@ -11,6 +11,7 @@ related:
   - /speaking-coach/interview-questions/what-did-you-like-least-about-your-last-job/
   - /speaking-coach/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-disagreed-with-your-manager/
+  - /speaking-coach/tools/interview-answer-review/
 ---
 ## Why it's a trap, and why it's fair
 

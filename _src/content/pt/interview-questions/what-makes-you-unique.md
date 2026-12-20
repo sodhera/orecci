@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/interview-questions/why-should-we-hire-you/
   - /speaking-coach/pt/interview-questions/what-are-your-strengths/
   - /speaking-coach/pt/interview-questions/how-would-you-describe-yourself/
+  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Por que traços de personalidade não funcionam aqui
 
@@ -75,7 +76,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Fale a combinação em voz alta até ela caber numa frase só. Se você precisa de três frases para explicar o que tem de diferente, ainda não encontrou a combinação. Depois diga a resposta inteira e cronometre: 45 a 60 segundos. Grave no celular e ouça para checar se ela soa natural.
+Fale a combinação em voz alta até ela caber numa frase só. Se você precisa de três frases para explicar o que tem de diferente, ainda não encontrou a combinação. Depois diga a resposta inteira e cronometre: 45 a 60 segundos. Grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) para ver a transcrição e checar se ela soa natural.
 
 No Speaking Coach, você pode adicionar seu currículo e o anúncio da vaga, e o entrevistador de IA pergunta sobre a sua experiência real, inclusive "e como isso ajudaria aqui?".
 

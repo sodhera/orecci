@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/tr/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/tr/interview-questions/where-do-you-see-yourself-in-five-years/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Bu soru neyi ölçüyor
 
@@ -73,7 +74,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; şirketler ve ayrınt
 3. Şirket adıyla son bir yılın haberlerini ara.
 4. Mümkünse ürünü kullan, mağazaya git ya da müşteri hizmetlerini ara.
 5. Bulduğun şeylerden seni gerçekten etkileyen birini seç ve üç katmanlı cevabı yaz.
-6. Sesli söyle, telefonuna kaydet ve dinle.
+6. Sesli söyle ve [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydet.
 
 Araştırmanın tamamı için [şirketimiz hakkında ne biliyorsunuz](/speaking-coach/tr/interview-questions/what-do-you-know-about-our-company/) rehberine bak. Speaking Coach'ta ilanı ve notlarını ekleyebilirsin; yapay zekâ mülakatçı bu bilgilere göre soru sorar ve cevabındaki genel ifadelerin ardından “Somut olarak hangi projemizi kastettiniz?” diye sorabilir.
 

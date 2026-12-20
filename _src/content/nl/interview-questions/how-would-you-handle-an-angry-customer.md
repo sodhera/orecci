@@ -10,6 +10,7 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-criticism/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waar de interviewer naar luistert
 
@@ -79,7 +80,7 @@ Noem dit kort; het laat zien dat je goed inschat wanneer je hulp nodig hebt:
 
 Het moeilijkste aan deze vraag is niet de stappen kennen, maar ze rustig uitspreken terwijl iemand tegen je staat te schreeuwen. Oefenen met een vriend die vriendelijk blijft, bereidt je daar niet op voor. Speaking Coach heeft een scène met een onbeleefde klant, en op het zwaarste van de drie drukniveaus oefen je om je stem rustig te houden terwijl de klant blijft doorgaan.
 
-Rustig blijven onder druk komt ook terug in [‘Hoe ga je om met stress en werkdruk?’](/speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/). En een klant die boos blijft, lijkt vaak op een botsing met een collega; zie [‘Vertel over een conflict op je werk’](/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/). Je eigen antwoord check je het best door het hardop te zeggen en jezelf op te nemen met je telefoon.
+Rustig blijven onder druk komt ook terug in [‘Hoe ga je om met stress en werkdruk?’](/speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/). En een klant die boos blijft, lijkt vaak op een botsing met een collega; zie [‘Vertel over een conflict op je werk’](/speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/). Je eigen antwoord kun je hardop checken met de [gratis antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/).
 
 ## Veelgestelde vragen
 

@@ -10,6 +10,8 @@ practice_prompt: "Me pede um brinde de surpresa no casamento de uma amiga do tra
 related:
   - /speaking-coach/pt/speeches/best-man-speech/
   - /speaking-coach/pt/speeches/maid-of-honor-speech/
+  - /speaking-coach/pt/tools/speech-length-calculator/
+  - /speaking-coach/pt/tools/filler-word-counter/
 ---
 ## Quando um convidado faz brinde
 
@@ -72,7 +74,7 @@ Se você é próximo do casal, existe uma chance de alguém te passar o microfon
 
 1. Escreva as quatro frases no celular.
 2. Fale em voz alta duas vezes, no carro ou no banheiro, cronometrando. Deve dar perto de um minuto.
-3. Repare se aparece "então", "tipo" ou "né" toda hora. Se gravar no celular, dá para ouvir quais você usa mais.
+3. Repare se aparece "então", "tipo" ou "né" toda hora. O [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) mostra quais você usa mais.
 4. Guarde o celular. Na hora, fale de cabeça. Quatro frases cabem na memória.
 
 Se quiser treinar o improviso de verdade, o app Speaking Coach tem uma cena para abrir uma apresentação ou um brinde, com um parceiro de IA que escuta e depois mostra seu ritmo e uma frase sua para ajustar.

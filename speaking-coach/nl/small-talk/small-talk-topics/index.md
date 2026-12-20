@@ -76,7 +76,7 @@ Je hoeft geen kenner te zijn. "Ik weet niets van voetbal, maar ik zie dat je er 
 
 ## Oefenen
 
-Kies drie onderwerpen uit de tabel die bij jouw week passen: de koffieautomaat, een verjaardag, het schoolplein. Zeg de openingszin en de vervolgvraag hardop. Reageer ook hardop op zinnen als "Goed weekend gehad?", zonder eerst lang na te denken. Met Speaking Coach speel je zo'n gesprek uit met een gesprekspartner die terugpraat, en zie je achteraf welke zin je anders kunt zeggen.
+Kies drie onderwerpen uit de tabel die bij jouw week passen: de koffieautomaat, een verjaardag, het schoolplein. Zeg de openingszin en de vervolgvraag hardop. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) laat je reageren op zinnen als "Goed weekend gehad?" en laat zien hoe lang je stilviel. Met Speaking Coach speel je zo'n gesprek uit met een gesprekspartner die terugpraat, en zie je achteraf welke zin je anders kunt zeggen.
 
 ## Veelgestelde vragen
 

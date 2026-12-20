@@ -23,7 +23,7 @@ Los invitados quieren tres cosas: reírse un poco, descubrir algo cierto del nov
 | Para los dos | Un deseo sincero | 20–30 segundos | 45–65 |
 | El brindis | Copas arriba y sus nombres | 10 segundos | 15–20 |
 
-Las palabras están calculadas a unas 130 por minuto, un ritmo tranquilo, que es el que te conviene con nervios. Para pasar tu borrador a minutos, divide el número de palabras entre 130.
+Las palabras están calculadas a unas 130 por minuto, un ritmo tranquilo, que es el que te conviene con nervios. Para pasar tu borrador a minutos, usa la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 ## Cómo escribirlo paso a paso
 
@@ -83,7 +83,7 @@ En muchas bodas en España los amigos preparan algo juntos. Funciona si una o do
 - **Espera la risa.** Después de una broma, calla dos segundos. Pisar la risa es la forma más rápida de matar un buen chiste.
 - **Mira a la pareja al final.** Las frases para los novios se dicen mirándolos a ellos; el brindis, mirando a la sala.
 
-Ensaya al menos cinco veces de pie y en voz alta, y grábate una vez con el móvil para contar tus muletillas al escucharte. Si quieres ensayar con alguien que te escuche y te diga qué parte se hace larga, en Speaking Coach puedes dar el discurso a un compañero de IA y ver tu ritmo, tus muletillas y tus pausas.
+Ensaya al menos cinco veces de pie y en voz alta, y grábate una vez para contar tus muletillas con el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/). Si quieres ensayar con alguien que te escuche y te diga qué parte se hace larga, en Speaking Coach puedes dar el discurso a un compañero de IA y ver tu ritmo, tus muletillas y tus pausas.
 
 ## Preguntas frecuentes
 

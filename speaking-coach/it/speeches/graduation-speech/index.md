@@ -73,8 +73,8 @@ Il rischio dell'ospite è parlare di sé. Il pubblico vuole sapere cosa c'entri 
 ## Come prepararti a dirlo
 
 1. Scrivi il discorso, poi leggilo ad alta voce e taglia ogni frase che ti fa mancare il fiato.
-2. Provalo in piedi almeno cinque volte, con il cronometro. A ritmo medio ogni minuto sono circa 140 parole.
-3. Registrati con il telefono e riascoltati, facendo caso a velocità e intercalari: davanti a una sala piena si accelera sempre.
+2. Provalo in piedi almeno cinque volte, con il cronometro. Il [calcolatore della durata](/speaking-coach/it/tools/speech-length-calculator/) ti dice quante parole ti servono.
+3. Registrati e controlla velocità e intercalari con l'[analisi gratuita del discorso](/speaking-coach/it/tools/free-speech-review/): davanti a una sala piena si accelera sempre.
 4. Segna sul foglio dove ti aspetti una risata o un applauso, e lì fermati.
 
 Con Speaking Coach, che funziona in italiano, puoi provarlo davanti a un pubblico simulato e rifare solo la parte che non ti convince.

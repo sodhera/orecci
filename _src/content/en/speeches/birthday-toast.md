@@ -88,7 +88,7 @@ In a loud restaurant, speak slower and a little lower rather than louder. Our ti
 
 ## Practise it once
 
-Even a 30-second toast is easier if you've said it out loud once. Say it in the shower or on the way to dinner, and check how long it takes. For a quick check of pace, record it on your phone and listen back. If you'd like to rehearse a longer milestone toast with a listener, the Speaking Coach app has an "Open a presentation or toast" scene.
+Even a 30-second toast is easier if you've said it out loud once. Say it in the shower or on the way to dinner, and check how long it takes. For a quick check of pace, try the [pace checker](/speaking-coach/tools/pace-checker/). If you'd like to rehearse a longer milestone toast with a listener, the Speaking Coach app has an "Open a presentation or toast" scene.
 
 ## Questions people ask
 

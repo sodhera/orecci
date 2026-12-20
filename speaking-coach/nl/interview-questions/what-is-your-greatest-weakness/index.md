@@ -66,7 +66,7 @@ Dit zijn voorbeelden, geen teksten om over te nemen. Gebruik een zwak punt dat e
 
 ## Hardop oefenen
 
-Dit antwoord klinkt op papier vaak prima en hardop opeens defensief. Zeg het drie keer hardop en luister naar de toon: verontschuldig je je, of vertel je rustig wat je doet? Neem jezelf daarbij op met je telefoon, dan hoor je ook je tempo en stopwoordjes. Wil je ook de vervolgvraag oefenen, zoals "En werkt dat ook echt?", dan kan dat met de AI-interviewer in Speaking Coach.
+Dit antwoord klinkt op papier vaak prima en hardop opeens defensief. Zeg het drie keer hardop en luister naar de toon: verontschuldig je je, of vertel je rustig wat je doet? Met de [antwoordcheck voor sollicitatievragen](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo en stopwoordjes. Wil je ook de vervolgvraag oefenen, zoals "En werkt dat ook echt?", dan kan dat met de AI-interviewer in Speaking Coach.
 
 ## Veelgestelde vragen
 

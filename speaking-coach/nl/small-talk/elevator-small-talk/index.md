@@ -95,7 +95,7 @@ Het gebeurt zelden, maar het gebeurt. Blijf rustig en vriendelijk, druk op de al
 
 ## Oefen de zin en de afsluiting
 
-De openingszin en het "Fijne dag nog!" voelen allebei makkelijker als je ze een paar keer hardop hebt gezegd. Schrijf een paar openingszinnen op die iemand tegen jou zou kunnen zeggen, en reageer er hardop op. In Speaking Coach beschrijf je de situatie, bijvoorbeeld een liftrit met de baas van je baas, en speelt een AI-gesprekspartner die persoon, ook in het Nederlands. Meer manieren om te beginnen en netjes te stoppen vind je bij [openingszinnen per situatie](/speaking-coach/nl/small-talk/how-to-start-a-conversation/) en [een gesprek netjes beëindigen](/speaking-coach/nl/small-talk/how-to-end-a-conversation/).
+De openingszin en het "Fijne dag nog!" voelen allebei makkelijker als je ze een paar keer hardop hebt gezegd. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) geeft je openingszinnen om hardop op te reageren. In Speaking Coach beschrijf je de situatie, bijvoorbeeld een liftrit met de baas van je baas, en speelt een AI-gesprekspartner die persoon, ook in het Nederlands. Meer manieren om te beginnen en netjes te stoppen vind je bij [openingszinnen per situatie](/speaking-coach/nl/small-talk/how-to-start-a-conversation/) en [een gesprek netjes beëindigen](/speaking-coach/nl/small-talk/how-to-end-a-conversation/).
 
 ## Veelgestelde vragen
 

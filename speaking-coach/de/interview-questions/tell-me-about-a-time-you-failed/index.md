@@ -67,7 +67,7 @@ Ausgedachte Beispiele für den Aufbau.
 
 ## Wie du darüber sprichst
 
-Bei dieser Frage wird die Stimme oft zum eigentlichen Problem. Viele sprechen schneller, lachen verlegen oder relativieren mit „irgendwie“ und „sozusagen“. Das Gegenüber hört dann Unsicherheit, auch wenn die Geschichte gut ist. Sag den Satz, in dem du deinen Anteil benennst, langsam und ohne Füllwort, etwa „Ich habe den Aufwand unterschätzt.“ Danach eine kurze Pause. Ob dir das gelingt, zeigt eine Aufnahme mit dem Handy.
+Bei dieser Frage wird die Stimme oft zum eigentlichen Problem. Viele sprechen schneller, lachen verlegen oder relativieren mit „irgendwie“ und „sozusagen“. Das Gegenüber hört dann Unsicherheit, auch wenn die Geschichte gut ist. Sag den Satz, in dem du deinen Anteil benennst, langsam und ohne Füllwort, etwa „Ich habe den Aufwand unterschätzt.“ Danach eine kurze Pause. Ob dir das gelingt, zeigt eine Aufnahme im [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/).
 
 Die Speaking-Coach-App hat eine Szene, in der du einen Fehler erklärst, und der KI-Gesprächspartner hakt nach, wenn du ausweichst. Danach bekommst du Tipps, die zitieren, was du gesagt hast.
 

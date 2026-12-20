@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/speeches/best-man-speech/
   - /speaking-coach/de/speeches/maid-of-honor-speech/
   - /speaking-coach/de/speeches/wedding-toast/
+  - /speaking-coach/de/tools/speech-length-calculator/
 ---
 ## Deine Rolle an diesem Abend
 
@@ -28,7 +29,7 @@ Klär vorher mit dem Paar, ob du allein sprichst oder zusammen mit der Brautmutt
 | 4. Dank | Wer geholfen hat, kurz und ohne Namensliste | 20–30 Sekunden |
 | 5. Wunsch und Trinkspruch | Ein Satz an beide, Gläser hoch, Buffet eröffnen | 20–30 Sekunden |
 
-Das ergibt vier bis fünf Minuten. Bei rund 140 Wörtern pro Minute sind das etwa 600 bis 700 Wörter. Lies deinen Entwurf laut mit Stoppuhr, dann siehst du sofort, ob er passt.
+Das ergibt vier bis fünf Minuten. Bei rund 140 Wörtern pro Minute sind das etwa 600 bis 700 Wörter. Mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) siehst du sofort, ob dein Entwurf passt.
 
 ## Beispielsätze
 
@@ -78,7 +79,7 @@ Manche Formeln klingen nach Tradition, wirken aber auf viele Gäste schief. Hier
 1. **Sprich die Rede mindestens viermal laut**, einmal davon vor deiner Frau, deinem Mann oder einem Freund.
 2. **Lern Begrüßung und Trinkspruch auswendig.** Für die Mitte reichen Stichpunkte auf Karteikarten.
 3. **Rechne mit Rührung.** Wenn es dich bei Teil 3 erwischt, mach eine Pause, trink einen Schluck und lies weiter.
-4. **Achte auf Füllwörter wie „also“ und „ja“.** Nimm einen Durchlauf mit dem Handy auf und zähl beim Anhören mit.
+4. **Achte auf Füllwörter wie „also“ und „ja“.** Nimm einen Durchlauf mit dem Handy auf und prüf ihn mit dem kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/).
 
 Wenn du ein Gegenüber zum Üben willst: In der Speaking-Coach-App hältst du die Rede auf Deutsch vor einem KI-Publikum und bekommst danach dein Tempo, deine Füllwörter und Tipps, die deine eigenen Sätze zitieren.
 

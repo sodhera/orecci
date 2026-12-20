@@ -26,7 +26,7 @@ Three parts, in this order. Starting with the present means your strongest, most
 | Past | One or two earlier experiences that built the skills this job needs, with a result | 30–45 seconds | 70–100 words |
 | Future | Why this role is the logical next step, and what draws you to it | 15–20 seconds | 35–45 words |
 
-That adds up to 60–85 seconds, or about 140–190 words at a normal speaking pace. You can check your own numbers by timing one run with your phone's stopwatch.
+That adds up to 60–85 seconds, or about 140–190 words at a normal speaking pace. You can check your own numbers with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 Three sentences to build from:
 
@@ -74,7 +74,7 @@ If they ask you to go through your CV in order instead, that is a different, lon
 1. Write three bullet points, one per part. No full sentences.
 2. Say it out loud from the bullets five times. Each version will come out a little different, which is what you want.
 3. Time one run. If it's over 90 seconds, cut the past section first.
-4. Record one attempt and listen for filler words and a rushed ending.
+4. Record one attempt and listen for filler words and a rushed ending. The free [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and fillers in the browser.
 5. Practise with someone who follows up on what you said. Speaking Coach has a built-in "Tell me about yourself" scene where the AI interviewer asks about the details you mention, so you can test whether your menu of topics holds up.
 
 ## Questions people ask

@@ -67,7 +67,7 @@ These are examples with made-up details. Use your own habits and a real improvem
 
 ## Practice it out loud
 
-Say your answer in about 45 seconds: one honest line, two habits, one improvement. Then practice a likely follow-up: "How do you make sure you don't make mistakes when you're tired?" Our questions for a [data entry clerk](/speaking-coach/interview-questions-by-role/data-entry-clerk/) or a [warehouse associate](/speaking-coach/interview-questions-by-role/warehouse-associate/) cover other questions for routine-heavy jobs, so you can practice the whole set.
+Say your answer in about 45 seconds: one honest line, two habits, one improvement. Then practice a likely follow-up: "How do you make sure you don't make mistakes when you're tired?" The [interview questions by role](/speaking-coach/tools/interview-questions-by-role/) tool lists other questions for routine-heavy jobs, so you can practice the whole set.
 
 ## Questions people ask
 

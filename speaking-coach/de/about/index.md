@@ -6,9 +6,9 @@ Vom Speaking-Coach-Team bei Sodhera Intelligence. Aktualisiert am 2026-10-22. So
 
 ## Wer wir sind
 
-Speaking Coach wird von Sodhera Intelligence Private Limited entwickelt, die auch weitere Apps herausgibt, die auf [orecci.com](/) aufgeführt sind. Die App gibt es im [App Store](https://apps.apple.com/app/id6767124039) und bei [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach).
+Speaking Coach wird von Sodhera Intelligence Private Limited entwickelt, die auch weitere Apps herausgibt, die auf [orecci.com](/) aufgeführt sind. Die App gibt es im [App Store](https://apps.apple.com/app/id6767124039) und bei [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), außerdem als kostenloses Sprach-Feedback in ChatGPT.
 
-Die App funktioniert in 20 Sprachen, auch auf Deutsch: Oberfläche, KI-Gesprächspartner und Feedback.
+Die App funktioniert in 20 Sprachen, auch auf Deutsch: Oberfläche, KI-Gesprächspartner und Feedback. Die Version in ChatGPT gibt es nur auf Englisch.
 
 ## Wie diese Seiten entstehen
 
@@ -19,6 +19,10 @@ Jede Seite beantwortet eine Frage, die Menschen tatsächlich stellen, etwa „Wa
 - **Beispiele sind Beispiele.** Musterantworten und Beispielreden zeigen einen Aufbau. Es sind nicht die Worte echter Menschen, und du solltest die Details durch deine eigenen ersetzen.
 - **Wir sagen, was wir verkaufen.** Speaking Coach ist unser eigenes Produkt. Wo wir es mit anderen Tools vergleichen, sagen wir das und nennen auch, wo ein anderes Tool besser passt.
 - **Datiert und überprüft.** Jede Seite zeigt, wann sie zuletzt aktualisiert wurde, und wir überprüfen die Seiten regelmäßig.
+
+## Was die kostenlosen Tools können und was nicht
+
+Die [kostenlosen Tools](/speaking-coach/de/tools/) auf diesen Seiten laufen in deinem Browser. Die Spracherkennung deines Browsers wandelt deine Stimme in Text um; an Speaking Coach wird nichts gesendet. Die Tools messen Tempo, Füllwörter und Pausen. Sie geben kein KI-Feedback. Das gibt es in der App und, auf Englisch, kostenlos in ChatGPT.
 
 ## So erreichst du uns
 

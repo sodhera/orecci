@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/speeches/self-introduction-speech/
   - /speaking-coach/nl/small-talk/small-talk-topics/
   - /speaking-coach/nl/small-talk/how-to-start-a-conversation/
+  - /speaking-coach/nl/tools/small-talk-drill/
 ---
 ## Je voorstelzin van vijftien seconden
 
@@ -83,7 +84,7 @@ Je hoort op je eerste dag tientallen namen. Niemand verwacht dat je ze allemaal 
 
 ## Oefenen
 
-Zeg je voorstelzin een paar keer hardop op weg naar je werk, tot je hem niet meer hoeft te bedenken. Bedenk ook een antwoord op zinnen als "Werk jij ook hier in het gebouw?" en zeg het hardop. In Speaking Coach kun je oefenen met jezelf voorstellen en een praatje bij de koffieautomaat, met een AI-gesprekspartner die doorvraagt op wat je zegt.
+Zeg je voorstelzin een paar keer hardop op weg naar je werk, tot je hem niet meer hoeft te bedenken. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) heeft zinnen als "Werk jij ook hier in het gebouw?" om op te reageren. In Speaking Coach kun je oefenen met jezelf voorstellen en een praatje bij de koffieautomaat, met een AI-gesprekspartner die doorvraagt op wat je zegt.
 
 ## Veelgestelde vragen
 

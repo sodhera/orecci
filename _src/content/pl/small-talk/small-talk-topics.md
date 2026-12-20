@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/pl/small-talk/networking-event/
+  - /speaking-coach/pl/tools/small-talk-drill/
 ---
 ## Tematy, które prawie zawsze działają
 
@@ -84,7 +85,7 @@ W Polsce narzekanie często działa jak klej: na korki, na pociągi, na pogodę.
 
 Najlepszy temat nie pomoże, jeśli po dwóch zdaniach się wyczerpie. Klucz to dopytanie o szczegół i dorzucenie czegoś od siebie, opisane dokładniej w poradniku [jak podtrzymać rozmowę](/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/). Tematy to tylko drzwi, rozmowa dzieje się za nimi.
 
-Przećwicz kilka zestawów na głos, sam albo ze znajomym. W aplikacji Speaking Coach jest też scena rozmowy przy ekspresie do kawy: partner AI gra kolegę z pracy po polsku i odpowiada na to, co naprawdę powiesz.
+Przećwicz kilka zestawów na głos w [ćwiczeniu small talku](/speaking-coach/pl/tools/small-talk-drill/). W aplikacji Speaking Coach jest też scena rozmowy przy ekspresie do kawy: partner AI gra kolegę z pracy po polsku i odpowiada na to, co naprawdę powiesz.
 
 ## Najczęstsze pytania
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/small-talk/how-to-start-a-conversation/
   - /speaking-coach/sv/small-talk/small-talk-topics/
   - /speaking-coach/sv/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/sv/tools/small-talk-drill/
 ---
 ## Lyssna efter trådar
 
@@ -90,7 +91,7 @@ Ibland gör du allt rätt och får ändå ”Mm” och ”Ja” tillbaka. Det ka
 
 ## Öva det högt
 
-Att hitta trådar är en vana, och den blir lättare med övning. Svara högt på en vanlig öppning, spela in dig med mobilen och lyssna efter trådar du kunde ha tagit upp. I Speaking Coach finns en scen för att hålla ett samtal igång, där en AI-partner spelar den du pratar med och följer upp det du säger. Efteråt får du tips som citerar vad du sa.
+Att hitta trådar är en vana, och den blir lättare med övning. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) svarar du högt på vanliga öppningar och ser ditt tempo, dina pauser och exakt vad du sa. I Speaking Coach finns en scen för att hålla ett samtal igång, där en AI-partner spelar den du pratar med och följer upp det du säger. Efteråt får du tips som citerar vad du sa.
 
 ## Vanliga frågor
 

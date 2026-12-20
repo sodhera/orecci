@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/nl/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/nl/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom ze dit vragen
 

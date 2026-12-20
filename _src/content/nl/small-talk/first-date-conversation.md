@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/nl/small-talk/how-to-end-a-conversation/
   - /speaking-coach/nl/small-talk/small-talk-topics/
+  - /speaking-coach/nl/tools/conversation-drill/
 ---
 ## Het gesprek heeft drie fases
 
@@ -89,7 +90,7 @@ Als het goed ging, zeg dat gewoon. "Ik vond dit echt leuk. Zullen we volgende we
 
 ## Oefenen
 
-De eerste vijf minuten zijn het spannendst, dus die oefen je het meest. Zeg je openingsvraag hardop, en een antwoord op "En wat doe jij?" van hooguit drie zinnen. Doorvragen oefen je met een vriend of vriendin: laat diegene iets vertellen en vraag door op wat je hoort. In Speaking Coach kun je een hele eerste date naspelen: een AI-gesprekspartner speelt je date en reageert op wat je echt zegt, ook in het Nederlands.
+De eerste vijf minuten zijn het spannendst, dus die oefen je het meest. Zeg je openingsvraag hardop, en een antwoord op "En wat doe jij?" van hooguit drie zinnen. De [gespreksoefening](/speaking-coach/nl/tools/conversation-drill/) geeft je situaties om doorvragen te oefenen. In Speaking Coach kun je een hele eerste date naspelen: een AI-gesprekspartner speelt je date en reageert op wat je echt zegt, ook in het Nederlands.
 
 ## Veelgestelde vragen
 

@@ -60,7 +60,7 @@ Die Antworten sind ausgedachte Beispiele für den Aufbau.
 
 1. Schreib auf, was du an einem normalen Arbeitstag zuerst machst, wie du entscheidest, was als Nächstes kommt, und wann du dich mit anderen abstimmst. Daraus ergeben sich deine Merkmale.
 2. Such eine Situation, die zwei davon zeigt.
-3. Sprich die Antwort laut und stopp die Zeit. Wenn du deutlich über eine Minute bist, kürze das Beispiel.
+3. Sprich die Antwort laut und prüf sie mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). Wenn du deutlich über eine Minute bist, kürze das Beispiel.
 4. Bereite die Nachfrage „Wie priorisieren Sie, wenn alles gleichzeitig kommt?“ vor; dazu gibt es die Seite [Wie priorisieren Sie?](/speaking-coach/de/interview-questions/how-do-you-prioritize-your-work/). In der Speaking-Coach-App stellt dir ein KI-Interviewer auf Deutsch diese Nachfragen der Reihe nach.
 
 ## Häufige Fragen

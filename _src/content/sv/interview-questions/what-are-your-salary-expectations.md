@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/sv/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/sv/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/sv/tools/interview-answer-review/
 sources:
   - Lönestatistik – Hur mycket tjänar...? (SCB) | https://www.scb.se/hitta-statistik/sverige-i-siffror/lonesok/
 ---
@@ -66,7 +67,7 @@ Påhittade exempel.
 
 ## Säg siffran högt
 
-Det svåraste är att säga beloppet utan att skratta nervöst eller lägga till ”om det är okej”. Öva just den meningen tills den kommer lugnt. Spela in dig med mobilen och lyssna. I Speaking Coach finns en scen för att be om löneförhöjning, och du kan också beskriva ett lönesamtal med en ny arbetsgivare så att AI-partnern spelar rekryteraren.
+Det svåraste är att säga beloppet utan att skratta nervöst eller lägga till ”om det är okej”. Öva just den meningen tills den kommer lugnt. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach finns en scen för att be om löneförhöjning, och du kan också beskriva ett lönesamtal med en ny arbetsgivare så att AI-partnern spelar rekryteraren.
 
 ## Vanliga frågor
 

@@ -8,6 +8,7 @@ order: 3
 practice_heading: "Treine suas frases de abertura em voz alta"
 practice_prompt: "Faz o papel de alguém do meu lado na fila de um evento e me deixa puxar assunto."
 related:
+  - /speaking-coach/pt/tools/small-talk-drill/
   - /speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/pt/small-talk/talking-to-strangers/
   - /speaking-coach/pt/small-talk/small-talk-topics/
@@ -94,7 +95,7 @@ Se a pessoa não quis, você não fez nada de errado. Sorria, diga algo como "bo
 
 ## Treine as aberturas em voz alta
 
-Puxar assunto é uma habilidade de reflexo: na hora, a frase precisa sair. No app Speaking Coach há cenas para conhecer alguém novo e para conversar no café do trabalho, com um parceiro de IA que responde ao que você diz.
+Puxar assunto é uma habilidade de reflexo: na hora, a frase precisa sair. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz aberturas para você responder em voz alta e mostra sua transcrição, ritmo e vícios de linguagem. No app Speaking Coach há cenas para conhecer alguém novo e para conversar no café do trabalho, com um parceiro de IA que responde ao que você diz.
 
 ## Perguntas frequentes
 

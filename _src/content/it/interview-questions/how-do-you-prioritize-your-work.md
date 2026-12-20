@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa vuole capire il selezionatore
 
@@ -73,7 +74,7 @@ Esempio con dettagli inventati. Un'impiegata dell'ufficio commerciale di un'azie
 
 ## Come allenarti
 
-Ripensa all'ultima settimana davvero piena che hai avuto. Scrivi cosa è arrivato ogni giorno e cosa hai fatto, come nella tabella. Da lì il tuo criterio viene fuori da solo. Poi racconta la risposta ad alta voce e controlla con il cronometro del telefono che stia intorno ai 90 secondi. Questa domanda è vicina a [come gestisci lo stress](/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/) e a [come descriveresti il tuo modo di lavorare](/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/). Nell'app Speaking Coach puoi chiedere al selezionatore IA di metterti davanti a due richieste in conflitto e vedere come rispondi sul momento.
+Ripensa all'ultima settimana davvero piena che hai avuto. Scrivi cosa è arrivato ogni giorno e cosa hai fatto, come nella tabella. Da lì il tuo criterio viene fuori da solo. Poi racconta la risposta ad alta voce e controlla con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) che stia intorno ai 90 secondi. Questa domanda è vicina a [come gestisci lo stress](/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/) e a [come descriveresti il tuo modo di lavorare](/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/). Nell'app Speaking Coach puoi chiedere al selezionatore IA di metterti davanti a due richieste in conflitto e vedere come rispondi sul momento.
 
 ## Domande frequenti
 

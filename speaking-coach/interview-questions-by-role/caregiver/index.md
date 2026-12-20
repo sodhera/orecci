@@ -59,7 +59,7 @@ Example answer:
 
 1. Write down three real moments from caring for anyone: a refusal, a moment of confusion, a hard day.
 2. Make a short honest list of tasks you're comfortable with and any you're not. Families appreciate clarity.
-3. Say your answers out loud. Calm, unhurried speech matters in this job. Record yourself on your phone and listen back to hear your pace.
+3. Say your answers out loud. Calm, unhurried speech matters in this job. The [free speech review](/speaking-coach/tools/free-speech-review/) shows your pace when you practice.
 4. Prepare two questions for the family, such as what a good day looks like for their relative.
 
 Speaking Coach lets you describe the situation, such as "a daughter interviewing me to care for her father", and the partner plays her and follows up on what you say.

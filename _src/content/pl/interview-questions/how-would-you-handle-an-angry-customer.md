@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/pl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/pl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Czego szuka rekruter
 
@@ -81,7 +82,7 @@ Wiele takich rozmów zaczyna się od reklamacji. Na rozmowie kwalifikacyjnej nik
 
 Najtrudniejsze w tym pytaniu nie jest znajomość kroków, tylko spokojny głos, kiedy ktoś na ciebie krzyczy. Kolega, który grzecznie udaje złość, niewiele cię nauczy. W aplikacji Speaking Coach jest scena z niegrzecznym klientem: partner AI gra go po polsku i odpowiada na to, co mówisz, a poziom presji możesz ustawić na najwyższy, wymagający, żeby sprawdzić, czy głos ci nie drży.
 
-Rekruter często dopyta też, jak w ogóle znosisz napięcie w pracy. Przygotuj się na [pytanie o stres i presję](/speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/), a samą odpowiedź o kliencie nagraj telefonem i sprawdź, czy nie przyspieszasz.
+Rekruter często dopyta też, jak w ogóle znosisz napięcie w pracy. Przygotuj się na [pytanie o stres i presję](/speaking-coach/pl/interview-questions/how-do-you-handle-stress-and-pressure/), a samą odpowiedź o kliencie nagraj w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy nie przyspieszasz.
 
 ## Najczęstsze pytania
 

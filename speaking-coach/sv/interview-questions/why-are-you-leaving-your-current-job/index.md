@@ -63,7 +63,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva tonen
 
-Det här svaret avgörs mer av tonen än av orden. Samma mening kan låta saklig eller bitter. Spela in dig med mobilen och lyssna efter suckar och långa pauser innan skälet. Med Speaking Coach kan du öva med en intervjuare som frågar ”Men vad tycker din chef om det?” och få tips som citerar det du sa.
+Det här svaret avgörs mer av tonen än av orden. Samma mening kan låta saklig eller bitter. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter suckar och långa pauser innan skälet. Med Speaking Coach kan du öva med en intervjuare som frågar ”Men vad tycker din chef om det?” och få tips som citerar det du sa.
 
 ## Vanliga frågor
 

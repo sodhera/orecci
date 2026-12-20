@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/pl/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/pl/interview-questions/what-is-your-ideal-work-environment/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Co sprawdza to pytanie
 
@@ -70,7 +71,7 @@ Przykłady z wymyślonymi firmami i szczegółami. Pokazują strukturę, nie są
 1. Poświęć 20 minut na stronę firmy, profil na LinkedInie i najnowsze wiadomości. Szczegółowy plan znajdziesz w poradniku [co wiesz o naszej firmie](/speaking-coach/pl/interview-questions/what-do-you-know-about-our-company/).
 2. Wypisz trzy rzeczy, które cię naprawdę zainteresowały. Wybierz dwie.
 3. Do każdej dopisz, dlaczego to dla ciebie ważne, jednym zdaniem.
-4. Powiedz odpowiedź na głos i zmierz czas. Nagraj ją telefonem, żeby usłyszeć, czy brzmi jak twoja opinia, czy jak tekst ze strony firmy.
+4. Powiedz odpowiedź na głos i zmierz czas. Nagraj ją w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/), żeby usłyszeć, czy brzmi jak twoja opinia, czy jak tekst ze strony firmy.
 
 ## Najczęstsze pytania
 

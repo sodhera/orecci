@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/sv/interview-questions/what-is-your-greatest-achievement/
+  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad de menar med ledarskap
 
@@ -71,7 +72,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva berättelsen
 
-Ledarskapsberättelser blir lätt långa eftersom det hände mycket. Säg din högt och korta tills den är under två minuter. Spela in dig med mobilen och ta tid. I Speaking Coach kan du öva med en intervjuare som frågar vidare om hur du hanterade den som inte ville vara med.
+Ledarskapsberättelser blir lätt långa eftersom det hände mycket. Säg din högt och korta tills den är under två minuter. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du öva med en intervjuare som frågar vidare om hur du hanterade den som inte ville vara med.
 
 ## Vanliga frågor
 

@@ -91,7 +91,7 @@ Ligger din verkliga dröm långt från jobbet behöver du inte ljuga, men du kan
 4. Läs annonsen och hitta två delar som stämmer med meningen.
 5. Säg svaret högt. Det ska ta under en minut och låta som du, inte som ett personligt brev.
 
-Det kan vara svårt att höra själv om svaret låter genomtänkt eller inövat. Spela in dig med mobilen och lyssna. I Speaking Coach kan du lägga till annonsen och öva med en AI-intervjuare som följer upp det du faktiskt sa, till exempel med ”Och hur passar det här jobbet in i det?”.
+Det kan vara svårt att höra själv om svaret låter genomtänkt eller inövat. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna. I Speaking Coach kan du lägga till annonsen och öva med en AI-intervjuare som följer upp det du faktiskt sa, till exempel med ”Och hur passar det här jobbet in i det?”.
 
 ## Vanliga frågor
 

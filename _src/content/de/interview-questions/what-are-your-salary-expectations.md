@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/de/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/de/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Wann die Frage kommt
 
@@ -64,7 +65,7 @@ Ausgedachte Beispiele, die Zahlen sind nur zur Veranschaulichung.
 | Nach der Zahl weiterreden | Du begründest dich klein oder gehst von selbst runter | Zahl nennen, ein Satz Begründung, Pause |
 | Persönliche Gründe („Ich habe einen Kredit“) | Für die Firma kein Argument | Erfahrung, Verantwortung, Marktwert |
 
-Der wichtigste Moment ist die Pause nach der Zahl. Viele halten die Stille nicht aus und schieben ein „aber da lässt sich natürlich reden“ hinterher. Übe genau diesen Moment: Zahl sagen, Begründung, drei Sekunden still sein. Wie sicher du dabei klingst, hörst du am besten, wenn du dich mit dem Handy aufnimmst; beim Anhören merkst du auch, ob sich Füllwörter vor die Zahl schieben.
+Der wichtigste Moment ist die Pause nach der Zahl. Viele halten die Stille nicht aus und schieben ein „aber da lässt sich natürlich reden“ hinterher. Übe genau diesen Moment: Zahl sagen, Begründung, drei Sekunden still sein. Wie sicher du dabei klingst, hörst du am besten, wenn du dich aufnimmst; der [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) zeigt dir, ob sich Füllwörter vor die Zahl schieben.
 
 ## Wenn das Gegenüber drückt
 

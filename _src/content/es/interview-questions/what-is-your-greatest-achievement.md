@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/es/interview-questions/what-are-your-strengths/
   - /speaking-coach/es/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué buscan con esta pregunta
 
@@ -99,7 +100,7 @@ Si acabas de terminar los estudios, nadie espera un gran logro profesional. Esta
 1. Apunta cinco logros de los últimos años, de cualquier tamaño.
 2. Pásalos por los filtros de la tabla y quédate con el que cumpla más.
 3. Busca la cifra con las cinco categorías de arriba.
-4. Cuéntalo en voz alta y cronométralo con el móvil.
+4. Cuéntalo en voz alta y cronométralo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Prepara una segunda opción por si te piden «otro». Muchos logros sirven también para contar [un reto que superaste](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/).
 
 ## Preguntas frecuentes

@@ -61,7 +61,7 @@ Yoodli's individual product is on the web, and we did not see a phone app on its
 
 ## What none of them replaces
 
-A real audience. Apps are for repetitions: saying the opening ten times until it is automatic. Before a big talk, give it once to two or three people and watch where their attention drops. Our [rehearsal plan](/speaking-coach/guides/how-to-practice-a-speech/) shows how to combine both, and a phone recording timed with a stopwatch is enough to catch rushing.
+A real audience. Apps are for repetitions: saying the opening ten times until it is automatic. Before a big talk, give it once to two or three people and watch where their attention drops. Our [rehearsal plan](/speaking-coach/guides/how-to-practice-a-speech/) shows how to combine both, and the free [pace checker](/speaking-coach/tools/pace-checker/) is enough to catch rushing.
 
 ## Questions people ask
 
@@ -75,7 +75,7 @@ We did not see one on Yoodli's site in October 2026; its individual product runs
 
 ### What is the best free Yoodli alternative?
 
-For presentations, PowerPoint's Speaker Coach (free preview, English). For interviews, Huru, which says it is free for job seekers. For filler words, record yourself on your phone and count them as you listen back.
+For presentations, PowerPoint's Speaker Coach (free preview, English). For interviews, Huru, which says it is free for job seekers. For filler words, the free [filler word counter](/speaking-coach/tools/filler-word-counter/) on this site counts them in your browser.
 
 ### Which alternative works in languages other than English?
 

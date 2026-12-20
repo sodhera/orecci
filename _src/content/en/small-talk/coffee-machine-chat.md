@@ -12,6 +12,7 @@ related:
   - /speaking-coach/small-talk/elevator-small-talk/
   - /speaking-coach/small-talk/first-day-at-work/
   - /speaking-coach/small-talk/team-lunch/
+  - /speaking-coach/tools/small-talk-drill/
 ---
 ## The shape of a coffee machine chat
 
@@ -97,7 +98,7 @@ If you're only in the office some days, the kitchen is where most informal chat 
 
 ## Practise it before Monday
 
-Coffee machine chats are short, so they're a good place to practise. Try three openers and two exit lines out loud until they feel natural. Speaking Coach has a Chat at the coffee machine scene where an AI partner plays a coworker and responds to what you say, and afterwards the feedback quotes your own words.
+Coffee machine chats are short, so they're a good place to practise. Try three openers and two exit lines out loud until they feel natural. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer. Speaking Coach has a Chat at the coffee machine scene where an AI partner plays a coworker and responds to what you say, and afterwards the feedback quotes your own words.
 
 ## Questions people ask
 

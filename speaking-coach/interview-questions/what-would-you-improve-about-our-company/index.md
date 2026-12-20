@@ -76,7 +76,7 @@ These are made-up examples. Base your answer on what you actually find when you 
 
 ## Practice it out loud
 
-The words in this answer are easy to get right on paper. The tone is harder: an idea said too confidently sounds arrogant, and too hesitantly sounds unsure. Say your answer out loud and record it. Aim for curious, not critical. Listening back shows your pace and filler words, and Speaking Coach's AI interviewer can ask the follow-up "Why do you think that matters?"
+The words in this answer are easy to get right on paper. The tone is harder: an idea said too confidently sounds arrogant, and too hesitantly sounds unsure. Say your answer out loud and record it. Aim for curious, not critical. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words, and Speaking Coach's AI interviewer can ask the follow-up "Why do you think that matters?"
 
 ## Questions people ask
 

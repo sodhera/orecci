@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/es/interview-questions/what-is-your-greatest-achievement/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué es una pregunta por competencias
 
@@ -82,7 +83,7 @@ Ejemplos inventados; cuenta los tuyos.
 1. Apunta tres retos de los últimos años: uno con un plazo, uno con personas y uno con algo que no sabías hacer.
 2. Escribe cada uno en cuatro líneas, una por letra de STAR.
 3. Busca un número para cada resultado.
-4. Cuéntalos en voz alta y cronométralos. Si pasas de dos minutos, recorta la situación. Usa el cronómetro del móvil.
+4. Cuéntalos en voz alta y cronométralos. Si pasas de dos minutos, recorta la situación. Puedes medirlo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Practica las repreguntas típicas: «¿Qué harías diferente?», «¿Qué hizo el resto del equipo?». En la app Speaking Coach, el entrevistador de IA te repregunta sobre lo que acabas de contar.
 
 Con los mismos tres retos puedes responder a otras preguntas por competencias, como [un conflicto con un compañero](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/) o [un fracaso](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-failed/).

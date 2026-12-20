@@ -8,6 +8,7 @@ order: 7
 practice_heading: "Treine sair de uma conversa sem travar"
 practice_prompt: "Faz o papel de um colega que não para de falar no café. Eu preciso voltar para uma reunião e quero sair com educação."
 related:
+  - /speaking-coach/pt/tools/conversation-drill/
   - /speaking-coach/pt/small-talk/networking-event/
   - /speaking-coach/pt/small-talk/party-where-you-know-no-one/
   - /speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/
@@ -98,7 +99,7 @@ Se a conversa foi boa e você quer continuar outro dia, a saída é o momento ce
 
 ## Treine em voz alta
 
-Sair de conversa é uma das coisas que mais travam porque acontece sem roteiro. No app Speaking Coach você pode descrever a situação, como um colega que não para de falar, e um parceiro de IA faz esse papel até você conseguir sair.
+Sair de conversa é uma das coisas que mais travam porque acontece sem roteiro. O [treino de conversa](/speaking-coach/pt/tools/conversation-drill/) tem situações em que você precisa encerrar com educação, para responder em voz alta. No app Speaking Coach você pode descrever a situação, como um colega que não para de falar, e um parceiro de IA faz esse papel até você conseguir sair.
 
 ## Perguntas frequentes
 

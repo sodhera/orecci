@@ -75,7 +75,7 @@ Interviewers tailor questions to the setting. Prepare for the ones in yours.
 | A case with no decision in it | Shows what happened, not how you think | Name the choice you made and why |
 | Generic reasons for the setting | Sounds like you'd take any job | One experience that drew you to this setting |
 
-Your "case you're proud of" answer should take about two minutes out loud. Time it with your phone's stopwatch and practice saying it, because a case that reads well can sound rushed when spoken. Speaking Coach can play the hiring manager and ask why you chose each goal.
+Your "case you're proud of" answer should take about two minutes out loud. Check your timing with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) and practice saying it, because a case that reads well can sound rushed when spoken. Speaking Coach can play the hiring manager and ask why you chose each goal.
 
 ## Questions people ask
 

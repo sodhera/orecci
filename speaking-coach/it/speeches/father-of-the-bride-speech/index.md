@@ -72,7 +72,7 @@ Se tua figlia sposa una donna, o se le famiglie sono più complesse, vale lo ste
 
 1. **Scrivi il ricordo per primo.** Il resto è più facile e si costruisce intorno.
 2. **Leggi il discorso a tua moglie o a un amico**, non alla sposa: deve essere una sorpresa.
-3. **Provalo in piedi almeno cinque volte**, con il cronometro. A ritmo medio ogni minuto sono circa 140 parole: così capisci quante te ne puoi permettere.
+3. **Provalo in piedi almeno cinque volte**, con il cronometro. Usa il [calcolatore della durata](/speaking-coach/it/tools/speech-length-calculator/) per capire quante parole puoi permetterti.
 4. **Allena la frase per il genero.** È quella che, se detta di corsa, suona di circostanza.
 
 Se vuoi provare il discorso davanti a qualcuno che reagisce, con Speaking Coach in italiano un partner IA ti ascolta come farebbe la sala e poi ti indica una frase precisa da migliorare. Per sapere cosa diranno i testimoni, e non ripetere la stessa storia, dai un'occhiata alla guida al [discorso del testimone](/speaking-coach/it/speeches/best-man-speech/).

@@ -9,6 +9,7 @@ practice_heading: "Treine falar com desconhecidos sem sair de casa"
 practice_prompt: "Faz o papel de um desconhecido no ponto de ônibus e me deixa puxar conversa. Às vezes responde curto."
 related:
   - /speaking-coach/pt/small-talk/how-to-start-a-conversation/
+  - /speaking-coach/pt/tools/small-talk-drill/
   - /speaking-coach/pt/small-talk/party-where-you-know-no-one/
   - /speaking-coach/pt/small-talk/how-to-end-a-conversation/
 ---
@@ -86,7 +87,7 @@ Se a conversa engatar, use as ferramentas de [como puxar assunto](/speaking-coac
 
 ## Treine antes de ir para a rua
 
-Se a trava é forte, ensaiar as primeiras frases em voz alta ajuda. No app Speaking Coach, há uma cena em que um desconhecido diz oi e você mantém a conversa, com um parceiro de IA que às vezes responde curto, como na vida real, e no fim aponta uma frase sua para ajustar.
+Se a trava é forte, ensaiar as primeiras frases em voz alta ajuda. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz aberturas para você responder falando. No app Speaking Coach, há uma cena em que um desconhecido diz oi e você mantém a conversa, com um parceiro de IA que às vezes responde curto, como na vida real, e no fim aponta uma frase sua para ajustar.
 
 ## Perguntas frequentes
 

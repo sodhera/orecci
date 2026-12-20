@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/pt/interview-questions/what-are-your-strengths/
   - /speaking-coach/pt/interview-questions/what-makes-you-unique/
+  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Por que essa pergunta aparece
 
@@ -82,7 +83,7 @@ Escolha uma e treine. O pior é começar de um jeito e mudar no meio.
 
 ## Como treinar
 
-Diga as três palavras em voz alta, sem pensar. Se você precisa de mais de três segundos para lembrar a terceira, ela ainda não é sua. Depois treine as provas: cada uma em uma frase, a resposta toda em 30 a 45 segundos. Grave no celular e ouça se escaparam "tipo" e "sei lá" no meio.
+Diga as três palavras em voz alta, sem pensar. Se você precisa de mais de três segundos para lembrar a terceira, ela ainda não é sua. Depois treine as provas: cada uma em uma frase, a resposta toda em 30 a 45 segundos. Grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) e veja se escaparam "tipo" e "sei lá" no meio.
 
 No Speaking Coach, o recrutador de IA pode pedir as três palavras e depois perguntar "por que essa e não outra?", como acontece em entrevista de verdade.
 

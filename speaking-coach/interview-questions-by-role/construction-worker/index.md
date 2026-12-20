@@ -52,7 +52,7 @@ If transport is a concern, have a plan ready: a carpool, a bus route, a backup.
 - Overstating what equipment you can operate. They'll ask you to show them.
 - Vague answers about attendance, or no plan to get to site.
 
-Even in a short interview, saying your answers out loud once beforehand helps. Record yourself on your phone to hear how you sound and cut the "ums". If you're applying through an [apprenticeship program](/speaking-coach/interview-questions-by-role/apprentice/), expect longer questions about why you want the trade.
+Even in a short interview, saying your answers out loud once beforehand helps. You can use the [interview answer review](/speaking-coach/tools/interview-answer-review/) to hear how you sound and cut the "ums". If you're applying through an [apprenticeship program](/speaking-coach/interview-questions-by-role/apprentice/), expect longer questions about why you want the trade.
 
 ## Questions people ask
 

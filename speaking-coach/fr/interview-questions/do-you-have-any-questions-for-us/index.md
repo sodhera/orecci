@@ -68,7 +68,7 @@ Cette question demande un peu d'aplomb, mais elle vous permet de répondre à un
 
 La question n'est que la moitié du travail. Écoutez la réponse et rebondissez en une phrase : « Ça rejoint ce que j'ai fait chez mon employeur actuel, où… ». C'est le moment de placer une preuve que vous n'avez pas eu l'occasion de donner plus tôt.
 
-Pour être à l'aise, répétez à voix haute vos questions et vos relances. Enregistrez-vous sur votre téléphone et réécoutez votre débit ; en fin d'entretien, la fatigue fait souvent accélérer. Avec Speaking Coach, vous pouvez jouer tout l'entretien jusqu'à cette dernière question, avec un recruteur qui vous répond.
+Pour être à l'aise, répétez à voix haute vos questions et vos relances. L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) mesure votre débit ; en fin d'entretien, la fatigue fait souvent accélérer. Avec Speaking Coach, vous pouvez jouer tout l'entretien jusqu'à cette dernière question, avec un recruteur qui vous répond.
 
 ## Les questions qu'on se pose
 

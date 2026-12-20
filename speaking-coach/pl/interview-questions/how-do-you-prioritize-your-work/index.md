@@ -36,7 +36,7 @@ Tę część większość kandydatów pomija, a to ona zostaje rekruterowi w pam
 3. **Co przesunąłeś i komu o tym powiedziałeś.** Wspomnij o tej rozmowie wprost.
 4. **Efekt.** Co zostało zrobione i czy coś się opóźniło.
 
-Całość zmieść w 75–90 sekundach, czyli mniej więcej w 160–200 słowach. Ile ci to zajmuje naprawdę, sprawdzisz stoperem w telefonie.
+Całość zmieść w 75–90 sekundach, czyli mniej więcej w 160–200 słowach. Ile ci to zajmuje naprawdę, sprawdzisz w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/).
 
 ## Przykładowe odpowiedzi
 

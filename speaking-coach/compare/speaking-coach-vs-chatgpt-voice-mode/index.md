@@ -1,23 +1,23 @@
 # Can You Use ChatGPT Voice Mode to Practice Job Interviews?
 
-Yes. ChatGPT Voice makes a decent mock interviewer if you give it a clear prompt: the role, the question types and an instruction to follow up and wait for you to finish. What it doesn't give you is measured feedback: no words-per-minute, filler counts or pause data from your actual voice. For that, the Speaking Coach phone app combines a voice interviewer with measured pace, filler words and pauses.
+Yes. ChatGPT Voice makes a decent mock interviewer if you give it a clear prompt: the role, the question types and an instruction to follow up and wait for you to finish. What it doesn't give you is measured feedback: no words-per-minute, filler counts or pause data from your actual voice. For that, the free Speaking Coach app inside ChatGPT reviews a recording (English, two reviews a day), and the Speaking Coach phone app combines a voice interviewer with that feedback.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/compare/speaking-coach-vs-chatgpt-voice-mode/
 
 ## Short version
 
-We make Speaking Coach, so we have a stake here. That said, plain ChatGPT Voice is a genuinely useful free mock interviewer, and for many people it's enough to start.
+We make Speaking Coach, including the free app inside ChatGPT, so we have a stake here. That said, plain ChatGPT Voice is a genuinely useful free mock interviewer, and for many people it's enough to start.
 
-| | ChatGPT Voice on its own | Speaking Coach phone app |
-| --- | --- | --- |
-| Talks back like an interviewer | Yes, with a good prompt | Yes, built in |
-| Follows up on what you said | Yes, if you ask it to | Yes |
-| Measured pace (words per minute) | No | Yes |
-| Filler words and pauses counted | No | Yes, plus freezes and how fast you started |
-| Feedback quoting your exact words | Sometimes, from the transcript | Yes, "You said … / Try …" |
-| Uses your CV or job post | If you paste or attach it | Yes |
-| Languages | Many | 20 |
-| Cost | Free with limits; more on paid plans | Subscription |
+| | ChatGPT Voice on its own | Speaking Coach in ChatGPT | Speaking Coach phone app |
+| --- | --- | --- | --- |
+| Talks back like an interviewer | Yes, with a good prompt | No: it reviews a recording | Yes, built in |
+| Follows up on what you said | Yes, if you ask it to | Not a conversation | Yes |
+| Measured pace (words per minute) | No | Yes | Yes |
+| Filler words and pauses counted | No | Yes | Yes, plus freezes and how fast you started |
+| Feedback quoting your exact words | Sometimes, from the transcript | Yes, plus one change to try | Yes, "You said … / Try …" |
+| Uses your CV or job post | If you paste or attach it | Text from one file | Yes |
+| Languages | Many | English only | 20 |
+| Cost | Free with limits; more on paid plans | Free, two reviews per connection per day | Subscription |
 
 ## What ChatGPT Voice does well
 
@@ -50,16 +50,18 @@ ChatGPT Voice responds to the words it heard. It doesn't give you measurements o
 - **Your fillers.** Transcripts tend to drop "um" and "uh", so the model may never see them.
 - **Your pauses and freezes.** A four-second silence before an answer is something an interviewer notices.
 
-If you ask "how was my pace?", you'll get a guess, not a measurement. For a free check, record yourself on your phone, count the words in one minute and tally your "um"s as you listen back.
+If you ask "how was my pace?", you'll get a guess, not a measurement. For a free check, our [pace checker](/speaking-coach/tools/pace-checker/) and [filler word counter](/speaking-coach/tools/filler-word-counter/) run in your browser.
 
 ## Where Speaking Coach fits
+
+**Speaking Coach in ChatGPT (free).** Type "@Speaking Coach" in ChatGPT, then record or upload your answer. You get your measured pace, filler words and pauses, feedback that quotes your spoken words, and one change to try; then try again and compare. You can attach a CV or job post as background. It's English only, with two reviews per network connection per day. See [how to use it](/speaking-coach/chatgpt/).
 
 **Speaking Coach phone app.** The conversation and the measurements in one place: an AI voice interviewer who reads your CV or job post, asks follow-ups, and lets you set the pressure (Gentle, Realistic or Tough). Afterwards you see pace, fillers, pauses, how quickly you started, and quoted tips, and you can retry one moment for 90 seconds. It works in 20 languages and is a subscription.
 
 ## Which should you use?
 
-- **Just starting, no budget:** ChatGPT Voice with the prompt above, plus a phone recording of your best answer to listen back to.
-- **Interview soon and you know you rush or say "um":** add measured feedback in the app.
+- **Just starting, no budget:** ChatGPT Voice with the prompt above, plus a free review of your best answer in Speaking Coach in ChatGPT.
+- **Interview soon and you know you rush or say "um":** add measured feedback, in ChatGPT or the app.
 - **Interview in another language, or you want daily practice that remembers your CV:** the phone app.
 
 ## Questions people ask
@@ -70,11 +72,15 @@ As of October 2026, OpenAI's help page says Free accounts get limited voice acce
 
 ### Can ChatGPT tell if I said "um" too much?
 
-Not reliably. It works from a transcript, and transcripts often leave out hesitation sounds. An app that measures your voice, like the Speaking Coach phone app, counts them directly, or you can record yourself and tally them as you listen back.
+Not reliably. It works from a transcript, and transcripts often leave out hesitation sounds. A tool that measures your recording, like Speaking Coach in ChatGPT, counts them directly.
 
 ### Does ChatGPT keep my voice recordings?
 
 OpenAI's help page says audio clips from Live and Advanced voice conversations are stored with the chat transcript and kept for 30 days. Check its data controls for current details.
+
+### Is the Speaking Coach app in ChatGPT a live interviewer?
+
+No. It reviews a recording of you speaking. For a live voice interviewer, use ChatGPT Voice with a prompt, or the Speaking Coach phone app.
 
 ### How long should a practice session be?
 

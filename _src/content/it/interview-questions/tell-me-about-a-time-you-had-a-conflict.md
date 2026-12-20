@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/it/interview-questions/what-is-your-ideal-work-environment/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa vuole sapere il selezionatore
 
@@ -75,7 +76,7 @@ Esempi con dettagli inventati.
 4. Dilla ad alta voce e ascolta il tono: se suoni ancora arrabbiato, scegli un'altra storia o raccontala in modo più neutro.
 5. Preparati alla domanda «E se non fosse andata bene?».
 
-Registrati con il telefono e riascoltati per controllare durata e pause. Questa domanda è vicina a [come reagisci alle critiche](/speaking-coach/it/interview-questions/how-do-you-handle-criticism/): entrambe misurano come stai con gli altri quando le cose si complicano. Nell'app Speaking Coach c'è una scena per esercitarti a esprimere disaccordo in una riunione, con un collega IA che non ti dà subito ragione.
+Nella [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare durata e pause. Questa domanda è vicina a [come reagisci alle critiche](/speaking-coach/it/interview-questions/how-do-you-handle-criticism/): entrambe misurano come stai con gli altri quando le cose si complicano. Nell'app Speaking Coach c'è una scena per esercitarti a esprimere disaccordo in una riunione, con un collega IA che non ti dà subito ragione.
 
 ## Domande frequenti
 

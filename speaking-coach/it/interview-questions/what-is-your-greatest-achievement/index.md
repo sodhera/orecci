@@ -80,7 +80,7 @@ Non serve un risultato aziendale. Ecco dove cercarlo:
 
 ## Come allenarti
 
-Racconta il risultato ad alta voce, poi fatti le domande che arriveranno: «Come ha calcolato quel numero?», «Cosa hanno fatto i suoi colleghi?». Se il racconto si allunga oltre i 90 secondi, accorcia il punto di partenza. Registrati con il telefono e riascoltati per controllare la durata. Con l'app Speaking Coach puoi caricare il tuo CV: il selezionatore IA ti chiede dei risultati che hai scritto e ti incalza sui numeri.
+Racconta il risultato ad alta voce, poi fatti le domande che arriveranno: «Come ha calcolato quel numero?», «Cosa hanno fatto i suoi colleghi?». Se il racconto si allunga oltre i 90 secondi, accorcia il punto di partenza. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti dà durata e trascrizione. Con l'app Speaking Coach puoi caricare il tuo CV: il selezionatore IA ti chiede dei risultati che hai scritto e ti incalza sui numeri.
 
 ## Domande frequenti
 

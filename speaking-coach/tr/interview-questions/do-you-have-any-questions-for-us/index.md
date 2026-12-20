@@ -58,7 +58,7 @@ Sorudan sonra dinle ve cevaba kısa bir karşılık ver: “Bu çok net oldu, te
 1. Her görüşme için beş soru yaz; kimle görüşeceğine göre seç.
 2. Bunlardan ikisi, şirket araştırmasında bulduğun bir şeye dayansın. [Şirketimiz hakkında ne biliyorsunuz](/speaking-coach/tr/interview-questions/what-do-you-know-about-our-company/) rehberi araştırmada yardımcı olur.
 3. Görüşmede not al; bir soruyu duyduğun bir cümleye göre güncelle.
-4. Soruları sesli söyle. Yazılı halde akıcı görünen bir soru, sesli söylenince uzun ve karışık çıkabilir. Telefonuna kaydedip süreye bak.
+4. Soruları sesli söyle. Yazılı halde akıcı görünen bir soru, sesli söylenince uzun ve karışık çıkabilir. [Mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip süreye bak.
 
 Speaking Coach'ta durumu kendin tarif edebilirsin: “Mülakatın sonu, ben soru soruyorum, sen ekip yöneticisisin.” Yapay zekâ partner karşı tarafı oynar; böylece soruyu sorduktan sonra dinleyip karşılık verme kısmını da çalışmış olursun.
 

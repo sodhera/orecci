@@ -56,7 +56,7 @@ Departments do school visits, smoke alarm installs and public events. Show you a
 | Answers over three minutes | Panels lose the thread | About two minutes, then stop |
 | Not knowing the department | Shows little effort | Know its stations, calls and community programs |
 
-Practice your answers out loud with a timer; two minutes goes faster than you think. Record yourself on your phone to check the length, and try a mock board with Speaking Coach, where the interviewer follows up on what you actually said in your ethics answers.
+Practice your answers out loud with a timer; two minutes goes faster than you think. Check yourself with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/), and try a mock board with Speaking Coach, where the interviewer follows up on what you actually said in your ethics answers.
 
 ## Questions people ask
 

@@ -69,7 +69,7 @@ Dit zijn voorbeelden van de opbouw. Gebruik je eigen feiten.
 4. Zoek één moment waarop je dat liet zien. Schrijf er een getal bij als dat kan: tijd, geld, aantallen.
 5. Zeg het antwoord hardop en houd de tijd bij. Langer dan 45 seconden? Schrap eerst de inleiding.
 
-Of je combinatie overtuigt, hoor je pas als iemand doorvraagt: "Maar hoe vaak kwam dat dan voor?" In Speaking Coach kun je je cv en de vacature toevoegen; de AI-interviewer vraagt door op wat je net zei, in het Nederlands. Wil je eerst alleen op je tempo en stopwoordjes letten, neem jezelf dan op met je telefoon en luister terug.
+Of je combinatie overtuigt, hoor je pas als iemand doorvraagt: "Maar hoe vaak kwam dat dan voor?" In Speaking Coach kun je je cv en de vacature toevoegen; de AI-interviewer vraagt door op wat je net zei, in het Nederlands. Wil je eerst alleen je tempo en stopwoordjes meten, gebruik dan de gratis [antwoordcheck voor sollicitatiegesprekken](/speaking-coach/nl/tools/interview-answer-review/).
 
 Deze vraag lijkt op [‘Waarom zouden we jou aannemen?’](/speaking-coach/nl/interview-questions/why-should-we-hire-you/), maar daar draait het om de match met de functie als geheel. Hier gaat het om dat ene element dat alleen jij hebt.
 

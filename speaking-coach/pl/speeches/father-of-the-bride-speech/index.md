@@ -26,7 +26,7 @@ Toast powitalny to nie miejsce na historie. Goście stoją z kieliszkami, kuchar
 4. **Życzenia (20 s).** Jedno, dwa zdania, które naprawdę myślisz.
 5. **Toast (10 s).** Wszyscy wstają, „zdrowie Młodej Pary!”.
 
-Dwie i pół minuty po polsku to mniej więcej 280–350 słów. Przeczytaj swój tekst na głos ze stoperem w telefonie, zanim zaczniesz go szlifować.
+Dwie i pół minuty po polsku to mniej więcej 280–350 słów. Wpisz swój tekst do [kalkulatora długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/), zanim zaczniesz go szlifować.
 
 ## Przykładowe zdania
 

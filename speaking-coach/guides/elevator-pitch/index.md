@@ -16,7 +16,7 @@ Most pitch advice gives you a single paragraph to memorise. The trouble is that 
 | **4. Second proof** | Another example, from a different area | 10–15 | You have a full minute |
 | **5. Ask** | What you're looking for, ending in a question | 5–10 | Always |
 
-Blocks 1, 2 and 5 make a 25-second pitch. Add 3 and 4 for a full minute. At a normal speaking pace, 30 seconds is about 70 words and 60 seconds about 140. To time a draft, say it out loud with your phone's stopwatch running.
+Blocks 1, 2 and 5 make a 25-second pitch. Add 3 and 4 for a full minute. At a normal speaking pace, 30 seconds is about 70 words and 60 seconds about 140. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts any draft for you.
 
 ## Fill-in template
 

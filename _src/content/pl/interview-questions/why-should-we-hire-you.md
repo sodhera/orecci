@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/what-are-your-strengths/
   - /speaking-coach/pl/interview-questions/what-makes-you-unique/
   - /speaking-coach/pl/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Co rekruter chce usłyszeć
 
@@ -40,7 +41,7 @@ Wymagania z góry listy i te powtórzone w opisie obowiązków zwykle są najwa�
 2. **Dowód.** Jeden przykład: sytuacja, co zrobiłeś, efekt. Liczba, jeśli jest prawdziwa.
 3. **Połączenie.** „To chcę robić u Państwa, zaczynając od…” i jedna rzecz na pierwsze miesiące.
 
-Celuj w 45–60 sekund, czyli około 110–150 słów w spokojnym tempie. Czas sprawdzisz stoperem w telefonie.
+Celuj w 45–60 sekund, czyli około 110–150 słów w spokojnym tempie. Czas sprawdzisz w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 ## Przykładowe odpowiedzi
 

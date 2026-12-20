@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
   - /speaking-coach/tr/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/tr/interview-questions/why-did-you-leave-your-last-job/
+  - /speaking-coach/tr/tools/speech-length-calculator/
 ---
 ## “Kendinizden bahseder misiniz?” sorusundan farkı
 
@@ -36,7 +37,7 @@ Süreyi ilgiyle orantılı dağıt. Eski ve daha az ilgili işlere tek cümle ye
 | Şimdiki ya da son iş | Ne yapıyorsun, en iyi sonucun, ne öğrendin | 30–40 sn |
 | Neden bu pozisyon | Bunun neden mantıklı bir sonraki adım olduğu | 10–15 sn |
 
-Üç dört iş için bu yaklaşık 90–120 saniye eder, kabaca 180–240 kelime. Taslağını sesli söyleyip telefonundaki kronometreyle süre tutarsan gerçek süreyi görürsün.
+Üç dört iş için bu yaklaşık 90–120 saniye eder, kabaca 180–240 kelime. [Konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) taslağının kelime sayısını dakikaya çevirir.
 
 ## İş değişikliklerini açıklayan geçiş cümleleri
 

@@ -15,7 +15,7 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: 
 
 Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150. Over ten minutes, slow and fast end up 600 words apart, more than four minutes of talking at an average pace.
 
-Slides cost time that holds no words: the click, the glance at the screen, "as you can see here". With slides, plan near the bottom of the range, around 1,100 to 1,150 words: a slow pace of about 110 words per minute.
+Slides cost time that holds no words: the click, the glance at the screen, "as you can see here". With slides, plan near the bottom of the range, around 1,100 to 1,150 words: the slow pace the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) suggests for slide talks.
 
 **In pages,** 1,400 words is nearly three single-spaced pages, or five to six double-spaced, using the rough rule of thumb of 500 words to a single-spaced page of 12-point text. That is too much to read from: write the script to find your words, then speak from notes.
 
@@ -63,7 +63,7 @@ Your pace is 8,400 divided by your time in seconds. Over ten minutes, the differ
 
 The last column is 80% of the one before it, rounded to the nearest 10: the bottom of the range, because slides cost time. Twenty seconds' difference on the sample becomes 480 words over the whole talk, about 3 minutes 26 seconds at an average pace. A 1,400-word script written for an average pace takes 12 minutes 44 seconds for a slow speaker.
 
-The opening is only a sample, so time one full run with your slides on your phone's stopwatch. In Speaking Coach you can add your slides as a PDF, swipe through them while you speak, then answer the questions your audience would ask.
+The opening is only a sample, so time one full run with your slides, or measure it with the [pace checker](/speaking-coach/tools/pace-checker/). In Speaking Coach you can add your slides as a PDF, swipe through them while you speak, then answer the questions your audience would ask.
 
 ## Slides for a 10-minute presentation
 

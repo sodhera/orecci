@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/speeches/self-introduction-speech/
   - /speaking-coach/de/small-talk/how-to-start-a-conversation/
   - /speaking-coach/de/small-talk/small-talk-topics/
+  - /speaking-coach/de/tools/speech-length-calculator/
 ---
 ## Die Vorstellung in 20 Sekunden
 
@@ -85,7 +86,7 @@ In vielen deutschen Betrieben gibt man in den ersten Wochen einen Einstand: Man 
 
 ## Einmal laut üben
 
-Die 20-Sekunden-Vorstellung klingt am Montag viel lockerer, wenn du sie am Sonntag ein paarmal laut gesagt hast. Wie lang dein Text dauert, zeigt dir die Stoppuhr am Handy. Wenn du dich vor einer größeren Runde vorstellen musst, hilft die Seite zur [Vorstellungsrede](/speaking-coach/de/speeches/self-introduction-speech/). In der Speaking-Coach-App kannst du die Vorstellung üben, während ein KI-Gesprächspartner auf Deutsch den neuen Kollegen spielt und nachfragt.
+Die 20-Sekunden-Vorstellung klingt am Montag viel lockerer, wenn du sie am Sonntag ein paarmal laut gesagt hast. Wie lang dein Text ungefähr dauert, zeigt der [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/). Wenn du dich vor einer größeren Runde vorstellen musst, hilft die Seite zur [Vorstellungsrede](/speaking-coach/de/speeches/self-introduction-speech/). In der Speaking-Coach-App kannst du die Vorstellung üben, während ein KI-Gesprächspartner auf Deutsch den neuen Kollegen spielt und nachfragt.
 
 ## Häufige Fragen
 

@@ -52,7 +52,7 @@ Types of informative speech you might be assigned:
 | Summary | The three points again, in one sentence each | 20 seconds |
 | Closing | Bring it back to the attention-getter | 15 seconds |
 
-At about 130 words per minute, a five-minute speech is roughly 650 words. Check yours by timing a run-through out loud.
+At about 130 words per minute, a five-minute speech is roughly 650 words. Check yours with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 ## Example outline: "How guide dogs learn their job"
 
@@ -91,7 +91,7 @@ The biggest delivery problem in informative speeches is reading. Some fixes:
 4. **Look up at every signpost.** That's when the audience needs you most.
 5. **Slow down for new words.** If you introduce a term, say it, pause, then define it.
 
-Our guide on [explaining things simply](/speaking-coach/guides/how-to-explain-things-simply/) has more techniques for turning facts into clear explanations. To check whether you're rushing, record a run-through on your phone, count the words in one minute and listen for filler words. In the Speaking Coach app, you can also practise with an AI audience that asks questions afterwards, like a class Q&A.
+Our guide on [explaining things simply](/speaking-coach/guides/how-to-explain-things-simply/) has more techniques for turning facts into clear explanations. To check whether you're rushing, record a run-through with the [free speech review](/speaking-coach/tools/free-speech-review/), which shows your words per minute and filler words. In the Speaking Coach app, you can also practise with an AI audience that asks questions afterwards, like a class Q&A.
 
 ## Mistakes to avoid
 

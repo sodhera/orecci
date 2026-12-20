@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/interview-questions/what-are-you-passionate-about/
   - /speaking-coach/sv/interview-questions/where-do-you-see-yourself-in-five-years/
   - /speaking-coach/sv/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Varför de frågar
 
@@ -71,7 +72,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-Ett svar om motivation ska låta som att du menar det. Om du säger det monotont eller för fort tappar det kraft. Spela in dig med mobilen och lyssna efter energin i rösten. I Speaking Coach kan intervjuaren följa upp med ”När var du senast omotiverad?”, en fråga som ofta kommer efter.
+Ett svar om motivation ska låta som att du menar det. Om du säger det monotont eller för fort tappar det kraft. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter energin i rösten. I Speaking Coach kan intervjuaren följa upp med ”När var du senast omotiverad?”, en fråga som ofta kommer efter.
 
 ## Vanliga frågor
 

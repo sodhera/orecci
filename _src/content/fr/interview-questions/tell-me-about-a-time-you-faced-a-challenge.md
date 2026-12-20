@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/fr/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Une question comportementale
 
@@ -65,7 +66,7 @@ Exemples inventés pour illustrer la méthode.
 
 ## Préparez deux histoires
 
-Le recruteur peut vous demander un deuxième exemple. Préparez-en deux, sur des compétences différentes (un problème technique, une situation humaine). Écrivez chaque étape STAR en une ligne, puis racontez l'histoire à voix haute sans regarder vos notes. Vérifiez la durée avec le chronomètre de votre téléphone.
+Le recruteur peut vous demander un deuxième exemple. Préparez-en deux, sur des compétences différentes (un problème technique, une situation humaine). Écrivez chaque étape STAR en une ligne, puis racontez l'histoire à voix haute sans regarder vos notes. Vérifiez la durée avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/).
 
 Les relances sont souvent plus dures que la question : « Pourquoi ne pas avoir prévenu votre manager ? », « Et si ça n'avait pas marché ? ». Dans Speaking Coach, le recruteur IA vous relance sur ce que vous venez de raconter.
 

@@ -73,7 +73,7 @@ About 95 words, so roughly 40–45 seconds at a normal pace. On the phone, that 
 
 On a call, silence feels longer and interruptions are harder to recover from. A few habits help:
 
-- **Slow down slightly.** Nerves push most people faster, and the phone line flattens fast speech. Record a practice answer on your phone to hear your natural speed.
+- **Slow down slightly.** Nerves push most people faster, and the phone line flattens fast speech. Check your natural speed with the [pace checker](/speaking-coach/tools/pace-checker/).
 - **Signal the end of an answer.** Without eye contact, the listener can't tell if you've finished. Close with a short line: "So that's the short version. Happy to go into any part of it."
 - **Say what you're doing during a pause.** "Let me think about that for a second" stops the screener wondering whether the line dropped.
 - **Don't fill silence with "um".** A clean pause sounds more confident on a phone than a filler does.

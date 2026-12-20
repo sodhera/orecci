@@ -73,7 +73,7 @@ Si el puesto es de urgencias, atención al público masiva u operaciones con tur
 2. Escribe los dos o tres hábitos que usaste.
 3. Cuenta la historia con [el método STAR](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/), dedicando más tiempo a lo que hiciste.
 4. Practícala en voz alta con algo de presión real. En la app Speaking Coach puedes elegir el nivel exigente, en el que el entrevistador aprieta más.
-5. Grábate con el móvil y revisa tu ritmo: cuando hablamos de estrés, solemos acelerarnos sin darnos cuenta.
+5. Revisa tu ritmo con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/): cuando hablamos de estrés, solemos acelerarnos sin darnos cuenta.
 
 Si la pregunta va más sobre cómo ordenas tu trabajo que sobre la presión, mira [cómo priorizas tu trabajo](/speaking-coach/es/interview-questions/how-do-you-prioritize-your-work/).
 

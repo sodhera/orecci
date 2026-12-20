@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pl/speeches/welcome-speech/
   - /speaking-coach/pl/speeches/introduction-speech/
   - /speaking-coach/pl/speeches/award-presentation-speech/
+  - /speaking-coach/pl/tools/speech-length-calculator/
 ---
 ## Do czego służy zakończenie
 
@@ -25,7 +26,7 @@ Pod koniec wydarzenia ludzie są zmęczeni, sprawdzają rozkład pociągów i my
 | 4. Co dalej | Ankieta, prezentacje, następna edycja, wieczorne spotkanie | 20–30 s |
 | 5. Ostatnie zdanie | Krótkie, wyraźne, do zapamiętania | 10 s |
 
-Razem około dwóch i pół do czterech minut, czyli mniej więcej 300–450 słów. Ile to dokładnie przy twoim tempie, sprawdzisz, czytając tekst na głos ze stoperem w telefonie.
+Razem około dwóch i pół do czterech minut, czyli mniej więcej 300–450 słów. Ile to dokładnie przy twoim tempie, sprawdzisz w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 ## Podsumowanie: momenty, nie protokół
 
@@ -104,7 +105,7 @@ Potem skończ. Nie dodawaj „No, to chyba tyle”. Zrób krok w tył i pozwól,
 3. Pół godziny przed końcem dopisz podsumowanie i ostatnie zdanie.
 4. Powiedz całość raz na głos, choćby półgłosem na korytarzu, żeby sprawdzić czas.
 
-Jeśli chcesz przećwiczyć zakończenie wcześniej, w aplikacji Speaking Coach partner AI zagra słuchającą publiczność, a potem zobaczysz swoje tempo i słowa-wypełniacze, po polsku. Możesz też po prostu nagrać się telefonem i odsłuchać.
+Jeśli chcesz przećwiczyć zakończenie wcześniej, w aplikacji Speaking Coach partner AI zagra słuchającą publiczność, a potem zobaczysz swoje tempo i słowa-wypełniacze, po polsku. Pojedyncze nagranie sprawdzisz też w [darmowej analizie wystąpienia](/speaking-coach/pl/tools/free-speech-review/).
 
 ## Najczęstsze pytania
 

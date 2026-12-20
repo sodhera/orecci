@@ -84,7 +84,7 @@ Prévoyez dix minutes pour les au revoir. Une sortie qui s'étire sur le pas de 
 
 ## S'entraîner
 
-Le plus difficile, c'est de dire la phrase de sortie sans hésiter ni s'excuser. Dites-la à voix haute en vous enregistrant sur votre téléphone, puis réécoutez vos hésitations. Dans l'app Speaking Coach, un partenaire IA peut jouer la personne bavarde ; vous vous entraînez à partir, puis vous voyez une chose à changer.
+Le plus difficile, c'est de dire la phrase de sortie sans hésiter ni s'excuser. L'[exercice de conversation](/speaking-coach/fr/tools/conversation-drill/) vous fait parler à voix haute et vous montre vos hésitations. Dans l'app Speaking Coach, un partenaire IA peut jouer la personne bavarde ; vous vous entraînez à partir, puis vous voyez une chose à changer.
 
 ## Les questions qu'on se pose
 

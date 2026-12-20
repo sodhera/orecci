@@ -60,7 +60,7 @@ Kurum konuşmalarında mesleki başarılar beklenir, ama onu bir insan olarak ha
 
 ## O gün nasıl konuşursun
 
-- **Yavaş konuş.** Acı ve heyecan insanı hızlandırır. Her paragraftan sonra iki saniye dur. Önceden kendini telefonuna kaydedip dinlemek, yavaşlaman gerektiğini fark ettirir.
+- **Yavaş konuş.** Acı ve heyecan insanı hızlandırır. Her paragraftan sonra iki saniye dur. Kendi hızını önceden [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile görmek, yavaşlaman gerektiğini fark ettirir.
 - **Metni büyük puntoyla bas.** Gözlerin dolduğunda küçük yazıyı okuyamazsın.
 - **Yedek bir okuyucu belirle.** Devam edemezsen metni senin yerine okuyacak birine bir kopya ver. Bu, çoğu zaman rahatlattığı için devam etmeni de kolaylaştırır.
 - **En az iki kez sesli oku.** İlk sesli okumada genellikle bir cümlede takılırsın. Bunu evde yaşamak, orada yaşamaktan iyidir.

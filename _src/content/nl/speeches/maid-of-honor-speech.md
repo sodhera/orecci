@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/speeches/best-man-speech/
   - /speaking-coach/nl/speeches/wedding-toast/
   - /speaking-coach/nl/speeches/father-of-the-bride-speech/
+  - /speaking-coach/nl/tools/speech-length-calculator/
 ---
 ## De vier bewegingen van je speech
 
@@ -75,7 +76,7 @@ In Nederland doen getuigen of vriendinnen de speech vaak met z'n tweeën. Dat ka
 
 1. Schrijf je tekst en lees hem hardop. Elke zin waarover je struikelt, herschrijf je in spreektaal.
 2. Neem jezelf op en meet de tijd. Meer dan 500 woorden? Dan duurt het waarschijnlijk te lang.
-3. Luister naar je tempo. Bij een speech mag het rustiger dan je denkt.
+3. Luister naar je tempo. Bij een speech mag het rustiger dan je denkt; met de [tempochecker](/speaking-coach/nl/tools/pace-checker/) zie je hoeveel woorden per minuut je praat.
 4. Markeer in je tekst waar je pauzeert: na de grap, voor de toost.
 5. Oefen één keer met iemand die de bruid niet kent. Lacht die op de goede plekken, dan zit het goed.
 

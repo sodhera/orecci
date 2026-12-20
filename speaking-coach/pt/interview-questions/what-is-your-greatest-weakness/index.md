@@ -68,7 +68,7 @@ Exemplos inventados para mostrar a estrutura. Troque pelos seus fatos.
 
 Escreva as três frases e fale em voz alta. O tom importa: dito com pressa e olhando para baixo, até um bom defeito soa como confissão. Fale num ritmo calmo e termine olhando para quem pergunta.
 
-Depois peça para alguém insistir com "e outro?" ou "me dá um exemplo mais recente". O recrutador experiente faz isso. No Speaking Coach, você pode treinar com um recrutador de IA no nível de pressão mais duro, que pergunta de novo quando a resposta soa ensaiada. Para medir o ritmo da sua fala, grave no celular e ouça.
+Depois peça para alguém insistir com "e outro?" ou "me dá um exemplo mais recente". O recrutador experiente faz isso. No Speaking Coach, você pode treinar com um recrutador de IA no nível de pressão mais duro, que pergunta de novo quando a resposta soa ensaiada. Para medir o ritmo da sua fala, use o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/).
 
 ## Perguntas frequentes
 

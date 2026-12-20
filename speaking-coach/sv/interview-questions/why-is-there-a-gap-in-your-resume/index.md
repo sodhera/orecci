@@ -64,7 +64,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva tills det är odramatiskt
 
-Målet är att det låter som vilken mening som helst. Säg svaret högt tills du inte tvekar före det. Spela in dig med mobilen och lyssna efter långa pauser eller ”eh” precis innan glappet. I Speaking Coach kan du öva med en intervjuare som frågar om uppehållet, och om du fastnar kan du säga ”Hjälp mig” och få en mening att börja med.
+Målet är att det låter som vilken mening som helst. Säg svaret högt tills du inte tvekar före det. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter långa pauser eller ”eh” precis innan glappet. I Speaking Coach kan du öva med en intervjuare som frågar om uppehållet, och om du fastnar kan du säga ”Hjälp mig” och få en mening att börja med.
 
 ## Vanliga frågor
 

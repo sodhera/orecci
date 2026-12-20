@@ -96,4 +96,4 @@ Huru is free for interview practice. For speeches and presentations, Orai's App 
 
 ### Does Speaking Coach work in VR?
 
-No. It's an app for iPhone and Android.
+No. It's an app for iPhone and Android, plus a free voice review inside ChatGPT.

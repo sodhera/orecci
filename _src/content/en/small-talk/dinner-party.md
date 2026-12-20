@@ -12,6 +12,7 @@ related:
   - /speaking-coach/small-talk/business-dinner/
   - /speaking-coach/small-talk/meeting-your-partners-parents/
   - /speaking-coach/small-talk/hosting-a-party/
+  - /speaking-coach/tools/conversation-drill/
 ---
 ## The table is different from a party
 
@@ -94,7 +95,7 @@ Thank the hosts specifically on the way out: "Thank you, that was such a fun nig
 
 ## Practice before the dinner
 
-If dinner parties make you nervous, rehearse your opener for your neighbours and two table questions out loud. You can also describe the dinner to Speaking Coach and practise with an AI partner who plays the guest next to you.
+If dinner parties make you nervous, rehearse your opener for your neighbours and two table questions out loud. The [conversation drill](/speaking-coach/tools/conversation-drill/) gives you prompts to answer. You can also describe the dinner to Speaking Coach and practise with an AI partner who plays the guest next to you.
 
 ## Questions people ask
 

@@ -76,7 +76,7 @@ I Sverige pratar många arbetsplatser öppet om arbetsbelastning. Säg gärna at
 
 ## Öva följdfrågan, inte bara svaret
 
-Det förberedda svaret är den lätta delen. Det som brukar få folk att tappa fotfästet är den oväntade följdfrågan: ”Och om ett tredje brådskande ärende kom in klockan fyra?” Säg ett par sådana svar högt innan intervjun, till exempel för en vän som hittar på följdfrågor. I Speaking Coach följer AI-intervjuaren upp det du faktiskt sa, så den kan slänga in ett nytt uppdrag i din hektiska vecka och höra hur du rangordnar det.
+Det förberedda svaret är den lätta delen. Det som brukar få folk att tappa fotfästet är den oväntade följdfrågan: ”Och om ett tredje brådskande ärende kom in klockan fyra?” Säg ett par sådana svar högt innan intervjun, till exempel med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach följer AI-intervjuaren upp det du faktiskt sa, så den kan slänga in ett nytt uppdrag i din hektiska vecka och höra hur du rangordnar det.
 
 ## Vanliga frågor
 

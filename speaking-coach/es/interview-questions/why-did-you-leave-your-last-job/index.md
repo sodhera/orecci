@@ -64,7 +64,7 @@ Quien te entrevista puede llamar a tu antigua empresa, mirar tu LinkedIn o conoc
 1. **Revisa las fechas** de tu CV, tu perfil de LinkedIn y tu certificado de empleo o vida laboral. Deben decir lo mismo.
 2. **Habla con tu referencia** si la tienes. No para pactar una historia, sino para saber qué va a contar.
 3. **Escribe tu frase** y comprueba que es verdad palabra por palabra. «Fue de mutuo acuerdo» solo si lo fue.
-4. **Dila en voz alta varias veces.** Los nervios se oyen más que se leen. Grábate con el móvil y, al escucharte, notarás si la alargas o llenas los silencios con muletillas.
+4. **Dila en voz alta varias veces.** Los nervios se oyen más que se leen. La [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) te muestra si la alargas o llenas los silencios con muletillas.
 
 ## Errores que conviene evitar
 

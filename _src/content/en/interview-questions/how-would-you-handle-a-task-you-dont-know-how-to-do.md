@@ -11,6 +11,7 @@ related:
   - /speaking-coach/guides/answer-question-you-dont-know/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-dealt-with-ambiguity/
   - /speaking-coach/glossary/situational-interview/
+  - /speaking-coach/tools/interview-answer-review/
 ---
 ## The balance they're listening for
 

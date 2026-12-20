@@ -66,7 +66,7 @@ Ces exemples sont inventés pour illustrer la méthode. Prenez votre propre déf
 
 C'est fréquent en France. Gardez la même logique, en plus court : un défaut travaillé en détail, puis deux autres en une phrase chacun avec leur correctif. Préparez donc trois défauts différents, pour ne pas sécher. La question des qualités arrive souvent juste avant ou juste après : préparez aussi [vos qualités, avec une preuve pour chacune](/speaking-coach/fr/interview-questions/what-are-your-strengths/).
 
-Dites votre réponse à voix haute avant l'entretien : sur cette question, le débit s'accélère souvent sans qu'on s'en rende compte. Enregistrez-vous sur votre téléphone et réécoutez-vous pour entendre votre débit et vos « euh ».
+Dites votre réponse à voix haute avant l'entretien : sur cette question, le débit s'accélère souvent sans qu'on s'en rende compte. L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous montre votre débit et vos « euh ».
 
 ## Les questions qu'on se pose
 

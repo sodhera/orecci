@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/speeches/retirement-speech/
   - /speaking-coach/de/small-talk/first-day-at-work/
   - /speaking-coach/de/interview-questions/why-are-you-leaving-your-current-job/
+  - /speaking-coach/de/tools/speech-length-calculator/
 ---
 ## Der Ausstand: kurz, freundlich, mit Kuchen
 
@@ -28,7 +29,7 @@ Niemand erwartet eine große Rede. Die Leute stehen, halten einen Teller in der 
 | Wohin es geht | Ein Satz, sachlich | 10 Sekunden |
 | Tür offen und Buffet | Wie man dich erreicht, dann das Essen eröffnen | 10–15 Sekunden |
 
-Das sind rund 250 bis 300 Wörter. Lies deinen Entwurf einmal laut und stopp die Zeit.
+Das sind rund 250 bis 300 Wörter. Mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) kannst du deinen Entwurf prüfen.
 
 ## Beispielreden
 
@@ -68,7 +69,7 @@ Im Remote-Team findet der Abschied oft in einem Videocall statt. Halte die Rede 
 
 ## Kurz üben
 
-Auch eine Zwei-Minuten-Rede klingt im Kopf anders als laut. Sprich sie zweimal durch, stopp die Zeit und hör auf Füllwörter wie „also“, „genau“ und „irgendwie“. Wenn du dich dabei mit dem Handy aufnimmst, hörst du, wie oft sie dir passieren.
+Auch eine Zwei-Minuten-Rede klingt im Kopf anders als laut. Sprich sie zweimal durch, stopp die Zeit und hör auf Füllwörter wie „also“, „genau“ und „irgendwie“. Mit dem [Füllwörter-Zähler](/speaking-coach/de/tools/filler-word-counter/) siehst du, wie oft sie dir passieren.
 
 ## Häufige Fragen
 

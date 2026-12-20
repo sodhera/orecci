@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/speeches/retirement-speech/
   - /speaking-coach/pl/small-talk/first-day-at-work/
   - /speaking-coach/pl/interview-questions/why-are-you-leaving-your-current-job/
+  - /speaking-coach/pl/tools/speech-length-calculator/
 ---
 ## Jak to zwykle wygląda
 
@@ -28,7 +29,7 @@ To nie jest pożegnanie emerytalne. Odchodzisz do innej pracy, często tej samej
 | 4. Dokąd idziesz | Jedno zdanie, bez szczegółów | 10 s |
 | 5. Otwarte drzwi | Jak się z tobą kontaktować, życzenie | 10–15 s |
 
-Półtorej minuty to po polsku około 170–200 słów. Jeśli piszesz więcej, przeczytaj tekst na głos ze stoperem w telefonie.
+Półtorej minuty to po polsku około 170–200 słów. Jeśli piszesz więcej, sprawdź to w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/).
 
 ## Przykłady
 

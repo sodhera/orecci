@@ -67,7 +67,7 @@ Exemples inventés pour montrer la forme.
 
 ## Préparez-vous
 
-Écrivez vos trois mots et leurs preuves, puis dites-les à voix haute, sans lire. Si une preuve dépasse quinze secondes, raccourcissez-la. Enregistrez-vous sur votre téléphone, puis réécoutez-vous en notant la durée et vos mots de remplissage. Si le recruteur vous demande ensuite une description plus libre, voyez [comment répondre à « Comment vous décririez-vous ? »](/speaking-coach/fr/interview-questions/how-would-you-describe-yourself/).
+Écrivez vos trois mots et leurs preuves, puis dites-les à voix haute, sans lire. Si une preuve dépasse quinze secondes, raccourcissez-la. L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous donne la durée et vos mots de remplissage. Si le recruteur vous demande ensuite une description plus libre, voyez [comment répondre à « Comment vous décririez-vous ? »](/speaking-coach/fr/interview-questions/how-would-you-describe-yourself/).
 
 ## Les questions qu'on se pose
 

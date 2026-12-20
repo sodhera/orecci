@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/pl/interview-questions/what-motivates-you/
   - /speaking-coach/pl/interview-questions/where-do-you-see-yourself-in-five-years/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Stanowisko, nie firma
 
@@ -73,7 +74,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone, podstaw swoje.
 
 1. Przepisz trzy zdania (zadanie znane, zadanie, które cię ciągnie, czego chcesz się nauczyć) na kartkę.
 2. Powiedz odpowiedź na głos ze stoperem. Celuj w 45–75 sekund.
-3. Nagraj się telefonem i sprawdź, czy nie zaczynasz od „yyy, no generalnie”.
+3. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy nie zaczynasz od „yyy, no generalnie”.
 4. Przygotuj się na dopytanie: „A co konkretnie robił Pan przy tych falownikach?”. Na to pytanie odpowiedz jednym przykładem z liczbą.
 
 Odpowiedź z kartki brzmi inaczej niż ta sama odpowiedź powiedziana po dopytaniu. W Speaking Coach rekruter AI czyta twoje CV i ogłoszenie, zadaje to pytanie po polsku i dopytuje o zadanie, które wymieniłeś.

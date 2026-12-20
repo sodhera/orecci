@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/small-talk-topics/
   - /speaking-coach/fr/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/fr/small-talk/first-date-conversation/
+  - /speaking-coach/fr/tools/conversation-drill/
 ---
 ## Avant d'y aller : trois questions à votre moitié
 

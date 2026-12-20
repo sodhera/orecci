@@ -64,7 +64,7 @@ Bunlar yapıyı göstermek için uydurma ayrıntılarla yazılmış örneklerdir
 
 ## Zor kısmı çalış: “Yanlış yaptım” demek
 
-Pek çok kişi ilk cümleyi aceleyle söyler ya da yumuşatır. “En büyük müşterimize yanlış fiyat listesi gönderdim” yerine “Fiyatlarla ilgili ufak bir karışıklık oldu” der. Açık hâlini, doğal gelene kadar sesli söyle. Bu cümle zayıf değil, kendinden emin duyulur. Kendini telefonuna kaydetmek işe yarar; dinlerken hızını ve dolgu kelimelerini duyarsın. “Yani”, “şey”, “işte” gibi kelimeler çoğu zaman tam itiraf anında artar.
+Pek çok kişi ilk cümleyi aceleyle söyler ya da yumuşatır. “En büyük müşterimize yanlış fiyat listesi gönderdim” yerine “Fiyatlarla ilgili ufak bir karışıklık oldu” der. Açık hâlini, doğal gelene kadar sesli söyle. Bu cümle zayıf değil, kendinden emin duyulur. Kendini kaydetmek işe yarar; [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) hızını ve dolgu kelimelerini gösterir. “Yani”, “şey”, “işte” gibi kelimeler çoğu zaman tam itiraf anında artar.
 
 Ek soruları da çalışmak istersen (“Yöneticiniz nasıl tepki verdi?”, “Yarın aynısı olsa ne yapardınız?”), Speaking Coach'ta bir hatayı açıklama sahnesi var; karşı taraf az önce söylediğin şeye göre soru sorar. Mülakatçı konuyu aldığın geri bildirime getirirse [eleştiriye nasıl tepki verirsiniz](/speaking-coach/tr/interview-questions/how-do-you-handle-criticism/) rehberine de göz at.
 

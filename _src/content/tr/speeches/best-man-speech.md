@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/speeches/maid-of-honor-speech/
   - /speaking-coach/tr/speeches/wedding-toast/
   - /speaking-coach/tr/speeches/father-of-the-bride-speech/
+  - /speaking-coach/tr/tools/speech-length-calculator/
 ---
 ## Türk düğününde sağdıç ne zaman konuşur
 
@@ -31,7 +32,7 @@ Bizde sağdıç geleneksel olarak damadın yanında duran, nikâh şahidi olan, 
 | Çifte dilek | Tek, içten bir cümle | 20 sn | 35–40 |
 | Kapanış | Kadeh ya da alkış, iki isim | 10 sn | 15–20 |
 
-Kelime sayıları heyecanlı bir konuşmacının hedeflemesi gereken sakin tempoya, dakikada yaklaşık 110 kelimeye göre hesaplandı. Kendi taslağını dakikaya çevirmek için kelime sayısını 110'a böl ya da sesli okuyup telefonundaki kronometreyle süre tut.
+Kelime sayıları heyecanlı bir konuşmacının hedeflemesi gereken sakin tempoya, dakikada yaklaşık 110 kelimeye göre hesaplandı. Kendi taslağını [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile dakikaya çevirebilirsin.
 
 ## Adım adım yazmak
 
@@ -88,7 +89,7 @@ Alkolsüz bir düğünde son satırı şöyle değiştir: “Sizi Zeynep ve Emre
 1. Düğünden bir hafta önce metni bitir.
 2. Her gün bir kez ayakta ve sesli oku. Kafandan okumak sayılmaz.
 3. Bir kez kaydet ve dinle. Esprilerin arkasından bırakacağın boşlukları işaretle; gülüşmeyi beklemeden devam edersen bir sonraki cümle kaybolur.
-4. Aynı kayıtta kendi “ıı”, “şey”, “yani”lerini say. Çoğu zaman en çok açılışta çıkarlar.
+4. Kendi “ıı”, “şey”, “yani”lerini [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile say. Çoğu zaman en çok açılışta çıkarlar.
 5. Son iki provada metne az bak; sadece kartlardaki anahtar kelimelerle ilerle.
 
 Gerçek bir salonun önünde konuşmak, odanda tek başına okumaya benzemez. Speaking Coach'ta konuşmanı yapay zekâ bir dinleyiciye söyleyebilirsin; sonunda hızını, dolgu kelimelerini ve uzun duraklamalarını görür, tam olarak söylediğin bir cümleye dayanan bir öneri alırsın.

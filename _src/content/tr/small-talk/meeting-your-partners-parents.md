@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/small-talk/first-date-conversation/
   - /speaking-coach/tr/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/tr/small-talk/small-talk-topics/
+  - /speaking-coach/tr/tools/conversation-drill/
 ---
 ## Önce sevgiline beş şey sor
 
@@ -105,7 +106,7 @@ Ertesi gün sevgilin aracılığıyla iletilen kısa bir teşekkür mesajı güz
 
 ## Önce sesli dene
 
-Heyecanlıysan selamını, iki sorunu ve “Ne iş yapıyorsun?” sorusuna cevabını sesli prova et. İlk beş dakikayı çok kolaylaştırır. Durumu Speaking Coach'a anlatabilirsin; yapay zekâ partner sevgilinin annesini ya da babasını oynar ve söylediklerine göre ek sorular sorar. Yalnız çalışmak istersen sorulara sesli cevap ver, kendini telefonuna kaydet ve dinle.
+Heyecanlıysan selamını, iki sorunu ve “Ne iş yapıyorsun?” sorusuna cevabını sesli prova et. İlk beş dakikayı çok kolaylaştırır. Durumu Speaking Coach'a anlatabilirsin; yapay zekâ partner sevgilinin annesini ya da babasını oynar ve söylediklerine göre ek sorular sorar. Yalnız çalışmak istersen [sohbet alıştırması](/speaking-coach/tr/tools/conversation-drill/) da sorulara sesli cevap vermeni sağlar.
 
 ## Sık sorulan sorular
 

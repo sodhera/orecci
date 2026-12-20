@@ -4,9 +4,13 @@ description: "A 3-minute speech is about 420 words (330–510 by pace). See what
 answer: "A 3-minute speech is about 420 words at an average speaking pace of 140 words per minute, and between 330 words (slow) and 510 words (fast). For a toast or any speech with pauses and laughs, write about 340 to 380 words, which is 80 to 90 percent of 420. That is room for an opening, two points and a close."
 breadcrumb: "3-minute speech: word count"
 updated: 2026-11-17
+tool: speech-length
+tool_minutes: 3
 practice_heading: "Run your three minutes past a listener"
 practice_prompt: "Be a guest at my best friend's wedding while I give my three-minute maid of honor toast, then tell me which of my two points landed and where I ran long."
 related:
+  - /speaking-coach/tools/speech-length-calculator/
+  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/guides/how-many-words-in-a-2-minute-speech/
   - /speaking-coach/guides/how-many-words-in-a-5-minute-speech/
   - /speaking-coach/speeches/maid-of-honor-speech/
@@ -23,7 +27,7 @@ sources:
 | Fast (170 words per minute) | 510 |
 | **Write this many** (80–90% of average) | 336–378 |
 
-Conversational English is commonly cited at about 120 to 160 words per minute, and 140 sits in the middle. At three minutes, slow and fast are 180 words apart: a whole extra point. Time the sample below to find your pace, or time your own draft out loud with a stopwatch.
+Conversational English is commonly cited at about 120 to 160 words per minute, and 140 sits in the middle. At three minutes, slow and fast are 180 words apart: a whole extra point. Time the sample below to find your pace, or convert any draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 **In pages,** 420 words is most of a single-spaced page, or about a page and a half double-spaced, if a single-spaced page of 12-point text holds roughly 500 words. That is a rough rule, so count words.
 
@@ -81,7 +85,7 @@ Your pace is 25,200 divided by your time in seconds.
 | 3:00 | 140 words per minute | 420 words | about 355 words |
 | 3:30 | 120 words per minute | 360 words | about 305 words |
 
-The last column is 85% of the third column, rounded to the nearest 5. For a speech of your own, multiply its word count by 60 and divide by your time in seconds.
+The last column is 85% of the third column, rounded to the nearest 5. The [pace checker](/speaking-coach/tools/pace-checker/) measures your pace from a speech of your own.
 
 The noodle story is point one, "That is who Amara is" is the bridge, and Theo is point two. For a real three-minute slot, drop the paperwork joke (20 words), the volcano line (15) and the taxi line (17). That leaves 368 words: 2 minutes 38 seconds of talking and 22 seconds for laughs and glasses.
 

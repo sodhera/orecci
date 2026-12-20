@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/speeches/best-man-speech/
   - /speaking-coach/sv/speeches/wedding-toast/
   - /speaking-coach/sv/speeches/father-of-the-bride-speech/
+  - /speaking-coach/sv/tools/pace-checker/
 ---
 ## Tärna, maid of honor eller bästa vän
 
@@ -76,7 +77,7 @@ Ett gemensamt tal kan bli det bästa på hela kvällen, eller det rörigaste. De
 
 Många tärnor gråter i talet. Det gör inget. Skriv ”ANDAS” i marginalen före den mening du vet är svårast, och ha ett glas vatten inom räckhåll. Läs gärna från papper, men titta upp när du säger egenskapen och i skålen.
 
-Nervösa talare går ofta upp i tempo. Spela in dig med mobilen när du läser högt och lyssna på hur snabbt du pratar. Ligger du klart över det lugna tempo du övat i, lägg in pauser efter varje poäng. I Speaking Coach kan du öva talet för en AI-publik på svenska och sedan köra om samma stycke för att höra skillnaden.
+Nervösa talare går ofta upp i tempo. Testa med [tempomätaren](/speaking-coach/sv/tools/pace-checker/) hur snabbt du pratar när du läser högt. Ligger du klart över det lugna tempo du övat i, lägg in pauser efter varje poäng. I Speaking Coach kan du öva talet för en AI-publik på svenska och sedan köra om samma stycke för att höra skillnaden.
 
 ## Vanliga frågor
 

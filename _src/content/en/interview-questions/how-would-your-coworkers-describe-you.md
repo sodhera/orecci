@@ -79,7 +79,7 @@ These use made-up details. Use the real words people have used about you.
 
 ## Say it like you mean it
 
-Quoting someone else's praise of you can feel awkward, so many people mumble or rush it. Practise until you can say "my manager wrote that…" in a normal, matter-of-fact voice. It's a fact, not a boast. Recording the answer once and listening back helps: you'll hear your pace and filler words. In Speaking Coach, the interviewer can follow up with "Why do you think they said that?", which is a good test that the example behind the quote is ready.
+Quoting someone else's praise of you can feel awkward, so many people mumble or rush it. Practise until you can say "my manager wrote that…" in a normal, matter-of-fact voice. It's a fact, not a boast. Recording the answer once and listening back helps; the [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words. In Speaking Coach, the interviewer can follow up with "Why do you think they said that?", which is a good test that the example behind the quote is ready.
 
 ## Questions people ask
 

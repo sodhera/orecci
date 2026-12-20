@@ -10,6 +10,7 @@ related:
   - /speaking-coach/es/interview-questions/why-should-we-hire-you/
   - /speaking-coach/es/interview-questions/how-would-you-handle-an-angry-customer/
   - /speaking-coach/es/speeches/persuasive-speech/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué mide de verdad el ejercicio
 

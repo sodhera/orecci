@@ -10,6 +10,7 @@ related:
   - /speaking-coach/tr/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/tr/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Zaten ayrıldıysan soru neden farklı
 
@@ -83,7 +84,7 @@ Ayrılığın ardından birkaç aylık bir boşluk varsa, mülakatçı genellikl
 
 ## Söyleyişi doğru tut
 
-Bu soruda insanlar sık sık acele eder, cümlenin sonunu getiremez ya da “ama sorun değil, gerçekten” gibi gergin eklemeler yapar. Cevabını beş kez sesli söyle ve sonuncuyu kaydet. Kararını iki kez gerekçelendirdiğini duyarsan ikinci gerekçeyi çıkar. Kaydı dinlerken hızına ve dolgu kelimelerine dikkat et; böylece sakin duyulup duyulmadığını anlarsın.
+Bu soruda insanlar sık sık acele eder, cümlenin sonunu getiremez ya da “ama sorun değil, gerçekten” gibi gergin eklemeler yapar. Cevabını beş kez sesli söyle ve sonuncuyu kaydet. Kararını iki kez gerekçelendirdiğini duyarsan ikinci gerekçeyi çıkar. [Mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) hızını ve dolgu kelimelerini gösterir; böylece sakin duyulup duyulmadığını görürsün.
 
 Daha gerçekçi bir prova için Speaking Coach'taki mülakatçı cevabının üstüne gelir. “Uygun değildi” dediğinde “Ne demek istiyorsunuz?” sorusunu alıp almadığını duyar, cevabını da çalışmış olursun.
 

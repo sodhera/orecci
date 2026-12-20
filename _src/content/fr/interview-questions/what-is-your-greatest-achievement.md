@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/fr/interview-questions/what-are-your-strengths/
   - /speaking-coach/fr/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que la question révèle
 
@@ -77,7 +78,7 @@ Exemples inventés pour illustrer la méthode.
 
 ## Préparez-vous
 
-Écrivez votre réussite en quatre lignes, puis racontez-la à voix haute. Le recruteur demandera souvent « Comment avez-vous calculé ces 240 000 euros ? » : préparez la réponse. Chronométrez-vous avec votre téléphone. La même histoire peut d'ailleurs servir pour la [question sur une situation difficile](/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/), racontée sous l'angle de l'obstacle.
+Écrivez votre réussite en quatre lignes, puis racontez-la à voix haute. Le recruteur demandera souvent « Comment avez-vous calculé ces 240 000 euros ? » : préparez la réponse. Chronométrez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). La même histoire peut d'ailleurs servir pour la [question sur une situation difficile](/speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/), racontée sous l'angle de l'obstacle.
 
 ## Les questions qu'on se pose
 

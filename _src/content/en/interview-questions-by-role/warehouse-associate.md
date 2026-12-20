@@ -88,7 +88,7 @@ Give your real availability, clearly. Many warehouses get busier around holidays
 
 1. Think of one time you worked fast, one time you were careful, and one time you helped a teammate.
 2. Know your availability and how you'll get to the site for every shift, including early or late ones.
-3. Practice saying your answers out loud. Short and clear beats long and nervous. Record yourself on your phone and listen back for your pace and fillers.
+3. Practice saying your answers out loud. Short and clear beats long and nervous. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and fillers.
 4. Prepare one question, such as how training works in the first week.
 
 ## Questions people ask

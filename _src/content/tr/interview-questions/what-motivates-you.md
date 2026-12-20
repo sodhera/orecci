@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/what-are-you-passionate-about/
   - /speaking-coach/tr/interview-questions/what-is-your-ideal-work-environment/
   - /speaking-coach/tr/interview-questions/where-do-you-see-yourself-in-five-years/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı neyi kontrol ediyor
 
@@ -88,7 +89,7 @@ Yapıyı göstermek için yazılmış uydurma örneklerdir. Senin için doğru o
 
 ## Nasıl çalışırsın
 
-Cevabını sesli söyle ve gerçek duyulup duyulmadığını dinle. Motivasyon cevapları genel kaldığında çöker (“Zorluklar beni motive eder”) ve mülakatçı ezber bir cümleyle gerçek bir anı arasındaki farkı duyar. Kendini telefonuna kaydedip dinleyebilirsin.
+Cevabını sesli söyle ve gerçek duyulup duyulmadığını dinle. Motivasyon cevapları genel kaldığında çöker (“Zorluklar beni motive eder”) ve mülakatçı ezber bir cümleyle gerçek bir anı arasındaki farkı duyar. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip dinleyebilirsin.
 
 Ek soruyu da çalış: “Peki sizi ne demotive eder?” Dürüst ama yumuşak bir cevabın hazır olsun, örneğin belirsiz hedefler. Speaking Coach'taki yapay zekâ mülakatçı gerçekten söylediğin şeyin üstüne gittiği için tam olarak bunu sorabilir.
 

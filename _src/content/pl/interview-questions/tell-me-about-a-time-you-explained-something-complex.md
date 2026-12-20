@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/pl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
   - /speaking-coach/pl/interview-questions/how-would-you-handle-an-angry-customer/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Co naprawdę sprawdza to pytanie
 
@@ -72,7 +73,7 @@ Ostatni błąd zdarza się często i łatwo go wyłapać: opowiedz swoją histor
 
 ## Przećwicz na głos
 
-To pytanie nagradza tych, którzy robią to, o co w nim chodzi. Jeśli twoja odpowiedź jest jasna, udowadniasz umiejętność dwa razy. Powiedz ją na głos i wyłapuj żargon, którego nie zauważasz, kiedy czytasz tekst. Nagraj się telefonem i odsłuchaj, czy nie przyspieszasz w najtrudniejszych fragmentach.
+To pytanie nagradza tych, którzy robią to, o co w nim chodzi. Jeśli twoja odpowiedź jest jasna, udowadniasz umiejętność dwa razy. Powiedz ją na głos i wyłapuj żargon, którego nie zauważasz, kiedy czytasz tekst. Nagranie sprawdzisz w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/): tempo pokaże, czy nie przyspieszasz w najtrudniejszych fragmentach.
 
 W aplikacji Speaking Coach możesz opisać sytuację, a partner AI zagra osobę spoza branży i będzie dopytywał o to, co właśnie powiedziałeś, po polsku. To dobry trening zarówno przed rozmową, jak i przed prawdziwymi wyjaśnieniami w pracy.
 

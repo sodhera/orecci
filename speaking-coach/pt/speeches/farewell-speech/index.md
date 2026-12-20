@@ -70,7 +70,7 @@ No Teams ou no Meet, ninguém tem bolo na mão e a atenção dura menos. Corte a
 
 ## Treine antes do último dia
 
-Falar de despedida emociona mais do que parece, mesmo quem está feliz em sair. Ensaie uma vez em voz alta, cronometrando. Se der mais de 3 minutos, corte o agradecimento individual mais longo.
+Falar de despedida emociona mais do que parece, mesmo quem está feliz em sair. Ensaie uma vez em voz alta, cronometrando. Se der mais de 3 minutos, corte o agradecimento individual mais longo. A [calculadora de duração de discurso](/speaking-coach/pt/tools/speech-length-calculator/) mostra quantas palavras cabem em dois minutos.
 
 ## Perguntas frequentes
 

@@ -45,7 +45,7 @@ Ask yourself what usually goes wrong.
 
 | What goes wrong | Better fit |
 | --- | --- |
-| "I say um constantly in my prepared talk" | Orai, or record yourself and count your "um"s |
+| "I say um constantly in my prepared talk" | Orai, or our free [filler word counter](/speaking-coach/tools/filler-word-counter/) |
 | "I speed up when I present" | Either; both measure pace |
 | "I'm fine with the script but freeze on questions" | Speaking Coach |
 | "I ramble when an interviewer asks something open" | Speaking Coach |
@@ -66,7 +66,7 @@ Its App Store page lists English only, as of October 2026. Speaking Coach suppor
 
 ### Can Speaking Coach just analyze a speech I record?
 
-The phone app is built around conversations and presentations with a partner, but you can present your slides and get the same delivery feedback.
+The phone app is built around conversations and presentations with a partner, but you can present your slides and get the same delivery feedback. The free Speaking Coach app in ChatGPT reviews a recording you upload, in English, two a day.
 
 ### Do either of these rate my accent?
 

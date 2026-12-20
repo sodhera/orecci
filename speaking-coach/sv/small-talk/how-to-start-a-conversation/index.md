@@ -69,7 +69,7 @@ Har personen hörlurar, läser eller har bråttom, låt bli. Mer om att läsa av
 
 ## Öva högt
 
-Det känns lättare att säga en öppningsreplik om du har sagt den högt förut. Spela in dig med mobilen när du säger dina öppningar, så hör du tempot och utfyllnadsorden. I Speaking Coach kan du öva scener som att träffa någon ny eller småprata vid kaffemaskinen, med en AI-partner som svarar på svenska.
+Det känns lättare att säga en öppningsreplik om du har sagt den högt förut. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) svarar du högt på vanliga öppningar och ser ditt tempo och dina utfyllnadsord. I Speaking Coach kan du öva scener som att träffa någon ny eller småprata vid kaffemaskinen, med en AI-partner som svarar på svenska.
 
 ## Vanliga frågor
 

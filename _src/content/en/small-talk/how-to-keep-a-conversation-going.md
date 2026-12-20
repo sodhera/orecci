@@ -12,6 +12,7 @@ related:
   - /speaking-coach/small-talk/awkward-silence/
   - /speaking-coach/glossary/follow-up-question/
   - /speaking-coach/small-talk/one-word-answers/
+  - /speaking-coach/tools/conversation-drill/
 ---
 ## The three moves
 
@@ -99,7 +100,7 @@ If even that falls flat, it might be a natural end, which is fine. A short, warm
 
 ## Practice it out loud
 
-Knowing these moves and doing them in real time are different skills. Practice out loud: ask a friend to give you short answers on purpose, and see how long you can keep it going. In Speaking Coach, the Keep a conversation going scene puts you with an AI voice partner, and the job of keeping it alive is yours. Afterwards, the tips quote what you actually said.
+Knowing these moves and doing them in real time are different skills. Practice with prompts you answer out loud: the [conversation drill](/speaking-coach/tools/conversation-drill/) gives you a line and lets you hear how you keep it going. In Speaking Coach, the Keep a conversation going scene puts you with an AI voice partner, and the job of keeping it alive is yours. Afterwards, the tips quote what you actually said.
 
 If the conversation has already stalled, read [what to say when a conversation goes quiet](/speaking-coach/small-talk/awkward-silence/).
 

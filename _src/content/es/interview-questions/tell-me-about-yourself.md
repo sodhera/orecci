@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/es/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/es/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué quiere saber quien te entrevista
 
@@ -28,7 +29,7 @@ Es la primera pregunta de casi cualquier entrevista, en Madrid, en Bogotá o en 
 | Pasado | Dos o tres hechos de tu trayectoria que explican cómo llegaste aquí | 30–40 segundos |
 | Futuro | Por qué este puesto es el siguiente paso lógico | 15–20 segundos |
 
-En total, entre 60 y 90 segundos: unas 150 a 220 palabras dichas con calma. Si escribes tu respuesta, léela en voz alta con el cronómetro del móvil para comprobarlo.
+En total, entre 60 y 90 segundos: unas 150 a 220 palabras dichas con calma. Si escribes tu respuesta, compruébalo con la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 Memoriza solo la primera frase. Es la que más cuesta y la que más muletillas acumula. Una buena primera frase dice tu oficio y algo concreto: «Soy técnica de marketing digital y llevo tres años gestionando campañas de pago para tiendas online».
 
@@ -64,7 +65,7 @@ Son ejemplos inventados para mostrar la estructura. Cambia cada dato por los tuy
 1. Escribe una sola frase para cada parte: presente, pasado y futuro.
 2. Añade un dato concreto: un número, un proyecto, un tipo de cliente.
 3. Dila en voz alta tres veces con el cronómetro del móvil. Escribirla no es lo mismo que decirla.
-4. Grábate una vez, escúchate y cuenta tus muletillas. En España suelen salir «pues» y «en plan»; en México, «este»; en Argentina, «tipo».
+4. Grábate una vez y cuenta tus muletillas con el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/). En España suelen salir «pues» y «en plan»; en México, «este»; en Argentina, «tipo».
 5. Practica con alguien que te interrumpa con «¿Y eso cómo fue?». En la app Speaking Coach puedes añadir tu CV y la oferta, y el entrevistador de IA te pregunta por tu experiencia real.
 
 ## Ten una versión corta y otra larga

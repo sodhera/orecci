@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/speeches/maid-of-honor-speech/
   - /speaking-coach/pt/speeches/wedding-toast/
   - /speaking-coach/pt/speeches/father-of-the-bride-speech/
+  - /speaking-coach/pt/tools/speech-length-calculator/
 ---
 ## Antes de escrever: combine o básico
 
@@ -32,7 +33,7 @@ No Brasil, casamento costuma ter vários casais de padrinhos, e discurso não é
 | Para os dois | Uma frase sincera, olhando para o casal | 20–30 segundos |
 | O brinde | Taças para cima, o nome dos dois | 10 segundos |
 
-Falando com calma, como você deve falar nervoso, 3 minutos ficam em torno de 400 palavras. Para converter o seu rascunho em minutos, divida o número de palavras por 130.
+Falando com calma, como você deve falar nervoso, 3 minutos ficam em torno de 400 palavras. Para converter o seu rascunho em minutos, use a [calculadora de duração de discurso](/speaking-coach/pt/tools/speech-length-calculator/).
 
 ## Como escolher as histórias
 
@@ -85,7 +86,7 @@ Exemplo inventado para mostrar o formato. Troque nomes e histórias pelos seus.
 
 1. Leia o texto em voz alta com cronômetro. Se passar do tempo, corte.
 2. Ensaie em pé, segurando um copo na mão, do jeito que vai ser na festa.
-3. Grave uma vez e escute. Repare onde aparecem "tipo", "né" e "então", e conte quantos são.
+3. Grave uma vez e escute. Repare onde aparecem "tipo", "né" e "então". O [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) mostra quantos são.
 4. Marque no papel onde você vai pausar para as risadas. Esperar o riso acabar é metade do humor.
 5. Faça um último ensaio para alguém de verdade, ou no app Speaking Coach, onde um parceiro de IA faz a plateia e, no fim, mostra seu ritmo, as pausas longas e uma dica que cita uma frase sua.
 

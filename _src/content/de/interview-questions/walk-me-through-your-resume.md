@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/tell-me-about-yourself/
   - /speaking-coach/de/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/
+  - /speaking-coach/de/tools/speech-length-calculator/
 ---
 ## Was anders ist als bei der Selbstpräsentation
 
@@ -29,7 +30,7 @@ Der häufigste Fehler: Die Schulzeit bekommt genauso viel Zeit wie der letzte Jo
 | Aktuelle oder letzte Station | Aufgaben, Verantwortung, zwei Ergebnisse | 30–40 Sekunden |
 | Übergang zur neuen Stelle | Warum jetzt, warum hier | 10–15 Sekunden |
 
-Bei mehr als vier Stationen fasst du ältere zusammen: „Danach war ich fünf Jahre in verschiedenen Rollen im Lager, zuletzt als Schichtleiter.“ Zwei Minuten sind etwa 250 bis 300 gesprochene Wörter; lies deinen Entwurf einmal laut und stopp die Zeit.
+Bei mehr als vier Stationen fasst du ältere zusammen: „Danach war ich fünf Jahre in verschiedenen Rollen im Lager, zuletzt als Schichtleiter.“ Zwei Minuten sind etwa 250 bis 300 gesprochene Wörter; mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) kannst du deinen Entwurf umrechnen.
 
 ## Wechsel erklären, in einem halben Satz
 

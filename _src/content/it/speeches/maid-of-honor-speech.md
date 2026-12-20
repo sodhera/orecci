@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/speeches/best-man-speech/
   - /speaking-coach/it/speeches/wedding-toast/
   - /speaking-coach/it/speeches/father-of-the-bride-speech/
+  - /speaking-coach/it/tools/filler-word-counter/
 ---
 ## Prima di scrivere: trova la storia giusta
 
@@ -87,7 +88,7 @@ Tieni il calice in mano già dall'ultima frase sincera, così non devi cercarlo 
 
 ## Come prepararti a dirlo
 
-Prova il discorso ad alta voce, in piedi, almeno quattro o cinque volte nella settimana prima. Registrati con il telefono e riascoltati: noterai dove corri e dove ti appoggi a «cioè» o «niente». Segnati quelli che usi di più e riprova.
+Prova il discorso ad alta voce, in piedi, almeno quattro o cinque volte nella settimana prima. Registrati con il telefono e riascoltati: noterai dove corri e dove ti appoggi a «cioè» o «niente». Il [contatore di intercalari](/speaking-coach/it/tools/filler-word-counter/) ti mostra quelli che usi di più.
 
 Se vuoi provare davanti a qualcuno che reagisce, Speaking Coach funziona in italiano: un partner IA ti ascolta come se fosse la sala e dopo ti mostra una frase che hai detto e come renderla più forte. Puoi anche rifare solo il momento che ti ha messo in difficoltà.
 

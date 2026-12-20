@@ -97,7 +97,7 @@ C'est rare, mais ça arrive. Restez calme et aimable, appuyez sur le bouton d'al
 
 ## Entraînez-vous à la phrase et à la sortie
 
-La phrase d'entrée et le « Bonne journée ! » de sortie deviennent faciles une fois qu'on les a dits à voix haute plusieurs fois. Entraînez-vous avec un ami qui joue le voisin d'ascenseur, et la page [sujets de conversation](/speaking-coach/fr/small-talk/small-talk-topics/) vous donne de quoi relancer quand le trajet dure. Dans Speaking Coach, vous pouvez décrire la situation, par exemple un trajet en ascenseur avec votre N+2, et un partenaire IA joue cette personne.
+La phrase d'entrée et le « Bonne journée ! » de sortie deviennent faciles une fois qu'on les a dits à voix haute plusieurs fois. L'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous propose des phrases d'inconnus auxquelles répondre à voix haute, et la page [sujets de conversation](/speaking-coach/fr/small-talk/small-talk-topics/) vous donne de quoi relancer quand le trajet dure. Dans Speaking Coach, vous pouvez décrire la situation, par exemple un trajet en ascenseur avec votre N+2, et un partenaire IA joue cette personne.
 
 ## Les questions qu'on se pose
 

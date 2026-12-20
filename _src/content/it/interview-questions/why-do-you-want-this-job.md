@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/it/interview-questions/what-motivates-you/
   - /speaking-coach/it/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Questa domanda riguarda il ruolo
 
@@ -75,7 +76,7 @@ Esempi della struttura con dettagli inventati.
 3. Scegli due righe e dilla ad alta voce in meno di un minuto.
 4. Chiediti: se sostituissi il titolo del ruolo con un altro, la risposta funzionerebbe ancora? Se sì, è troppo generica.
 
-Registrati con il telefono e riascoltati per controllare durata e intercalari. Se questa domanda arriva insieme a [cosa ti motiva](/speaking-coach/it/interview-questions/what-motivates-you/), assicurati che le due risposte si sostengano a vicenda. Nell'app Speaking Coach puoi caricare l'annuncio: il selezionatore IA lo legge e ti chiede delle mansioni vere, in italiano.
+La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra durata e intercalari. Se questa domanda arriva insieme a [cosa ti motiva](/speaking-coach/it/interview-questions/what-motivates-you/), assicurati che le due risposte si sostengano a vicenda. Nell'app Speaking Coach puoi caricare l'annuncio: il selezionatore IA lo legge e ti chiede delle mansioni vere, in italiano.
 
 ## Domande frequenti
 

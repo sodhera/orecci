@@ -4,9 +4,13 @@ description: "A 1-minute speech is about 140 words (110–170 by pace). See what
 answer: "A 1-minute speech is about 140 words at an average speaking pace of 140 words per minute, and between 110 words (slow) and 170 words (fast). For a real one-minute slot, write about 110 to 125 words, which is 80 to 90 percent of 140, because pauses and the room's reactions take time too. That is enough for one point, not two."
 breadcrumb: "1-minute speech: word count"
 updated: 2026-11-16
+tool: speech-length
+tool_minutes: 1
 practice_heading: "Say your one minute to someone who's listening"
 practice_prompt: "Play the room while I give my one-minute self-introduction, then tell me which line you'd remember and where I rushed."
 related:
+  - /speaking-coach/tools/speech-length-calculator/
+  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/guides/how-many-words-in-a-2-minute-speech/
   - /speaking-coach/guides/elevator-pitch/
   - /speaking-coach/speeches/self-introduction-speech/
@@ -20,7 +24,7 @@ related:
 | Fast (170 words per minute) | 170 |
 | **Write this many** (80–90% of average) | 112–126 |
 
-Conversational English is commonly cited at about 120 to 160 words per minute, so 140 is a fair middle. Write under it, because a real minute is not all talking: you breathe, you wait for a nod, you pause before your last line. For any other length, multiply the minutes by 140.
+Conversational English is commonly cited at about 120 to 160 words per minute, so 140 is a fair middle. Write under it, because a real minute is not all talking: you breathe, you wait for a nod, you pause before your last line. For any other length, use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 **On paper,** 140 words is a little over a quarter of a page. That assumes about 500 words to a single-spaced page of 12-point text, which is only a rough rule of thumb. Fonts and margins change it, so count words, not lines.
 
@@ -69,7 +73,7 @@ If that took you 60 seconds, you speak at 140 words per minute. If it didn't, yo
 
 The last column is 85% of your pace, rounded to the nearest 5. If you finished well under 55 seconds, try again as if a room were listening. Nerves usually speed you up on the day, and a rushed minute is harder to follow than a short one.
 
-The sample itself is too long for a strict one-minute slot: 140 words leaves no room to pause. Drop the last paragraph about the bike (28 words) and you have 112 words, which is 48 seconds of talking and 12 seconds of air. To measure your pace from your own words instead, record one minute of yourself talking on your phone and count the words.
+The sample itself is too long for a strict one-minute slot: 140 words leaves no room to pause. Drop the last paragraph about the bike (28 words) and you have 112 words, which is 48 seconds of talking and 12 seconds of air. To measure your pace from your own words instead, use the [pace checker](/speaking-coach/tools/pace-checker/).
 
 ## Slides for a 1-minute speech
 

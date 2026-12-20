@@ -54,7 +54,7 @@ Dit zijn voorbeelden van de opbouw. Pas ze aan aan je eigen plannen en aan wat d
 
 ## Hardop oefenen
 
-Dit antwoord moet natuurlijk klinken, niet als een vijfjarenplan dat je voorleest. Zeg het hardop en let erop dat je niet aarzelt met "eh, ja, misschien" op het moment dat je je ambitie noemt. Neem jezelf op met je telefoon, dan hoor je hoeveel stopwoordjes je gebruikt.
+Dit antwoord moet natuurlijk klinken, niet als een vijfjarenplan dat je voorleest. Zeg het hardop en let erop dat je niet aarzelt met "eh, ja, misschien" op het moment dat je je ambitie noemt. In de [antwoordcheck voor sollicitatievragen](/speaking-coach/nl/tools/interview-answer-review/) zie je hoeveel stopwoordjes je gebruikt.
 
 ## Veelgestelde vragen
 

@@ -10,6 +10,7 @@ related:
   - /speaking-coach/fr/speeches/introduction-speech/
   - /speaking-coach/fr/speeches/closing-remarks/
   - /speaking-coach/fr/speeches/retirement-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
 ---
 ## Votre rôle : que ce moment soit le sien
 
@@ -26,7 +27,7 @@ Trophées d'entreprise, prix du bénévole dans un club, palmarès d'un concours
 | 3. Le nom | Annoncé distinctement, après une courte pause | 5 secondes |
 | 4. La remise | Lancer les applaudissements, remettre le prix, s'écarter | 10 secondes |
 
-Une minute à une minute et demie au total, soit 150 à 200 mots. Pour un prix d'honneur ou l'hommage à toute une carrière, vous pouvez aller jusqu'à deux ou trois minutes. Pour vérifier votre brouillon, lisez-le à voix haute avec le chronomètre de votre téléphone.
+Une minute à une minute et demie au total, soit 150 à 200 mots. Pour un prix d'honneur ou l'hommage à toute une carrière, vous pouvez aller jusqu'à deux ou trois minutes. Le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) vous aide à vérifier votre brouillon.
 
 ## Lauréat surprise ou déjà connu ?
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Stop Saying Um and Uh When You Speak (Practical Steps)"
-description: "Why you say um and uh, the pause-instead drill that replaces them, and a four-week count-and-cut plan using your phone's recorder. Aim for fewer, not zero."
+description: "Why you say um and uh, the pause-instead drill that replaces them, and a four-week count-and-cut plan using a free filler word counter. Aim for fewer, not zero."
 answer: "You say um and uh when your mouth is ready to speak before your next thought is. To cut them, learn to pause silently instead: count your fillers in a one-minute recording, practice replacing each one with a short silent pause, and repeat weekly. The goal is fewer fillers, not zero; a few sound natural."
 breadcrumb: "Stop saying um"
 updated: 2026-10-22
@@ -8,6 +8,7 @@ order: 5
 practice_heading: "Find out where your ums cluster"
 practice_prompt: "Ask me three quick questions about my job and tell me where I said um or uh, quoting the sentence."
 related:
+  - /speaking-coach/tools/filler-word-counter/
   - /speaking-coach/guides/how-to-stop-saying-like/
   - /speaking-coach/glossary/filler-words/
   - /speaking-coach/guides/how-to-use-pauses/
@@ -47,7 +48,7 @@ Closing your lips is the key physical trick. It's hard to say "um" with your mou
 
 ## A four-week count-and-cut plan
 
-This plan uses your phone's voice recorder: record each talk, listen back and count your fillers.
+This plan uses the free [filler word counter](/speaking-coach/tools/filler-word-counter/), which counts fillers from your voice or a pasted transcript in your browser.
 
 | Week | Daily exercise (5 min) | End-of-week check |
 | --- | --- | --- |
@@ -56,11 +57,11 @@ This plan uses your phone's voice recorder: record each talk, listen back and co
 | **3. Pause between points** | Talk for two minutes. At each new point, close your lips, pause, then go. | Compare your count with week 1. |
 | **4. Add pressure** | Answer interview questions or explain work topics, with a time limit. | Record a two-minute answer and compare with day 1. |
 
-A note on the count: count by ear, not from an automatic transcript. Speech recognition is built to write clean text, so it often drops "um" and "uh". If "like" is your main habit, see [how to stop saying like](/speaking-coach/guides/how-to-stop-saying-like/).
+A note on the count: browser speech recognition is built to write clean text, so it often drops "um" and "uh". "Like", "so" and "you know" are caught more reliably. If your count looks suspiciously low, listen to your recording as well. If "like" is your main habit, see [how to stop saying like](/speaking-coach/guides/how-to-stop-saying-like/).
 
 ## Habits that make fillers worse
 
-- **Speaking faster than you think.** Fillers appear when your mouth gets ahead of your brain. Slowing down slightly gives you room. To find your words per minute, count the words in one minute of a recording.
+- **Speaking faster than you think.** Fillers appear when your mouth gets ahead of your brain. Slowing down slightly gives you room. The [pace checker](/speaking-coach/tools/pace-checker/) shows your words per minute.
 - **Not knowing your point.** If you don't know where a sentence is going, you'll fill while you find out. Decide the point first, then speak.
 - **Long, linked sentences.** "And… and so… and then" chains invite fillers at every join. Shorter sentences give you natural stops.
 - **Memorised scripts.** When you lose a word in a script, you fill while hunting for it. Know your points, not your sentences.

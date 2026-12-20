@@ -59,7 +59,7 @@ Och när de har svarat, avsluta tydligt:
 4. Skriv ner frågorna och ta med lappen. Det är helt okej att titta på den.
 5. Lyssna under intervjun och stryk det som redan besvarats.
 
-Det kan kännas konstigt att öva på frågor, men att säga dem högt gör att de låter naturliga. Spela in dig med mobilen och lyssna. I Speaking Coach kan du köra hela intervjun inklusive slutet, och AI-intervjuaren svarar på dina frågor som en chef skulle göra.
+Det kan kännas konstigt att öva på frågor, men att säga dem högt gör att de låter naturliga. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du köra hela intervjun inklusive slutet, och AI-intervjuaren svarar på dina frågor som en chef skulle göra.
 
 ## Vanliga frågor
 

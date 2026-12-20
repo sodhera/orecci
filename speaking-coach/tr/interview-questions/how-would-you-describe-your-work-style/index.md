@@ -69,7 +69,7 @@ Uyması için bir tarz uydurma. Örnek istenirse elinde bir tane hazır olmalı.
 
 ## Ek sorularla prova et
 
-Mülakatçılar bu sorunun ardından çoğu zaman “Bir örnek verebilir misiniz?” ya da “Bu işe yaramadığında ne oluyor?” diye sorar. Cevabını sesli çalış, sonra bu iki ek soruyu notsuz cevapla. Kendini telefonuna kaydedip dinlersen hızını ve dolgu kelimelerini duyarsın. Ek soruları gerçekten soran bir partner istersen, Speaking Coach'taki yapay zekâ mülakatçı bir listeden okumak yerine senin söylediğine göre soru sorar.
+Mülakatçılar bu sorunun ardından çoğu zaman “Bir örnek verebilir misiniz?” ya da “Bu işe yaramadığında ne oluyor?” diye sorar. Cevabını sesli çalış, sonra bu iki ek soruyu notsuz cevapla. [Mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) hızını ve dolgu kelimelerini gösterir. Ek soruları gerçekten soran bir partner istersen, Speaking Coach'taki yapay zekâ mülakatçı bir listeden okumak yerine senin söylediğine göre soru sorar.
 
 ## Sık sorulan sorular
 

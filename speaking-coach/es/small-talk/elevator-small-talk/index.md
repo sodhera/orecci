@@ -97,7 +97,7 @@ Es raro, pero pasa. Mantén la calma y el buen tono, pulsa el botón de alarma y
 
 ## Practica la frase y la salida
 
-El saludo y el «Que vaya bien» salen mucho más fáciles cuando ya los has dicho en voz alta unas cuantas veces. En Speaking Coach puedes describir la situación, por ejemplo un trayecto en ascensor con la jefa de tu jefe, y un compañero de IA hace de esa persona. Para salir con naturalidad de conversaciones más largas, mira [cómo terminar una conversación](/speaking-coach/es/small-talk/how-to-end-a-conversation/).
+El saludo y el «Que vaya bien» salen mucho más fáciles cuando ya los has dicho en voz alta unas cuantas veces. El [ejercicio de charla casual](/speaking-coach/es/tools/small-talk-drill/) te da frases de apertura para contestar en voz alta. En Speaking Coach puedes describir la situación, por ejemplo un trayecto en ascensor con la jefa de tu jefe, y un compañero de IA hace de esa persona. Para salir con naturalidad de conversaciones más largas, mira [cómo terminar una conversación](/speaking-coach/es/small-talk/how-to-end-a-conversation/).
 
 ## Preguntas frecuentes
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/what-are-your-strengths/
   - /speaking-coach/de/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-mistake/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Warum die Frage gestellt wird
 
@@ -71,7 +72,7 @@ Ausgedachte Beispiele für den Aufbau, keine Texte zum Auswendiglernen.
 | Lange Erklärung, kein Gegenmittel | Bleibt als Problem hängen | Zwei Drittel der Zeit für die Lösung |
 | Kernanforderung als Schwäche | Disqualifiziert dich für die Stelle | Anzeige vorher prüfen |
 
-Ein Hinweis zur Sprechweise: Viele werden bei dieser Frage leiser und schneller und hängen ein „irgendwie“ oder „sag ich mal“ an jeden Satz. Das klingt unsicherer als die Schwäche selbst. Sag den ersten Satz ruhig und mach danach eine kurze Pause. Wie oft du Füllwörter nutzt, merkst du, wenn du dich mit dem Handy aufnimmst und beim Anhören mitzählst.
+Ein Hinweis zur Sprechweise: Viele werden bei dieser Frage leiser und schneller und hängen ein „irgendwie“ oder „sag ich mal“ an jeden Satz. Das klingt unsicherer als die Schwäche selbst. Sag den ersten Satz ruhig und mach danach eine kurze Pause. Wie oft du Füllwörter nutzt, zeigt dir der [Füllwortzähler](/speaking-coach/de/tools/filler-word-counter/).
 
 ## Häufige Fragen
 

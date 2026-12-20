@@ -19,7 +19,7 @@ Türkiye'de bu konuşma şirketlerin yıl sonu ödül gecelerinde, kurumların k
 | 3. İsim | Öncesinde kısa bir duraklamayla, net bir şekilde açıkla | 5 sn |
 | 4. Teslim | Alkışı başlat, ödülü ver, kenara çekil | 10 sn |
 
-Toplam yaklaşık 60–90 saniye, yani 120–180 kelime. Bir ömür boyu başarı ödülü ya da büyük bir onur ödülü iki üç dakika sürebilir. Taslağının kaç dakika tuttuğunu sesli okuyup telefonundaki kronometreyle süre tutarak kontrol edebilirsin.
+Toplam yaklaşık 60–90 saniye, yani 120–180 kelime. Bir ömür boyu başarı ödülü ya da büyük bir onur ödülü iki üç dakika sürebilir. Taslağının kaç dakika tuttuğunu [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kontrol edebilirsin.
 
 ## Sürpriz mi, bilinen bir kazanan mı?
 

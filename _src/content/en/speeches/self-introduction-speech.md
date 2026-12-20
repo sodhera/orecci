@@ -70,7 +70,7 @@ At work, a shorter, more practical version usually fits better. Our guide to [in
 4. **Stop at the close.** Don't add "so, yeah, that's me". End on your last line and nod.
 5. **Rehearse it five times out loud.** Sixty seconds is short enough to practise while you walk to class.
 
-To check your timing, record yourself on your phone and time it. If you want a partner who reacts, the Speaking Coach app has an "Introduce yourself" scene where you say your introduction and someone asks a follow-up.
+To check your timing, record yourself and use the [pace checker](/speaking-coach/tools/pace-checker/). If you want a partner who reacts, the Speaking Coach app has an "Introduce yourself" scene where you say your introduction and someone asks a follow-up.
 
 ## Mistakes to avoid
 

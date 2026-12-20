@@ -26,7 +26,7 @@ Escolha duas necessidades, no máximo. Com três ou mais, a resposta vira lista.
 2. **A prova.** Um exemplo curto: a situação, o que você fez, o resultado. Use número se tiver um real.
 3. **O próximo passo.** "É isso que eu traria, começando por..." Diga uma coisa concreta que você faria nos primeiros meses.
 
-Entre 45 e 60 segundos. Se quiser conferir quanto texto cabe nesse tempo, leia em voz alta com o cronômetro do celular.
+Entre 45 e 60 segundos. Se quiser conferir quanto texto cabe nesse tempo, use a [calculadora de tempo de fala](/speaking-coach/pt/tools/speech-length-calculator/).
 
 ## Exemplos de resposta
 

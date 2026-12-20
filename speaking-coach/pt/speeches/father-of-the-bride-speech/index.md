@@ -78,7 +78,7 @@ Exemplo inventado. Use como molde.
 
 ## Como se preparar
 
-1. Escreva tudo e leia em voz alta com o relógio do celular. Mire em 3 minutos.
+1. Escreva tudo e leia em voz alta com o relógio do celular. Mire em 3 minutos. A [calculadora de duração de discurso](/speaking-coach/pt/tools/speech-length-calculator/) ajuda a converter palavras em tempo.
 2. Imprima em letra grande. Óculos de leitura no bolso.
 3. Ensaie a frase do genro ou da nora várias vezes. É onde a voz costuma embargar.
 4. Peça para alguém ouvir um ensaio. Se preferir treinar sozinho, o app Speaking Coach tem um parceiro de IA que faz a plateia, em português, e depois aponta o ritmo e uma frase sua para melhorar.

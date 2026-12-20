@@ -61,7 +61,7 @@ The goal is for your gap explanation to sound like the least interesting thing a
 3. Time it. If it's over 25 seconds, cut.
 4. Have someone ask "And what did you do during that time?" and answer without adding new excuses.
 
-In Speaking Coach you can add your CV and ask the interviewer to question you about the gap; it follows up on what you actually say. Recording your answer on your phone also shows how fast you're speaking.
+In Speaking Coach you can add your CV and ask the interviewer to question you about the gap; it follows up on what you actually say. You can also check how fast you're speaking with the [pace checker](/speaking-coach/tools/pace-checker/).
 
 ## Questions people ask
 

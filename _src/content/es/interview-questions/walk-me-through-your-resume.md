@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-yourself/
   - /speaking-coach/es/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/es/interview-questions/why-did-you-leave-your-last-job/
+  - /speaking-coach/es/tools/speech-length-calculator/
 ---
 ## En qué se diferencia de «Háblame de ti»
 
@@ -37,7 +38,7 @@ Si te piden «Háblame de ti», mira [la guía de presentación de 90 segundos](
 4. **El presente** (20 segundos): qué haces ahora.
 5. **El enlace** (10 segundos): por qué este puesto es el siguiente paso.
 
-Unas 250 a 300 palabras dichas con calma. Para comprobar la duración de tu borrador, léelo en voz alta con el cronómetro del móvil.
+Unas 250 a 300 palabras dichas con calma. Puedes comprobar la duración de tu borrador con la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 ## Cómo explicar las transiciones
 

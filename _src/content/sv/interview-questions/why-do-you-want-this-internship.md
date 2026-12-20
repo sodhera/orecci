@@ -10,6 +10,7 @@ related:
   - /speaking-coach/sv/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/sv/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/sv/interview-questions/tell-me-about-your-extracurricular-activities/
+  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad intervjuaren funderar på
 
@@ -85,7 +86,7 @@ En kvarts research gör ett allmänt svar specifikt. På sidan om [vad du svarar
 
 ## Säg det högt, skriv det inte bara
 
-Praktiksvar blir ofta stressade, eftersom man försöker få med allt. Säg ditt svar högt och ta tid. Drar det över en minut, stryk bakgrunden. Spela gärna in dig med mobilen och lyssna.
+Praktiksvar blir ofta stressade, eftersom man försöker få med allt. Säg ditt svar högt och ta tid. Drar det över en minut, stryk bakgrunden. Spela gärna in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/).
 
 I Speaking Coach kan du göra en kort övningsintervju för en praktikplats, på svenska. Intervjuaren följer upp det du sa att du kan bidra med, och efteråt ser du ditt tempo, så att du vet om du stressade.
 

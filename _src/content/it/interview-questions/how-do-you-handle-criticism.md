@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/it/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa c'è dietro
 
@@ -77,7 +78,7 @@ Il selezionatore potrebbe chiedertelo: «E se la critica non è giusta?». Una r
 
 ## Come allenarti
 
-Questa domanda si può allenare in un modo speciale: facendoti criticare davvero. Racconta il tuo esempio ad alta voce, poi chiedi a qualcuno di criticare la tua risposta e osserva cosa ti viene istintivo dire. Registrati con il telefono e riascoltati per controllare durata e intercalari. Questa domanda è vicina a [un errore commesso](/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/), e spesso arrivano insieme. Nell'app Speaking Coach il feedback dopo ogni sessione cita quello che hai detto e ti propone una cosa da cambiare: è anche un modo per abituarti a ricevere critiche sul modo in cui parli.
+Questa domanda si può allenare in un modo speciale: facendoti criticare davvero. Racconta il tuo esempio ad alta voce, poi chiedi a qualcuno di criticare la tua risposta e osserva cosa ti viene istintivo dire. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare durata e intercalari. Questa domanda è vicina a [un errore commesso](/speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/), e spesso arrivano insieme. Nell'app Speaking Coach il feedback dopo ogni sessione cita quello che hai detto e ti propone una cosa da cambiare: è anche un modo per abituarti a ricevere critiche sul modo in cui parli.
 
 ## Domande frequenti
 

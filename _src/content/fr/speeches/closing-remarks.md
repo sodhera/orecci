@@ -10,6 +10,7 @@ related:
   - /speaking-coach/fr/speeches/welcome-speech/
   - /speaking-coach/fr/speeches/introduction-speech/
   - /speaking-coach/fr/speeches/award-presentation-speech/
+  - /speaking-coach/fr/tools/speech-length-calculator/
 ---
 ## À quoi sert un discours de clôture
 
@@ -27,7 +28,7 @@ C'est le même exercice pour un colloque, une journée professionnelle, un sémi
 | 4. La suite | Questionnaire, supports, prochain rendez-vous, cocktail | 20 à 30 secondes |
 | 5. La dernière phrase | Une fin nette, qu'on retient | 10 secondes |
 
-Au total, deux minutes et demie à quatre minutes, soit 300 à 500 mots. Pour vérifier, lisez votre texte à voix haute avec le chronomètre de votre téléphone.
+Au total, deux minutes et demie à quatre minutes, soit 300 à 500 mots. Le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) convertit votre texte en minutes.
 
 ## Le récapitulatif : des moments, pas un compte rendu
 
@@ -106,7 +107,7 @@ Puis arrêtez-vous. N'ajoutez pas « Voilà, bon, ben c'est tout ». Reculez d'u
 3. Une demi-heure avant la clôture, écrivez le récapitulatif et la dernière phrase.
 4. Dites le tout une fois à voix haute, à mi-voix, pour vérifier la durée.
 
-Pour vous entraîner à bien finir avant le jour J, enregistrez une répétition sur votre téléphone et réécoutez votre débit et vos « euh ». Dans l'app Speaking Coach, un partenaire IA peut jouer votre public, puis vous montrer votre débit et vos mots de remplissage.
+Pour vous entraîner à bien finir avant le jour J, l'[analyse gratuite de prise de parole](/speaking-coach/fr/tools/free-speech-review/) mesure votre débit et vos « euh ». Dans l'app Speaking Coach, un partenaire IA peut jouer votre public, puis vous montrer votre débit et vos mots de remplissage.
 
 ## Les questions qu'on se pose
 

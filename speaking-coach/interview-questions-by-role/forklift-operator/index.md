@@ -61,7 +61,7 @@ In the US, your employer must train you and evaluate you on the trucks you will 
 1. Say your pre-shift check out loud, in order, and time it. Aim for 40 to 60 seconds.
 2. Prepare one near-miss story and one accuracy story, each with what changed afterwards.
 3. Write down your exact truck list so you don't blank on it.
-4. Answer each question to someone who asks "and then what?" A partner who follows up, like the interviewer in Speaking Coach, shows you where your answer runs out. You can also record yourself on your phone and listen back for your pace and filler words.
+4. Answer each question to someone who asks "and then what?" A partner who follows up, like the interviewer in Speaking Coach, shows you where your answer runs out. You can also check your pace and filler words free with the [interview answer review](/speaking-coach/tools/interview-answer-review/).
 
 ## Questions people ask
 

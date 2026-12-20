@@ -77,7 +77,7 @@ Son ejemplos inventados; usa las tareas de tu oferta.
 1. Copia las tareas de la oferta en una lista.
 2. Marca las que ya has hecho en otro contexto, aunque fuera en prácticas o en clase.
 3. Rellena la tabla de arriba y elige las dos mejores filas.
-4. Di la respuesta en voz alta y cronométrala con el móvil.
+4. Di la respuesta en voz alta y cronométrala con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Prepara la repregunta: «¿Y qué es lo que menos te atrae del puesto?». Una respuesta honesta y tranquila funciona: «La parte de inventario me parece menos interesante, pero entiendo que es necesaria y se me da bien ser ordenado».
 
 Esta respuesta conecta bien con [dónde te ves en cinco años](/speaking-coach/es/interview-questions/where-do-you-see-yourself-in-five-years/): lo que quieres aprender ahora debería llevarte hacia ahí.

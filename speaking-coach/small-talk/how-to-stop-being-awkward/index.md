@@ -69,7 +69,7 @@ Awkwardness fades with repetition. Use small, low-stakes conversations to practi
 4. **Day 6:** End two conversations with a clear exit line.
 5. **Day 7:** Record yourself answering "How was your week?" out loud and listen back. Is there one detail and one question?
 
-Practicing out loud matters because awkwardness lives in timing, not words. Record yourself answering a few questions out loud on your phone, and listen for your pace and filler words. In the Speaking Coach app, a partner follows up on what you actually say, and afterwards you get tips that quote your own words with a better line to try.
+Practicing out loud matters because awkwardness lives in timing, not words. The free [conversation drill](/speaking-coach/tools/conversation-drill/) lets you answer prompts out loud and see your pace and filler words. In the Speaking Coach app, a partner follows up on what you actually say, and afterwards you get tips that quote your own words with a better line to try.
 
 ## When it's more than awkwardness
 

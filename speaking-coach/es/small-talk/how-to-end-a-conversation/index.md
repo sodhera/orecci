@@ -89,7 +89,7 @@ En muchas casas de España y de Latinoamérica las despedidas son largas y nadie
 
 ## Cómo practicarlo
 
-Elige dos frases de cierre que te suenen naturales y dilas en voz alta hasta que te salgan sin pensar. Lo difícil no es la frase, sino decirla en el momento justo. En la app Speaking Coach puedes pedir al compañero de IA que haga de alguien que no te deja ir y probar a cerrar varias veces.
+Elige dos frases de cierre que te suenen naturales y dilas en voz alta hasta que te salgan sin pensar. Lo difícil no es la frase, sino decirla en el momento justo. El [ejercicio de conversación](/speaking-coach/es/tools/conversation-drill/) te ayuda a practicar respuestas en voz alta. En la app Speaking Coach puedes pedir al compañero de IA que haga de alguien que no te deja ir y probar a cerrar varias veces.
 
 ## Preguntas frecuentes
 

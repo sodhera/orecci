@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/de/interview-questions/what-is-your-greatest-achievement/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Was eigentlich gefragt wird
 
@@ -69,7 +70,7 @@ Die Beispiele sind ausgedacht. Nimm deine eigene Geschichte und deine eigenen Za
 
 Typische Nachfragen sind „Wie haben Sie reagiert, wenn jemand nicht mitgezogen hat?“ und „Was würden Sie heute anders machen?“ Für die erste hilft dir eine kleine Szene, in der du jemanden einzeln angesprochen hast. Für die zweite nenn einen echten Punkt, zum Beispiel: „Ich hätte früher delegiert, statt die Hälfte selbst zu zählen.“ Wenn die Nachfrage in Richtung Streit geht, findest du mehr unter [Konflikt im Job](/speaking-coach/de/interview-questions/tell-me-about-a-time-you-had-a-conflict/).
 
-Diese Antwort ist lang, und lange Antworten zerfasern beim Sprechen. Sprich sie einmal laut, stopp die Zeit und hör dir die Handyaufnahme an. In der Speaking-Coach-App fragt ein KI-Interviewer auf Deutsch nach deiner Geschichte und hakt nach, was du selbst getan hast.
+Diese Antwort ist lang, und lange Antworten zerfasern beim Sprechen. Sprich sie einmal laut, stopp die Zeit und prüf sie mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). In der Speaking-Coach-App fragt ein KI-Interviewer auf Deutsch nach deiner Geschichte und hakt nach, was du selbst getan hast.
 
 ## Häufige Fragen
 

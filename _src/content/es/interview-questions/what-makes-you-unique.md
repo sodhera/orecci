@@ -11,6 +11,7 @@ related:
   - /speaking-coach/es/interview-questions/why-should-we-hire-you/
   - /speaking-coach/es/interview-questions/what-are-your-strengths/
   - /speaking-coach/es/interview-questions/describe-yourself-in-three-words/
+  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Por qué un rasgo de personalidad no basta
 
@@ -78,7 +79,7 @@ Son ejemplos inventados; usa tu propia combinación.
 4. Dila en voz alta en menos de un minuto y pregúntate: ¿podría decir esto otro candidato? Si sí, sigue buscando.
 5. Practica con alguien que te lo ponga difícil. En la app Speaking Coach, el entrevistador de IA te repregunta sobre lo que dices.
 
-Esta respuesta se apoya en otras dos que conviene tener preparadas: [por qué deberían contratarte](/speaking-coach/es/interview-questions/why-should-we-hire-you/) y [tus fortalezas](/speaking-coach/es/interview-questions/what-are-your-strengths/). Para medir la duración, usa el cronómetro del móvil.
+Esta respuesta se apoya en otras dos que conviene tener preparadas: [por qué deberían contratarte](/speaking-coach/es/interview-questions/why-should-we-hire-you/) y [tus fortalezas](/speaking-coach/es/interview-questions/what-are-your-strengths/). Para medir la duración, usa la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 
 ## Preguntas frecuentes
 

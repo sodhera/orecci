@@ -56,7 +56,7 @@ Une même méthode se présente différemment selon le contexte. Dans une PME, i
 
 ## Préparez-vous
 
-Écrivez une phrase pour chacun des trois temps, ajoutez un exemple, puis dites tout à voix haute en une minute. Le chronomètre de votre téléphone suffit pour vérifier la durée. Si le recruteur creuse sur votre organisation, il vous demandera souvent ensuite [comment vous gérez vos priorités](/speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/).
+Écrivez une phrase pour chacun des trois temps, ajoutez un exemple, puis dites tout à voix haute en une minute. L'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous indique la durée. Si le recruteur creuse sur votre organisation, il vous demandera souvent ensuite [comment vous gérez vos priorités](/speaking-coach/fr/interview-questions/how-do-you-prioritize-your-work/).
 
 ## Les questions qu'on se pose
 

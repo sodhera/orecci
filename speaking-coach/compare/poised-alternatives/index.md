@@ -42,8 +42,8 @@ Poised's live nudges helped in the moment. Rehearsal fixes the habit before the 
 You can rebuild much of the post-meeting review yourself:
 
 1. **Turn on captions or transcription** in your meeting app, where your company allows it.
-2. **After an important call, read your own lines** in the transcript and count your fillers.
-3. **Check your pace** on a recording of yourself: count the words you say in one minute. Conversational English is often around 120 to 160 words per minute.
+2. **After an important call, copy your own lines** into our free [filler word counter](/speaking-coach/tools/filler-word-counter/), which accepts pasted text.
+3. **Check your pace** on a recording of yourself with the [pace checker](/speaking-coach/tools/pace-checker/). Conversational English is often around 120 to 160 words per minute.
 4. **Pick one habit** for the week (for example, pausing instead of "so") and rehearse your next update with it.
 
 Our guide to [speaking up in meetings](/speaking-coach/guides/how-to-speak-up-in-meetings/) covers the content side.
@@ -68,7 +68,7 @@ No. Speaking Coach is for practice before the meeting, with an AI partner who pl
 
 ### Is there a free Poised alternative?
 
-Teams Speaker Coach comes with Teams where your admin allows it, and PowerPoint Speaker Coach is free in preview. Counting your own fillers and pace from a transcript or a phone recording costs nothing.
+Teams Speaker Coach comes with Teams where your admin allows it, and PowerPoint Speaker Coach is free in preview. Our [filler word counter](/speaking-coach/tools/filler-word-counter/) and [pace checker](/speaking-coach/tools/pace-checker/) are free in your browser.
 
 ---
 Speaking Coach on the App Store: https://apps.apple.com/app/id6767124039

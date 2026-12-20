@@ -19,7 +19,7 @@ En todos los casos, quien organiza suele decir unas palabras, te dan algo y lueg
 | 3. Seguir en contacto | Dónde te pueden encontrar, y que lo dices en serio | 15 segundos |
 | 4. Cierre | Una frase buena para quienes se quedan | 10–15 segundos |
 
-En total, entre 1 y 3 minutos: unas 150 a 400 palabras a ritmo tranquilo. Para ajustarlo, lee tu borrador en voz alta con el cronómetro del móvil.
+En total, entre 1 y 3 minutos: unas 150 a 400 palabras a ritmo tranquilo. Para ajustarlo, usa la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 ## Cada paso, con frases que puedes usar
 

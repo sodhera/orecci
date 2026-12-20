@@ -89,7 +89,7 @@ A pause of a few seconds isn't a disaster. Often the other person is thinking. S
 
 ## Practice the reflex
 
-The hard part is doing this in real time. Practice by having someone give you short answers on purpose while you try the patterns. Speaking Coach's "Keep a conversation going" scene has an AI partner who replies to what you actually said, so you can try threading and sharing until it feels natural.
+The hard part is doing this in real time. Practice by having someone give you short answers on purpose while you try the patterns. The free [conversation drill](/speaking-coach/tools/conversation-drill/) gives you prompts to keep going out loud. Speaking Coach's "Keep a conversation going" scene has an AI partner who replies to what you actually said, so you can try threading and sharing until it feels natural.
 
 ## Questions people ask
 

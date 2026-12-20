@@ -69,7 +69,7 @@ Tek başına mı, ekiple mi çalışmayı sevdiğin de aynı görüşmede sorula
 
 ## Sesli çalış
 
-Cevabını yaklaşık 45 saniyede söyle: bir dürüst cümle, iki alışkanlık, bir iyileştirme. Sonra büyük ihtimalle gelecek ek soruyu çalış: “Yorgunken hata yapmamak için ne yaparsınız?” Kendini telefonuna kaydet ve cevabın 60 saniyeyi geçiyor mu, ona bak. Speaking Coach'ta yapay zekâ mülakatçı bu soruyu sorup söylediklerine göre ek soru getirebilir, sen de nazik, gerçekçi ya da zorlu seviyeyi seçebilirsin.
+Cevabını yaklaşık 45 saniyede söyle: bir dürüst cümle, iki alışkanlık, bir iyileştirme. Sonra büyük ihtimalle gelecek ek soruyu çalış: “Yorgunken hata yapmamak için ne yaparsınız?” Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydet ve cevabın 60 saniyeyi geçiyor mu, ona bak. Speaking Coach'ta yapay zekâ mülakatçı bu soruyu sorup söylediklerine göre ek soru getirebilir, sen de nazik, gerçekçi ya da zorlu seviyeyi seçebilirsin.
 
 ## Sık sorulan sorular
 

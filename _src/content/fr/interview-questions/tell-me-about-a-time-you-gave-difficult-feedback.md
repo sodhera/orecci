@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-showed-leadership/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur vérifie
 

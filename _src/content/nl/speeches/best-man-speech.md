@@ -10,6 +10,8 @@ practice_prompt: "Luister naar mijn speech als getuige van de bruidegom en zeg w
 related:
   - /speaking-coach/nl/speeches/maid-of-honor-speech/
   - /speaking-coach/nl/speeches/wedding-toast/
+  - /speaking-coach/nl/tools/speech-length-calculator/
+  - /speaking-coach/nl/tools/free-speech-review/
 ---
 ## De opbouw, met tijden
 
@@ -24,7 +26,7 @@ Een bruiloftszaal wil drie dingen van jou: een beetje lachen, iets echts horen o
 | Aan het stel | Eén oprechte wens | 20–30 seconden | 40–60 |
 | De toost | Glazen omhoog, hun namen | 10 seconden | 10–20 |
 
-De woordaantallen gaan uit van een rustig tempo van ongeveer 120 woorden per minuut. Dat is het tempo waar je naar moet mikken als je zenuwachtig bent, want zenuwen maken iedereen sneller. Lees je tekst hardop voor met de stopwatch op je telefoon aan, dan weet je hoe lang hij duurt.
+De woordaantallen gaan uit van een rustig tempo van ongeveer 120 woorden per minuut. Dat is het tempo waar je naar moet mikken als je zenuwachtig bent, want zenuwen maken iedereen sneller. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je hoe lang jouw tekst duurt.
 
 ## Zo vind je de goede verhalen
 
@@ -81,7 +83,7 @@ Sta je als derde of vierde spreker op het programma, houd het dan aan de korte k
 
 1. Lees de tekst hardop en streep elke zin door waarover je struikelt. Schrijf hem om tot iets wat je echt zou zeggen.
 2. Neem jezelf op met je telefoon en meet de tijd. Langer dan vijf minuten? Schrap verhaal twee.
-3. Luister terug. Hoor je veel "eh" of "nou ja"? Tel ze en zet op die plekken een pauze in je tekst.
+3. Luister terug. Hoor je veel "eh" of "nou ja"? Tel ze met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/) en zet op die plekken een pauze in je tekst.
 4. Oefen nog drie keer, waarvan één keer staand en met een glas in je hand.
 5. Zet de tekst op kaartjes in grote letters, of op je telefoon met de schermvergrendeling uit.
 

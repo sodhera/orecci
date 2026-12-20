@@ -69,7 +69,7 @@ Die häufigste Nachfrage ist das Gegenteil: **„Und was demotiviert Sie?“** N
 
 Eine zweite Nachfrage lautet: „Wie motivieren Sie sich an Tagen, an denen es zäh ist?“ Hier passt eine kleine, ehrliche Gewohnheit: die unangenehmste Aufgabe zuerst, eine Liste für den nächsten Morgen, ein kurzer Spaziergang in der Mittagspause.
 
-Übe beide Nachfragen laut. Antworten auf „Was motiviert Sie?“ klingen geschrieben oft gut und gesprochen hohl, weil man ins Allgemeine rutscht. Nimm dich mit dem Handy auf, dann hörst du, wie lang du sprichst und wie oft „halt“ oder „irgendwie“ fallen. In der Speaking-Coach-App fragt dich ein KI-Interviewer auf Deutsch und hakt genau dort nach, wo du allgemein bleibst.
+Übe beide Nachfragen laut. Antworten auf „Was motiviert Sie?“ klingen geschrieben oft gut und gesprochen hohl, weil man ins Allgemeine rutscht. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du, wie lang du sprichst und wie oft „halt“ oder „irgendwie“ fallen. In der Speaking-Coach-App fragt dich ein KI-Interviewer auf Deutsch und hakt genau dort nach, wo du allgemein bleibst.
 
 ## Häufige Fragen
 

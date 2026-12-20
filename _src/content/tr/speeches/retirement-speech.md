@@ -10,6 +10,8 @@ practice_prompt: "Otuz yıllık öğretmenlikten emekli oluyorum; okuldaki veda 
 related:
   - /speaking-coach/tr/speeches/farewell-speech/
   - /speaking-coach/tr/speeches/eulogy/
+  - /speaking-coach/tr/tools/speech-length-calculator/
+  - /speaking-coach/tr/tools/filler-word-counter/
 ---
 ## Bu konuşmanın farkı
 
@@ -27,7 +29,7 @@ Türkiye'de bu konuşma genellikle bir veda yemeğinde, öğretmenler odasındak
 | Bundan sonrası | Ne yapacağın, tek cümleyle | 15–20 sn |
 | Veda | Kalanlara dilek, “hakkınızı helal edin” | 20–30 sn |
 
-Toplam 3–4 dakika. Sakin bir tempoda yaklaşık 350–450 kelime eder. Daha uzun bir metnin varsa sesli okuyup telefonundaki kronometreyle kaç dakika süreceğine bak; törenlerde verilen süre genellikle yemekten ya da pastadan önceki kısacık bir aradır.
+Toplam 3–4 dakika. Sakin bir tempoda yaklaşık 350–450 kelime eder. Daha uzun bir metnin varsa [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kaç dakika süreceğine bak; törenlerde verilen süre genellikle yemekten ya da pastadan önceki kısacık bir aradır.
 
 ## Teşekkür kısmını nasıl kurarsın
 
@@ -78,7 +80,7 @@ Emeklilik konuşmasında ses en çok teşekkür kısmında titrer. Bunu bilerek 
 
 - Teşekkür ettiğin kişilerin isimlerini kâğıda büyük harfle yaz.
 - O kısımdan önce bir yudum su iç.
-- Bir kez kayıt alıp dinle. Hızlandığın yerler genellikle heyecanlandığın yerlerdir. Dinlerken “ıı”, “şey”, “işte”leri sayarsan nerede yoğunlaştıklarını da görürsün.
+- Bir kez kayıt alıp dinle. Hızlandığın yerler genellikle heyecanlandığın yerlerdir. Kaydını [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile kontrol edersen “ıı”, “şey”, “işte”lerin nerede yoğunlaştığını da görürsün.
 
 Prova için bir dinleyici bulamazsan, Speaking Coach'ta konuşmanı bir yapay zekâ dinleyiciye Türkçe söyleyebilir ve sonunda hızını, uzun duraklamalarını ve söylediğin bir cümleye dayanan bir öneriyi görebilirsin.
 

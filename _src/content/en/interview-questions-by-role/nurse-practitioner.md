@@ -77,7 +77,7 @@ This question checks self-awareness. Name a real change in how you think.
 - Describing your RN experience only as tasks, not judgment.
 - Pretending you'd never need to consult.
 
-This is interview preparation, not clinical guidance. Practice your case walk-through out loud until it flows. A spoken workup sounds very different from a written one. You can record yourself on your phone to check your pace, or let Speaking Coach play the medical director and ask follow-ups on each step.
+This is interview preparation, not clinical guidance. Practice your case walk-through out loud until it flows. A spoken workup sounds very different from a written one. You can check your pace with the [pace checker](/speaking-coach/tools/pace-checker/), or let Speaking Coach play the medical director and ask follow-ups on each step.
 
 ## Questions people ask
 

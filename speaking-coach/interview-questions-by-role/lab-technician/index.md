@@ -67,7 +67,7 @@ For "Tell me about a mistake", choose a real one you caught or reported, such as
 1. List every technique and instrument you've used, marked "regular", "a few times" or "seen only".
 2. Prepare stories for contamination or error, troubleshooting, a mistake and a safety concern.
 3. Read the job description for the specific methods or regulations it names, and revise those.
-4. Say your answers out loud. Technical answers that read well can come out rushed; recording yourself on your phone and listening back helps you hear it. Speaking Coach can also play the interviewer and follow up on the technical detail you give.
+4. Say your answers out loud. Technical answers that read well can come out rushed; the [pace checker](/speaking-coach/tools/pace-checker/) helps you hear it. Speaking Coach can also play the interviewer and follow up on the technical detail you give.
 
 ## Questions people ask
 

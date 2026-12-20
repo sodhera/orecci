@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/pl/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/pl/interview-questions/what-are-your-salary-expectations/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Co naprawdę sprawdza rekruter
 
@@ -72,7 +73,7 @@ To przykłady pokazujące schemat. Firmy i szczegóły są zmyślone.
 1. Zapisz prawdziwy powód. Potem przepisz go w wersji, którą mógłby przeczytać twój obecny szef.
 2. Dodaj zdanie o tym, co osiągnąłeś, i zdanie o tym, co przyciąga cię w nowej pracy.
 3. Powiedz to na głos w 30–45 sekund. Jeśli przekraczasz minutę, tniesz tłumaczenie powodu.
-4. Nagraj się telefonem i odsłuchaj, czy w trudnym momencie nie pojawia się seria „no, w sensie, jakby”. Przy tym pytaniu wypełniacze słychać najbardziej.
+4. Sprawdź w [liczniku słów-wypełniaczy](/speaking-coach/pl/tools/filler-word-counter/), czy w trudnym momencie nie pojawia się seria „no, w sensie, jakby”. Przy tym pytaniu wypełniacze słychać najbardziej.
 
 Najtrudniejsze jest dopytanie: „A rozmawiał Pan o tym z przełożonym?”. Miej na nie jedno zdanie: „Tak, w zeszłym roku na ocenie rocznej. Usłyszałem, że w tej strukturze nie ma takiej możliwości”. W Speaking Coach rekruter AI zada ci to pytanie i dopyta tak, jak zrobiłby to człowiek, a po rozmowie pokaże, które zdanie warto powiedzieć inaczej.
 

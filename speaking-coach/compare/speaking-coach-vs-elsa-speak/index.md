@@ -25,7 +25,7 @@ ELSA is built mainly for the first. Speaking Coach, which we make, is built only
 | Uses your CV, job post or slides | Not described on the pages we saw | Yes |
 | Feedback after speaking | Scores and what to fix in pronunciation | Pace, filler words, long pauses or freezes, how quickly you started, tips quoting what you said |
 | Languages you practice | English | 20 languages, including English |
-| Price | Free download; Premium with a 7-day trial; App Store listed plans from $19.99 a month | Subscription; see the App Store or Google Play |
+| Price | Free download; Premium with a 7-day trial; App Store listed plans from $19.99 a month | Subscription; see the App Store or Google Play. Free English review in ChatGPT |
 
 ## Where ELSA is the better choice
 
@@ -55,7 +55,7 @@ A simple routine if you have both problems:
 
 ## What "clear" means to a listener
 
-Listeners rarely need you to sound native. They need you to slow down slightly, pause between ideas, and stress the important word. Our guide to [being understood with an accent](/speaking-coach/guides/speaking-clearly-with-an-accent/) covers those habits, and recording yourself on your phone shows whether you rush when nervous. For work updates, see [how to give a clear team meeting update](/speaking-coach/presentations/team-meeting-update/).
+Listeners rarely need you to sound native. They need you to slow down slightly, pause between ideas, and stress the important word. Our guide to [being understood with an accent](/speaking-coach/guides/speaking-clearly-with-an-accent/) covers those habits, and the free [pace checker](/speaking-coach/tools/pace-checker/) shows whether you rush when nervous. For work updates, see [how to give a clear team meeting update](/speaking-coach/presentations/team-meeting-update/).
 
 ## Questions people ask
 

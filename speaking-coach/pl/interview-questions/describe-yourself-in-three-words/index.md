@@ -75,7 +75,7 @@ To przykłady. Szczegóły są zmyślone.
 1. Zapisz pięć słów, które do ciebie pasują, i wybierz trzy według schematu.
 2. Do każdego dopisz jedno zdanie dowodu.
 3. Powiedz całość na głos. Celuj w 30–45 sekund. Jeśli przekraczasz minutę, skracaj przykłady.
-4. Nagraj się telefonem i odsłuchaj, czy między słowami nie wstawiasz „no i”, „jakby”, „w sumie”.
+4. Sprawdź w [liczniku słów-wypełniaczy](/speaking-coach/pl/tools/filler-word-counter/), czy między słowami nie wstawiasz „no i”, „jakby”, „w sumie”.
 
 Słowo „spokojny” brzmi przekonująco tylko wtedy, gdy mówisz spokojnie. Speaking Coach po rozmowie pokazuje tempo w słowach na minutę i długie pauzy, więc możesz sprawdzić, czy twój głos zgadza się z tym, co o sobie mówisz.
 

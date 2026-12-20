@@ -10,6 +10,8 @@ practice_prompt: "Napisałem mowę pożegnalną dla dziadka. Posłuchaj, jak ją
 related:
   - /speaking-coach/pl/speeches/retirement-speech/
   - /speaking-coach/pl/speeches/farewell-speech/
+  - /speaking-coach/pl/tools/speech-length-calculator/
+  - /speaking-coach/pl/tools/pace-checker/
 ---
 ## Najpierw ustal, gdzie i kiedy będziesz mówić
 
@@ -31,7 +33,7 @@ Jeśli przemawiasz w imieniu firmy, szkoły czy klubu, ustal też, czy przed tob
 | 4. Co po nim zostaje | Nawyk, zdanie, wartość, którą przejęli inni | 30 s |
 | 5. Pożegnanie | Proste zdanie skierowane do niego | 10–15 s |
 
-Trzy do pięciu minut to po polsku mniej więcej 330–600 słów. Przeczytaj tekst na głos ze stoperem w telefonie. Nad grobem, zwłaszcza zimą, dwie do trzech minut w zupełności wystarczą.
+Trzy do pięciu minut to po polsku mniej więcej 330–600 słów. Policz swoje w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/). Nad grobem, zwłaszcza zimą, dwie do trzech minut w zupełności wystarczą.
 
 ## Krok po kroku
 

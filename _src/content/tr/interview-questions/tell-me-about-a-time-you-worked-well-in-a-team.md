@@ -10,6 +10,7 @@ related:
   - /speaking-coach/tr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Çoğu ekip cevabındaki sorun
 

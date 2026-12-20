@@ -55,7 +55,7 @@ Dit zijn voorbeelden. Vertel over een situatie die jij echt hebt meegemaakt.
 
 ## Hardop oefenen
 
-Veel mensen gaan bij deze vraag sneller praten, alsof de vraag zelf al stress geeft. Zeg je antwoord hardop, neem jezelf op met je telefoon en luister of je tempo rustig blijft. Wil je echte druk oefenen, dan kun je in Speaking Coach het zwaarste van de drie drukniveaus kiezen voor een gesprek met een AI-interviewer die doorvraagt op wat je zegt.
+Veel mensen gaan bij deze vraag sneller praten, alsof de vraag zelf al stress geeft. Zeg je antwoord hardop en meet je tempo met de [tempometer](/speaking-coach/nl/tools/pace-checker/). Wil je echte druk oefenen, dan kun je in Speaking Coach het zwaarste van de drie drukniveaus kiezen voor een gesprek met een AI-interviewer die doorvraagt op wat je zegt.
 
 ## Veelgestelde vragen
 

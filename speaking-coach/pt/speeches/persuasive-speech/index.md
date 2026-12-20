@@ -65,7 +65,7 @@ Exemplo inventado, com números de um levantamento fictício, só para mostrar o
 
 ## Entrega: como falar para convencer
 
-O conteúdo convence pela lógica. A voz convence pela segurança. Nervoso, quase todo mundo acelera; grave um ensaio no celular e conte as palavras de um minuto.
+O conteúdo convence pela lógica. A voz convence pela segurança. Nervoso, quase todo mundo acelera; o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) mostra suas palavras por minuto num ensaio.
 
 | Técnica | Como fazer | Por que funciona |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ O conteúdo convence pela lógica. A voz convence pela segurança. Nervoso, quas
 | Diminuir o ritmo no pedido | Fale o pedido mais devagar que o resto | Mostra que é a parte mais importante |
 | Cortar os vícios de linguagem | Troque "tipo" e "né" por uma pausa | Pausa soa como certeza; "né" soa como dúvida |
 
-Para conferir seu ritmo e seus vícios num ensaio, grave no celular e ouça. Se quiser alguém que faça a objeção difícil depois, o app Speaking Coach tem um parceiro de IA que escuta o discurso e faz as perguntas que a plateia faria.
+Para conferir seu ritmo e seus vícios num ensaio, grave e passe pela [avaliação de fala grátis](/speaking-coach/pt/tools/free-speech-review/). Se quiser alguém que faça a objeção difícil depois, o app Speaking Coach tem um parceiro de IA que escuta o discurso e faz as perguntas que a plateia faria.
 
 ## Erros comuns
 

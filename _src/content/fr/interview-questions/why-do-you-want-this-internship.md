@@ -84,7 +84,7 @@ Un quart d'heure de recherche suffit à transformer une réponse passe-partout e
 
 ## Dites-la, ne vous contentez pas de l'écrire
 
-Les réponses d'étudiants sortent souvent trop vite, parce qu'on veut tout caser. Dites la vôtre à voix haute en vous chronométrant : au-delà d'une minute, coupez dans le contexte. Enregistrez-vous sur votre téléphone : à la réécoute, vous entendrez si vous allez trop vite. Préparez aussi la question sur [vos activités en dehors des cours](/speaking-coach/fr/interview-questions/tell-me-about-your-extracurricular-activities/), qu'on pose souvent aux étudiants. Speaking Coach peut vous faire passer un court entretien de stage, rebondir sur ce que vous dites pouvoir apporter, puis vous donner votre débit.
+Les réponses d'étudiants sortent souvent trop vite, parce qu'on veut tout caser. Dites la vôtre à voix haute en vous chronométrant : au-delà d'une minute, coupez dans le contexte. Le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/) vous dit si vous allez trop vite. Préparez aussi la question sur [vos activités en dehors des cours](/speaking-coach/fr/interview-questions/tell-me-about-your-extracurricular-activities/), qu'on pose souvent aux étudiants. Speaking Coach peut vous faire passer un court entretien de stage, rebondir sur ce que vous dites pouvoir apporter, puis vous donner votre débit.
 
 ## Les questions qu'on se pose
 

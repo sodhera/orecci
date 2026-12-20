@@ -87,7 +87,7 @@ Plan some alone time after big social events, especially before another one. It'
 
 ## Practice so it costs less
 
-Small talk drains less when it feels familiar. Saying your three questions and two exit lines out loud before an event makes them easier to use when you're tired. In the Speaking Coach app, you can practice one-to-one chats at a Gentle pressure level, and "I need a moment" pauses the conversation when you need to think.
+Small talk drains less when it feels familiar. Saying your three questions and two exit lines out loud before an event makes them easier to use when you're tired. The free [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. In the Speaking Coach app, you can practice one-to-one chats at a Gentle pressure level, and "I need a moment" pauses the conversation when you need to think.
 
 ## Questions people ask
 

@@ -94,7 +94,7 @@ The finish is short but worth getting right.
 
 Some people dread haircuts because of the chat, not the cut. If that's you, prepare two things before you go: one line about what you want, and one thing to say about your week. That covers almost every haircut conversation.
 
-If you'd like to practice the rhythm of easy small talk, say a few openers and your answers out loud first. For a fuller back-and-forth, the Speaking Coach app has a partner who plays a stranger making small talk and follows up on what you say. For general topics that work anywhere, see [good small talk topics](/speaking-coach/small-talk/small-talk-topics/).
+If you'd like to practice the rhythm of easy small talk out loud, try the [small talk drill](/speaking-coach/tools/small-talk-drill/), which gives you openers to answer and shows your pace and filler words. For a fuller back-and-forth, the Speaking Coach app has a partner who plays a stranger making small talk and follows up on what you say. For general topics that work anywhere, see [good small talk topics](/speaking-coach/small-talk/small-talk-topics/).
 
 ## Questions people ask
 

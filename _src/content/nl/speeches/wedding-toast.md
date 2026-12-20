@@ -10,6 +10,7 @@ practice_prompt: "Ik moet als collega een korte toost uitbrengen op een bruiloft
 related:
   - /speaking-coach/nl/speeches/best-man-speech/
   - /speaking-coach/nl/speeches/maid-of-honor-speech/
+  - /speaking-coach/nl/tools/speech-length-calculator/
   - /speaking-coach/nl/small-talk/party-where-you-know-no-one/
 ---
 ## Een toost is geen speech
@@ -79,7 +80,7 @@ Wil je zelf iets zeggen zonder dat iemand het vroeg? Overleg dan altijd eerst me
 
 ## Even oefenen, ook als het kort is
 
-Een korte toost klinkt simpel, tot je met een microfoon in je hand voor honderd mensen staat. Zeg hem een paar keer hardop, het liefst staand. Neem jezelf op en kijk of je onder de twee minuten blijft. Praat je snel als je zenuwachtig bent, let dan bij het terugluisteren vooral op je tempo.
+Een korte toost klinkt simpel, tot je met een microfoon in je hand voor honderd mensen staat. Zeg hem een paar keer hardop, het liefst staand. Neem jezelf op en kijk of je onder de twee minuten blijft; met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je hoeveel woorden dat is. Praat je snel als je zenuwachtig bent, check dan je tempo met de [tempochecker](/speaking-coach/nl/tools/pace-checker/).
 
 In Speaking Coach kun je een toost hardop oefenen voor een publiek dat meeluistert, en daarna zien hoe je klonk: je tempo, je stopwoordjes en een tip die je eigen woorden citeert.
 

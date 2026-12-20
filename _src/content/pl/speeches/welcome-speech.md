@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pl/speeches/closing-remarks/
   - /speaking-coach/pl/speeches/introduction-speech/
   - /speaking-coach/pl/speeches/award-presentation-speech/
+  - /speaking-coach/pl/tools/free-speech-review/
 ---
 ## Co musi zrobić powitanie
 
@@ -25,7 +26,7 @@ Pierwsze minuty ustawiają energię całego wydarzenia. Ludzie jeszcze szukają 
 | 4. Organizacja | Wi-Fi, przerwy, wyjścia, zmiany w programie, jak zadawać pytania | 30 s |
 | 5. Przekazanie głosu | Zapowiedź pierwszego prelegenta albo punktu programu | 15–30 s |
 
-Razem około dwóch, trzech minut, czyli mniej więcej 250–350 słów. Czy mieścisz się w swoim czasie, sprawdzisz, czytając tekst na głos ze stoperem w telefonie. Na krótkim zebraniu skróć części 2–4 do jednego zdania każda, a zmieścisz się w minucie.
+Razem około dwóch, trzech minut, czyli mniej więcej 250–350 słów. Ile słów mieści się w twoim czasie, policzysz w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/). Na krótkim zebraniu skróć części 2–4 do jednego zdania każda, a zmieścisz się w minucie.
 
 ## Kogo powitać z imienia i funkcji
 

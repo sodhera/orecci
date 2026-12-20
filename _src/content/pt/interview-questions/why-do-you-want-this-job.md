@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/pt/interview-questions/what-motivates-you/
   - /speaking-coach/pt/interview-questions/where-do-you-see-yourself-in-five-years/
+  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Vaga e empresa são perguntas diferentes
 
@@ -73,7 +74,7 @@ Detalhes inventados para mostrar a estrutura.
 
 ## Como treinar
 
-Fale a resposta em voz alta e escute: em quantas frases você citou uma tarefa concreta da vaga? Se nenhuma, recomece. Depois, cronometre. O ideal é ficar perto de um minuto. Grave no celular e ouça se você está acelerando por nervosismo.
+Fale a resposta em voz alta e escute: em quantas frases você citou uma tarefa concreta da vaga? Se nenhuma, recomece. Depois, cronometre. O ideal é ficar perto de um minuto, e o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) mostra se você está acelerando por nervosismo.
 
 No Speaking Coach, você pode colar o anúncio da vaga e o entrevistador de IA pergunta sobre as tarefas dela e sobre o que você respondeu, como um gestor faria.
 

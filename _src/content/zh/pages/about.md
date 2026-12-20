@@ -8,9 +8,9 @@ updated: 2026-10-22
 ---
 ## 我们是谁
 
-Speaking Coach 由 Sodhera Intelligence Private Limited 开发，这家公司还发布了其他一些 App，列在 [orecci.com](/) 上。Speaking Coach 可以在 [App Store](https://apps.apple.com/app/id6767124039) 和 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) 下载。
+Speaking Coach 由 Sodhera Intelligence Private Limited 开发，这家公司还发布了其他一些 App，列在 [orecci.com](/) 上。Speaking Coach 可以在 [App Store](https://apps.apple.com/app/id6767124039) 和 [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach) 下载，ChatGPT 里也有一个免费的语音点评版本。
 
-App 支持 20 种语言，包括简体中文：界面、AI 对练伙伴和反馈都可以用中文。
+App 支持 20 种语言，包括简体中文：界面、AI 对练伙伴和反馈都可以用中文。ChatGPT 里的版本目前只支持英文。
 
 ## 这些页面是怎么写的
 
@@ -21,6 +21,12 @@ App 支持 20 种语言，包括简体中文：界面、AI 对练伙伴和反馈
 - **例子就是例子。** 示范回答和示范致辞是为了展示结构，不是真人说过的话，请换成你自己的细节。
 - **我们说明自己卖什么。** Speaking Coach 是我们自己的产品。和其他工具做比较时，我们会说明这一点，也会指出什么情况下别的工具更合适。
 - **标注日期，定期检查。** 每个页面都写明最后更新日期，我们会定期回头检查。
+
+## 免费工具能做什么、不能做什么
+
+这些页面上的[免费工具](/speaking-coach/zh/tools/)都在你的浏览器里运行。语音转文字由浏览器自己的语音识别完成，不会发送任何内容给 Speaking Coach。工具能测语速、口头禅和停顿，但不提供 AI 反馈。引用你原话的 AI 反馈，在 App 里有，ChatGPT 里也有免费的英文版。
+
+中文没有空格分词，所以工具按“汉字数 ÷ 1.6”估算词数，语速显示为每分钟词数。想换成每分钟字数，乘以 1.6 即可。
 
 ## App 不做什么
 

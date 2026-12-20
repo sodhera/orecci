@@ -1,12 +1,20 @@
 # How Speaking Coach gives feedback on your speaking, and its limits
 
-Speaking Coach measures how you sounded: your pace in words per minute, your filler words, long pauses or freezes, and how quickly you started. It then gives tips that quote something you actually said, with a better way to say it, and it never rates your accent or your personality.
+Speaking Coach measures how you sounded: your pace in words per minute, your filler words, long pauses or freezes, and how quickly you started. It then gives tips that quote something you actually said, with a better way to say it, and it never rates your accent or your personality. The free tools on these pages only count and time your speech in your browser; they are not AI feedback.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/how-we-review/
 
-## Where the feedback comes from
+## Three places you can get feedback
 
-Speaking Coach feedback comes from the phone app, on iPhone and Android. You practice a conversation out loud with an AI voice partner who plays the other side, then get measures of how you sounded, what to keep, quoted tips and a retry of one moment. It works in 20 languages. It's a subscription; see the App Store or Google Play for the price in your country.
+Speaking Coach feedback comes in three forms, and they do different jobs. Knowing which one you are using tells you how much to trust each number.
+
+| Where | What you do | What you get | Languages | Cost |
+| --- | --- | --- | --- | --- |
+| Phone app (iPhone and Android) | Practice a conversation with an AI voice partner who plays the other side | Measures of how you sounded, what to keep, quoted tips, and a retry of one moment | 20 | Subscription; see the App Store or Google Play for the price in your country |
+| [Speaking Coach in ChatGPT](/speaking-coach/chatgpt/) | Record or upload your own voice | Measured pace, filler words and pauses, feedback that quotes your words, one change to try | English | Free, two reviews per network connection per day |
+| Free tools on these pages | Speak into your browser or paste text | Counts and timings: words per minute, filler words, long pauses, your transcript | The page's language | Free |
+
+The first two include AI feedback. The browser tools do not: they count and time, and the judgement is yours.
 
 ## What the app measures
 
@@ -38,7 +46,7 @@ Feedback only helps if you use it straight away. **Retry this moment** puts you 
 
 - **Your accent.** Having an accent is not a speaking problem, and the app never rates it.
 - **Your personality.** Being quiet, warm or reserved is not a fault to fix. The feedback points to things you can change, like a filler you repeat or an answer that took a long time to start.
-- **Speech or voice conditions.** It's a practice partner, not a diagnosis. If you are worried about a stammer, a voice problem or a speech disorder, talk to a qualified professional.
+- **Pronunciation or medical issues** in the ChatGPT app: it makes no accent, pronunciation, personality or medical assessment. If you are worried about a stammer, a voice problem or a speech disorder, talk to a qualified professional.
 
 ## Limits you should know about
 
@@ -46,14 +54,17 @@ No tool hears you perfectly. These are the ones that matter most:
 
 | Limit | What it means for you |
 | --- | --- |
-| Some fillers are real words | "I *like* the plan" is not a filler. Treat the count as a guide, not an exact score. |
+| Speech recognition tidies up speech | Browser speech recognition is built to produce clean text, so it often drops "um" and "uh". A low filler count in the browser tools is a good sign, not proof. |
+| Some fillers are real words | "I *like* the plan" is not a filler. Read the highlighted transcript, not just the number. |
 | Misheard words carry through | If a word is transcribed wrongly, a quoted tip can carry that error. If a quote doesn't match what you said, it was probably misheard. |
 | A pause is not always a mistake | A deliberate pause before a key point sounds controlled. Use the pause count to find moments to listen back to, not as a score. |
 | Numbers don't judge content | Pace and fillers say nothing about whether your example was relevant or your point was clear. That needs a listener, human or AI. |
 
+The browser tools also depend on your browser. Chrome and Edge use Google's or Microsoft's speech service, and Safari uses Apple's. Speaking Coach's servers receive nothing from these tools. Where a browser has no speech recognition, you can paste text instead.
+
 ## How these pages are written and checked
 
-The guides on these pages follow the same rules as the feedback: say what is true, and show the limits.
+The guides and tools on these pages follow the same rules as the feedback: say what is true, and show the limits.
 
 1. **One question per page.** Each page answers one thing people actually ask, and the answer comes first.
 2. **No invented facts.** We don't make up statistics, studies, surveys, reviews or testimonials. When a page uses an outside fact, it lists the source we opened.
@@ -66,21 +77,25 @@ If you spot something wrong, the [About page](/speaking-coach/about/) says how t
 
 ## Questions people ask
 
+### Do the free tools send my voice to Speaking Coach?
+
+No. Your browser's own speech service turns speech into text, and Speaking Coach's servers receive nothing. In the phone app, your CV and documents stay on your phone; only their text goes to the AI partner during interview sessions.
+
+### Why did the filler counter miss my ums?
+
+Speech recognition usually leaves hesitation sounds out of the transcript. Words like "like" and "you know" are caught more reliably, so your real count is often higher than the tool shows.
+
 ### Will Speaking Coach tell me to change my accent?
 
 No. It never rates your accent. It focuses on pace, fillers, pauses, how quickly you start and the words you chose.
 
 ### What is a good speaking pace?
 
-Conversational English is commonly cited at about 120–160 words per minute. Speaking Coach shows yours after each session. What matters more is whether a listener can follow you without asking you to repeat yourself.
+Conversational English is commonly cited at about 120–160 words per minute. The [pace checker](/speaking-coach/tools/pace-checker/) shows yours. What matters more is whether a listener can follow you without asking you to repeat yourself.
 
-### Does the feedback judge what I said, or only how I said it?
+### Is the feedback in the free tools AI feedback?
 
-Mostly how you said it: pace, filler words, pauses and how quickly you started. The quoted tips also offer a clearer way to say a line you actually said, but the numbers alone don't judge whether your example was the right one.
-
-### Where do my CV and documents go?
-
-They stay on your phone. Only their text goes to the AI partner during interview sessions.
+No. The free tools count words, fillers and pauses and show your transcript. Quoted tips and a partner who talks back are in the ChatGPT app (English, free, limited) and the phone app (20 languages, subscription).
 
 ---
 Speaking Coach on the App Store: https://apps.apple.com/app/id6767124039

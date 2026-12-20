@@ -17,7 +17,7 @@ The room wants three things from the best man: to laugh a little, to learn somet
 | To the couple | One sincere wish | 20–30 seconds | 45–65 |
 | The toast | Glasses up, their names | 10 seconds | 15–20 |
 
-Word counts assume a relaxed pace of about 130 words per minute, which is where a nervous speaker should aim. To turn your draft into minutes, divide the word count by 130, or read it aloud with a stopwatch running.
+Word counts assume a relaxed pace of about 130 words per minute, which is where a nervous speaker should aim. To turn your draft into minutes, paste the word count into the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 ## How to write it, step by step
 

@@ -63,7 +63,7 @@ The words matter less than the tone. Defensiveness leaks out in small phrases. W
 | "She was quite harsh about it" | "It was direct, which helped." |
 | "So I just did what she wanted" | "So I changed how I write them." |
 
-Say your answer out loud and listen for a speed-up or a pile of filler words right when you describe the criticism. That's where nerves show. Recording yourself on your phone and listening back helps you spot it.
+Say your answer out loud and listen for a speed-up or a pile of filler words right when you describe the criticism. That's where nerves show. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and fillers so you can spot it.
 
 ## Mistakes to avoid
 

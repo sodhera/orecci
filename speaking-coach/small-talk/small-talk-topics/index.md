@@ -83,7 +83,7 @@ If English isn't your first language and small talk feels like an extra exam, se
 
 ## Practice the turn, not just the topic
 
-Knowing good topics is easy. Moving from one to the next in real time is the hard part. Practise the move from weather to plans out loud a few times, so it comes out naturally. Speaking Coach's Chat at the coffee machine scene lets you try it with an AI partner who answers like a coworker would.
+Knowing good topics is easy. Moving from one to the next in real time is the hard part. Practise the move from weather to plans out loud a few times, so it comes out naturally. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. Speaking Coach's Chat at the coffee machine scene lets you try it with an AI partner who answers like a coworker would.
 
 ## Questions people ask
 

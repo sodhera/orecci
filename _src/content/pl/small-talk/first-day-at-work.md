@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/speeches/self-introduction-speech/
   - /speaking-coach/pl/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pl/small-talk/small-talk-topics/
+  - /speaking-coach/pl/tools/small-talk-drill/
 ---
 ## Trzy wersje przedstawienia się
 
@@ -90,7 +91,7 @@ Pierwszego dnia usłyszysz kilkanaście imion. Nikt nie oczekuje, że zapamięta
 | Udawanie, że wszystko rozumiesz | Później wychodzą błędy | Pytaj, póki jesteś nowy |
 | Plotkowanie z pierwszą osobą, która plotkuje | Wpisujesz się w konflikt, którego nie znasz | Słuchaj, nie oceniaj |
 
-Autoprezentację na spotkanie zespołu warto powiedzieć na głos kilka razy w domu. Nagraj się telefonem i odsłuchaj. W aplikacji Speaking Coach jest scena przedstawiania się: partner AI zagra kierownika albo nowego kolegę po polsku i dopyta o to, co powiesz. Więcej o samej autoprezentacji znajdziesz w poradniku o [autoprezentacji na zajęciach](/speaking-coach/pl/speeches/self-introduction-speech/).
+Autoprezentację na spotkanie zespołu warto powiedzieć na głos kilka razy w domu. Pomoże [ćwiczenie small talku](/speaking-coach/pl/tools/small-talk-drill/), a w aplikacji Speaking Coach jest scena przedstawiania się: partner AI zagra kierownika albo nowego kolegę po polsku i dopyta o to, co powiesz. Więcej o samej autoprezentacji znajdziesz w poradniku o [autoprezentacji na zajęciach](/speaking-coach/pl/speeches/self-introduction-speech/).
 
 ## Najczęstsze pytania
 

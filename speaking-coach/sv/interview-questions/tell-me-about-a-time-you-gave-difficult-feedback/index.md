@@ -67,7 +67,7 @@ Exemplen är påhittade. Använd en verklig situation från ditt eget liv, utan 
 
 ## Öva den svåra meningen
 
-De flesta kan berätta historien, men snubblar när intervjuaren frågar: ”Vad sa du exakt?” Öva den repliken högt tills den låter naturlig och inte inövad. I Speaking Coach finns scenen ”Ge tuff återkoppling”, där en AI-partner spelar den som får feedbacken och reagerar på dina ord. Det är ett bra sätt att hitta meningen innan intervjun. Vill du sedan höra hur hela berättelsen låter kan du spela in den med mobilen.
+De flesta kan berätta historien, men snubblar när intervjuaren frågar: ”Vad sa du exakt?” Öva den repliken högt tills den låter naturlig och inte inövad. I Speaking Coach finns scenen ”Ge tuff återkoppling”, där en AI-partner spelar den som får feedbacken och reagerar på dina ord. Det är ett bra sätt att hitta meningen innan intervjun. Vill du sedan höra hur hela berättelsen låter kan du spela in den med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/).
 
 ## Vanliga frågor
 

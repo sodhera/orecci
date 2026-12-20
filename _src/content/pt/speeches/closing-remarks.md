@@ -10,6 +10,7 @@ related:
   - /speaking-coach/pt/speeches/welcome-speech/
   - /speaking-coach/pt/speeches/introduction-speech/
   - /speaking-coach/pt/speeches/award-presentation-speech/
+  - /speaking-coach/pt/tools/speech-length-calculator/
 ---
 ## Para que serve o encerramento
 
@@ -25,7 +26,7 @@ No fim de um evento, as pessoas estão cansadas, olhando o trânsito no celular 
 | 4. Próximos passos | Formulário de avaliação, slides, próximo evento, o coquetel | 20 a 30 segundos |
 | 5. Frase final | Um fechamento limpo e fácil de lembrar | 10 segundos |
 
-No total, de dois minutos e meio a quatro, ou de 300 a 500 palavras. Para converter o seu texto em minutos no seu ritmo, leia em voz alta com o cronômetro do celular.
+No total, de dois minutos e meio a quatro, ou de 300 a 500 palavras. A [calculadora de tempo de discurso](/speaking-coach/pt/tools/speech-length-calculator/) converte o seu texto em minutos no seu ritmo.
 
 ## A retrospectiva: momentos, não a ata
 

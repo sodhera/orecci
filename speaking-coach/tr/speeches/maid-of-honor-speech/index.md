@@ -23,7 +23,7 @@ Kına gecesinde “Yüksek yüksek tepelere” çalarken, gelin ağlarken uzun b
 3. **Damada geçiş (30–45 saniye).** Onu ilk gördüğün an, ya da arkadaşının onunla nasıl değiştiği. Damadı da içine alan bir cümle: “Kerem, ilk tanıştığımızda bana sorduğun ilk soru Defne'nin hangi çikolatayı sevdiğiydi. O an anladım.”
 4. **Dilek ve kapanış (20–30 saniye).** Doğrudan çifte konuş, sonra salona dön: “Hepinizi Defne ve Kerem'i alkışlamaya davet ediyorum.”
 
-Sakin bir tempoda dört bölüm toplam 250–400 kelime eder. Hızın heyecanla artar; metni bir kez sesli okuyup telefonundaki kronometreyle süre tutmak, gerçekte kaç dakika süreceğini gösterir.
+Sakin bir tempoda dört bölüm toplam 250–400 kelime eder. Hızın heyecanla artar; kendi temponu [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile bir kez ölçmek, metnin gerçekte kaç dakika süreceğini gösterir.
 
 ## Doğru anıyı seçmek
 

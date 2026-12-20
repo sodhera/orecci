@@ -60,7 +60,7 @@ This job involves long shifts, tension and sometimes violence. Be honest about s
 - Saying you'd ignore a colleague's misconduct to keep the peace.
 - Answering scenarios without mentioning backup or documentation.
 
-Practice your scenario answers out loud. Calm, steady delivery counts in this interview, because it's how you'd sound on the radio. Record them on your phone and listen back to hear whether you speed up when you're nervous.
+Practice your scenario answers out loud. Calm, steady delivery counts in this interview, because it's how you'd sound on the radio. The [pace checker](/speaking-coach/tools/pace-checker/) shows whether you speed up when you're nervous.
 
 ## Questions people ask
 

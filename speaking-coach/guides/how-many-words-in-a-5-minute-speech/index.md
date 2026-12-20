@@ -13,7 +13,7 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-17. Source: 
 | Fast (170 words per minute) | 850 |
 | **Write this many** (80–90% of average) | 560–630 |
 
-Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150, so 140 is a sensible middle. Over five minutes, slow and fast end up 300 words apart. The same 700-word draft runs 6 minutes 22 seconds for a slow speaker and 4 minutes 7 seconds for a fast one. The 140-word opening below tells you which you are, and dividing any draft's word count by your pace turns it into minutes.
+Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150, so 140 is a sensible middle. Over five minutes, slow and fast end up 300 words apart. The same 700-word draft runs 6 minutes 22 seconds for a slow speaker and 4 minutes 7 seconds for a fast one. The [pace checker](/speaking-coach/tools/pace-checker/) tells you which you are, and the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) turns any draft into minutes.
 
 **In pages,** 700 words is about one and a half single-spaced pages, or two and a half to three double-spaced. That rests on a rough rule of thumb of 500 words to a single-spaced page of 12-point text, which fonts and margins change.
 

@@ -72,7 +72,7 @@ These use made-up details to show the shape. Swap in your own mistake.
 
 ## Practise the hard part: saying "I got it wrong"
 
-Many people rush or soften the first sentence. They say "there was a bit of a mix-up with the pricing" instead of "I sent the wrong price list". Say the plain version out loud until it feels normal. It sounds confident, not weak. Recording yourself helps: listen back for your pace and filler words, which often spike right at the admission.
+Many people rush or soften the first sentence. They say "there was a bit of a mix-up with the pricing" instead of "I sent the wrong price list". Say the plain version out loud until it feels normal. It sounds confident, not weak. Recording yourself helps; the [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words, which often spike right at the admission.
 
 If you want to rehearse the follow-ups ("How did your manager react?", "What would you do if it happened tomorrow?"), Speaking Coach has an **Explain a mistake** scene where the other side asks about what you just said.
 

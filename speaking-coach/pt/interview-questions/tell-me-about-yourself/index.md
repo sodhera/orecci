@@ -57,9 +57,11 @@ São exemplos da estrutura, com detalhes inventados. Use os seus fatos e o seu j
 
 1. Escreva só três tópicos: presente, passado com um número, futuro com o nome da vaga.
 2. Fale em voz alta com o cronômetro do celular. Se passar de 90 segundos, corte detalhes do passado, nunca o resultado.
-3. Grave e ouça. Conte quantos "né", "tipo" e "então" escaparam.
+3. Grave e ouça. Conte quantos "né", "tipo" e "então" escaparam; o [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) faz isso por você.
 4. Prepare também uma versão de 30 segundos. Em painéis com vários entrevistadores, às vezes pedem "bem rapidinho, só para a gente se conhecer".
 5. Treine com alguém que interrompa e pergunte "e por que você saiu de lá?". No Speaking Coach, o parceiro de IA faz o papel do recrutador, pergunta sobre o que você acabou de dizer e, no final, mostra seu ritmo e uma frase sua para melhorar.
+
+Você também pode responder uma vez no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) e ver sua transcrição e suas palavras por minuto.
 
 ## Perguntas frequentes
 

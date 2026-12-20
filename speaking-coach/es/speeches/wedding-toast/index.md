@@ -61,10 +61,10 @@ Mientras te levantas, piensa solo en la frase 2. Las demás salen solas. Habla d
 ## Cómo dejarlo listo en 15 minutos
 
 1. Escribe las cuatro frases en una tarjeta pequeña.
-2. Cuenta las palabras: entre 130 y 260 está bien. Si prefieres medir el tiempo, léelo en voz alta con el cronómetro del móvil.
+2. Cuenta las palabras: entre 130 y 260 está bien. Puedes comprobarlo con la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 3. Dilo en voz alta tres veces, de pie. La tercera vez ya no deberías necesitar la tarjeta más que para mirarla de reojo.
 4. Comprueba que el nombre de los dos novios está bien dicho, sobre todo si uno tiene apodo («Cata», «Dani») y la familia prefiere el nombre completo.
-5. Si dudas de cuántos «eh» se te escapan, grábate con el móvil y cuéntalos al escucharte.
+5. Si dudas de cuántos «eh» se te escapan, grábate y pásalo por el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/).
 
 Si quieres ensayarlo ante alguien, en la app Speaking Coach puedes practicar un brindis con un compañero de IA, en español, y ver después tu ritmo y tus muletillas.
 

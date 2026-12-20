@@ -99,7 +99,7 @@ Bunlar yapıyı göstermek için yazılmış uydurma örneklerdir. Kendi hikâye
 
 ## Nasıl çalışırsın
 
-Hikâyeni sesli anlat ve karşındaki kişiyi nasıl tarif ettiğini dinle. Sesin sertleşiyorsa mülakatçı bunu duyar. Kendini telefonuna kaydedip bu kısımda hızlanıp hızlanmadığına da bak. Sonra ek soruları çalış: “Kabul etmeseydi ne yapardınız?” ve “Bundan ne öğrendiniz?” Speaking Coach'ta bir toplantıda itiraz etmeyi çalıştığın bir sahne var; bu hikâyelerin gerektirdiği sakin ve doğrudan tonu çalışmak için işe yarar, seans sonunda da gerçekten söylediğin cümlelerden alıntı yapan öneriler gösterir.
+Hikâyeni sesli anlat ve karşındaki kişiyi nasıl tarif ettiğini dinle. Sesin sertleşiyorsa mülakatçı bunu duyar. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip bu kısımda hızlanıp hızlanmadığına da bak. Sonra ek soruları çalış: “Kabul etmeseydi ne yapardınız?” ve “Bundan ne öğrendiniz?” Speaking Coach'ta bir toplantıda itiraz etmeyi çalıştığın bir sahne var; bu hikâyelerin gerektirdiği sakin ve doğrudan tonu çalışmak için işe yarar, seans sonunda da gerçekten söylediğin cümlelerden alıntı yapan öneriler gösterir.
 
 ## Sık sorulan sorular
 

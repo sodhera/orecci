@@ -26,7 +26,7 @@ Then the name, last, said slowly and clearly, followed by applause you start.
 | Promise | What the audience will get from the next 30 minutes | 5 to 10 seconds |
 | Name and title | "Please welcome … [name]." | 5 seconds |
 
-That's 45 to 60 seconds, or about 100 to 130 words. If you're writing to a set time, say your draft out loud with a phone stopwatch running.
+That's 45 to 60 seconds, or about 100 to 130 words. Use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) if you're writing to a set time.
 
 ## Why the name goes last
 

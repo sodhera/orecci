@@ -20,7 +20,7 @@ Häufig gibst du den Ausstand selbst, mit Sekt, belegten Brötchen oder einem Bu
 | 4. Konkreter Dank | Drei bis fünf Menschen oder Gruppen, jeweils mit einem Grund | 60–90 Sekunden |
 | 5. Ausblick und Buffet | Was du jetzt vorhast, ein guter Wunsch, Einladung | 20–30 Sekunden |
 
-Das ergibt drei bis fünf Minuten, bei etwa 130 Wörtern pro Minute also 400 bis 650 Wörter. Lies deinen Text einmal laut und stopp die Zeit.
+Das ergibt drei bis fünf Minuten, bei etwa 130 Wörtern pro Minute also 400 bis 650 Wörter. Mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) kannst du deinen Text umrechnen.
 
 ## Beispielsätze für jeden Teil
 
@@ -68,7 +68,7 @@ Ausgedacht, aber typisch für eine Verabschiedung im Lehrerzimmer oder in der Au
 
 ## Wenn es dich rührt
 
-Viele unterschätzen, wie emotional die eigene Verabschiedung wird. Plan deshalb eine Pause vor dem Dankesteil ein, halte ein Glas Wasser griffbereit und schreib die Namen, die du nennen willst, groß auf eine Karte. Lies die Rede vorher mindestens dreimal laut, einmal vor deinem Partner oder deiner Partnerin. Wenn du hören willst, wie du klingst, nimm einen Durchlauf mit dem Handy auf und achte auf Tempo, Füllwörter und lange Pausen.
+Viele unterschätzen, wie emotional die eigene Verabschiedung wird. Plan deshalb eine Pause vor dem Dankesteil ein, halte ein Glas Wasser griffbereit und schreib die Namen, die du nennen willst, groß auf eine Karte. Lies die Rede vorher mindestens dreimal laut, einmal vor deinem Partner oder deiner Partnerin. Wenn du hören willst, wie du klingst, sprich einen Durchlauf in den kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/): Er zeigt dir Tempo, Füllwörter und lange Pausen.
 
 ## Häufige Fragen
 

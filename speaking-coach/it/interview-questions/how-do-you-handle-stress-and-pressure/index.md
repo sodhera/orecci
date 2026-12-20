@@ -72,7 +72,7 @@ Esempi della struttura con dettagli inventati.
 
 ## Come allenarti
 
-La cosa migliore per prepararsi a questa domanda è rispondere davvero sotto un po' di pressione. Prova la risposta ad alta voce con un timer, poi rifalla subito senza appunti. Registrati con il telefono e riascoltati: sentirai se acceleri e quanti intercalari aggiungi quando sei teso. Nell'app Speaking Coach puoi scegliere il livello di pressione del selezionatore IA fino al più duro, e se ti blocchi puoi chiedere un momento o un aiuto per ripartire.
+La cosa migliore per prepararsi a questa domanda è rispondere davvero sotto un po' di pressione. Prova la risposta ad alta voce con un timer, poi rifalla subito senza appunti. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra se acceleri e quanti intercalari aggiungi quando sei teso. Nell'app Speaking Coach puoi scegliere il livello di pressione del selezionatore IA fino al più duro, e se ti blocchi puoi chiedere un momento o un aiuto per ripartire.
 
 ## Domande frequenti
 

@@ -28,7 +28,7 @@ Puis le nom, en dernier, dit lentement et distinctement, suivi d'applaudissement
 | La promesse | Ce que le public va retirer des 30 prochaines minutes | 5 à 10 secondes |
 | Le nom et la fonction | « Merci d'accueillir… [nom]. » | 5 secondes |
 
-Cela fait 45 à 60 secondes, soit 100 à 130 mots environ. Si vous écrivez pour une durée précise, chronométrez une lecture à voix haute.
+Cela fait 45 à 60 secondes, soit 100 à 130 mots environ. Si vous écrivez pour une durée précise, le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) convertit vos mots en minutes.
 
 ## Pourquoi le nom vient à la fin
 

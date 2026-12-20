@@ -76,7 +76,7 @@ Mesaiye kalmak konusu ayrıca sorulursa [fazla mesaiye kalabilir misiniz](/speak
 
 ## Sadece cevabı değil, ek soruyu da çalış
 
-Hazırladığın cevap işin kolay kısmı. İnsanları asıl zorlayan ters köşedir: “Peki saat dörtte üçüncü bir acil iş gelseydi?” Bunlardan birkaçını sesli cevaplamayı dene; kendini telefonuna kaydedip hızına ve duraklamalarına bak. Speaking Coach'taki yapay zekâ mülakatçı verdiğin cevabın üstüne soru sorar; yoğun haftana yeni bir iş ekleyip onu nasıl sıralayacağını görmek isteyebilir. Bu sıkışık anlarda nasıl sakin kaldığını anlatman istenirse [stres ve baskıyla nasıl başa çıkarsınız](/speaking-coach/tr/interview-questions/how-do-you-handle-stress-and-pressure/) rehberi işine yarar.
+Hazırladığın cevap işin kolay kısmı. İnsanları asıl zorlayan ters köşedir: “Peki saat dörtte üçüncü bir acil iş gelseydi?” Bunlardan birkaçını sesli cevaplamayı dene ve [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile hızına ve duraklamalarına bak. Speaking Coach'taki yapay zekâ mülakatçı verdiğin cevabın üstüne soru sorar; yoğun haftana yeni bir iş ekleyip onu nasıl sıralayacağını görmek isteyebilir. Bu sıkışık anlarda nasıl sakin kaldığını anlatman istenirse [stres ve baskıyla nasıl başa çıkarsınız](/speaking-coach/tr/interview-questions/how-do-you-handle-stress-and-pressure/) rehberi işine yarar.
 
 ## Sık sorulan sorular
 

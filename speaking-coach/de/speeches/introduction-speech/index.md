@@ -26,7 +26,7 @@ Dann kommt der Name, ganz am Schluss, langsam und deutlich, und danach der Appla
 | Versprechen | Was das Publikum aus den nächsten 30 Minuten mitnimmt | 5 bis 10 Sekunden |
 | Name und Funktion | „Bitte begrüßen Sie mit mir … [Name].“ | 5 Sekunden |
 
-Das sind 45 bis 60 Sekunden, also etwa 100 bis 130 Wörter. Wenn du eine feste Zeit hast, lies deinen Text laut und stopp die Zeit.
+Das sind 45 bis 60 Sekunden, also etwa 100 bis 130 Wörter. Wenn du eine feste Zeit hast, rechne deinen Text mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) um.
 
 ## Warum der Name zum Schluss kommt
 
@@ -68,7 +68,7 @@ Die folgenden Texte sind ausgedachte Beispiele. Setz die echten Angaben deiner R
 - **Fang selbst an zu klatschen** und hör erst auf, wenn die Person vorn angekommen ist.
 - **Bleib am Pult,** bis sie bei dir ist, und tritt dann zur Seite. Zehn Sekunden leere Bühne fühlen sich sehr lang an.
 
-Wenn du einen Probelauf machen willst, nimm die Ankündigung mit dem Handy auf und hör sie dir an. Du merkst schnell, ob du über den Namen hinweggerast bist.
+Wenn du einen Probelauf machen willst, sprich die Ankündigung in den kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/). Er zeigt dir dein Tempo, lange Pausen und dein Transkript, und du merkst schnell, ob du über den Namen hinweggerast bist.
 
 ## Was du vermeidest
 

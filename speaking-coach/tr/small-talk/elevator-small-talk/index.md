@@ -97,7 +97,7 @@ Nadirdir, ama olur. Sakin ve güler yüzlü kal, alarm ya da çağrı düğmesin
 
 ## Açılışı ve çıkışı çalış
 
-Açılış cümlesi de “İyi çalışmalar” da birkaç kez sesli söyledikten sonra daha rahat çıkar. Tanımadığın biriyle tanışmayı da çalışmak istersen [yeni biriyle tanışırken kendini tanıtmak](/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/) rehberine bak. Speaking Coach'ta durumu anlatabilirsin, örneğin yöneticinin yöneticisiyle bir asansör yolculuğu; yapay zekâ partner o kişiyi oynar.
+Açılış cümlesi de “İyi çalışmalar” da birkaç kez sesli söyledikten sonra daha rahat çıkar. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sana sesli cevap vereceğin açılış cümleleri verir. Tanımadığın biriyle tanışmayı da çalışmak istersen [yeni biriyle tanışırken kendini tanıtmak](/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/) rehberine bak. Speaking Coach'ta durumu anlatabilirsin, örneğin yöneticinin yöneticisiyle bir asansör yolculuğu; yapay zekâ partner o kişiyi oynar.
 
 ## Sık sorulan sorular
 

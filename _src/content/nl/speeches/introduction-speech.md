@@ -10,6 +10,7 @@ related:
   - /speaking-coach/nl/speeches/welcome-speech/
   - /speaking-coach/nl/speeches/closing-remarks/
   - /speaking-coach/nl/speeches/award-presentation-speech/
+  - /speaking-coach/nl/tools/pace-checker/
 ---
 ## Je taak in één zin
 
@@ -35,7 +36,7 @@ Dan de naam, als laatste, langzaam en duidelijk, gevolgd door applaus dat jij in
 | Belofte | Wat het publiek de komende 30 minuten meekrijgt | 5 tot 10 seconden |
 | Naam | "Graag een warm applaus voor … [naam]." | 5 seconden |
 
-Samen 45 tot 60 seconden, zo'n 100 tot 130 woorden. Moet je binnen een vaste tijd blijven, lees je tekst dan hardop voor en meet de tijd.
+Samen 45 tot 60 seconden, zo'n 100 tot 130 woorden. Moet je binnen een vaste tijd blijven, gebruik dan de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/).
 
 ## Zinnen om het woord te geven
 
@@ -84,7 +85,7 @@ Dit zijn verzonnen voorbeelden. Vul de echte gegevens van je spreker in, en chec
 ## Zo breng je het
 
 - **Kijk naar het publiek, niet naar de spreker**, tot de laatste zin. Draai je dan om en gebaar naar de spreker.
-- **Vertraag bij de naam.** Zenuwen maken dat mensen erdoorheen jagen. Een korte pauze vlak voor de naam helpt. Neem jezelf op met je telefoon, dan hoor je of je te snel gaat.
+- **Vertraag bij de naam.** Zenuwen maken dat mensen erdoorheen jagen. Een korte pauze vlak voor de naam helpt. Met de [tempometer](/speaking-coach/nl/tools/pace-checker/) zie je of je te snel gaat.
 - **Zet zelf het applaus in** en blijf klappen tot de spreker vooraan staat.
 - **Blijf bij het spreekgestoelte** tot de spreker er is, en stap dan opzij. Een leeg podium voelt na tien seconden al lang.
 

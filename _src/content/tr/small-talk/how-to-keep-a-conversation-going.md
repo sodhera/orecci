@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/tr/small-talk/small-talk-topics/
   - /speaking-coach/tr/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/tr/tools/conversation-drill/
 ---
 ## Üç hamle
 
@@ -98,7 +99,7 @@ O da tutmazsa sohbet doğal sonuna gelmiş olabilir, bunda sorun yok. Kısa ve s
 
 ## Sesli çalış
 
-Bu hamleleri bilmek ile anında uygulamak farklı beceriler. Sesli cevap verdiğin kısa durumlarla çalış: bir arkadaşın sana sıradan bir cümle söylesin, sen de sohbeti sürdür. Speaking Coach'taki sohbeti sürdürme sahnesinde karşında bir yapay zekâ ses partneri olur ve sohbeti canlı tutmak sana kalır. Sonunda aldığın öneriler, gerçekten söylediğin cümlelerden alıntı yapar.
+Bu hamleleri bilmek ile anında uygulamak farklı beceriler. Sesli cevap verdiğin kısa durumlarla çalış: [sohbet alıştırması](/speaking-coach/tr/tools/conversation-drill/) sana bir cümle verir ve sohbeti nasıl sürdürdüğünü duymanı sağlar. Speaking Coach'taki sohbeti sürdürme sahnesinde karşında bir yapay zekâ ses partneri olur ve sohbeti canlı tutmak sana kalır. Sonunda aldığın öneriler, gerçekten söylediğin cümlelerden alıntı yapar.
 
 ## Sık sorulan sorular
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/what-motivates-you/
   - /speaking-coach/fr/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/fr/interview-questions/what-makes-you-unique/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Pourquoi on vous pose cette question
 
@@ -74,7 +75,7 @@ Exemples inventés pour illustrer.
 
 ## Préparez-vous
 
-Racontez votre passion à voix haute comme à un ami : c'est le ton qu'il faut garder en entretien. Puis vérifiez avec le chronomètre de votre téléphone que vous ne dépassez pas une minute. Si la question porte sur votre motivation professionnelle plutôt que sur vos loisirs, voyez [comment répondre à « Qu'est-ce qui vous motive ? »](/speaking-coach/fr/interview-questions/what-motivates-you/).
+Racontez votre passion à voix haute comme à un ami : c'est le ton qu'il faut garder en entretien. Puis vérifiez dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) que vous ne dépassez pas une minute. Si la question porte sur votre motivation professionnelle plutôt que sur vos loisirs, voyez [comment répondre à « Qu'est-ce qui vous motive ? »](/speaking-coach/fr/interview-questions/what-motivates-you/).
 
 ## Les questions qu'on se pose
 

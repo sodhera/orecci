@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/nl/interview-questions/what-motivates-you/
   - /speaking-coach/nl/interview-questions/tell-me-about-yourself/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Het verschil met ‘Waarom wil je bij ons werken?’
 
@@ -64,7 +65,7 @@ Dit zijn voorbeelden van de opbouw. Vul je eigen taken en ervaring in.
 
 ## Hardop oefenen
 
-Dit antwoord klinkt pas echt als je het enthousiast én concreet zegt. Zeg het hardop en neem jezelf op. Klinkt het alsof je de vacature voorleest, of alsof je over iets vertelt wat je graag doet? Let bij het terugluisteren ook op je tempo en op hoeveel "eh" je zegt.
+Dit antwoord klinkt pas echt als je het enthousiast én concreet zegt. Zeg het hardop en neem jezelf op. Klinkt het alsof je de vacature voorleest, of alsof je over iets vertelt wat je graag doet? Met de [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo en hoeveel "eh" je zegt.
 
 ## Veelgestelde vragen
 

@@ -4,9 +4,13 @@ description: "A 2-minute speech is about 280 words (220–340 by pace). See what
 answer: "A 2-minute speech is about 280 words at an average speaking pace of 140 words per minute, and between 220 words (slow) and 340 words (fast). For a toast or any speech with pauses and laughs, write about 225 to 250 words, which is 80 to 90 percent of 280. That is room for one point and one short story."
 breadcrumb: "2-minute speech: word count"
 updated: 2026-11-16
+tool: speech-length
+tool_minutes: 2
 practice_heading: "Try your two minutes on a listener first"
 practice_prompt: "Be a guest at my parents' anniversary dinner while I give my two-minute toast, then tell me where it dragged."
 related:
+  - /speaking-coach/tools/speech-length-calculator/
+  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/guides/how-many-words-in-a-1-minute-speech/
   - /speaking-coach/guides/how-many-words-in-a-3-minute-speech/
   - /speaking-coach/guides/how-to-give-a-toast/
@@ -20,7 +24,7 @@ related:
 | Fast (170 words per minute) | 340 |
 | **Write this many** (80–90% of average) | 224–252 |
 
-Slow and fast are 120 words apart, which is most of a minute at an average pace. That is why guessing is risky at this length: a draft that feels like two minutes can turn out to be three. To convert any word count, divide it by 140 for the minutes at an average pace.
+Slow and fast are 120 words apart, which is most of a minute at an average pace. That is why guessing is risky at this length: a draft that feels like two minutes can turn out to be three. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts any word count for you.
 
 **In pages,** 280 words is a bit more than half a single-spaced page, or about one page double-spaced. That uses the rough rule of thumb of 500 words to a single-spaced page of 12-point text, and fonts and margins shift it. A useful warning sign: if your two-minute speech fills a whole single-spaced page, it is about 500 words, and that takes 3 minutes 34 seconds at an average pace.
 
@@ -75,7 +79,7 @@ If that took you exactly 2 minutes, your pace is 140 words per minute. If not, d
 
 Then write 80 to 90 percent of the last column, because in a real room this toast will not take two minutes. People laugh, you pause before "Mom, Dad", and it takes a while for everyone to find a glass. To fit a strict two-minute slot, cut the third paragraph (53 words). That leaves 227 words: about 1 minute 37 seconds of talking and 23 seconds for everything else.
 
-If you'd rather measure from a speech of your own, record yourself reading it, count the words, and divide by the minutes it took.
+If you'd rather measure from a speech of your own, the [pace checker](/speaking-coach/tools/pace-checker/) works from your voice or from a word count and a time.
 
 ## Slides for a 2-minute speech
 

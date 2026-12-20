@@ -11,6 +11,7 @@ related:
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-dealt-with-ambiguity/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-learned-something-quickly/
   - /speaking-coach/interviews/behavioral-interview/
+  - /speaking-coach/tools/interview-answer-review/
 ---
 ## What the interviewer is checking
 

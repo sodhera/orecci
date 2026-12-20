@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/de/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-had-a-conflict/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Was hinter der Frage steckt
 
@@ -78,7 +79,7 @@ Erzähl hier keine Geschichte, in der du am Ende recht hattest und die anderen f
 
 1. Schreib die letzten drei Rückmeldungen auf, die du bekommen hast. Nimm die, bei der du die klarste Änderung zeigen kannst.
 2. Sprich die Antwort laut, mit Uhr. Ziel: unter 90 Sekunden.
-3. Nimm die Antwort mit dem Handy auf und hör sie dir an. Achte darauf, dass der Satz mit der Änderung klar und ohne „irgendwie“ kommt.
+3. Prüf die Aufnahme mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). Achte darauf, dass der Satz mit der Änderung klar und ohne „irgendwie“ kommt.
 4. Lass dir die Nachfrage „Und wenn Sie die Kritik unfair finden?“ stellen. Die Speaking-Coach-App übt das auf Deutsch mit einem KI-Interviewer, und eine eigene Szene fürs Geben von harter Kritik, wenn du die andere Seite üben willst.
 
 ## Häufige Fragen

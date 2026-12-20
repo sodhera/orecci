@@ -62,7 +62,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 1. Gerçek sebebini kendine dürüstçe tek cümleyle yaz.
 2. Yukarıdaki tablodan sana uyan satırı bul ve kendi cümleni kur.
 3. Hedef cümlesini bu ilandaki bir şeye bağla.
-4. Sakin bir sesle, süre tutarak söyle. Bu cevapta ses tonu içerik kadar önemli; sinirli ya da savunmacı bir tını hemen fark edilir. Telefonuna kaydedip dinle.
+4. Sakin bir sesle, süre tutarak söyle. Bu cevapta ses tonu içerik kadar önemli; sinirli ya da savunmacı bir tını hemen fark edilir. [Ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) ile kaydedip dinle.
 
 Mülakatçılar bu soruda sık sık iki kez sorar: “Peki yöneticinizle konuştunuz mu?” Speaking Coach'taki yapay zekâ mülakatçı da cevabının üstüne gelir; savunmaya geçmeden cevap verebiliyor musun, orada görürsün.
 

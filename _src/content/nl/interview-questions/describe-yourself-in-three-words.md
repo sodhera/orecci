@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/nl/interview-questions/what-are-your-strengths/
   - /speaking-coach/nl/interview-questions/what-makes-you-unique/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom ze om precies drie woorden vragen
 
@@ -86,7 +87,7 @@ Deze vraag lijkt hetzelfde, maar je verwijst naar anderen. Dat is een kans: gebr
 2. Streep alles weg wat in de cliché-tabel staat of wat je niet met een voorbeeld kunt bewijzen.
 3. Kies er drie uit verschillende hoeken: werken, mensen, drijfveer.
 4. Schrijf per woord één zin bewijs.
-5. Zeg het hardop. Neem jezelf op met je telefoon en luister of er veel "eh" of "zeg maar" tussen sluipt.
+5. Zeg het hardop. Met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/) zie je of er veel "eh" of "zeg maar" tussen sluipt.
 
 De echte test komt bij de vervolgvraag: "Je zegt geduldig. Wanneer was dat lastig?" In Speaking Coach speelt een AI-interviewer dat gesprek met je en vraagt door op het woord dat je net noemde.
 

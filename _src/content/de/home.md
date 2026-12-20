@@ -1,7 +1,7 @@
 ---
 title: "Speaking Coach: Vorstellungsgespräch, Rede, Smalltalk laut üben"
-description: "Ratgeber für Vorstellungsgespräch, Rede, Präsentation und Smalltalk, dazu Speaking Coach, die App, in der du mit einem KI-Gesprächspartner laut übst."
-answer: "Mit Speaking Coach übst du wichtige Gespräche laut, bevor sie stattfinden. Hier findest du Ratgeber zu typischen Fragen im Vorstellungsgespräch, zu Reden und zu Smalltalk und die Speaking-Coach-App für iPhone und Android, in der ein KI-Gesprächspartner die andere Seite spielt und dir eine Sache zeigt, die du ändern kannst."
+description: "Kostenlose Ratgeber und Tools für Vorstellungsgespräch, Rede, Präsentation und Smalltalk, dazu Speaking Coach, die App, in der du mit einer KI laut übst."
+answer: "Mit Speaking Coach übst du wichtige Gespräche laut, bevor sie stattfinden. Hier findest du kostenlose Ratgeber zu typischen Fragen im Vorstellungsgespräch, zu Reden und zu Smalltalk, kostenlose Tools für Sprechtempo und Füllwörter und die Speaking-Coach-App, in der ein KI-Gesprächspartner die andere Seite spielt und dir eine Sache zeigt, die du ändern kannst."
 updated: 2026-10-22
 eyebrow: "Speaking Coach"
 practice_prompt: "Hilf mir, „Erzählen Sie etwas über sich“ laut zu üben."
@@ -17,16 +17,16 @@ Genau für diesen Moment ist Speaking Coach gebaut. In der App spielt ein KI-Ges
 - **Fragen im Vorstellungsgespräch:** was hinter den Klassikern wie „Erzählen Sie etwas über sich“ oder „Wo sehen Sie sich in fünf Jahren?“ steckt, Beispielantworten für Berufseinsteiger und Erfahrene und die typischen Fehler.
 - **Reden:** Aufbau, Länge und Beispielsätze für die Rede des Trauzeugen, die Trauerrede, die Abschiedsrede im Büro oder die Rede zum Ruhestand.
 - **Smalltalk:** Einstiege und Anschlussfragen für den ersten Arbeitstag, den Netzwerkabend, die Party, auf der du niemanden kennst, und das erste Treffen mit den Eltern deines Partners.
+- **Kostenlose Tools:** ein [Füllwörter-Zähler](/speaking-coach/de/tools/filler-word-counter/), ein [Tempo-Messer](/speaking-coach/de/tools/pace-checker/), ein [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) und Übungen, bei denen du laut antwortest. Alles läuft in deinem Browser.
 
 ## Die Speaking-Coach-App
 
-| | In der App (iPhone und Android) |
-| --- | --- |
-| Gegenüber, das antwortet | Ja, in 23 fertigen Szenen oder jeder Situation, die du beschreibst |
-| Feedback, das deine Worte zitiert | Ja, mit Tempo, Füllwörtern und langen Pausen |
-| Moment wiederholen | 90 Sekunden für dieselbe Stelle, dann siehst du, was sich verändert hat |
-| Sprachen | 20, darunter Deutsch |
-| Dein Lebenslauf, die Stellenanzeige oder deine Folien | Ja |
-| Kosten | Abo; neue Abonnenten bekommen eventuell eine kostenlose Testphase |
+| | In der App (iPhone und Android) | Kostenlos in ChatGPT |
+| --- | --- | --- |
+| Gegenüber, das antwortet | Ja, in 23 fertigen Szenen oder jeder Situation, die du beschreibst | Feedback zu deiner Sprachaufnahme |
+| Feedback, das deine Worte zitiert | Ja | Ja |
+| Sprachen | 20, darunter Deutsch | Nur Englisch |
+| Dein Lebenslauf, die Stellenanzeige oder deine Folien | Ja | Text aus einem Dokument |
+| Kosten | Abo; neue Abonnenten bekommen eventuell eine kostenlose Testphase | Kostenlos, zwei Auswertungen pro Tag |
 
 Die App bewertet nie deinen Akzent oder deine Persönlichkeit. Sie misst, wie du klingst: Tempo, Füllwörter, lange Pausen, wie schnell du anfängst. Den Preis für dein Land findest du im App Store oder bei Google Play.

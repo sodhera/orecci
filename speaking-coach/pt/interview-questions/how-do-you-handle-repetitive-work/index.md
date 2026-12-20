@@ -67,7 +67,7 @@ São exemplos com detalhes inventados. Use os seus hábitos e uma melhoria real,
 
 ## Treine em voz alta
 
-Diga sua resposta em uns 45 segundos: uma frase honesta, dois hábitos, uma melhoria. Depois treine a pergunta que costuma vir em seguida: "E como você faz para não errar quando está cansado?". Se a vaga for de rotina, prepare também [como você prioriza suas tarefas](/speaking-coach/pt/interview-questions/how-do-you-prioritize-your-work/) e [o que te motiva](/speaking-coach/pt/interview-questions/what-motivates-you/), que costumam vir na mesma entrevista. Para conferir seu ritmo, grave uma resposta no celular e ouça.
+Diga sua resposta em uns 45 segundos: uma frase honesta, dois hábitos, uma melhoria. Depois treine a pergunta que costuma vir em seguida: "E como você faz para não errar quando está cansado?". Se a vaga for de rotina, prepare também [como você prioriza suas tarefas](/speaking-coach/pt/interview-questions/how-do-you-prioritize-your-work/) e [o que te motiva](/speaking-coach/pt/interview-questions/what-motivates-you/), que costumam vir na mesma entrevista. Para ver seu ritmo e sua transcrição, responda uma vez no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

@@ -68,7 +68,7 @@ Jeśli widzisz sygnały z prawej kolumny, zakończ uprzejmie: „Dobra, nie prze
 
 Pierwsze zdanie trwa trzy sekundy. Potem trzeba coś z odpowiedzią zrobić. Dopytaj o jeden szczegół z tego, co usłyszałeś, i dorzuć coś od siebie. Ten rytm opisujemy dokładniej w poradniku [jak podtrzymać rozmowę](/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/).
 
-Zagadywanie to w dużej mierze kwestia oswojenia. Kto dziesięć razy powiedział pierwsze zdanie na głos, ten jedenasty raz mówi je spokojniej. Możesz zacząć sam: powiedz na głos kilka zagajeń, aż przestaną brzmieć sztucznie. W aplikacji Speaking Coach jest scena, w której nieznajoma osoba mówi ci „cześć”, a ty prowadzisz rozmowę dalej, po polsku.
+Zagadywanie to w dużej mierze kwestia oswojenia. Kto dziesięć razy powiedział pierwsze zdanie na głos, ten jedenasty raz mówi je spokojniej. Możesz zacząć od [ćwiczenia small talku](/speaking-coach/pl/tools/small-talk-drill/), gdzie odpowiadasz na głos na losowe zagajenia. W aplikacji Speaking Coach jest scena, w której nieznajoma osoba mówi ci „cześć”, a ty prowadzisz rozmowę dalej, po polsku.
 
 ## Najczęstsze pytania
 

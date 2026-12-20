@@ -61,7 +61,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 2. Her biri için dört satır STAR notu çıkar.
 3. En güçlüsünü seç; Eylem kısmında en az üç somut adım olsun.
 4. Süre tutarak sesli anlat. Durum 20 saniyeyi geçiyorsa kısalt.
-5. Telefonuna kaydet ve hikâyenin ortasındaki uzun duraklamalara bak; genellikle sıra eksiktir.
+5. [Mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydet ve hikâyenin ortasındaki uzun duraklamalara bak; genellikle sıra eksiktir.
 
 Yetkinlik bazlı mülakatlarda asıl sınav ek sorulardır: “Toplayıcılar yeni düzene nasıl tepki verdi?” Speaking Coach'taki yapay zekâ mülakatçı da hikâyendeki bir ayrıntıyı alıp üzerine gider.
 

@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pl/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/pl/interview-questions/what-motivates-you/
   - /speaking-coach/pl/interview-questions/why-are-you-leaving-your-current-job/
+  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Czego obawia się rekruter
 
@@ -70,7 +71,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 
 1. Zapisz jedną umiejętność, którą chcesz mieć za pięć lat, i jedną odpowiedzialność.
 2. Znajdź w ogłoszeniu albo na stronie firmy zdanie, które pokazuje, że ta droga jest u nich możliwa.
-3. Powiedz całość na głos w 40–60 sekund. Zmierz czas stoperem w telefonie i skróć, jeśli wychodzi dłużej.
+3. Powiedz całość na głos w 40–60 sekund. Ile słów to wychodzi przy twoim tempie, sprawdzisz [miernikiem tempa mówienia](/speaking-coach/pl/tools/pace-checker/).
 4. Przygotuj odpowiedź na dopytanie: „A co Pan robi już teraz w tym kierunku?”. Kurs, książka, projekt po godzinach: wystarczy jedno zdanie.
 
 ## Najczęstsze pytania

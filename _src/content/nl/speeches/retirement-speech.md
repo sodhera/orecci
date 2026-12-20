@@ -10,6 +10,8 @@ practice_prompt: "Ik ga met pensioen en houd een speech op mijn afscheidsrecepti
 related:
   - /speaking-coach/nl/speeches/farewell-speech/
   - /speaking-coach/nl/speeches/eulogy/
+  - /speaking-coach/nl/tools/speech-length-calculator/
+  - /speaking-coach/nl/tools/free-speech-review/
 ---
 ## Jij spreekt als laatste
 
@@ -81,9 +83,9 @@ Mensen willen het weten, maar houd het kort. Een of twee concrete plannen zijn g
 
 ## Oefenen
 
-Lees je speech een paar keer hardop en meet de tijd met de stopwatch op je telefoon. Oefen vooral het stuk waar je emotioneel van wordt, vaak het bedanken van je naaste collega's of je partner. Hoe vaker je het zegt, hoe beter je erdoorheen komt.
+Lees je speech een paar keer hardop en meet de tijd; de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) rekent je woorden om naar minuten. Oefen vooral het stuk waar je emotioneel van wordt, vaak het bedanken van je naaste collega's of je partner. Hoe vaker je het zegt, hoe beter je erdoorheen komt.
 
-Wil je horen hoe je overkomt? Neem jezelf op met je telefoon en luister terug naar je tempo en stopwoordjes. In Speaking Coach houd je de speech hardop voor een AI-publiek en krijg je tips die citeren wat je zei, ook in het Nederlands.
+Wil je horen hoe je overkomt? Met de [gratis speechreview](/speaking-coach/nl/tools/free-speech-review/) zie je je tempo en stopwoordjes. In Speaking Coach houd je de speech hardop voor een AI-publiek en krijg je tips die citeren wat je zei, ook in het Nederlands.
 
 ## Veelgestelde vragen
 

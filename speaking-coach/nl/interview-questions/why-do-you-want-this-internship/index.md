@@ -76,7 +76,7 @@ Met een kwartier zoekwerk wordt een algemeen antwoord een persoonlijk antwoord. 
 
 ## Zeg het hardop, schrijf het niet alleen op
 
-Bij deze vraag proberen studenten vaak alles in één adem te zeggen. Zeg je antwoord hardop en meet de tijd; duurt het langer dan een minuut, schrap dan de achtergrond. Neem jezelf daarbij op met je telefoon, dan hoor je ook je tempo en je stopwoordjes.
+Bij deze vraag proberen studenten vaak alles in één adem te zeggen. Zeg je antwoord hardop en meet de tijd; duurt het langer dan een minuut, schrap dan de achtergrond. Met de [gratis antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo en je stopwoordjes.
 
 In een stagegesprek volgt vaak de vraag wat je naast je studie doet. Bereid die ook voor met [‘Wat doe je naast je studie?’](/speaking-coach/nl/interview-questions/tell-me-about-your-extracurricular-activities/). In Speaking Coach kun je een kort oefengesprek voor een stage doen: de AI-interviewer vraagt door op wat je zei dat je kunt bijdragen, en daarna zie je je spreektempo, zodat je weet of je te snel ging.
 

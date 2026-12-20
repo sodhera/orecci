@@ -25,7 +25,7 @@ Eine Laudatio bei einer Preisverleihung ist eine kurze Rede mit einem klaren Zie
 | 3. Der Name | Deutlich nennen, mit einer kurzen Pause davor | 5 Sekunden |
 | 4. Die Übergabe | Applaus anstimmen, Preis überreichen, zur Seite treten | 10 Sekunden |
 
-Zusammen etwa 60 bis 90 Sekunden, also 150 bis 200 Wörter. Bei einem Preis für das Lebenswerk oder einer großen Ehrung darf die Laudatio zwei bis fünf Minuten dauern. Ob dein Entwurf in die Zeit passt, prüfst du, indem du ihn laut liest und die Zeit stoppst.
+Zusammen etwa 60 bis 90 Sekunden, also 150 bis 200 Wörter. Bei einem Preis für das Lebenswerk oder einer großen Ehrung darf die Laudatio zwei bis fünf Minuten dauern. Ob dein Entwurf in die Zeit passt, prüfst du mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/).
 
 ## Überraschung oder steht der Gewinner schon fest?
 
@@ -93,7 +93,7 @@ Dasselbe Prinzip, den Namen ans Ende zu stellen, gilt auch, wenn du [einen Redne
 
 - **Schau ins Publikum,** während du Spannung aufbaust, und zur Preisträgerin, wenn du den Namen sagst.
 - **Halte Preis und Namen bereit.** Wenn es einen Umschlag gibt, öffne ihn, bevor du anfängst, außer das Öffnen gehört zur Inszenierung.
-- **Probier es einmal laut mit Stoppuhr.** Eine Minute fühlt sich beim Schreiben lang an und beim Sprechen kurz. Nimm dich dabei mit dem Handy auf, dann hörst du außerdem, wie schnell du sprichst und wo deine Pausen liegen.
+- **Probier es einmal laut mit Stoppuhr.** Eine Minute fühlt sich beim Schreiben lang an und beim Sprechen kurz. Mit dem kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/) siehst du außerdem, wie schnell du sprichst und wo deine Pausen liegen.
 
 Wenn du vor einem Publikum proben willst, das zuhört, kann der KI-Gesprächspartner in der Speaking-Coach-App den Saal spielen und dir danach zeigen, wie Tempo und Pausen angekommen sind.
 

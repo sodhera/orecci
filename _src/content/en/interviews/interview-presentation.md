@@ -9,6 +9,7 @@ practice_heading: "Rehearse your slides and the questions after"
 practice_prompt: "I'm presenting a 10-minute plan for my first 90 days as a sales team lead. Listen, then ask me the tough questions an interview panel would."
 related:
   - /speaking-coach/presentations/job-interview-presentation/
+  - /speaking-coach/tools/speech-length-calculator/
   - /speaking-coach/guides/how-to-handle-q-and-a/
   - /speaking-coach/guides/how-to-end-a-presentation/
 ---
@@ -50,7 +51,7 @@ For words, at a typical presentation pace of about 130–150 words per minute:
 | 15 minutes | 13.5 min | 1,750–2,000 |
 | 20 minutes | 18 min | 2,340–2,700 |
 
-To check your own figures, time one run-through with your phone's stopwatch. Don't script every word, but knowing your rough word budget stops you writing a 2,500-word talk for a 10-minute slot.
+You can check your own figures with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/). Don't script every word, but knowing your rough word budget stops you writing a 2,500-word talk for a 10-minute slot.
 
 ## Open with the answer
 

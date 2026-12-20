@@ -91,7 +91,7 @@ Most dead ends come from closed replies. "Nice" and "Same" end threads; a follow
 
 ## Practise the restart out loud
 
-Restart lines are hard to find in the moment, because silence makes your mind go blank. Saying two or three of them out loud beforehand means one is ready when you need it. Record them on your phone and listen back until they sound like you. In Speaking Coach, the Keep a conversation going scene lets you practise with an AI voice partner; if you freeze, "Help me" gives you a sentence to start from.
+Restart lines are hard to find in the moment, because silence makes your mind go blank. Saying two or three of them out loud beforehand means one is ready when you need it. The [conversation drill](/speaking-coach/tools/conversation-drill/) gives you prompts to answer out loud. In Speaking Coach, the Keep a conversation going scene lets you practise with an AI voice partner; if you freeze, "Help me" gives you a sentence to start from.
 
 ## Questions people ask
 

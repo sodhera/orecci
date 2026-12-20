@@ -62,7 +62,7 @@ Wenn auf dem Zettel kaum Grün steht, ist das eine Information für dich. Wenn f
 1. Markiere die Anzeige wie oben beschrieben.
 2. Schreib zu zwei grünen Aufgaben je einen Beleg auf, mit Ort und Ergebnis.
 3. Sprich die Antwort dreimal laut, jedes Mal mit etwas anderen Worten. So klingt sie im Gespräch nicht auswendig gelernt.
-4. Prüf, ob du über 75 Sekunden kommst. Wenn ja, kürze den Beleg zur zweiten Aufgabe. Die Stoppuhr am Handy reicht dafür.
+4. Prüf, ob du über 75 Sekunden kommst. Wenn ja, kürze den Beleg zur zweiten Aufgabe. Den [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) kannst du dafür im Browser nutzen.
 
 Wer üben möchte, wie es klingt, wenn das Gegenüber nachfragt („Und warum nicht im Marketing bei einer Agentur?“), kann die Situation in der Speaking-Coach-App mit der Stellenanzeige als Grundlage durchspielen.
 

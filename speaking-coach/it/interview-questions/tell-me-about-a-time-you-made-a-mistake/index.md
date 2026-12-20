@@ -62,7 +62,7 @@ Esempi con dettagli inventati.
 
 ## Come allenarti
 
-Pensa a tre errori degli ultimi anni e scegli quello con il controllo più chiaro. Poi raccontalo ad alta voce: la frase «ho sbagliato io» deve uscire senza esitazioni. Registrati con il telefono e riascoltati per sentire se in quel punto rallenti o riempi di «cioè». La domanda spesso è seguita da [come reagisci alle critiche](/speaking-coach/it/interview-questions/how-do-you-handle-criticism/). Nell'app Speaking Coach c'è una scena apposta per spiegare un errore: il partner IA fa la parte del responsabile e ti fa le domande che fanno più paura.
+Pensa a tre errori degli ultimi anni e scegli quello con il controllo più chiaro. Poi raccontalo ad alta voce: la frase «ho sbagliato io» deve uscire senza esitazioni. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi vedere se in quel punto rallenti o riempi di «cioè». La domanda spesso è seguita da [come reagisci alle critiche](/speaking-coach/it/interview-questions/how-do-you-handle-criticism/). Nell'app Speaking Coach c'è una scena apposta per spiegare un errore: il partner IA fa la parte del responsabile e ti fa le domande che fanno più paura.
 
 ## Domande frequenti
 

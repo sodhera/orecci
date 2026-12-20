@@ -10,6 +10,8 @@ practice_prompt: "Écoute mon discours de témoin de la mariée et dis-moi si l'
 related:
   - /speaking-coach/fr/speeches/best-man-speech/
   - /speaking-coach/fr/speeches/wedding-toast/
+  - /speaking-coach/fr/tools/free-speech-review/
+  - /speaking-coach/fr/tools/speech-length-calculator/
 ---
 ## Quatre temps, pas plus
 
@@ -22,7 +24,7 @@ Le discours du témoin du marié vit souvent des taquineries. Celui de la témoi
 | Aux mariés | Une phrase pour lui, une pour elle, une pour eux deux | 45 à 60 secondes | 80 à 110 |
 | Le toast | Les verres levés, leurs prénoms | 10 secondes | 10 à 20 |
 
-Au total, environ 300 à 400 mots, ce que votre traitement de texte vous permet de vérifier. C'est court, et c'est voulu : une seule bonne histoire marque plus qu'un best-of de quinze ans d'amitié.
+Au total, environ 300 à 400 mots, ce que le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) vous permet de vérifier. C'est court, et c'est voulu : une seule bonne histoire marque plus qu'un best-of de quinze ans d'amitié.
 
 ## Comment ouvrir
 
@@ -80,7 +82,7 @@ Pour une sœur ou une amie d'enfance, la voix qui tremble arrive souvent à la p
 - **Répétez cette partie plus que les autres.** À la cinquième lecture à voix haute, les phrases vous touchent moins et vous les dites mieux.
 - **Notez « respire » sur votre fiche** juste avant la phrase difficile.
 - **Si la voix casse, arrêtez-vous.** Trois secondes de silence, une gorgée d'eau, et vous reprenez. La salle est de votre côté.
-- **Ralentissez.** Le trac fait accélérer. Chronométrez chaque répétition : si l'une est nettement plus courte que les autres, c'est que vous fuyez le texte.
+- **Ralentissez.** Le trac fait accélérer. Mesurez votre débit avec l'[analyse gratuite de prise de parole](/speaking-coach/fr/tools/free-speech-review/) : si vous dépassez nettement les autres répétitions, c'est que vous fuyez le texte.
 
 Vous pouvez aussi dire le discours à Speaking Coach dans l'app : vous voyez ensuite votre débit, vos mots de remplissage et vos longs silences, puis vous pouvez rejouer le passage qui coince pendant 90 secondes.
 

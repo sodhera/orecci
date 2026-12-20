@@ -10,6 +10,8 @@ practice_prompt: "Me jubilo después de 32 años en la misma empresa. Escucha mi
 related:
   - /speaking-coach/es/speeches/farewell-speech/
   - /speaking-coach/es/speeches/eulogy/
+  - /speaking-coach/es/tools/speech-length-calculator/
+  - /speaking-coach/es/tools/pace-checker/
 ---
 ## Cómo suele ser el momento
 
@@ -25,7 +27,7 @@ En España suele ser una comida o una cena con los compañeros, a veces con la f
 | Lo que viene | Planes concretos, aunque sean pequeños | 20–30 segundos |
 | Cierre | Una frase para los que se quedan y, si toca, el brindis | 15–20 segundos |
 
-Son unas 400 a 600 palabras a un ritmo tranquilo. Si quieres ajustarlo, léelo en voz alta con el cronómetro del móvil.
+Son unas 400 a 600 palabras a un ritmo tranquilo. Si quieres ajustarlo, la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/) te dice cuánto te va a durar.
 
 ## Una historia, no la carrera entera
 
@@ -79,7 +81,7 @@ Son ejemplos inventados para mostrar el tono. Cambia nombres, años y lugares.
 
 Es normal; después de treinta años en un sitio, lo raro sería no emocionarse. Marca en las tarjetas dónde vas a parar y respirar, sobre todo antes de agradecer a la familia o a alguien que ya no está. Si se te corta la voz, para, sonríe y bebe agua. La sala te espera encantada.
 
-Ensáyalo de pie y en voz alta al menos tres veces. Al ensayar descubrirás qué frases se te traban y cuáles conviene acortar. Grábate con el móvil para oír si vas rápido. Si quieres un ensayo con alguien que te escuche, en Speaking Coach puedes dar el discurso a un compañero de IA en español y ver tus pausas y tus muletillas.
+Ensáyalo de pie y en voz alta al menos tres veces. Al ensayar descubrirás qué frases se te traban y cuáles conviene acortar. Puedes medir si vas rápido con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/). Si quieres un ensayo con alguien que te escuche, en Speaking Coach puedes dar el discurso a un compañero de IA en español y ver tus pausas y tus muletillas.
 
 Si no te jubilas sino que cambias de empresa, la estructura es otra, más corta: mira [cómo despedirte cuando dejas un trabajo](/speaking-coach/es/speeches/farewell-speech/).
 

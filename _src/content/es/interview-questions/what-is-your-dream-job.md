@@ -89,7 +89,7 @@ Si tu sueño real está lejos de este trabajo, no tienes que mentir, pero sí el
 4. Lee la oferta y busca dos partes que encajen.
 5. Di la respuesta en voz alta. Debería durar menos de un minuto y sonar a ti, no a carta de presentación.
 
-Si al decirla en voz alta notas que la conexión con el puesto suena forzada, suele ser porque falta un detalle concreto de la oferta. Grábate con el móvil al decirla y escucha tu ritmo y tus muletillas. En Speaking Coach puedes añadir la oferta, y el entrevistador de IA te repregunta cómo encaja este puesto en lo que acabas de describir.
+Si al decirla en voz alta notas que la conexión con el puesto suena forzada, suele ser porque falta un detalle concreto de la oferta. Con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) puedes decirla en voz alta y ver tu ritmo y tus muletillas. En Speaking Coach puedes añadir la oferta, y el entrevistador de IA te repregunta cómo encaja este puesto en lo que acabas de describir.
 
 ## Preguntas frecuentes
 

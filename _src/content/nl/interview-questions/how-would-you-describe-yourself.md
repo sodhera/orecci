@@ -11,6 +11,7 @@ related:
   - /speaking-coach/nl/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/nl/interview-questions/tell-me-about-yourself/
   - /speaking-coach/nl/interview-questions/what-are-your-strengths/
+  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Hoe deze vraag verschilt van verwante vragen
 
@@ -72,7 +73,7 @@ Dit zijn voorbeelden. Kies eigenschappen die echt bij jou passen en bij de funct
 
 ## Hardop oefenen
 
-Dit antwoord is kort, en juist daardoor valt elk "eh" en "eigenlijk" op. Zeg het hardop, neem jezelf op met je telefoon en tel bij het terugluisteren je stopwoordjes. Probeer het daarna in een halve minuut te zeggen.
+Dit antwoord is kort, en juist daardoor valt elk "eh" en "eigenlijk" op. Zeg het hardop en tel je stopwoordjes met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/). Probeer het daarna in een halve minuut te zeggen.
 
 ## Veelgestelde vragen
 

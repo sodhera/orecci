@@ -35,7 +35,7 @@ If there's an open floor, the host should say so clearly ("If anyone would like 
 4. **Logistics, if any (10 seconds).** Tomorrow's start time is fine to mention. Keep it to one line.
 5. **The toast (10 seconds).** Raise your glass and name them.
 
-That lands at roughly two and a half minutes, or about 300 to 400 words at a relaxed pace. Read your draft aloud with a stopwatch to check.
+That lands at roughly two and a half minutes, or about 300 to 400 words at a relaxed pace. Check your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
 
 ## Example lines
 

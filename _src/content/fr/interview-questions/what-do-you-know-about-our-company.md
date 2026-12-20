@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/fr/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/fr/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Pourquoi cette question tombe presque toujours
 
@@ -73,7 +74,7 @@ L'entreprise et les détails sont inventés. Remplacez-les par ce que vous trouv
 
 ## Préparez-vous
 
-Dites votre réponse à voix haute après votre routine de 15 minutes. Si vous trébuchez sur un nom de produit ou de ville, répétez-le. Enregistrez-vous sur votre téléphone et réécoutez-vous. Gardez un fait de côté pour la fin d'entretien : il fera une bonne question, voyez [quelles questions poser au recruteur](/speaking-coach/fr/interview-questions/do-you-have-any-questions-for-us/).
+Dites votre réponse à voix haute après votre routine de 15 minutes. Si vous trébuchez sur un nom de produit ou de ville, répétez-le. Testez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Gardez un fait de côté pour la fin d'entretien : il fera une bonne question, voyez [quelles questions poser au recruteur](/speaking-coach/fr/interview-questions/do-you-have-any-questions-for-us/).
 
 ## Les questions qu'on se pose
 

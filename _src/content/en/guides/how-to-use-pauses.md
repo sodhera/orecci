@@ -11,6 +11,7 @@ related:
   - /speaking-coach/guides/stop-saying-um/
   - /speaking-coach/guides/how-to-slow-down-when-speaking/
   - /speaking-coach/guides/how-to-stop-sounding-monotone/
+  - /speaking-coach/tools/pace-checker/
 ---
 ## The pause types, with timings
 
@@ -65,7 +66,7 @@ Read it out loud, honoring every mark. Then read it again ignoring them. The dif
 3. **The filler-swap drill.** Talk for one minute about your day. Every time you feel an "um" coming, close your mouth and pause instead. A pause is the replacement, not a new word.
 4. **The question drill.** Ask an imaginary audience a question and count to five before you continue. In real talks, people need that time.
 
-Check your speed before and after: record one minute and count the words. Adding pauses should bring your overall words per minute down even if you say each phrase at the same speed.
+Check your speed before and after with the [pace checker](/speaking-coach/tools/pace-checker/). Adding pauses should bring your overall words per minute down even if you say each phrase at the same speed.
 
 ## Pauses vs freezes
 

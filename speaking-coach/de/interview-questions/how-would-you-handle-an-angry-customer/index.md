@@ -72,7 +72,7 @@ Erwähne das kurz. Es zeigt, dass du deine Grenzen kennst:
 
 Das Schwierigste an dieser Frage sind nicht die Schritte. Schwierig ist, sie ruhig zu sagen, während dich jemand anschreit. Ein Übungspartner, der höflich bleibt, bereitet dich darauf nicht vor. In der Speaking-Coach-App gibt es eine Szene mit einem unhöflichen Kunden, und du kannst den Druck zwischen sanft, realistisch und hart einstellen. Auf der härtesten Stufe übst du, deine Stimme ruhig zu halten.
 
-Für die Antwort im Vorstellungsgespräch selbst hilft eine Handyaufnahme: Beim Anhören merkst du, ob du zu schnell wirst und wie viele Füllwörter du benutzt. Wie du über eigenen Stress sprichst, steht unter [Wie gehen Sie mit Stress um?](/speaking-coach/de/interview-questions/how-do-you-handle-stress-and-pressure/).
+Für die Antwort im Vorstellungsgespräch selbst hilft der kostenlose [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/): Er misst, ob du zu schnell wirst und wie viele Füllwörter du benutzt. Wie du über eigenen Stress sprichst, steht unter [Wie gehen Sie mit Stress um?](/speaking-coach/de/interview-questions/how-do-you-handle-stress-and-pressure/).
 
 ## Häufige Fragen
 

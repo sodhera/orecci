@@ -49,7 +49,7 @@ Diese Antworten sind ausgedachte Beispiele für den Aufbau. Ersetze die Details 
 1. Markier in der Anzeige die zwei Anforderungen, die zuerst oder am häufigsten genannt werden.
 2. Schreib zu jeder ein Beispiel in drei Zeilen: Situation, was du getan hast, Ergebnis.
 3. Formulier einen Satz zum Ausblick: „In den ersten Monaten würde ich …“
-4. Sprich alles dreimal laut und stopp mit dem Handy die Zeit.
+4. Sprich alles dreimal laut. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du, wie lange du brauchst.
 5. Wenn es über eine Minute dauert, kürze die Vorgeschichte der Beispiele, nicht das Ergebnis.
 
 Für die Belege helfen dir die Vorbereitungen zu [Ihren Stärken](/speaking-coach/de/interview-questions/what-are-your-strengths/). Wer das Ganze mit Nachfragen üben will: In der Speaking-Coach-App liest der KI-Interviewer auf Wunsch die Stellenanzeige und fragt etwa, was du in den ersten 100 Tagen anders machen würdest.

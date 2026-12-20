@@ -11,6 +11,7 @@ related:
   - /speaking-coach/it/interview-questions/why-should-we-hire-you/
   - /speaking-coach/it/interview-questions/what-are-your-strengths/
   - /speaking-coach/it/interview-questions/describe-yourself-in-three-words/
+  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Perché i tratti di carattere non bastano
 
@@ -74,7 +75,7 @@ Esempi della struttura con dettagli inventati.
 
 ## Come allenarti
 
-Scrivi la tua combinazione in una frase sola. Se ci riesci, la risposta funziona. Poi dilla ad alta voce, con la prova e l'utilità, e cronometrati: deve stare sotto il minuto. Registrati con il telefono e riascoltati per sentire se la combinazione arriva chiara. Questa domanda è vicina a [perché dovremmo assumere proprio lei](/speaking-coach/it/interview-questions/why-should-we-hire-you/): se le fanno entrambe, usa la stessa combinazione con un esempio diverso. Con l'app Speaking Coach puoi provarla con un selezionatore IA che legge il tuo CV e ti chiede perché quella combinazione dovrebbe importare a loro.
+Scrivi la tua combinazione in una frase sola. Se ci riesci, la risposta funziona. Poi dilla ad alta voce, con la prova e l'utilità, e cronometrati: deve stare sotto il minuto. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra trascrizione e durata. Questa domanda è vicina a [perché dovremmo assumere proprio lei](/speaking-coach/it/interview-questions/why-should-we-hire-you/): se le fanno entrambe, usa la stessa combinazione con un esempio diverso. Con l'app Speaking Coach puoi provarla con un selezionatore IA che legge il tuo CV e ti chiede perché quella combinazione dovrebbe importare a loro.
 
 ## Domande frequenti
 

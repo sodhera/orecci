@@ -12,6 +12,7 @@ related:
   - /speaking-coach/nl/small-talk/first-day-at-work/
   - /speaking-coach/nl/small-talk/party-where-you-know-no-one/
   - /speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/
+  - /speaking-coach/nl/tools/small-talk-drill/
 ---
 ## Dit is geen speech
 
@@ -104,7 +105,7 @@ Over je eigen naam jaag je het snelst heen, omdat je hem al duizend keer hebt ge
 
 ## Oefen het hardop
 
-Losjes voorstellen moet moeiteloos klinken, en juist daarom loont oefenen. Zeg jouw versie hardop voor twee of drie situaties waar je binnenkort in komt. Neem jezelf op met je telefoon en luister of het losjes klinkt of uit het hoofd geleerd. In Speaking Coach kun je oefenen met jezelf voorstellen en met iemand nieuw ontmoeten: een AI-gesprekspartner vraagt iets terug, zodat je ook oefent wat er na de eerste zin komt. Hoe je daarna doorpraat, lees je bij [een gesprek gaande houden](/speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/).
+Losjes voorstellen moet moeiteloos klinken, en juist daarom loont oefenen. Zeg jouw versie hardop voor twee of drie situaties waar je binnenkort in komt. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) geeft je openingszinnen om op te reageren. In Speaking Coach kun je oefenen met jezelf voorstellen en met iemand nieuw ontmoeten: een AI-gesprekspartner vraagt iets terug, zodat je ook oefent wat er na de eerste zin komt. Hoe je daarna doorpraat, lees je bij [een gesprek gaande houden](/speaking-coach/nl/small-talk/how-to-keep-a-conversation-going/).
 
 ## Veelgestelde vragen
 

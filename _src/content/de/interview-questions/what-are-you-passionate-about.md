@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/what-motivates-you/
   - /speaking-coach/de/interview-questions/what-makes-you-unique/
   - /speaking-coach/de/interview-questions/how-would-you-describe-yourself/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Was die Frage soll
 
@@ -68,7 +69,7 @@ Die Antworten sind ausgedachte Beispiele für den Aufbau.
 
 Bei dieser Frage zählt der Ton mehr als bei jeder anderen. Wer lebendig erzählt, darf auch etwas schneller werden. Wer monoton aufsagt, hat das Thema verfehlt, auch wenn die Worte stimmen. Überleg dir ein Detail, bei dem du selbst lächelst, und erzähl das.
 
-Die Gefahr ist das Abschweifen: Begeisterte Leute erzählen schnell drei Minuten. Sprich die Antwort einmal laut und stopp die Zeit. In der Speaking-Coach-App fragt dich ein KI-Interviewer auf Deutsch nach und sagt dir danach, wie schnell du gesprochen hast. Wenn die Frage eher nach deinem Antrieb im Job zielt, lies [Was motiviert Sie?](/speaking-coach/de/interview-questions/what-motivates-you/).
+Die Gefahr ist das Abschweifen: Begeisterte Leute erzählen schnell drei Minuten. Sprich die Antwort einmal laut und stopp die Zeit, oder prüf sie mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). In der Speaking-Coach-App fragt dich ein KI-Interviewer auf Deutsch nach und sagt dir danach, wie schnell du gesprochen hast. Wenn die Frage eher nach deinem Antrieb im Job zielt, lies [Was motiviert Sie?](/speaking-coach/de/interview-questions/what-motivates-you/).
 
 ## Häufige Fragen
 

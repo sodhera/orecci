@@ -90,7 +90,7 @@ Made-up examples to show the structure. Use your own habits and story.
 
 ## How to practise it
 
-The irony of this question is that it's asked when you're already under some pressure. Practise it out loud until the habits come out in the same order every time, and the proof story has a clear ending. If you tend to speed up when nervous, record a run on your phone and listen for it. Speaking Coach has a "Think under interview pressure" scene, and you can set the interviewer to Tough to practise staying steady.
+The irony of this question is that it's asked when you're already under some pressure. Practise it out loud until the habits come out in the same order every time, and the proof story has a clear ending. If you tend to speed up when nervous, check your pace with the [pace checker](/speaking-coach/tools/pace-checker/). Speaking Coach has a "Think under interview pressure" scene, and you can set the interviewer to Tough to practise staying steady.
 
 If the whole interview is designed to stress you, see [what is a stress interview](/speaking-coach/interviews/stress-interview/).
 

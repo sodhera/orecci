@@ -63,7 +63,7 @@ Påhittade exempel. Arbetsgivarna och detaljerna är uppdiktade.
 
 ## Säg det högt
 
-Fakta du har läst låter ofta stelt när du säger dem första gången. Öva tills det låter som att du berättar. Spela in dig med mobilen och lyssna. I Speaking Coach kan du lägga in dina anteckningar om arbetsgivaren, så att intervjuaren följer upp med detaljfrågor om det du säger.
+Fakta du har läst låter ofta stelt när du säger dem första gången. Öva tills det låter som att du berättar. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du lägga in dina anteckningar om arbetsgivaren, så att intervjuaren följer upp med detaljfrågor om det du säger.
 
 ## Vanliga frågor
 

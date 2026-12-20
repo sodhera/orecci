@@ -70,7 +70,7 @@ Puedes mencionarlas como parte de tu método:
 1. Recuerda tres comentarios sobre tu trabajo que te hicieron cambiar algo.
 2. Elige el que tenga el resultado más claro y no afecte a algo central del puesto.
 3. Escribe qué te dijeron, qué cambiaste y qué pasó después.
-4. Dilo en voz alta y escucha tu tono. Esta respuesta suena mejor tranquila que entusiasta; grábate con el móvil y escucha tu ritmo.
+4. Dilo en voz alta y escucha tu tono. Esta respuesta suena mejor tranquila que entusiasta; mira tu ritmo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
 5. Prepara la repregunta sobre una crítica con la que no estuviste de acuerdo.
 
 Una crítica bien llevada es casi siempre el final de [un error que corregiste](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-mistake/) o el principio de cómo mejoras [tu mayor debilidad](/speaking-coach/es/interview-questions/what-is-your-greatest-weakness/). Si quieres practicar recibir comentarios en voz alta, Speaking Coach te da después de cada sesión tips que citan algo que dijiste y una forma de decirlo mejor.

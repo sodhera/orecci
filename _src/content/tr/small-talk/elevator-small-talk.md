@@ -9,6 +9,8 @@ practice_heading: "30 saniyelik bir sohbeti dene"
 practice_prompt: "Başka bir departmandan, benden çok kıdemli bir direktörü oyna; asansöre benimle birlikte biniyorsun. Yaklaşık 30 saniyemiz var. Bırak sohbeti ben açayım."
 related:
   - /speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/
+  - /speaking-coach/tr/tools/small-talk-drill/
+  - /speaking-coach/tr/tools/conversation-drill/
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
 ---
 ## Otuz saniye kısa bir süre
@@ -104,7 +106,7 @@ Nadirdir, ama olur. Sakin ve güler yüzlü kal, alarm ya da çağrı düğmesin
 
 ## Açılışı ve çıkışı çalış
 
-Açılış cümlesi de “İyi çalışmalar” da birkaç kez sesli söyledikten sonra daha rahat çıkar. Tanımadığın biriyle tanışmayı da çalışmak istersen [yeni biriyle tanışırken kendini tanıtmak](/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/) rehberine bak. Speaking Coach'ta durumu anlatabilirsin, örneğin yöneticinin yöneticisiyle bir asansör yolculuğu; yapay zekâ partner o kişiyi oynar.
+Açılış cümlesi de “İyi çalışmalar” da birkaç kez sesli söyledikten sonra daha rahat çıkar. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sana sesli cevap vereceğin açılış cümleleri verir. Tanımadığın biriyle tanışmayı da çalışmak istersen [yeni biriyle tanışırken kendini tanıtmak](/speaking-coach/tr/small-talk/introduce-yourself-to-someone-new/) rehberine bak. Speaking Coach'ta durumu anlatabilirsin, örneğin yöneticinin yöneticisiyle bir asansör yolculuğu; yapay zekâ partner o kişiyi oynar.
 
 ## Sık sorulan sorular
 

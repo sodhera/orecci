@@ -72,7 +72,7 @@ Isso dá pouco mais de um minuto e meio falado.
 
 Separe três histórias STAR diferentes: uma de prazo, uma de pessoas e uma de problema técnico. Elas servem para várias perguntas, como pressão, conflito e conquista.
 
-Fale cada uma em voz alta e cronometre. Depois peça para alguém perguntar "o que exatamente você fez?" e "como você sabe que deu certo?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre a sua história, e no final mostra uma frase sua com uma sugestão de como dizer melhor. Para checar só o tempo e os vícios, grave no celular e ouça.
+Fale cada uma em voz alta e cronometre. Depois peça para alguém perguntar "o que exatamente você fez?" e "como você sabe que deu certo?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre a sua história, e no final mostra uma frase sua com uma sugestão de como dizer melhor. Para checar só o tempo e os vícios, grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

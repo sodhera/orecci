@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/small-talk/talking-to-strangers/
   - /speaking-coach/pt/small-talk/first-day-at-work/
   - /speaking-coach/pt/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/pt/tools/small-talk-drill/
 ---
 ## Trinta segundos passam rápido
 
@@ -106,7 +107,7 @@ Não use os 30 segundos para vender uma ideia ou levantar um problema. Isso colo
 
 ## Treine a frase e a saída
 
-Tanto a abertura quanto o "Bom dia pra você" ficam mais fáceis depois de ditos em voz alta algumas vezes. No Speaking Coach, você descreve a situação, como subir de elevador com o chefe do seu chefe, e um parceiro de IA faz o papel dessa pessoa.
+Tanto a abertura quanto o "Bom dia pra você" ficam mais fáceis depois de ditos em voz alta algumas vezes. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz frases de abertura para você responder falando. No Speaking Coach, você descreve a situação, como subir de elevador com o chefe do seu chefe, e um parceiro de IA faz o papel dessa pessoa.
 
 ## Perguntas frequentes
 

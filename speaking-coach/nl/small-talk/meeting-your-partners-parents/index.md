@@ -78,7 +78,7 @@ Bij het weggaan bedank je allebei: "Dank u wel voor de koffie en de appeltaart, 
 
 ## Oefenen
 
-Zenuwen zitten vooral in de eerste vijf minuten en in de stiltes. Zeg je begroeting en je twee reservevragen een paar keer hardop. Je partner kan alvast een van de ouders spelen, zodat je oefent met doorvragen op wat iemand vertelt. In Speaking Coach beschrijf je de situatie, bijvoorbeeld een stille vader van je partner, en de AI-gesprekspartner speelt die rol, in het Nederlands.
+Zenuwen zitten vooral in de eerste vijf minuten en in de stiltes. Zeg je begroeting en je twee reservevragen een paar keer hardop. De [gespreksoefening](/speaking-coach/nl/tools/conversation-drill/) helpt je doorvragen op wat iemand vertelt. In Speaking Coach beschrijf je de situatie, bijvoorbeeld een stille vader van je partner, en de AI-gesprekspartner speelt die rol, in het Nederlands.
 
 ## Veelgestelde vragen
 

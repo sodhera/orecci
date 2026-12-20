@@ -78,7 +78,7 @@ Noem de naam van de ander en één ding uit het gesprek. Dan voelt het niet als 
 
 ## Oefenen
 
-Je openingszin, je antwoord op "Wat doe jij?" en je afsluitzin zijn drie dingen die je vooraf hardop kunt oefenen. Neem ze op met je telefoon en luister of ze natuurlijk klinken, vooral je afsluitzin. In Speaking Coach oefen je een borrel waarin je de zaal rondgaat, met een gesprekspartner die echt reageert, ook in het Nederlands.
+Je openingszin, je antwoord op "Wat doe jij?" en je afsluitzin zijn drie dingen die je vooraf hardop kunt oefenen. De [gespreksoefening](/speaking-coach/nl/tools/conversation-drill/) heeft een situatie waarin je een gesprek op een netwerkborrel moet afronden. In Speaking Coach oefen je een borrel waarin je de zaal rondgaat, met een gesprekspartner die echt reageert, ook in het Nederlands.
 
 ## Veelgestelde vragen
 

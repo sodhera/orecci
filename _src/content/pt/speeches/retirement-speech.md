@@ -10,6 +10,8 @@ practice_prompt: "Vou ler o discurso da minha festa de aposentadoria. Faz o pape
 related:
   - /speaking-coach/pt/speeches/farewell-speech/
   - /speaking-coach/pt/speeches/eulogy/
+  - /speaking-coach/pt/tools/speech-length-calculator/
+  - /speaking-coach/pt/tools/free-speech-review/
 ---
 ## O que os colegas querem ouvir
 
@@ -80,7 +82,7 @@ Se a aposentadoria não foi escolha sua, você não precisa fingir alegria. Uma 
 
 ## Ensaie antes
 
-Leia em voz alta, em pé, cronometrando. Na primeira vez provavelmente vai passar do tempo; corte agradecimentos individuais antes de cortar a história. Se quiser saber seu ritmo e quantas vezes aparecem "então" e "né", grave no celular e ouça. Para quem está saindo de um emprego sem se aposentar, veja o guia de [discurso de despedida do trabalho](/speaking-coach/pt/speeches/farewell-speech/).
+Leia em voz alta, em pé, cronometrando. Na primeira vez provavelmente vai passar do tempo; corte agradecimentos individuais antes de cortar a história. Se quiser saber seu ritmo e quantas vezes aparecem "então" e "né", use a [avaliação de fala grátis](/speaking-coach/pt/tools/free-speech-review/). Para quem está saindo de um emprego sem se aposentar, veja o guia de [discurso de despedida do trabalho](/speaking-coach/pt/speeches/farewell-speech/).
 
 ## Perguntas frequentes
 

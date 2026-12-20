@@ -93,7 +93,7 @@ Pickup can be tiring if small talk drains you. You don't have to chat every day.
 
 ## Practise the first line
 
-Saying "Which class is yours in? I'm Jen, Maya's mum" out loud a few times before the first week makes it much easier at the gate. Speaking Coach's Meet someone new scene lets you practise with an AI partner who answers and asks you something back.
+Saying "Which class is yours in? I'm Jen, Maya's mum" out loud a few times before the first week makes it much easier at the gate. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. Speaking Coach's Meet someone new scene lets you practise with an AI partner who answers and asks you something back.
 
 ## Questions people ask
 

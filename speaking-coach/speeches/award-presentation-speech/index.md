@@ -83,7 +83,7 @@ The name is the moment everything has been building to. Get it right:
 
 - **Look at the audience** during the build-up and at the winner when you say the name.
 - **Have the award and name ready.** If there's an envelope, open it before you start talking, unless it's part of the moment.
-- **Rehearse once out loud with a timer.** A minute feels long when you write it and short when you say it.
+- **Rehearse once out loud with a timer.** A minute feels long when you write it and short when you say it. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) helps you check your draft.
 
 If you want to rehearse with an audience that listens, Speaking Coach can play the room and show how your pace and pauses came across.
 

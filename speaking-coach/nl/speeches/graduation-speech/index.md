@@ -76,8 +76,8 @@ Als je niet in de klas zat, heb je die gedeelde herinneringen niet. Gebruik dan:
 ## Oefenen voor een volle aula
 
 1. Schrijf je speech uit en lees hem hardop. Merk je dat je struikelt, herschrijf dan in spreektaal.
-2. Meet de tijd met de stopwatch op je telefoon.
-3. Neem jezelf op en luister terug naar je tempo. Voor een grote zaal mag het langzamer dan normaal, en na elke grap wacht je tot het lachen klaar is.
+2. Meet de tijd. De [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) rekent je woorden om naar minuten.
+3. Neem jezelf op en check je tempo met de [tempochecker](/speaking-coach/nl/tools/pace-checker/). Voor een grote zaal mag het langzamer dan normaal, en na elke grap wacht je tot het lachen klaar is.
 4. Oefen één keer op het podium zelf, of in een lege ruimte, met een microfoon als die er is.
 5. Laat je speech lezen door een docent of iemand uit een andere klas. Snapt die de herinneringen? Dan snapt de zaal ze ook.
 

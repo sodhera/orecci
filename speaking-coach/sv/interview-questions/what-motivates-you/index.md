@@ -63,7 +63,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-Ett svar om motivation ska låta som att du menar det. Om du säger det monotont eller för fort tappar det kraft. Spela in dig med mobilen och lyssna efter energin i rösten. I Speaking Coach kan intervjuaren följa upp med ”När var du senast omotiverad?”, en fråga som ofta kommer efter.
+Ett svar om motivation ska låta som att du menar det. Om du säger det monotont eller för fort tappar det kraft. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter energin i rösten. I Speaking Coach kan intervjuaren följa upp med ”När var du senast omotiverad?”, en fråga som ofta kommer efter.
 
 ## Vanliga frågor
 

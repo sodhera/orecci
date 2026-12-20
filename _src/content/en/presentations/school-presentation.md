@@ -41,7 +41,7 @@ If your teacher allows a cue card, write only the keywords, in big letters, in o
 | Point 3 | 1 minute | Third idea plus example | Pressure and eruptions |
 | Ending | 20 seconds | Sum up in one sentence, then thank them | "So a volcano is really a pressure valve for the Earth. Thank you." |
 
-At an easy speaking pace, a 5-minute talk is roughly 600–700 words. Divide your word count by about 130 to get your rough length in minutes.
+At an easy speaking pace, a 5-minute talk is roughly 600–700 words. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) turns your word count into minutes.
 
 ## Use slides as prompts, not a script
 

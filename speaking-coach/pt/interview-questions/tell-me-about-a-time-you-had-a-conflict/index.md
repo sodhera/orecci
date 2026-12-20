@@ -68,7 +68,7 @@ Exemplos com detalhes inventados.
 
 O teste de uma boa resposta de conflito: se o colega da história estivesse ouvindo, ele concordaria com a sua versão? Se não, reescreva com mais justiça para o lado dele.
 
-Fale a história em voz alta e cronometre: entre um minuto e meio e dois. Preste atenção no tom ao descrever o colega. Um suspiro ou uma risadinha mudam tudo. No Speaking Coach, você pode treinar com um entrevistador de IA que pergunta "e como ficou a relação depois?", e no fim vê seu ritmo e seus vícios de linguagem. Para uma checagem rápida sozinho, grave no celular e ouça.
+Fale a história em voz alta e cronometre: entre um minuto e meio e dois. Preste atenção no tom ao descrever o colega. Um suspiro ou uma risadinha mudam tudo. No Speaking Coach, você pode treinar com um entrevistador de IA que pergunta "e como ficou a relação depois?", e no fim vê seu ritmo e seus vícios de linguagem. Para uma checagem rápida sozinho, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
 
 ## Perguntas frequentes
 

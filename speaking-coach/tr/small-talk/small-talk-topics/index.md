@@ -85,7 +85,7 @@ Yeni bir iş yerindeysen ilk günlerde hangi konuların uygun olduğunu [yeni i�
 
 ## Sadece konuyu değil, geçişi çalış
 
-İyi konuları bilmek kolay. Zor olan, gerçek zamanlı olarak birinden diğerine geçmek. Havadan planlara geçişi birkaç kez sesli söyle ki doğal çıksın. Speaking Coach'taki kahve makinesi başında sohbet sahnesinde de bunu, bir iş arkadaşı gibi cevap veren bir yapay zekâ partnerle deneyebilirsin.
+İyi konuları bilmek kolay. Zor olan, gerçek zamanlı olarak birinden diğerine geçmek. Havadan planlara geçişi birkaç kez sesli söyle ki doğal çıksın. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sesli cevap vereceğin açılışlar sunar. Speaking Coach'taki kahve makinesi başında sohbet sahnesinde de bunu, bir iş arkadaşı gibi cevap veren bir yapay zekâ partnerle deneyebilirsin.
 
 ## Sık sorulan sorular
 

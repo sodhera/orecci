@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/speeches/retirement-speech/
   - /speaking-coach/fr/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/fr/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/fr/tools/speech-length-calculator/
 ---
 ## Un pot de départ n'est pas une retraite
 
@@ -27,7 +28,7 @@ Quand on part à la retraite, on fait le bilan d'une carrière. Quand on quitte 
 | Rester en contact | Comment vous joindre, une invitation | 15 secondes |
 | Le verre levé | Un vœu pour l'équipe | 10 secondes |
 
-Total : environ 2 minutes 30, soit 300 à 350 mots. Vous pouvez vérifier en lisant votre texte à voix haute avec le chronomètre de votre téléphone.
+Total : environ 2 minutes 30, soit 300 à 350 mots. Vous pouvez vérifier avec le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/).
 
 ## Remercier de façon précise
 

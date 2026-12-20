@@ -75,7 +75,7 @@ Konkret, jak artykuł, termin czy miasto, sprawia, że to nie jest pusta formuł
 
 ## Ćwicz na głos
 
-Kończenie rozmowy to krótka chwila, ale wielu osobom sprawia najwięcej stresu. Pomaga przygotowanie dwóch, trzech zdań na sytuacje, w których bywasz najczęściej, i powiedzenie ich kilka razy na głos. Możesz to zrobić sam albo ze znajomym. W aplikacji Speaking Coach opiszesz sytuację po polsku, na przykład sąsiada, który nie przestaje mówić, a partner AI zagra tę osobę i sprawdzisz, czy wyjście brzmi naturalnie.
+Kończenie rozmowy to krótka chwila, ale wielu osobom sprawia najwięcej stresu. Pomaga przygotowanie dwóch, trzech zdań na sytuacje, w których bywasz najczęściej, i powiedzenie ich kilka razy na głos. Możesz to zrobić w [ćwiczeniu rozmowy](/speaking-coach/pl/tools/conversation-drill/). W aplikacji Speaking Coach opiszesz sytuację po polsku, na przykład sąsiada, który nie przestaje mówić, a partner AI zagra tę osobę i sprawdzisz, czy wyjście brzmi naturalnie.
 
 Jeśli zależy ci raczej na tym, żeby rozmowa nie gasła za wcześnie, zajrzyj do poradnika [jak podtrzymać rozmowę](/speaking-coach/pl/small-talk/how-to-keep-a-conversation-going/).
 

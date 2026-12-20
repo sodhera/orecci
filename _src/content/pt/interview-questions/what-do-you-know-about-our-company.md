@@ -11,6 +11,7 @@ related:
   - /speaking-coach/pt/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/pt/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/pt/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Por que essa pergunta derruba tanta gente
 

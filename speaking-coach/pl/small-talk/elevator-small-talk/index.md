@@ -99,7 +99,7 @@ Zdarza się to rzadko, ale się zdarza. Zachowaj spokój i życzliwość, naciś
 
 ## Przećwicz pierwsze zdanie i wyjście
 
-Zarówno zagajenie, jak i „Miłego dnia” przychodzą łatwiej, kiedy powiesz je na głos kilka razy. W aplikacji Speaking Coach możesz opisać sytuację, na przykład jazdę windą z szefem twojego szefa, a partner AI zagra tę osobę, po polsku.
+Zarówno zagajenie, jak i „Miłego dnia” przychodzą łatwiej, kiedy powiesz je na głos kilka razy. W [ćwiczeniu small talku](/speaking-coach/pl/tools/small-talk-drill/) odpowiadasz na głos na losowe zagajenia. W aplikacji Speaking Coach możesz opisać sytuację, na przykład jazdę windą z szefem twojego szefa, a partner AI zagra tę osobę, po polsku.
 
 ## Najczęstsze pytania
 

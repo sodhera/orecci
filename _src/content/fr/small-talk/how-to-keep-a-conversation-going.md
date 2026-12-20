@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/fr/small-talk/small-talk-topics/
   - /speaking-coach/fr/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/fr/tools/conversation-drill/
 ---
 ## La méthode des fils
 
@@ -91,7 +92,7 @@ Revenir en arrière est l'une des meilleures relances : elle montre que vous éc
 
 ## S'entraîner
 
-Comme tout réflexe, la relance s'apprend en la faisant. Entraînez-vous à voix haute avec un ami, ou enregistrez-vous sur votre téléphone pour réécouter vos silences et vos mots de remplissage. Dans l'app Speaking Coach, un partenaire IA vous dit bonjour et vous devez faire durer l'échange ; il répond à ce que vous dites vraiment, et vous voyez ensuite une chose à changer.
+Comme tout réflexe, la relance s'apprend en la faisant. L'[exercice de conversation](/speaking-coach/fr/tools/conversation-drill/) vous fait répondre à voix haute et vous montre vos silences et vos mots de remplissage. Dans l'app Speaking Coach, un partenaire IA vous dit bonjour et vous devez faire durer l'échange ; il répond à ce que vous dites vraiment, et vous voyez ensuite une chose à changer.
 
 ## Les questions qu'on se pose
 

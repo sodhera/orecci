@@ -74,7 +74,7 @@ These are examples with made-up details. Pick something true from your own exper
 
 ## Practice it out loud
 
-Regrets can make your voice drop and your pace slow, which can make the answer sound heavier than you mean it. Practice so the regret is quick and calm, and the "what I do now" part sounds energetic. Record it on your phone and listen back to hear your pace across the answer. Speaking Coach can then ask the follow-up "What do you do differently now?" based on what you said.
+Regrets can make your voice drop and your pace slow, which can make the answer sound heavier than you mean it. Practice so the regret is quick and calm, and the "what I do now" part sounds energetic. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace across the answer. Speaking Coach can then ask the follow-up "What do you do differently now?" based on what you said.
 
 ## Questions people ask
 

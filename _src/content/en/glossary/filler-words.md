@@ -8,6 +8,7 @@ published: 2026-10-22
 practice_heading: "Find out which fillers you use most"
 practice_prompt: "Listen to me explain my job for a minute and tell me which filler words I used."
 related:
+  - /speaking-coach/tools/filler-word-counter/
   - /speaking-coach/guides/stop-saying-um/
   - /speaking-coach/guides/how-to-stop-saying-like/
   - /speaking-coach/glossary/pause/
@@ -83,7 +84,7 @@ A few fillers in casual talk sound natural. They hurt when one appears in most s
 
 ## How to cut them
 
-1. Talk for one minute about your day, record it on your phone, then listen back and tally each filler by hand.
+1. Talk for one minute about your day and run it through the [filler word counter](/speaking-coach/tools/filler-word-counter/), or record and tally by hand.
 2. Pick your most frequent filler and ignore the rest for now.
 3. Plan your first sentence, since fillers bunch up at the start of answers.
 4. When you feel the filler coming, close your mouth and pause instead.

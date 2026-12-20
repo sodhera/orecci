@@ -62,7 +62,7 @@ Exemples inventés pour illustrer la méthode.
 1. Repérez deux évolutions possibles à partir du poste.
 2. Écrivez votre réponse en trois phrases : maîtriser, élargir, ici.
 3. Dites-la à voix haute en moins d'une minute. Sur cette question, une réponse longue paraît calculée.
-4. Enregistrez-la sur votre téléphone et réécoutez-la pour vérifier qu'elle sonne naturelle, sans « euh » toutes les deux secondes.
+4. Testez-la dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) pour vérifier qu'elle sonne naturelle, sans « euh » toutes les deux secondes.
 
 ## Les questions qu'on se pose
 

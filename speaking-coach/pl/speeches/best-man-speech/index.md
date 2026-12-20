@@ -27,7 +27,7 @@ Goście chcą się trochę pośmiać, usłyszeć coś prawdziwego o panu młodym
 | 4. Do pary | Szczere życzenie, powiedziane wprost do obojga | 30 s |
 | 5. Toast | Wszyscy wstają, kieliszki w górę, jedno zdanie | 10 s |
 
-Po polsku mówi się wolniej, niż podają angielskie poradniki, bo nasze słowa są dłuższe. Trzy minuty to mniej więcej 350–420 słów. Przeczytaj tekst na głos ze stoperem w telefonie i zostaw zapas na śmiech i okrzyki „Gorzko!”.
+Po polsku mówi się wolniej, niż podają angielskie poradniki, bo nasze słowa są dłuższe. Trzy minuty to mniej więcej 350–420 słów. Sprawdź swój tekst w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/) i zostaw zapas na śmiech i okrzyki „Gorzko!”.
 
 ## Przykładowe zdania do każdej części
 
@@ -77,7 +77,7 @@ Prosta zasada: czy powiedziałbyś to zdanie, gdyby dziadkowie panny młodej sie
 4. **Czekaj po puencie.** Pozwól, żeby śmiech wybrzmiał. Kto mówi dalej, ginie w hałasie.
 5. **Jeśli sala krzyczy „Gorzko!”, poczekaj.** Para się całuje, ty liczysz do trzech i wracasz do zdania, które przerwano.
 6. **Nie pij przed przemową więcej niż jeden kieliszek.** Jeden uspokaja, trzy wydłużają tekst o połowę.
-7. **Uważaj na wypełniacze.** Pod stresem mnożą się „yyy”, „no” i „generalnie”. Nagraj jedno podejście telefonem i przy odsłuchu policz, ile ich jest.
+7. **Uważaj na wypełniacze.** Pod stresem mnożą się „yyy”, „no” i „generalnie”. Nagraj jedno podejście i sprawdź je w [darmowej analizie wystąpienia](/speaking-coach/pl/tools/free-speech-review/).
 
 Jeśli chcesz przećwiczyć przy kimś, kto naprawdę słucha, w aplikacji Speaking Coach wygłosisz przemowę po polsku przed publicznością AI i dostaniesz tempo, wypełniacze oraz wskazówki, które cytują twoje własne zdania.
 

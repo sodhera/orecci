@@ -10,6 +10,7 @@ practice_prompt: "Fai la parte di una persona in coda dietro di me alle Poste. I
 related:
   - /speaking-coach/it/small-talk/how-to-start-a-conversation/
   - /speaking-coach/it/small-talk/how-to-end-a-conversation/
+  - /speaking-coach/it/tools/small-talk-drill/
   - /speaking-coach/it/small-talk/small-talk-topics/
 ---
 ## Perché ci sembra strano
@@ -92,7 +93,7 @@ Altre frasi per chiudere con garbo, anche quando non c'è una scusa pronta, le t
 4. **Venerdì:** fai un commento condiviso in una coda o in sala d'attesa.
 5. **Weekend:** prova un commento su una scelta, al parco o al mercato, e fai una seconda domanda se l'altro risponde.
 
-Se ti sembra troppo, allenati prima a voce. Pensa a tre frasi che uno sconosciuto potrebbe dirti e rispondi ad alta voce. In Speaking Coach, che funziona in italiano, c'è anche una scena in cui uno sconosciuto IA ti saluta e reagisce a quello che dici: puoi scegliere tra un livello gentile, realistico o duro.
+Se ti sembra troppo, allenati prima a voce. L'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/) ti mette davanti frasi che uno sconosciuto potrebbe dirti e ti fa rispondere ad alta voce. In Speaking Coach, che funziona in italiano, c'è anche una scena in cui uno sconosciuto IA ti saluta e reagisce a quello che dici: puoi scegliere tra un livello gentile, realistico o duro.
 
 ## Domande frequenti
 

@@ -67,7 +67,7 @@ Esempi da adattare, con cifre inventate.
 
 ## Come allenarti
 
-Questa è la risposta più breve del colloquio ed è quella che fa più paura. Il modo migliore per prepararla è dirla ad alta voce, tante volte, finché il numero esce senza pause. Registrati con il telefono e riascoltati: se ci sono più di due frasi prima della cifra, stai girando intorno. Nell'app Speaking Coach puoi descrivere la situazione, per esempio una trattativa finale con HR, e il partner IA fa la parte di chi prova a scendere. Lo stesso scenario esiste anche per chiedere un aumento.
+Questa è la risposta più breve del colloquio ed è quella che fa più paura. Il modo migliore per prepararla è dirla ad alta voce, tante volte, finché il numero esce senza pause. Registrati con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) e guarda la trascrizione: se ci sono più di due frasi prima della cifra, stai girando intorno. Nell'app Speaking Coach puoi descrivere la situazione, per esempio una trattativa finale con HR, e il partner IA fa la parte di chi prova a scendere. Lo stesso scenario esiste anche per chiedere un aumento.
 
 Alla fine del colloquio, puoi chiedere tu dei benefit: vedi le [domande da fare al selezionatore](/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/).
 

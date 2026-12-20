@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/fr/small-talk/how-to-end-a-conversation/
   - /speaking-coach/fr/small-talk/talking-to-strangers/
+  - /speaking-coach/fr/tools/small-talk-drill/
 ---
 ## Avant d'arriver
 
@@ -90,7 +91,7 @@ Après une demi-heure, vous ne serez plus « la personne qui ne connaît personn
 - **Fixez-vous une heure de départ** : « Je reste jusqu'à 23 h, et si ça ne prend pas, je rentre. » Savoir que vous pouvez partir enlève de la pression.
 - **Ne restez pas sur votre téléphone** : c'est le signal le plus clair qu'on ne veut pas vous parler.
 
-Pour vous préparer, dites vos phrases d'approche à voix haute, ou demandez à un ami de jouer un invité. Dans l'app Speaking Coach, un partenaire IA peut jouer un invité seul près du buffet ; il rebondit sur ce que vous dites, puis vous voyez une chose à changer.
+Pour vous préparer, l'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance des phrases d'invités auxquelles répondre à voix haute. Dans l'app Speaking Coach, un partenaire IA peut jouer un invité seul près du buffet ; il rebondit sur ce que vous dites, puis vous voyez une chose à changer.
 
 ## Les questions qu'on se pose
 

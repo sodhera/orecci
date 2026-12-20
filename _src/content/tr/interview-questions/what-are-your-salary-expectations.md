@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/tr/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/tr/interview-questions/why-should-we-hire-you/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Bu soru ne zaman ve neden gelir
 
@@ -68,7 +69,7 @@ Aralığının orta noktasını yaz; form izin veriyorsa yanına “net, yan hak
 
 ## Sesli çalışmanın önemi
 
-Bu cevabın içeriği kısa, ama söyleyişi zordur. Pek çok kişi rakama gelince sesini alçaltır, hızlanır ya da gülümseyip özür diler gibi konuşur. Rakamı aynanın karşısında ya da kayıtta, sesin düşmeden söyleyebilene kadar tekrar et. Kaydı dinlerken rakamın etrafında hızlanıp hızlanmadığına bak.
+Bu cevabın içeriği kısa, ama söyleyişi zordur. Pek çok kişi rakama gelince sesini alçaltır, hızlanır ya da gülümseyip özür diler gibi konuşur. Rakamı aynanın karşısında ya da kayıtta, sesin düşmeden söyleyebilene kadar tekrar et. [Konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kaydedip rakamın etrafında hızlanıp hızlanmadığına bak.
 
 Speaking Coach'ta zam isteme gibi pazarlık konuşmalarını da çalışabilirsin; yapay zekâ partner karşı tarafı oynar ve verdiğin rakama itiraz edebilir.
 

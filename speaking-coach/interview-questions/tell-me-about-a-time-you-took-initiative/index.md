@@ -95,7 +95,7 @@ That story can still work if you show what you learned about checking first. Foc
 
 ### How long should the answer be?
 
-About a minute. Spend most of it on what you noticed and what you did, then land the result in one clear sentence. Practise it out loud and time yourself with your phone's stopwatch.
+About a minute. Spend most of it on what you noticed and what you did, then land the result in one clear sentence. Practise it out loud and time yourself with the [interview answer review](/speaking-coach/tools/interview-answer-review/).
 
 ### Do I need a result with a number?
 

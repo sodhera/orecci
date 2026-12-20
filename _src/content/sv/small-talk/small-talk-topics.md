@@ -12,6 +12,7 @@ related:
   - /speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/sv/small-talk/talking-to-strangers/
   - /speaking-coach/sv/small-talk/first-day-at-work/
+  - /speaking-coach/sv/tools/small-talk-drill/
 ---
 ## Ämnen som fungerar nästan överallt
 
@@ -94,7 +95,7 @@ Vad som är säkert varierar. I Sverige är ”Vad jobbar du med?” en helt nor
 
 ## Öva vändningen, inte bara ämnet
 
-Att kunna bra ämnen är lätt. Att gå från ett till nästa i stunden är det svåra. Öva vändningen från vädret till planer högt några gånger, så att den kommer naturligt. I Speaking Coach kan du testa scenen där du småpratar vid kaffemaskinen, med en AI-partner som svarar som en kollega skulle.
+Att kunna bra ämnen är lätt. Att gå från ett till nästa i stunden är det svåra. Öva vändningen från vädret till planer högt några gånger, så att den kommer naturligt. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) får du öppningar att svara högt på. I Speaking Coach kan du testa scenen där du småpratar vid kaffemaskinen, med en AI-partner som svarar som en kollega skulle.
 
 ## Vanliga frågor
 

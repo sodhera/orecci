@@ -72,7 +72,7 @@ Ha två berättelser redo, så att du har en till om de ber om det.
 
 ## Öva berättelsen högt
 
-En STAR-berättelse är lätt att skriva men svår att berätta utan att tappa tråden. Säg den högt och ta tid: hamnar du över två minuter, korta situationen. Med Speaking Coach kan du öva med en AI-intervjuare som ställer just de följdfrågorna och sedan visar vad som gick bra och vad du kan ändra.
+En STAR-berättelse är lätt att skriva men svår att berätta utan att tappa tråden. Säg den högt och ta tid: hamnar du över två minuter, korta situationen. Använd verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). Med Speaking Coach kan du öva med en AI-intervjuare som ställer just de följdfrågorna och sedan visar vad som gick bra och vad du kan ändra.
 
 ## Vanliga frågor
 

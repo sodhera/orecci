@@ -69,7 +69,7 @@ Son ejemplos inventados, para que veas el tono y la duración. Cuenta tu propia 
 2. **Redacta la frase del motivo.** Léela en voz alta: si dura más de diez segundos, recórtala.
 3. **Busca una cosa que mantuviste:** un curso, un encargo, un voluntariado, un libro técnico. Si no hay nada, no lo inventes; pasa al paso 4.
 4. **Escribe la frase de cierre** que conecta con el puesto concreto.
-5. **Dilo cronometrado.** Debe quedarse por debajo de 40 segundos. Grábate con el móvil y, al escucharte, revisa el ritmo y las muletillas.
+5. **Dilo cronometrado.** Debe quedarse por debajo de 40 segundos. La [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) te da el tiempo, el ritmo y las muletillas.
 6. **Prepara la repregunta** más probable, por ejemplo: «¿Y por qué no buscaste trabajo antes?». Una frase tranquila basta: «Preferí cerrar bien esa etapa antes de comprometerme con una empresa».
 
 La voz es lo que más delata los nervios aquí. Si practicas con Speaking Coach, el entrevistador de IA repregunta sobre lo que acabas de decir, que es justo lo que ocurre con esta pregunta.

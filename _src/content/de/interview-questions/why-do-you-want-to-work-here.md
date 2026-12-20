@@ -11,6 +11,7 @@ related:
   - /speaking-coach/de/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/de/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/de/interview-questions/do-you-have-any-questions-for-us/
+  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Worum es bei der Frage geht
 
@@ -73,7 +74,7 @@ Sicherheit als Grund zu nennen ist im öffentlichen Dienst kein Fehler, solange 
 1. Schreib drei Fakten auf, die nur für dieses Unternehmen gelten.
 2. Streich den, zu dem dir keine Verbindung einfällt.
 3. Formulier für die zwei übrigen je einen Satz „Das zählt für mich, weil …“.
-4. Sprich die Antwort laut und miss die Zeit. Ziel: 45 bis 75 Sekunden. Wenn du dich dabei mit dem Handy aufnimmst, hörst du auch deine Füllwörter.
+4. Sprich die Antwort laut und miss die Zeit. Ziel: 45 bis 75 Sekunden. Der [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) zeigt dir Dauer und Füllwörter.
 
 ## Häufige Fragen
 

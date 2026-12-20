@@ -74,7 +74,7 @@ If your idea failed, you can still use it, but frame it as a test that taught yo
 
 ## Practice it out loud
 
-Creative stories tend to ramble because the backstory feels important. Say yours out loud and time it: if the problem takes longer than 20 seconds, cut it. Then have someone ask "How did you know it worked?" and "Whose idea was it?" Those are the two follow-ups that catch most people out. You can record yourself to check your length and filler words, or rehearse with Speaking Coach, where an AI interviewer asks follow-ups based on what you actually said.
+Creative stories tend to ramble because the backstory feels important. Say yours out loud and time it: if the problem takes longer than 20 seconds, cut it. Then have someone ask "How did you know it worked?" and "Whose idea was it?" Those are the two follow-ups that catch most people out. You can rehearse with the [interview answer review](/speaking-coach/tools/interview-answer-review/) to check your length and filler words, or with Speaking Coach, where an AI interviewer asks follow-ups based on what you actually said.
 
 ## Questions people ask
 

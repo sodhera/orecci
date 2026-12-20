@@ -72,7 +72,7 @@ To przykłady pokazujące schemat. Firmy i fakty są zmyślone.
 
 1. Zrób 30-minutowy przegląd i zapisz trzy fakty i jedno pytanie.
 2. Ułóż z nich odpowiedź według schematu i powiedz ją na głos.
-3. Nagraj się telefonem i posłuchaj, czy brzmisz jak ktoś, kto opowiada, czy jak ktoś, kto czyta.
+3. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy brzmisz jak ktoś, kto opowiada, czy jak ktoś, kto czyta.
 4. Pytanie z punktu 4 zapisz też na końcówkę rozmowy. Inne pomysły znajdziesz w poradniku o [pytaniach do rekrutera](/speaking-coach/pl/interview-questions/do-you-have-any-questions-for-us/).
 
 W Speaking Coach możesz dodać ogłoszenie i swoje notatki o firmie. Rekruter AI je przeczyta i zapyta, co wiesz o firmie, a potem dopyta o szczegóły.

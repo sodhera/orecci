@@ -78,7 +78,7 @@ Ejemplos inventados para mostrar el método. Usa tus propias situaciones.
 1. **Piensa en tu última semana con demasiadas cosas.** Escribe qué hiciste primero, qué dejaste y por qué.
 2. **Saca de ahí tu criterio.** Lo que hiciste es tu método, aunque nunca le hayas puesto nombre.
 3. **Prepara la frase para el choque de urgencias** con el guion de arriba.
-4. **Dilo en voz alta en menos de un minuto.** Cronométrate con el móvil y, si te grabas, cuenta tus muletillas al escucharte.
+4. **Dilo en voz alta en menos de un minuto.** La [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) te da el tiempo y cuenta tus muletillas.
 5. **Practica con interrupción.** Esta pregunta casi siempre trae repregunta. Con Speaking Coach, el entrevistador de IA te repregunta sobre lo que acabas de decir, como haría uno real.
 
 Si te piden después cómo [manejas la presión](/speaking-coach/es/interview-questions/how-do-you-handle-stress-and-pressure/), puedes apoyarte en el mismo ejemplo: priorizar bien es una de las formas de bajarla.

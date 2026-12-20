@@ -10,6 +10,7 @@ practice_prompt: "Ik vertrek bij mijn werkgever en houd vrijdag een kort praatje
 related:
   - /speaking-coach/nl/speeches/retirement-speech/
   - /speaking-coach/nl/speeches/wedding-toast/
+  - /speaking-coach/nl/tools/speech-length-calculator/
   - /speaking-coach/nl/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/nl/small-talk/how-to-end-a-conversation/
 ---
@@ -31,7 +32,7 @@ Een vertrek naar een andere baan is iets anders dan een pensioen. Je collega's w
 | 4. Bedanken | Per groep, plus één of twee namen | 30–45 seconden |
 | 5. Toost | Op het team | 10 seconden |
 
-Samen twee tot drie minuten, zo'n 250 tot 400 woorden. Lees je tekst hardop voor en meet de tijd, dan weet je hoe lang hij duurt.
+Samen twee tot drie minuten, zo'n 250 tot 400 woorden. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je hoe lang je tekst ongeveer duurt.
 
 ## Stap voor stap, met voorbeeldzinnen
 

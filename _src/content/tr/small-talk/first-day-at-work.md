@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/speeches/self-introduction-speech/
   - /speaking-coach/tr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/tr/small-talk/small-talk-topics/
+  - /speaking-coach/tr/tools/small-talk-drill/
 ---
 ## 10 saniyelik tanıtımın
 
@@ -111,7 +112,7 @@ Unutursan erkenden sor: “Kusura bakmayın, adınızı bir daha söyler misiniz
 
 ## Tanıtımını pazartesiden önce dene
 
-İlk günden önce 10 saniyelik tanıtımını birkaç kez sesli söyle. Heyecanlıyken kendi unvanında bile dilin dolaşabilir. Açılış cümlelerini de telefonuna kaydedip dinle; tutuk çıkan yeri hemen duyarsın. Speaking Coach'taki kendini tanıtma sahnesinde de tanıtımını, söylediğine göre ek soru soran bir yapay zekâ partnerle çalışabilirsin.
+İlk günden önce 10 saniyelik tanıtımını birkaç kez sesli söyle. Heyecanlıyken kendi unvanında bile dilin dolaşabilir. Açılış cümlelerini sesli denemek için [gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) iyi bir başlangıç. Speaking Coach'taki kendini tanıtma sahnesinde de tanıtımını, söylediğine göre ek soru soran bir yapay zekâ partnerle çalışabilirsin.
 
 ## Sık sorulan sorular
 

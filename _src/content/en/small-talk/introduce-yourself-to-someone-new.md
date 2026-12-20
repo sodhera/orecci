@@ -12,6 +12,7 @@ related:
   - /speaking-coach/small-talk/what-do-you-do/
   - /speaking-coach/small-talk/forgot-someones-name/
   - /speaking-coach/speeches/self-introduction-speech/
+  - /speaking-coach/tools/small-talk-drill/
 ---
 ## This is not a speech
 
@@ -98,7 +99,7 @@ Your own name is the part people most often rush, because you've said it a thous
 
 ## Practice saying it out loud
 
-A casual introduction should feel effortless, which is why it's worth rehearsing. Say your version for two or three settings you'll be in soon, out loud. Record each version on your phone and listen back. In Speaking Coach, the Introduce yourself and Meet someone new scenes put you with an AI partner who asks you something back, so you can practise what comes after the first line.
+A casual introduction should feel effortless, which is why it's worth rehearsing. Say your version for two or three settings you'll be in soon, out loud. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to respond to. In Speaking Coach, the Introduce yourself and Meet someone new scenes put you with an AI partner who asks you something back, so you can practise what comes after the first line.
 
 ## Questions people ask
 

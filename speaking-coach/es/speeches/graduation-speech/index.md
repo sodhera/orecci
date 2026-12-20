@@ -15,7 +15,7 @@ Cada país lo llama de una forma. En España hablan en el acto de graduación de
 | Invitado o exalumno | 8–12 minutos | Una lección de vida, contada con historias |
 | Profesor o director | 5–8 minutos | Orgullo por la promoción y un consejo |
 
-Si no te dicen cuánto tiempo tienes, pregunta. Y si te dicen «lo que quieras», quédate en cinco minutos: unas 650 a 700 palabras a ritmo normal.
+Si no te dicen cuánto tiempo tienes, pregunta. Y si te dicen «lo que quieras», quédate en cinco minutos: unas 650 a 700 palabras a ritmo normal, según la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
 
 ## Elige un solo tema
 
@@ -84,7 +84,7 @@ Te han invitado porque tu vida dice algo a esa promoción. Cuéntala con dos o t
 1. Léelo en voz alta con cronómetro y recorta hasta que quepa.
 2. Marca en el papel las pausas: después del primer recuerdo, antes de los agradecimientos y antes de la última frase.
 3. Ensaya en el sitio si puedes, con micrófono. Un salón de actos o un patio suenan muy distinto a tu cuarto.
-4. Grábate con el móvil y escucha tu ritmo. Con micrófono y eco, conviene ir más despacio de lo normal.
+4. Grábate y mide tu ritmo con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/). Con micrófono y eco, conviene ir más despacio de lo normal.
 5. Ensáyalo una vez ante alguien que no estudió contigo: si entiende los recuerdos, los entenderá la sala. En Speaking Coach también puedes darlo ante un público de IA que te hace preguntas después.
 
 ## Preguntas frecuentes

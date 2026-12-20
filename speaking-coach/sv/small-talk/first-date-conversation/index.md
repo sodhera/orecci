@@ -73,7 +73,7 @@ Notan delar man ofta på i Sverige, men det är okej att fråga: ”Ska vi dela,
 
 ## Öva innan
 
-Är du nervös inför dejten kan det hjälpa att ha sagt dina första meningar högt. Be en vän ställa några frågor och svara som om du satt på kaféet. I Speaking Coach finns en scen för första dejten, där en AI-partner spelar den du träffar och reagerar på vad du säger, på svenska.
+Är du nervös inför dejten kan det hjälpa att ha sagt dina första meningar högt. Prova [samtalsövningen](/speaking-coach/sv/tools/conversation-drill/) och svara på frågorna som om du satt på kaféet. I Speaking Coach finns en scen för första dejten, där en AI-partner spelar den du träffar och reagerar på vad du säger, på svenska.
 
 ## Vanliga frågor
 

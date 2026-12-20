@@ -62,7 +62,7 @@ Påhittade exempel för att visa upplägget. Använd dina egna händelser.
 
 ## Öva högt
 
-En styrka som du har skrivit ner låter ofta annorlunda när du säger den. Spela in svaret med mobilen och lyssna: låter du övertygad, eller drar du på orden? I Speaking Coach kan du lägga in annonsen, så att intervjuaren frågar efter just de styrkor tjänsten kräver och följer upp dina exempel.
+En styrka som du har skrivit ner låter ofta annorlunda när du säger den. Spela in svaret med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna: låter du övertygad, eller drar du på orden? I Speaking Coach kan du lägga in annonsen, så att intervjuaren frågar efter just de styrkor tjänsten kräver och följer upp dina exempel.
 
 ## Vanliga frågor
 

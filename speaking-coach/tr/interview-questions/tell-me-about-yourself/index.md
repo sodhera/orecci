@@ -22,7 +22,7 @@ Burada öne çıkardığın her şey, görüşmenin geri kalanını yönlendirir
 | Geçmiş | Bu pozisyona götüren iki üç durak; hepsi değil | 30–45 sn |
 | Gelecek | Bu işin neden mantıklı bir sonraki adım olduğu, ilanla bağlantılı | 15–20 sn |
 
-Toplam 60–90 saniye. Bu da normal bir hızla aşağı yukarı 130–200 kelime eder. Kendi metnini sesli söyleyip telefonundaki kronometreyle süre tutarak kontrol edebilirsin.
+Toplam 60–90 saniye. Bu da normal bir hızla aşağı yukarı 130–200 kelime eder. Kendi metnini [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kontrol edebilirsin.
 
 Geçmiş kısmı kronolojik olmak zorunda değil. İlk işin pozisyonla ilgisizse yarım cümle yeter: “Üniversitede iki yaz otelde resepsiyonda çalıştıktan sonra…”
 
@@ -63,7 +63,7 @@ Bunlar yapıyı göstermek için yazılmış örnekler. İsimler, şehirler ve r
 3. Bu iki sorumluluğu yapabildiğini gösteren iki geçmiş durak seç.
 4. Kapanış cümleni yaz: “Bu pozisyon tam da bu yüzden…”
 5. Süre tutarak üç kez sesli söyle. 90 saniyeyi geçiyorsan geçmişi kısalt.
-6. Kendini telefonuna kaydet ve ilk on saniyedeki “ıı”, “şey”, “yani”leri say.
+6. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydet ve ilk on saniyedeki “ıı”, “şey”, “yani”leri say.
 
 Asıl zor kısım genellikle hemen ardından gelir: “El terminali dediniz, geçişte ne zorlandınız?” Speaking Coach'ta CV'ni ve ilanı ekleyebilirsin; yapay zekâ mülakatçı önce kendini tanıtmanı ister, sonra söylediğin şeyin üstüne soru sorar.
 

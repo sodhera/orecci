@@ -76,7 +76,7 @@ Then add one problem you've handled, such as a till that came up short: "I recou
 - Saying you'd "stay friends" with former peers as if nothing changes.
 - Describing an opening or closing routine with no checks or second counts.
 
-Practice the "former peers" answer out loud. It's the one people ramble on, because it feels personal. Aim for about a minute, and record yourself on your phone to hear whether you speed up when you're nervous.
+Practice the "former peers" answer out loud. It's the one people ramble on, because it feels personal. Aim for about a minute, and use the [pace checker](/speaking-coach/tools/pace-checker/) to see whether you speed up when you're nervous.
 
 ## Questions people ask
 

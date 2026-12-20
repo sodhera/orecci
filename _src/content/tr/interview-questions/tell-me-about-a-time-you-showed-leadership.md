@@ -11,6 +11,7 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/tr/interview-questions/what-is-your-greatest-achievement/
+  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Yönetici değilken liderlik ne demek
 
@@ -84,7 +85,7 @@ Liderlik cevapları kurcalanmaya açıktır. Şunlar için tek cümlelik cevapla
 - “Bugün neyi farklı yapardınız?”
 - “Siz ayrıldıktan sonra bunu sürdüren oldu mu?”
 
-Boşlukları bulmanın en hızlı yolu, bu soruları soran biriyle sesli çalışmak. Önce kendini telefonuna kaydedip eylem kısmının ne kadar sürdüğüne bak. Speaking Coach'taki yapay zekâ mülakatçı gerçekten söylediğin şeyin üstüne soru sorar; yani belirsiz kalan bir eylem kısmı, gerçek bir mülakatçının yapacağı gibi sorgulanır.
+Boşlukları bulmanın en hızlı yolu, bu soruları soran biriyle sesli çalışmak. Önce kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip eylem kısmının ne kadar sürdüğüne bak. Speaking Coach'taki yapay zekâ mülakatçı gerçekten söylediğin şeyin üstüne soru sorar; yani belirsiz kalan bir eylem kısmı, gerçek bir mülakatçının yapacağı gibi sorgulanır.
 
 ## Sık sorulan sorular
 

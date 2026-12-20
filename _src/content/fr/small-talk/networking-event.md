@@ -11,6 +11,7 @@ related:
   - /speaking-coach/fr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/fr/small-talk/how-to-end-a-conversation/
   - /speaking-coach/fr/small-talk/party-where-you-know-no-one/
+  - /speaking-coach/fr/tools/small-talk-drill/
 ---
 ## Changez d'objectif
 
@@ -85,7 +86,7 @@ La troisième est la plus élégante : vous sortez en rendant service. Pour d'au
 - **Faites des pauses.** Cinq minutes dehors entre deux conversations, ce n'est pas fuir.
 - **Partez quand vous avez eu vos trois conversations.** Vous avez atteint votre objectif.
 
-Pour vous préparer, dites à voix haute votre phrase d'approche et votre présentation, ou demandez à un ami de jouer un inconnu. Dans l'app Speaking Coach, un partenaire IA joue une personne que vous abordez à un événement, rebondit sur ce que vous dites et vous montre ensuite une chose à changer.
+Pour vous préparer, l'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous fait répondre à voix haute à des phrases d'inconnus. Dans l'app Speaking Coach, un partenaire IA joue une personne que vous abordez à un événement, rebondit sur ce que vous dites et vous montre ensuite une chose à changer.
 
 ## Les questions qu'on se pose
 

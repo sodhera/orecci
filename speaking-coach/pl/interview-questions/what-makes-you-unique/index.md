@@ -65,7 +65,7 @@ To przykłady pokazujące formułę. Szczegóły są zmyślone.
 
 1. Zapisz swoje A, trzy kandydatury na B i przy każdej, co z tego ma firma.
 2. Wybierz to B, którego korzyść najłatwiej opisać jednym zdaniem.
-3. Powiedz odpowiedź na głos w 45–60 sekund. Nagraj się telefonem i posłuchaj, czy wynik dla firmy pada na końcu wyraźnie, a nie ginie w „no i… tak”.
+3. Powiedz odpowiedź na głos w 45–60 sekund. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy wynik dla firmy pada na końcu wyraźnie, a nie ginie w „no i… tak”.
 4. Przygotuj dowód na dopytanie: „A konkretnie, kiedy to się przydało?”.
 
 W Speaking Coach rekruter AI czyta twoje CV i ogłoszenie, więc może zapytać, co cię wyróżnia, i od razu dopytać o konkretną pozycję w CV.

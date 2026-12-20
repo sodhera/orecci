@@ -11,6 +11,7 @@ related:
   - /speaking-coach/sv/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/sv/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/sv/interview-questions/why-do-you-want-this-job/
+  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad rekryteraren vill veta
 
@@ -32,7 +33,7 @@ Det du lyfter fram styr resten av intervjun, eftersom de följer upp det du säg
 | Bakåt | Två eller tre steg i din bakgrund som förklarar varför du sitter här, inte alla | 30–45 s |
 | Framåt | Varför tjänsten är nästa steg, kopplat till något de sa nyss | 15–20 s |
 
-Totalt 60–90 sekunder, ungefär 130–200 ord. Vill du veta hur lång tid ditt manus tar, läs det högt och ta tid med mobilen.
+Totalt 60–90 sekunder, ungefär 130–200 ord. Vill du räkna om ett manus till tid kan du använda [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/).
 
 En kort personlig mening fungerar ofta i Sverige, särskilt i slutet: ”Jag bor i Västerås med min sambo och tränar ett knattelag i fotboll på helgerna.” Den får gärna säga något om hur du är, men den ska inte ta över. Du bestämmer själv vad du delar.
 
@@ -71,7 +72,7 @@ Om du märker att du fyller ut med ”eh”, ”alltså” eller ”typ” i bö
 3. Välj två steg bakåt som visar att du kan de där arbetsuppgifterna.
 4. Skriv din sista mening: ”Därför sökte jag den här tjänsten …”
 5. Säg svaret högt tre gånger och ta tid. Går du över 90 sekunder, korta i bakåt-delen.
-6. Spela in dig själv med mobilen och lyssna efter tempo och utfyllnadsord.
+6. Spela in dig själv med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och se tempo och utfyllnadsord.
 
 Det svåra kommer ofta direkt efter: ”Spännande, hur gjorde du med beställningarna då?” I Speaking Coach kan du lägga till ditt CV och annonsen. AI-intervjuaren ber dig presentera dig och följer sedan upp det du faktiskt sa, på svenska.
 
