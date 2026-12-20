@@ -26,53 +26,35 @@
           <div class="hero-water water" aria-hidden="true"></div>
           <div class="wrap">
             <div class="hero-copy">
-              <p class="kicker">{{rods rods-s}}Speaking Coach</p>
               <h1 id="hero-title">Know what to say. <span>Say it confidently.</span></h1>
-              <p class="hero-lede">Practice job interviews, speeches and hard conversations out loud with an AI partner who plays the other side, then see exactly what to change.</p>
+              <p class="hero-lede">Practice interviews, speeches and hard conversations out loud with an AI partner.</p>
               <div class="hero-actions" data-cta="top">
                 {{store app_store top}}
                 {{store google_play top}}
               </div>
-              <a class="hero-try" href="#try">Try a free spoken review in your browser <span aria-hidden="true">→</span></a>
-              <p class="hero-meta">iPhone and Android · 20 languages · No account needed to try</p>
+              <a class="hero-try" href="/speaking-coach/tools/interview-answer-review/">Try it free in your browser <span aria-hidden="true">→</span></a>
             </div>
 
             <!-- UI mock drawn from the product facts in the app's own look, not a screenshot.
-                 Swap in a real capture of the practice room and the report once the art is final. -->
-            <div class="hero-visual" role="img" aria-label="Example practice in Speaking Coach. A hiring manager asks: Tell me about a time you disagreed with your manager. Afterwards the feedback shows 148 words per minute, 3 filler words and 1 long pause, quotes what you said, suggests a clearer line and offers to retry the moment for 90 seconds.">
+                 Swap in a real capture of the practice room once the app's art is final. -->
+            <div class="hero-visual" role="img" aria-label="Example practice: a hiring manager asks, tell me about a time you disagreed with your manager. Afterwards: 148 words per minute, 3 filler words, 1 long pause, and a button to retry the moment for 90 seconds.">
               <div class="phone">
                 <div class="phone-screen">
                   <div class="ps-scene">
-                    <div class="ps-top">
-                      <span class="ps-x glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
-                      <span>3:04 left</span>
-                      <span class="ps-x" aria-hidden="true"></span>
-                    </div>
+                    <div class="ps-top"><span class="ps-x glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>3:04 left</span><span class="ps-x"></span></div>
                   </div>
                   <div class="ps-body">
                     <p class="ps-who">{{rods rods-s}}A hiring manager</p>
                     <p class="ps-line">Tell me about a time you disagreed with your manager.</p>
-                    <div class="ps-turn"><small>Your turn</small>{{rods}}</div>
+                    <div class="ps-turn">{{rods}}</div>
                     <div class="ps-actions">
                       <span class="ps-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>Help me</span>
-                      <span class="ps-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Finish and get feedback</span>
                     </div>
                   </div>
                 </div>
               </div>
-              <div class="fb-card">
-                <div class="fb-head"><p class="kicker">How you sounded</p><span class="tag">Example</span></div>
-                <div class="fb-stats">
-                  <div><b>148</b><span>words per minute</span></div>
-                  <div><b>3</b><span>filler words</span></div>
-                  <div><b>1</b><span>long pause</span></div>
-                </div>
-                <div class="fb-quote">
-                  <p class="said"><span>You said</span>“So, um, basically we just disagreed about the launch.”</p>
-                  <p class="try"><span>Try</span>“Last spring, I asked my manager to move our launch by two weeks.”</p>
-                </div>
-                <span class="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>Retry this moment · 90 sec</span>
-              </div>
+              <div class="float-stats glass"><span><b>148</b> wpm</span><span><b>3</b> fillers</span><span><b>1</b> pause</span></div>
+              <div class="float-retry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>Retry this moment · 90 sec</div>
             </div>
           </div>
         </section>
@@ -80,9 +62,8 @@
         <section class="section moments" id="moments" aria-labelledby="moments-title">
           <div class="wrap">
             <div class="section-head" data-reveal>
-              <p class="kicker">Pick the moment</p>
-              <h2 class="section-title" id="moments-title">Rehearse it before it counts.</h2>
-              <p class="section-lede">Your AI partner plays the other side and asks the follow-up a real person would, based on what you actually said. Stuck? Say “Help me.”</p>
+              <h2 class="section-title" id="moments-title">Pick the moment.</h2>
+              <p class="section-lede">Your partner plays the other side, and follows up on what you said.</p>
             </div>
             <div class="moment-picker" data-reveal>
               <input class="visually-hidden" type="radio" name="moment" id="m-interview" checked>
@@ -90,63 +71,50 @@
               <input class="visually-hidden" type="radio" name="moment" id="m-toast">
               <input class="visually-hidden" type="radio" name="moment" id="m-raise">
               <input class="visually-hidden" type="radio" name="moment" id="m-smalltalk">
-              <div class="seg">
-                <label for="m-interview">Job interview</label>
+              <div class="seg glass">
+                <label for="m-interview">Interview</label>
                 <label for="m-presentation">Presentation</label>
-                <label for="m-toast">Speech or toast</label>
-                <label for="m-raise">Asking for a raise</label>
+                <label for="m-toast">Toast</label>
+                <label for="m-raise">Raise</label>
                 <label for="m-smalltalk">Small talk</label>
               </div>
               <div class="moment-panels">
                 <div class="moment-panel p-interview">
                   <div class="scene" style="--sky:#FF5A5F;--floor:#3EB8AE" aria-hidden="true"><span class="who glass">{{rods rods-s}}A hiring manager</span></div>
                   <div class="convo">
-                    <h3 class="visually-hidden">Job interview, example</h3>
-                    <p class="bubble them"><small>Hiring manager</small>Tell me about a time you disagreed with your manager.</p>
-                    <p class="bubble you"><small>You</small>Last spring I pushed back on our launch date, because testing wasn’t finished.</p>
-                    <p class="bubble them"><small>Hiring manager</small>You said <mark>testing wasn’t finished</mark>. What did you do when the date didn’t move?</p>
-                    <p class="bubble help">{{rods rods-s}}Stuck? Say “Help me.”</p>
-                    <a class="moment-link" href="/speaking-coach/interview-questions/">Interview questions, with example answers <span aria-hidden="true">→</span></a>
+                    <p class="bubble them">Tell me about a time you disagreed with your manager.</p>
+                    <p class="bubble you">I pushed back on our launch date. Testing wasn’t done.</p>
+                    <p class="bubble them">You said <mark>testing wasn’t done</mark>. What happened next?</p>
                   </div>
                 </div>
                 <div class="moment-panel p-presentation">
                   <div class="scene" style="--sky:#E8B548;--floor:#2B68A6;--sunc:#FFF6DC" aria-hidden="true"><span class="who glass">{{rods rods-s}}Your audience</span></div>
                   <div class="convo">
-                    <h3 class="visually-hidden">Presentation, example</h3>
-                    <p class="bubble them"><small>Your audience</small>Whenever you’re ready.</p>
-                    <p class="bubble you"><small>You</small>In the next five minutes, I’ll show why sign-up should take one step, not three.</p>
-                    <p class="bubble them"><small>Your audience</small>You said <mark>one step</mark>. Which two are you cutting, and what do we lose?</p>
-                    <a class="moment-link" href="/speaking-coach/presentations/">Presentation guides <span aria-hidden="true">→</span></a>
+                    <p class="bubble you">Sign-up should take one step, not three.</p>
+                    <p class="bubble them">You said <mark>one step</mark>. Which two are you cutting?</p>
                   </div>
                 </div>
                 <div class="moment-panel p-toast">
                   <div class="scene" style="--sky:#56B2D2;--floor:#6FBF8A;--sunc:#E8B548" aria-hidden="true"><span class="who glass">{{rods rods-s}}A wedding guest</span></div>
                   <div class="convo">
-                    <h3 class="visually-hidden">Speech or toast, example</h3>
-                    <p class="bubble them"><small>A guest</small>The room’s all yours.</p>
-                    <p class="bubble you"><small>You</small>For those who don’t know me, I’m Sam. I’ve known Priya since we were nine.</p>
-                    <p class="bubble them"><small>A guest</small><mark>Since you were nine?</mark> Tell us the story only you could tell.</p>
-                    <a class="moment-link" href="/speaking-coach/guides/how-to-give-a-toast/">How to give a toast <span aria-hidden="true">→</span></a>
+                    <p class="bubble you">I’ve known Priya since we were nine.</p>
+                    <p class="bubble them"><mark>Since you were nine?</mark> Tell us that story.</p>
                   </div>
                 </div>
                 <div class="moment-panel p-raise">
                   <div class="scene" style="--sky:#2B68A6;--floor:#56B2D2;--sunc:#E8B548" aria-hidden="true"><span class="who glass">{{rods rods-s}}Your manager</span></div>
                   <div class="convo">
-                    <h3 class="visually-hidden">Asking for a raise, example</h3>
-                    <p class="bubble them"><small>Your manager</small>Budgets are tight this year. Why now?</p>
-                    <p class="bubble you"><small>You</small>Since March I’ve taken over the two accounts Dana used to run.</p>
-                    <p class="bubble them"><small>Your manager</small>You said <mark>two accounts</mark>. What’s changed for them since you took over?</p>
-                    <a class="moment-link" href="/speaking-coach/guides/how-to-speak-with-confidence/">How to speak with confidence <span aria-hidden="true">→</span></a>
+                    <p class="bubble them">Budgets are tight this year. Why now?</p>
+                    <p class="bubble you">Since March I’ve run two more accounts.</p>
+                    <p class="bubble them">You said <mark>two more accounts</mark>. What changed for them?</p>
                   </div>
                 </div>
                 <div class="moment-panel p-smalltalk">
                   <div class="scene" style="--sky:#D1466E;--floor:#E8B548" aria-hidden="true"><span class="who glass">{{rods rods-s}}Someone new</span></div>
                   <div class="convo">
-                    <h3 class="visually-hidden">Small talk, example</h3>
-                    <p class="bubble them"><small>Someone new</small>Hi! How do you know the host?</p>
-                    <p class="bubble you"><small>You</small>We used to climb at the same gym. She’s great, I’m terrible.</p>
-                    <p class="bubble them"><small>Someone new</small>Ha, <mark>terrible</mark> how? How long have you been climbing?</p>
-                    <a class="moment-link" href="/speaking-coach/small-talk/">Small talk guides <span aria-hidden="true">→</span></a>
+                    <p class="bubble them">Hi! How do you know the host?</p>
+                    <p class="bubble you">We climb at the same gym. I’m terrible.</p>
+                    <p class="bubble them"><mark>Terrible</mark> how? How long have you climbed?</p>
                   </div>
                 </div>
               </div>
@@ -154,167 +122,70 @@
           </div>
         </section>
 
-        <section class="section how" id="how" aria-labelledby="how-title">
-          <div class="wrap">
+        <section class="section feedback" id="feedback" aria-labelledby="feedback-title">
+          <div class="wrap center">
             <div class="section-head" data-reveal>
-              <p class="kicker">How a practice works</p>
-              <h2 class="section-title" id="how-title">Four steps, a few minutes.</h2>
+              <h2 class="section-title" id="feedback-title">See how you sounded.</h2>
+              <p class="section-lede">Pace, filler words and pauses, with tips that quote you.</p>
             </div>
-            <ol class="steps">
-              <li class="step" data-reveal>
-                <span class="step-n" aria-hidden="true">1</span>
-                <h3>Pick the moment</h3>
-                <p>A job interview, a presentation, a toast, asking for a raise, or a stranger who says hi.</p>
-                <div class="step-vis" aria-hidden="true"><span class="chip on">Job interview</span><span class="chip">Toast</span><span class="chip">Small talk</span></div>
+            <div class="report" data-reveal>
+              <div class="report-stats">
+                <div><b>148</b><span>words per minute</span></div>
+                <div><b>3</b><span>filler words</span></div>
+                <div><b>1</b><span>long pause</span></div>
+              </div>
+              <div class="report-tip">
+                <p><span>You said</span>“So, um, basically we just disagreed.”</p>
+                <p class="better"><span>Try</span>“Last spring, I asked to move our launch.”</p>
+              </div>
+              <span class="report-retry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>Retry this moment · 90 sec</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section features" aria-labelledby="features-title">
+          <div class="wrap">
+            <h2 class="section-title center" id="features-title" data-reveal>And the little things.</h2>
+            <ul class="feature-cards">
+              <li data-reveal>
+                <div class="fc-vis" style="--sky:#56B2D2" aria-hidden="true"><span class="fc-pill glass">{{rods rods-s}}Help me</span></div>
+                <h3>Stuck? Say “Help me.”</h3>
+                <p>Right in the middle of the conversation.</p>
               </li>
-              <li class="step" data-reveal>
-                <span class="step-n" aria-hidden="true">2</span>
-                <h3>Talk it through</h3>
-                <p>The AI partner listens and follows up on what you actually said. Say “Help me” if you get stuck.</p>
-                <div class="step-vis" aria-hidden="true">{{rods}}<span class="chip">Help me</span></div>
-              </li>
-              <li class="step" data-reveal>
-                <span class="step-n" aria-hidden="true">3</span>
-                <h3>See how you sounded</h3>
-                <p>Pace, filler words and pauses, with tips that quote your own words: “You said … / Try …”.</p>
-                <div class="step-vis" aria-hidden="true"><span class="chip">148 wpm</span><span class="chip pink">3 fillers</span><span class="chip sage">1 pause</span></div>
-              </li>
-              <li class="step" data-reveal>
-                <span class="step-n" aria-hidden="true">4</span>
+              <li data-reveal>
+                <div class="fc-vis" style="--sky:#E8B548" aria-hidden="true"><span class="fc-pill solid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>90 sec</span></div>
                 <h3>Retry the moment</h3>
-                <p>Go again on the same moment for 90 seconds, then see what changed.</p>
-                <div class="step-vis" aria-hidden="true"><span class="chip sun">Retry this moment · 90 sec</span></div>
+                <p>Go again, then see what changed.</p>
               </li>
-            </ol>
-          </div>
-        </section>
-
-        <section class="section feedback on-sky" id="feedback" aria-labelledby="feedback-title">
-          <div class="wrap">
-            <div class="section-head" data-reveal>
-              <p class="kicker">Feedback that quotes you</p>
-              <h2 class="section-title" id="feedback-title">See how you sounded. Then say it better.</h2>
-              <p class="section-lede">After every practice: your pace, your filler words and your pauses, with tips built from what you actually said.</p>
-            </div>
-            <div class="fb-grid">
-              <div class="fb-tile" data-reveal>
-                <h3>Pace</h3>
-                <p class="big">148<small>words per minute</small></p>
-                <div class="gauge" aria-hidden="true"><i style="--at:56%"></i></div>
-                <div class="gauge-labels" aria-hidden="true"><span>Slow</span><span>Comfortable</span><span>Fast</span></div>
-              </div>
-              <div class="fb-tile" data-reveal>
-                <h3>Filler words</h3>
-                <p class="big">3</p>
-                <p class="transcript-demo">“<mark>Um</mark>, I <mark>basically</mark> led the, <mark>like</mark>, redesign of our app.”</p>
-              </div>
-              <div class="fb-tile" data-reveal>
-                <h3>Pauses</h3>
-                <p class="big">1<small>long pause</small></p>
-                <div class="pause-wave" aria-hidden="true">{{wave 26 5 11}}<span class="gap-label">2.4 s</span></div>
-              </div>
-              <div class="fb-tile fb-tip" data-reveal>
-                <h3>Tips that quote you</h3>
-                <p class="said"><span class="lbl">You said</span>“So, um, basically we just, like, disagreed about the launch.”</p>
-                <p class="try"><span class="lbl">Try</span>“Last spring, I asked my manager to move our launch by two weeks.”</p>
-              </div>
-              <div class="fb-tile fb-retry" data-reveal>
-                <h3>Then retry the moment</h3>
-                <p>Ninety seconds on the same moment, then see what changed.</p>
-                <span class="chip sun"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>Retry this moment · 90 sec</span>
-              </div>
-            </div>
-            <p class="hero-meta" style="margin-top:20px">Example feedback. Yours comes from what you say.</p>
-          </div>
-        </section>
-
-        <section class="section langs" id="languages" aria-labelledby="langs-title">
-          <div class="wrap">
-            <div data-reveal>
-              <p class="kicker">Languages and devices</p>
-              <h2 class="section-title" id="langs-title"><span class="big-number">20</span> languages, on iPhone and Android.</h2>
-              <p class="section-lede">Practice in the language the moment will happen in.</p>
-            </div>
-            <div data-reveal>
-              <ul class="lang-cloud" aria-label="Languages">
-                <li lang="en">English</li><li lang="es">Español</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="it">Italiano</li><li lang="pt-BR">Português (Brasil)</li><li lang="nl">Nederlands</li><li lang="pl">Polski</li><li lang="sv">Svenska</li><li lang="tr">Türkçe</li><li lang="ru">Русский</li><li lang="uk">Українська</li><li lang="hi">हिन्दी</li><li lang="ar" dir="rtl">العربية</li><li lang="ja">日本語</li><li lang="ko">한국어</li><li lang="zh-Hans">简体中文</li><li lang="id">Bahasa Indonesia</li><li lang="fil">Filipino</li><li lang="vi">Tiếng Việt</li>
-              </ul>
-              <div class="devices" data-cta="languages">
-                {{store app_store languages}}
-                {{store google_play languages}}
-              </div>
-            </div>
+              <li data-reveal>
+                <div class="fc-vis langs-vis" style="--sky:#2B68A6" aria-hidden="true"><span lang="es">Hola</span><span lang="ja">こんにちは</span><span lang="fr">Bonjour</span><span lang="hi">नमस्ते</span><span lang="ar">مرحبا</span><span lang="de">Hallo</span></div>
+                <h3>20 languages</h3>
+                <p>On iPhone and Android.</p>
+              </li>
+            </ul>
           </div>
         </section>
 
         <section class="section try-section" id="try" aria-labelledby="try-title">
-          <div class="wrap">
-            <div class="section-head" data-reveal>
-              <p class="kicker">Free, in your browser</p>
-              <h2 class="section-title" id="try-title">Try it now. No account, no install.</h2>
-              <p class="section-lede">Answer one interview question out loud and get your pace, filler words and pauses, plus feedback that quotes your own words. English only.</p>
-            </div>
-            <div class="try-grid">
-              {{review interview | Tell me about yourself. | Say your answer out loud and get feedback}}
-              <div>
-                <h3 class="visually-hidden">Free tools</h3>
-                <ul class="tool-cards">
-                  <li><a href="/speaking-coach/tools/interview-answer-review/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/></svg></span><span><strong>Free mock interview review</strong><small>Answer out loud, get quoted feedback</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                  <li><a href="/speaking-coach/tools/free-speech-review/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18M5 4v10h14V4M12 14v4M8 21l4-3 4 3"/></svg></span><span><strong>Free speech review</strong><small>Up to three minutes of your speech</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                  <li><a href="/speaking-coach/tools/speech-length-calculator/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span><span><strong>Words to minutes calculator</strong><small>How long your speech will run</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                  <li><a href="/speaking-coach/tools/filler-word-counter/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></span><span><strong>Filler word counter</strong><small>Count your ums, likes and basicallys</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                  <li><a href="/speaking-coach/tools/pace-checker/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/></svg></span><span><strong>Pace checker</strong><small>Your words per minute</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                  <li><a href="/speaking-coach/tools/interview-questions-by-role/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></span><span><strong>Interview questions by role</strong><small>The questions for your job</small></span><span class="arr" aria-hidden="true">→</span></a></li>
-                </ul>
-                <a class="moment-link" href="/speaking-coach/tools/">All free tools <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-
-            <div class="guide-cols" aria-label="Free guides people use most">
-              <div>
-                <h3>Interview questions</h3>
-                <ul>
-                  <li><a href="/speaking-coach/interview-questions/tell-me-about-yourself/">Tell me about yourself</a></li>
-                  <li><a href="/speaking-coach/interview-questions/why-should-we-hire-you/">Why should we hire you?</a></li>
-                  <li><a href="/speaking-coach/interview-questions/what-is-your-greatest-weakness/">What is your greatest weakness?</a></li>
-                  <li><a href="/speaking-coach/interview-questions/tell-me-about-a-time-you-showed-leadership/">A time you showed leadership</a></li>
-                  <li><a class="all" href="/speaking-coach/interview-questions/">All interview questions <span aria-hidden="true">→</span></a></li>
-                </ul>
-              </div>
-              <div>
-                <h3>Speeches and presentations</h3>
-                <ul>
-                  <li><a href="/speaking-coach/speeches/wedding-officiant-speech/">Wedding officiant script</a></li>
-                  <li><a href="/speaking-coach/speeches/best-man-speech/">Best man speech</a></li>
-                  <li><a href="/speaking-coach/speeches/retirement-speech/">Retirement speech</a></li>
-                  <li><a href="/speaking-coach/presentations/5-minute-presentation/">5-minute presentation</a></li>
-                  <li><a class="all" href="/speaking-coach/speeches/">All speeches <span aria-hidden="true">→</span></a></li>
-                </ul>
-              </div>
-              <div>
-                <h3>Small talk</h3>
-                <ul>
-                  <li><a href="/speaking-coach/small-talk/small-talk-topics/">Small talk topics</a></li>
-                  <li><a href="/speaking-coach/small-talk/how-was-your-weekend/">How was your weekend?</a></li>
-                  <li><a class="all" href="/speaking-coach/small-talk/">All small talk <span aria-hidden="true">→</span></a></li>
-                </ul>
-              </div>
-              <div>
-                <h3>Choosing an app</h3>
-                <ul>
-                  <li><a href="/speaking-coach/best/best-ai-speech-coach-apps/">Best AI speech coach apps</a></li>
-                  <li><a class="all" href="/speaking-coach/">All guides and tools <span aria-hidden="true">→</span></a></li>
-                </ul>
-              </div>
-            </div>
+          <div class="wrap center" data-reveal>
+            <h2 class="section-title" id="try-title">Try it free in your browser.</h2>
+            <p class="section-lede">No account. No install.</p>
+            <a class="button big" href="/speaking-coach/tools/interview-answer-review/">Answer a question out loud</a>
+            <ul class="pill-links" aria-label="More free tools">
+              <li><a href="/speaking-coach/tools/free-speech-review/">Speech review</a></li>
+              <li><a href="/speaking-coach/tools/speech-length-calculator/">Words to minutes</a></li>
+              <li><a href="/speaking-coach/tools/filler-word-counter/">Filler word counter</a></li>
+              <li><a href="/speaking-coach/tools/pace-checker/">Pace checker</a></li>
+              <li><a href="/speaking-coach/tools/interview-questions-by-role/">Questions by role</a></li>
+              <li><a href="/speaking-coach/">All guides</a></li>
+            </ul>
           </div>
         </section>
 
         <section class="final on-sky" aria-labelledby="final-title">
           <div class="wrap" data-reveal>
-            <img class="brand-mark" src="/speaking-coach-logo.svg" alt="" width="76" height="76" loading="lazy">
-            <h2 id="final-title">Practice it out loud before it counts.</h2>
-            <p>Speaking Coach on iPhone and Android, in 20 languages.</p>
+            <img class="brand-mark" src="/speaking-coach-logo.svg" alt="" width="72" height="72" loading="lazy">
+            <h2 id="final-title">Say it out loud first.</h2>
             <div class="hero-actions" data-cta="end">
               {{store app_store end}}
               {{store google_play end}}
@@ -324,17 +195,16 @@
 
         <section class="legal-list" id="legal" aria-labelledby="legal-title">
           <div class="wrap">
-            <h2 id="legal-title">Legal documents for Sodhera apps</h2>
-            <p>Privacy policies, terms and support for the mobile apps published by Sodhera Intelligence Private Limited.</p>
-            <ul class="app-docs">
-              <li><a href="/speakingcoach/"><span><strong>Speaking Coach</strong><br><span>Privacy, terms, support, data deletion</span></span></a></li>
-              <li><a href="/verseblock/"><span><strong>VerseBlock</strong><br><span>Privacy, terms, account deletion, support</span></span></a></li>
-              <li><a href="/sleepblock/"><span><strong>SleepBlock</strong><br><span>Privacy, terms, support</span></span></a></li>
-              <li><a href="/journalblock/"><span><strong>JournalBlock</strong><br><span>Privacy, terms, support</span></span></a></li>
-              <li><a href="/bhetam/"><span><strong>Bhetam</strong><br><span>Privacy, terms, support</span></span></a></li>
-              <li><a href="/jyotish/"><span><strong>Jyotish Baje</strong><br><span>Privacy, terms, support</span></span></a></li>
-              <li><a href="/pdf-all-in-one/"><span><strong>PDF All-in-One</strong><br><span>Privacy, terms, support</span></span></a></li>
-              <li><a href="/gymblock/"><span><strong>GymBlock</strong><br><span>Privacy, terms, data deletion, support</span></span></a></li>
+            <h2 id="legal-title">Legal documents</h2>
+            <ul>
+              <li><a href="/speakingcoach/">Speaking Coach</a></li>
+              <li><a href="/verseblock/">VerseBlock</a></li>
+              <li><a href="/sleepblock/">SleepBlock</a></li>
+              <li><a href="/journalblock/">JournalBlock</a></li>
+              <li><a href="/bhetam/">Bhetam</a></li>
+              <li><a href="/jyotish/">Jyotish Baje</a></li>
+              <li><a href="/pdf-all-in-one/">PDF All-in-One</a></li>
+              <li><a href="/gymblock/">GymBlock</a></li>
             </ul>
           </div>
         </section>

@@ -378,12 +378,13 @@ function alternates(p) {
 // The apps whose legal documents live on orecci.com, in the order the home page lists them.
 const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock']];
 
-// The header: a floating Liquid Glass capsule. Desktop shows the section links inline; phones get the
-// "Get the app" pill (the smart /download/ link) and a <details> menu that works without JavaScript.
+// The header: a floating Liquid Glass capsule. Desktop shows the section links and a small language
+// menu; phones get the "Get the app" pill (the smart /download/ link) and a menu. Both menus are
+// <details>, so they work without JavaScript, and the languages are plain links.
+const GLOBE = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.6 5.8 3.6 9s-1.1 6.2-3.6 9c-2.5-2.8-3.6-5.8-3.6-9S9.5 5.8 12 3z"/></svg>';
 function siteHeader(lang, alts = []) {
-  const langOptions = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<option value="${a ? a[1] : urlOf(l, 'home', '')}"${l === lang ? ' selected' : ''}>${esc(ui[l].language_name)}</option>`; }).join('');
+  const langLinks = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<a href="${a ? a[1] : urlOf(l, 'home', '')}" hreflang="${HREFLANG[l] || l}" lang="${HREFLANG[l] || l}"${l === lang ? ' aria-current="true"' : ''}>${esc(ui[l].language_name)}</a>`; }).join('');
   const navLinks = NAV.filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a>`).join('');
-  const select = (id) => `<label class="lang-pick"><span class="visually-hidden">${esc(t(lang, 'language'))}</span><select id="${id}" onchange="location.href=this.value" aria-label="${esc(t(lang, 'language'))}">${langOptions}</select></label>`;
   return `      <a class="skip-link" href="#main">${esc(t(lang, 'skip'))}</a>
       <header class="site-header" data-cta="header">
         <div class="nav-shell glass">
@@ -393,13 +394,17 @@ function siteHeader(lang, alts = []) {
           </a>
           <nav class="nav-links" aria-label="${esc(t(lang, 'main_nav'))}">${navLinks}</nav>
           <div class="nav-end">
-            ${select(`lang-${lang}`)}
+            <details class="lang-menu">
+              <summary aria-label="${esc(t(lang, 'language'))}: ${esc(ui[lang].language_name)}">${GLOBE}<span>${lang.toUpperCase()}</span></summary>
+              <div class="lang-list glass">${langLinks}</div>
+            </details>
             <a class="get-app${t(lang, 'get_app').length > 12 ? ' is-long' : ''}" href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a>
             <details class="menu">
               <summary><span class="visually-hidden">${esc(t(lang, 'menu'))}</span><span class="menu-icon" aria-hidden="true"></span></summary>
               <div class="menu-panel glass">
                 <div class="menu-links">${navLinks}<a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></div>
-                ${select(`lang-menu-${lang}`)}
+                <p class="menu-label">${GLOBE}${esc(t(lang, 'language'))}</p>
+                <div class="menu-langs">${langLinks}</div>
               </div>
             </details>
           </div>
@@ -411,21 +416,16 @@ function siteFooter(lang) {
   const about = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<li><a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a></li>`).join('');
   const practice = ['interview-questions', 'interview-questions-by-role', 'speeches', 'presentations', 'small-talk', 'guides', 'tools'].filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<li><a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a></li>`).join('');
   const apps = LEGAL_APPS.filter(([dir]) => dir !== 'speakingcoach').map(([dir, name]) => `<li><a href="/${dir}/">${esc(name)}</a></li>`).join('');
-  const store = storeLinks({ section: 'site', slug: 'footer' }, lang, 'footer');
   return `      <footer class="site-footer">
         <div class="footer-inner">
-          <div class="footer-brand">
-            <a class="brand" href="${lang === 'en' ? '/' : urlOf(lang, 'home', '')}"><img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="36" height="36" loading="lazy"><span>Speaking Coach</span></a>
-            <p class="footer-tagline">${lang === 'en' ? 'Know what to say. Say it confidently.' : esc(t(lang, 'one_line'))}</p>
-            <div class="footer-stores" data-cta="footer">${storeButton('app_store', store.appStore, t(lang, 'cta.app_store'), ' data-size="s"')}${storeButton('google_play', store.play, t(lang, 'cta.google_play'), ' data-size="s"')}</div>
-          </div>
+          <a class="brand" href="${lang === 'en' ? '/' : urlOf(lang, 'home', '')}"><img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="32" height="32" loading="lazy"><span>Speaking Coach</span></a>
           <nav class="footer-cols" aria-label="Footer">
             <div class="footer-col"><h2>${esc(t(lang, 'footer_practice'))}</h2><ul>${practice}</ul></div>
             <div class="footer-col"><h2>Speaking Coach</h2><ul>${about}<li><a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></li><li><a href="/speakingcoach/">${esc(t(lang, 'privacy_terms'))}</a></li><li><a href="/support.html">${esc(t(lang, 'support'))}</a></li></ul></div>
             <div class="footer-col"><h2>${esc(t(lang, 'footer_apps'))}</h2><ul>${apps}</ul></div>
           </nav>
           <div class="footer-bottom">
-            <p>${esc(t(lang, 'footer_line'))} © 2026 Sodhera Intelligence Private Limited.</p>
+            <p>© 2026 Sodhera Intelligence Private Limited</p>
             <p><a href="/#legal">Legal documents</a><a href="/sitemap.xml">Sitemap</a></p>
           </div>
         </div>
@@ -501,27 +501,21 @@ function crumbHtml(list) {
   return `<nav class="crumbs" aria-label="Breadcrumb">${list.map(([n, u], i) => (i === list.length - 1 ? `<span aria-current="page">${esc(n)}</span>` : `<a href="${u}">${esc(n)}</a>`)).join('<span class="sep">›</span>')}</nav>`;
 }
 
-// The download box. `place` is 'top' (under the answer, or under the tool) or 'end' (after the
-// article and its questions, for readers who got to the bottom). The end box uses the general
-// heading, so the page doesn't show the same heading twice.
+// The download box. 'top' is one slim line under the answer (or the tool); 'end' is the sky card after
+// the article and its questions. Few words on both: the article does the talking.
 function ctaCard(p, lang, place = 'top') {
-  const prompt = p.meta.practice_prompt || t(lang, 'cta.default_prompt');
-  const chatgptNote = lang === 'en' ? '' : `<p class="cta-note">${esc(t(lang, 'cta.chatgpt_english_only'))}</p>`;
-  const heading = place === 'end' ? t(lang, 'cta.heading') : (p.meta.practice_heading || t(lang, 'cta.heading'));
   const links = storeLinks(p, lang, place);
-  return `<aside class="cta${place === 'end' ? ' cta-end' : ''}" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
-          <div class="cta-copy">
-            <p class="cta-kicker">${rods('rods-s')}${esc(t(lang, 'cta.kicker'))}</p>
-            <h2>${esc(heading)}</h2>
-            <p>${esc(t(lang, 'cta.body'))}</p>
-            ${prompt ? `<p class="cta-prompt"><span>${esc(t(lang, 'cta.try_saying'))}</span> “${esc(prompt)}”</p>` : ''}
-          </div>
-          <div class="cta-actions">
-            ${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'))}
-            ${storeButton('google_play', links.play, t(lang, 'cta.google_play'))}
-            <a class="button secondary" href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))}</a>
-            ${chatgptNote}
-          </div>
+  const stores = (size) => `${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'), size)}${storeButton('google_play', links.play, t(lang, 'cta.google_play'), size)}`;
+  if (place === 'top') {
+    return `<aside class="cta-strip" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="top">
+          <p>${rods('rods-s')}<span>${esc(p.meta.practice_heading || t(lang, 'cta.heading'))}</span></p>
+          <div class="cta-strip-stores">${stores(' data-size="s"')}</div>
+        </aside>`;
+  }
+  return `<aside class="cta cta-end" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
+          <h2>${esc(t(lang, 'cta.heading'))}</h2>
+          <div class="cta-actions">${stores('')}</div>
+          <p class="cta-alt"><a href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))} →</a>${lang === 'en' ? '' : ` <span>${esc(t(lang, 'cta.chatgpt_english_only'))}</span>`}</p>
         </aside>`;
 }
 
@@ -653,7 +647,7 @@ ${bodyHtml}
           ${faq.length ? `<section class="faq"><h2>${esc(t(lang, 'faq_heading'))}</h2>${faq.map((q) => `<details><summary>${esc(q.q)}</summary>${q.html.join('')}</details>`).join('')}</section>` : ''}
           ${isContent && p.section !== 'pages' ? ctaCard(p, lang, 'end') : ''}
           ${homeExtra}
-          ${related.length ? `<section class="related"><h2>${esc(t(lang, 'related'))}</h2><ul class="card-list">${related.map((r) => `<li><a href="${r.url}"><strong>${esc(r.hub ? t(lang, `sections.${r.section}.title`) : r.meta.title)}</strong><span>${esc(r.hub ? t(lang, `sections.${r.section}.intro`) : r.meta.description)}</span></a></li>`).join('')}</ul></section>` : ''}
+          ${related.length ? `<section class="related"><h2>${esc(t(lang, 'related'))}</h2><ul class="link-list">${related.map((r) => `<li><a href="${r.url}">${esc(r.hub ? t(lang, `sections.${r.section}.title`) : r.meta.title)}</a></li>`).join('')}</ul></section>` : ''}
           ${more.join('\n          ')}
           ${sources.length ? `<section class="sources"><h2>${esc(t(lang, 'sources'))}</h2><ol>${sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a></li>`).join('')}</ol></section>` : ''}
         </article>`;
@@ -671,9 +665,8 @@ ${bodyHtml}
 function homeSections(lang) {
   return `<section class="hub-grid">${SECTIONS.filter((s) => s !== 'pages').map((s) => hubs.find((h) => h.lang === lang && h.section === s)).filter(Boolean).map((h) => `
             <div class="hub-card">
-              <h2><a href="${h.url}">${esc(t(lang, `sections.${h.section}.title`))}</a></h2>
-              <p>${esc(t(lang, `sections.${h.section}.intro`))}</p>
-              <ul>${h.members.slice(0, 6).map((m) => `<li><a href="${m.url}">${esc(m.meta.breadcrumb || m.meta.title)}</a></li>`).join('')}</ul>
+              <h2><a href="${h.url}">${esc(t(lang, `sections.${h.section}.nav`))}</a></h2>
+              <ul>${h.members.slice(0, 4).map((m) => `<li><a href="${m.url}">${esc(m.meta.breadcrumb || m.meta.title)}</a></li>`).join('')}</ul>
               <a class="more" href="${h.url}">${esc(t(lang, 'see_all'))} (${h.members.length}) →</a>
             </div>`).join('')}
           </section>`;
@@ -687,10 +680,9 @@ function renderHub(h) {
   const intro = t(lang, `sections.${h.section}.intro`);
   const main = `        <article class="page hub">
           ${crumbHtml(list)}
-          <header class="page-head"><h1>${esc(title)}</h1><p class="byline">${esc(t(lang, 'byline'))}</p></header>
-          <div class="answer"><p>${esc(intro)}</p></div>
-          <ul class="card-list">${members.map((m) => `<li><a href="${m.url}"><strong>${esc(m.meta.title)}</strong><span>${esc(m.meta.description)}</span></a></li>`).join('')}</ul>
-          ${ctaCard({ meta: {} }, lang)}
+          <header class="page-head"><h1>${esc(title)}</h1><p class="lede">${esc(intro)}</p></header>
+          <ul class="link-list cols">${members.map((m) => `<li><a href="${m.url}">${esc(m.meta.title)}</a></li>`).join('')}</ul>
+          ${ctaCard({ meta: {} }, lang, 'end')}
         </article>`;
   const graph = [ORG, APP,
     { '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: ORIGIN + u })) },
@@ -885,7 +877,7 @@ function downloadPage() {
           <a class="dl-brand glass" href="/"><img src="/speaking-coach-logo.svg" alt="" width="30" height="30"><span>Speaking Coach</span></a>
           ${rods()}
           <h1>Know what to say. <span>Say it confidently.</span></h1>
-          <p class="dl-lede">Practice job interviews, speeches and hard conversations out loud with an AI partner who follows up on what you said, then see exactly what to change.</p>
+          <p class="dl-lede">Practice interviews, speeches and hard conversations out loud with an AI partner.</p>
         </div>
         <div class="dl-sun" aria-hidden="true"></div>
       </section>
@@ -895,8 +887,7 @@ function downloadPage() {
             ${storeButton('app_store', DOWNLOAD.appStore, 'Download on the App Store')}
             ${storeButton('google_play', DOWNLOAD.play, 'Get it on Google Play')}
           </div>
-          <p class="dl-meta">iPhone and Android · 20 languages</p>
-          <a class="dl-try glass" href="/#try">Not ready to install? <span>Try a free spoken review in your browser&nbsp;→</span></a>
+                    <a class="dl-try glass" href="/speaking-coach/tools/interview-answer-review/">Try it free in your browser&nbsp;→</a>
           <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
         </div>
       </section>
@@ -927,9 +918,9 @@ a{color:inherit}
 .rods{display:inline-flex;align-items:center;gap:5px;height:40px;margin:30px 0 18px}
 .rods i{display:block;width:8px;height:calc(var(--h)*100%);border-radius:9px;background:linear-gradient(90deg,rgba(255,255,255,.6),rgba(255,255,255,0) 60%),var(--coral);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 3px 8px -3px rgba(255,90,95,.9);animation:swell 1.5s ease-in-out infinite;animation-delay:calc(var(--i)*.14s)}
 @keyframes swell{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1)}}
-h1{margin:0;font-weight:600;font-size:clamp(38px,11vw,56px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+h1{margin:0;font-weight:700;font-size:clamp(36px,10vw,54px);line-height:1.02;letter-spacing:-.028em;text-wrap:balance}
 h1 span{display:block;color:var(--sun)}
-.dl-lede{margin:16px 0 0;max-width:30em;color:rgba(255,255,255,.94);font-size:17px;text-wrap:pretty}
+.dl-lede{margin:16px 0 0;max-width:24em;color:rgba(255,255,255,.92);font-size:17px;text-wrap:pretty}
 .dl-stores{display:grid;gap:12px;width:100%}
 .store-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 22px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;box-shadow:var(--hard);transition:transform .12s ease,box-shadow .12s ease}
 .store-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(17,35,90,.42)}
@@ -938,8 +929,8 @@ h1 span{display:block;color:var(--sun)}
 .store-text small{font-size:11px;font-weight:500;opacity:.86}
 .store-text b{font-size:19px;font-weight:600;letter-spacing:-.01em}
 .dl-meta{margin:14px 0 0;font-size:14.5px;font-weight:500}
-.dl-try{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:0 .3em;align-items:center;min-height:50px;margin-top:16px;padding:8px 20px;border-radius:999px;color:var(--navy);font-size:15px;text-decoration:none}
-.dl-try span{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.dl-try{display:inline-flex;align-items:center;min-height:50px;margin-top:18px;padding:8px 22px;border-radius:999px;color:var(--navy);font-size:15.5px;font-weight:600;text-decoration:none}
+
 .dl-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;margin-top:22px;font-size:14px}
 .dl-foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 @media (min-width:560px){.dl-stores{grid-template-columns:1fr 1fr}.store-btn{padding:0 16px}.dl-sky{padding-top:24px}}
