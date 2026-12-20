@@ -382,7 +382,9 @@ const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBl
 // menu; phones get the "Get the app" pill (the smart /download/ link) and a menu. Both menus are
 // <details>, so they work without JavaScript, and the languages are plain links.
 const GLOBE = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.6 5.8 3.6 9s-1.1 6.2-3.6 9c-2.5-2.8-3.6-5.8-3.6-9S9.5 5.8 12 3z"/></svg>';
-function siteHeader(lang, alts = []) {
+// `langs`: the language menu only appears in the guides, where pages exist in other languages. The
+// landing, legal and support pages are English only, so a menu there would jump to a different page.
+function siteHeader(lang, alts = [], langs = true) {
   const langLinks = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<a href="${a ? a[1] : urlOf(l, 'home', '')}" hreflang="${HREFLANG[l] || l}" lang="${HREFLANG[l] || l}"${l === lang ? ' aria-current="true"' : ''}>${esc(ui[l].language_name)}</a>`; }).join('');
   // The header shows the app; the guide library sits behind one link (its sections are in the footer).
   const navLinks = `<a href="${urlOf(lang, 'home', '')}">${esc(t(lang, 'guides_nav'))}</a>`;
@@ -395,17 +397,17 @@ function siteHeader(lang, alts = []) {
           </a>
           <nav class="nav-links" aria-label="${esc(t(lang, 'main_nav'))}">${navLinks}</nav>
           <div class="nav-end">
-            <details class="lang-menu">
+            ${langs ? `<details class="lang-menu">
               <summary aria-label="${esc(t(lang, 'language'))}: ${esc(ui[lang].language_name)}">${GLOBE}<span>${lang.toUpperCase()}</span></summary>
               <div class="lang-list glass">${langLinks}</div>
-            </details>
+            </details>` : ''}
             <a class="get-app${t(lang, 'get_app').length > 12 ? ' is-long' : ''}" href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a>
             <details class="menu">
               <summary><span class="visually-hidden">${esc(t(lang, 'menu'))}</span><span class="menu-icon" aria-hidden="true"></span></summary>
               <div class="menu-panel glass">
                 <div class="menu-links">${navLinks}<a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></div>
-                <p class="menu-label">${GLOBE}${esc(t(lang, 'language'))}</p>
-                <div class="menu-langs">${langLinks}</div>
+                ${langs ? `<p class="menu-label">${GLOBE}${esc(t(lang, 'language'))}</p>
+                <div class="menu-langs">${langLinks}</div>` : ''}
               </div>
             </details>
           </div>
@@ -775,7 +777,7 @@ function renderStatic(sp) {
   </head>
   <body class="sc${meta.body_class ? ' ' + esc(meta.body_class) : ''}${app ? ' legal' : ''}">
     <div class="site-shell">
-${siteHeader('en')}
+${siteHeader('en', [], false)}
 ${legalBar}      <main class="sc-main${meta.main_class ? ' ' + esc(meta.main_class) : ''}" id="main">
 ${expandMacros(sp.body.trimEnd())}
         ${note}
@@ -831,17 +833,21 @@ function rods(cls = '') {
   return `<span class="rods${cls ? ' ' + cls : ''}" aria-hidden="true">${[0.42, 0.66, 0.86, 1, 0.86, 0.66, 0.42].map((h, i) => `<i style="--h:${h};--i:${Math.abs(i - 3)}"></i>`).join('')}</span>`;
 }
 
-// A talking character from the app's cast (_src/assets/cast/<name>-<mood>.webp). The resting face is
-// always there; during the talking phases the open-mouth "impressed" frame flashes over a smile, and
-// a "surprised" frame (if exported) is the reaction. All timing is CSS (.char), off under reduced motion.
-// `load`: "first" for the hero's front face (fetched first, it's the largest thing on screen),
-// "lazy" below the fold; frames that only show while talking are always low priority.
+// A talking character from the app's cast (_src/assets/cast/<name>-<mood>.webp). Only the mouth moves
+// while they talk: a drawn open mouth in the art's style (dark red, navy outline) sits on the resting
+// face and opens and closes on a calm rhythm. Their reaction is a soft crossfade to the "impressed"
+// smile. The mouths were found on each neutral frame (300×404): [top y, left x, right x].
+// `load`: "first" for the hero's front face (the largest thing on screen), "lazy" below the fold.
+const MOUTH = { manager: [228, 141, 158], mia: [228, 141, 158], jess: [228, 141, 158], dev: [232, 140, 159], okafor: [232, 140, 160] };
 function character(name, load = '') {
   const has = (m) => fs.existsSync(path.join(SRC, 'assets', 'cast', `${name}-${m}.webp`));
-  if (!has('neutral') || !has('impressed')) { err('_src/assets/cast', `no frames for ${name}`); return ''; }
+  if (!has('neutral') || !has('impressed') || !MOUTH[name]) { err('_src/assets/cast', `no frames or mouth for ${name}`); return ''; }
   const lazy = load === 'lazy' ? ' loading="lazy"' : '';
-  const img = (m, cls = '') => `<img${cls ? ` class="${cls}"` : ''} src="${BASE}/assets/cast/${name}-${m}.webp" alt="" width="300" height="404" decoding="async"${lazy}${m === 'neutral' ? (load === 'first' ? ' fetchpriority="high"' : '') : ' fetchpriority="low"'}>`;
-  return `<span class="char" aria-hidden="true">${img('neutral')}<span class="ph ph-talk">${has('smiling') ? img('smiling') : ''}${img('impressed', 'flap')}</span>${has('surprised') ? `<span class="ph ph-react">${img('surprised')}</span>` : ''}</span>`;
+  const img = (m) => `<img src="${BASE}/assets/cast/${name}-${m}.webp" alt="" width="300" height="404" decoding="async"${lazy}${m === 'neutral' ? (load === 'first' ? ' fetchpriority="high"' : '') : ' fetchpriority="low"'}>`;
+  const [y, x0, x1] = MOUTH[name];
+  const w = (x1 - x0) * 1.5, cx = (x0 + x1) / 2, pct = (v, of) => `${(v / of * 100).toFixed(2)}%`;
+  const mouth = `<span class="mouth" style="left:${pct(cx - w / 2, 300)};top:${pct(y - 1, 404)};width:${pct(w, 300)}"><svg viewBox="0 0 20 14"><path d="M1.2 1.6C6 .6 14 .6 18.8 1.6 18 8.8 14.6 12.8 10 12.8S2 8.8 1.2 1.6Z" fill="#7E2433" stroke="#1B2452" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.6 10.4c2.5-2 6.3-2 8.8 0-1.2 1.5-2.8 2.2-4.4 2.2s-3.2-.7-4.4-2.2Z" fill="#D9606F"/></svg></span>`;
+  return `<span class="char" aria-hidden="true">${img('neutral')}<span class="ph ph-talk">${mouth}</span><span class="ph ph-react">${img('impressed')}</span></span>`;
 }
 
 // ---------- the smart download page ----------

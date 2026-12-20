@@ -248,24 +248,36 @@ details > summary::-webkit-details-marker { display: none; }
 .ps-pill svg { width: 15px; height: 15px; }
 .phone.side .ps-body { padding-bottom: 22px; }
 
-/* a talking character: resting face, then (in phases) a smile with the open mouth flashing over it,
-   a reaction, and a constant gentle sway. Phases: talk 0-30%, your turn 30-62%, react 62-70%, talk 70-100%. */
-.char { position: relative; display: block; aspect-ratio: 300 / 404; transform-origin: 50% 100%; animation: sway 4.2s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+/* a talking character. Phases on a 12 s loop: they talk (0-27%), it's your turn (28-60%), they
+   react with a smile (61-72%), they follow up (73-100%). Only the mouth moves while talking. */
+.char { position: relative; display: block; aspect-ratio: 300 / 404; transform-origin: 50% 100%; animation: sway 5.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
 .char img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .char > img { position: relative; display: block; }
-.ph { position: absolute; inset: 0; opacity: 0; animation: ph-talk 10s linear infinite; animation-delay: var(--delay, 0s); }
+.ph { position: absolute; inset: 0; opacity: 0; animation: ph-talk 12s linear infinite; animation-delay: var(--delay, 0s); }
 .ph-react { animation-name: ph-react; }
-.flap { animation: flap .86s steps(1, end) infinite; }
-.cap-1 { animation: cap-1 10s ease infinite; animation-delay: var(--delay, 0s); }
-.cap-turn { animation: cap-turn 10s ease infinite; animation-delay: var(--delay, 0s); }
-.cap-2 { animation: cap-2 10s ease infinite; animation-delay: var(--delay, 0s); }
-@keyframes sway { 0%, 100% { transform: translateY(0) rotate(-.8deg); } 50% { transform: translateY(-3%) rotate(.8deg); } }
-@keyframes ph-talk { 0%, 29.9% { opacity: 1; } 30%, 69.9% { opacity: 0; } 70%, 100% { opacity: 1; } }
-@keyframes ph-react { 0%, 61.9% { opacity: 0; } 62%, 69.9% { opacity: 1; } 70%, 100% { opacity: 0; } }
-@keyframes flap { 0% { opacity: 0; } 16% { opacity: 1; } 30% { opacity: 0; } 44% { opacity: 1; } 56% { opacity: 0; } 72% { opacity: 1; } 86% { opacity: 0; } }
-@keyframes cap-1 { 0%, 27% { opacity: 1; transform: none; } 31%, 97% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: none; } }
-@keyframes cap-turn { 0%, 29% { opacity: 0; } 33%, 59% { opacity: 1; } 63%, 100% { opacity: 0; } }
-@keyframes cap-2 { 0%, 62% { opacity: 0; transform: translateY(6px); } 66%, 96% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.mouth { position: absolute; display: block; opacity: 0; transform-origin: 50% 0; animation: speak 2.1s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+.mouth svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cap-1 { animation: cap-1 12s ease infinite; animation-delay: var(--delay, 0s); }
+.cap-turn { animation: cap-turn 12s ease infinite; animation-delay: var(--delay, 0s); }
+.cap-2 { animation: cap-2 12s ease infinite; animation-delay: var(--delay, 0s); }
+@keyframes sway { 0%, 100% { transform: translateY(0) rotate(-.5deg); } 50% { transform: translateY(-1.6%) rotate(.5deg); } }
+@keyframes ph-talk { 0%, 27% { opacity: 1; } 28%, 72% { opacity: 0; } 73%, 100% { opacity: 1; } }
+@keyframes ph-react { 0%, 60% { opacity: 0; } 63%, 70% { opacity: 1; } 73%, 100% { opacity: 0; } }
+@keyframes speak {
+  0% { opacity: 0; transform: scale(.9, .12); }
+  9% { opacity: 1; transform: scale(1, .9); }
+  19% { opacity: 1; transform: scale(.9, .42); }
+  29% { opacity: 1; transform: scale(.62, .85); }
+  39% { opacity: 1; transform: scale(.95, .3); }
+  47%, 57% { opacity: 0; transform: scale(.9, .12); }
+  66% { opacity: 1; transform: scale(1, .75); }
+  76% { opacity: 1; transform: scale(.7, .55); }
+  86% { opacity: 1; transform: scale(1, .32); }
+  94%, 100% { opacity: 0; transform: scale(.9, .12); }
+}
+@keyframes cap-1 { 0%, 25% { opacity: 1; transform: none; } 29%, 97% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: none; } }
+@keyframes cap-turn { 0%, 28% { opacity: 0; } 32%, 57% { opacity: 1; } 61%, 100% { opacity: 0; } }
+@keyframes cap-2 { 0%, 61% { opacity: 0; transform: translateY(6px); } 65%, 96% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 @media (min-width: 960px) {
   .hero-visual { --pw: 272px; height: 600px; }
   .phone.side { transform: translateX(-62%) translateY(7%) rotate(-7deg) scale(.82); }
@@ -583,6 +595,6 @@ details > summary::-webkit-details-marker { display: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal-on [data-reveal] { opacity: 1; transform: none; }
-  .ph, .cap-turn, .cap-2 { opacity: 0 !important; }
+  .ph, .mouth, .cap-turn, .cap-2 { opacity: 0 !important; }
   .cap-1 { opacity: 1 !important; }
 }
