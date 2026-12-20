@@ -78,7 +78,7 @@ Bu örnekler yapıyı göstermek için uydurulmuştur.
 - “Size kim itiraz etti?”
 - “Bugün olsa aynı kararı verir miydiniz?”
 
-Sonuncusunun dürüst cevabı çoğu zaman “Büyük ölçüde evet, tek bir değişiklikle” olur. Bu, kendini sürekli sorgulamadan kararın üzerine düşündüğünü gösterir. Speaking Coach'taki yapay zekâ mülakatçı da cevabındaki bir ayrıntıyı alıp bu tür sorular sorar; kendi muhakemeni baskı altında savunabiliyor musun, orada görürsün. Cevabını önce kendi başına denemek istersen [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip uzun duraklamalarına bak.
+Sonuncusunun dürüst cevabı çoğu zaman “Büyük ölçüde evet, tek bir değişiklikle” olur. Bu, kendini sürekli sorgulamadan kararın üzerine düşündüğünü gösterir. Speaking Coach'taki yapay zekâ mülakatçı da cevabındaki bir ayrıntıyı alıp bu tür sorular sorar; kendi muhakemeni baskı altında savunabiliyor musun, orada görürsün. Cevabını önce kendi başına denemek istersen telefonuna kaydedip uzun duraklamalarına bak.
 
 ## Sık sorulan sorular
 

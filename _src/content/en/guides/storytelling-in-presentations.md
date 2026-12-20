@@ -11,7 +11,6 @@ related:
   - /speaking-coach/guides/how-to-start-a-speech/
   - /speaking-coach/guides/how-to-structure-a-presentation/
   - /speaking-coach/presentations/investor-pitch/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## Why a story helps in a work talk
 
@@ -26,7 +25,7 @@ Data tells people what is true. A story shows them what it's like. In a presenta
 | **Turn** | What happened, what changed, what someone did | ~20 s | "Then she tried something different…" |
 | **Point** | One sentence linking it to your message | ~10 s | "That's why we're proposing…" |
 
-Sixty seconds is about 130 to 150 words at a typical presentation pace. Write your story, count the words, and check it with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+Sixty seconds is about 130 to 150 words at a typical presentation pace. Write your story, count the words, then say it out loud with a phone stopwatch running to check it.
 
 ## An example, before and after
 

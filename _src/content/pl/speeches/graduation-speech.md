@@ -11,8 +11,6 @@ related:
   - /speaking-coach/pl/speeches/self-introduction-speech/
   - /speaking-coach/pl/speeches/farewell-speech/
   - /speaking-coach/pl/speeches/persuasive-speech/
-  - /speaking-coach/pl/tools/speech-length-calculator/
-  - /speaking-coach/pl/tools/filler-word-counter/
 ---
 ## Kiedy i przed kim mówisz
 
@@ -31,7 +29,7 @@ Ta mieszanka publiczności to największa trudność. Dyrekcja oczekuje powagi, 
 | 5. Na drogę | Jedna myśl, nie pięć życzeń | 20–30 s |
 | 6. Zakończenie | Powrót do sceny z początku | 10 s |
 
-Cztery minuty po polsku to mniej więcej 450–520 słów. Sprawdź swój tekst w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/). Jeśli wychodzi siedem, tnij w części trzeciej.
+Cztery minuty po polsku to mniej więcej 450–520 słów. Przeczytaj swój tekst na głos ze stoperem w telefonie. Jeśli wychodzi siedem, tnij w części trzeciej.
 
 ## Przykładowe zdania do każdej części
 
@@ -86,7 +84,7 @@ Podziękowanie dla osoby, o której zwykle się zapomina, to często najcieplejs
 1. **Wydrukuj tekst dużą czcionką**, nie czytaj z telefonu przy mikrofonie.
 2. **Powiedz całość na głos pięć razy**, raz przed kimś z rodziny. Za trzecim razem przestajesz się potykać na nazwiskach.
 3. **Zrób pauzę po każdej puencie.** Śmiech potrzebuje dwóch, trzech sekund.
-4. **Liczy się tempo.** Pod stresem uczniowie mówią szybko i monotonnie. Nagraj się i sprawdź w [liczniku słów-wypełniaczy](/speaking-coach/pl/tools/filler-word-counter/), ile razy pada „yyy” i „jakby”.
+4. **Liczy się tempo.** Pod stresem uczniowie mówią szybko i monotonnie. Nagraj się telefonem i przy odsłuchu policz, ile razy pada „yyy” i „jakby”.
 5. **Patrz na tylne rzędy.** Tam siedzą rodzice, którzy najbardziej chcą cię usłyszeć.
 
 Jeśli chcesz przećwiczyć przed kimś, kto zareaguje, w aplikacji Speaking Coach powiesz przemówienie po polsku przed publicznością AI i dostaniesz wskazówki, które cytują twoje własne zdania.

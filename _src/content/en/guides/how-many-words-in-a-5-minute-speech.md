@@ -4,13 +4,9 @@ description: "A 5-minute speech is about 700 words (550–850 by pace). Get a ti
 answer: "A 5-minute speech is about 700 words at an average speaking pace of 140 words per minute, and between 550 words (slow) and 850 words (fast). For a speech with pauses, laughs or slides, write about 560 to 630 words, which is 80 to 90 percent of 700. That is enough for one message and three short points."
 breadcrumb: "5-minute speech: word count"
 updated: 2026-11-17
-tool: speech-length
-tool_minutes: 5
 practice_heading: "Give your five minutes to a room first"
 practice_prompt: "Be my class while I give my five-minute presentation on why the school bus runs late, then ask me the two questions a classmate would ask."
 related:
-  - /speaking-coach/tools/speech-length-calculator/
-  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/guides/how-many-words-in-a-3-minute-speech/
   - /speaking-coach/guides/how-many-words-in-a-10-minute-speech/
   - /speaking-coach/presentations/5-minute-presentation/
@@ -24,7 +20,7 @@ related:
 | Fast (170 words per minute) | 850 |
 | **Write this many** (80–90% of average) | 560–630 |
 
-Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150, so 140 is a sensible middle. Over five minutes, slow and fast end up 300 words apart. The same 700-word draft runs 6 minutes 22 seconds for a slow speaker and 4 minutes 7 seconds for a fast one. The [pace checker](/speaking-coach/tools/pace-checker/) tells you which you are, and the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) turns any draft into minutes.
+Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150, so 140 is a sensible middle. Over five minutes, slow and fast end up 300 words apart. The same 700-word draft runs 6 minutes 22 seconds for a slow speaker and 4 minutes 7 seconds for a fast one. The 140-word opening below tells you which you are, and dividing any draft's word count by your pace turns it into minutes.
 
 **In pages,** 700 words is about one and a half single-spaced pages, or two and a half to three double-spaced. That rests on a rough rule of thumb of 500 words to a single-spaced page of 12-point text, which fonts and margins change.
 

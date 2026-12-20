@@ -8,7 +8,9 @@ updated: 2026-10-22
 ---
 ## Kim jesteśmy
 
-Speaking Coach tworzy Sodhera Intelligence Private Limited, która wydaje też inne aplikacje wymienione na [orecci.com](/). Aplikacja jest dostępna w [App Store](https://apps.apple.com/app/id6767124039) i [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), działa w 20 językach, w tym po polsku. W ChatGPT jest też darmowa analiza głosu, ale tylko po angielsku.
+Speaking Coach tworzy Sodhera Intelligence Private Limited, która wydaje też inne aplikacje wymienione na [orecci.com](/). Aplikacja jest dostępna w [App Store](https://apps.apple.com/app/id6767124039) i [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), działa w 20 językach, w tym po polsku.
+
+Po polsku działają ekrany, partner głosowy AI i informacja zwrotna po każdej sesji. Aplikacja nigdy nie ocenia twojego akcentu ani osobowości.
 
 ## Jak powstają te strony
 
@@ -19,10 +21,6 @@ Każda strona odpowiada na jedno pytanie, które ludzie naprawdę zadają, na pr
 - **Przykłady to przykłady.** Przykładowe odpowiedzi i przemówienia pokazują strukturę. To nie są słowa prawdziwych osób, więc podmień szczegóły na własne.
 - **Mówimy, co sprzedajemy.** Speaking Coach to nasz produkt. Gdy porównujemy go z innymi narzędziami, piszemy o tym wprost i wskazujemy, kiedy lepiej sprawdzi się coś innego.
 - **Daty i przeglądy.** Każda strona pokazuje datę ostatniej aktualizacji, a strony regularnie przeglądamy.
-
-## Darmowe narzędzia na tych stronach
-
-[Licznik wypełniaczy](/speaking-coach/pl/tools/filler-word-counter/), [pomiar tempa mówienia](/speaking-coach/pl/tools/pace-checker/) i ćwiczenia na głos działają w twojej przeglądarce. Mowę na tekst zamienia sama przeglądarka (w Chrome i Edge usługa Google lub Microsoftu, w Safari Apple), a serwery Speaking Coach nic nie dostają. Te narzędzia mierzą, ale nie dają informacji zwrotnej od AI. Taką informację, ze wskazówkami cytującymi twoje słowa, daje aplikacja.
 
 ## Jak się z nami skontaktować
 

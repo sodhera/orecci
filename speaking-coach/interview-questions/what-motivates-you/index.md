@@ -30,7 +30,7 @@ Look at what the job does all day, then pick the motivator that's true for you a
 | Trades | Doing a job right, seeing the finished result | A tricky job you finished right first time |
 | Admin and support roles | Making others' work easier, keeping order | A system that saved the team time |
 
-If you're not sure what the role does day to day, the [interview questions by role](/speaking-coach/tools/interview-questions-by-role/) tool is a quick way to see what interviewers for that job focus on.
+If you're not sure what the role does day to day, reread the job post: the tasks it lists first are usually what interviewers for that job focus on.
 
 ## Motivators that can hurt you
 

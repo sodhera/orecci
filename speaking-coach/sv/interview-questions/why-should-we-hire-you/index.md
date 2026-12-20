@@ -61,7 +61,7 @@ Exemplen är påhittade och visar upplägget. Byt till dina egna erfarenheter.
 
 ## Öva tills det låter naturligt
 
-Det här svaret blir bättre av att sägas högt några gånger, eftersom du vänjer dig vid att säga positiva saker om dig själv utan att börja svaja. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter ”väl”, ”kanske” och ”typ” som urholkar beviset. I Speaking Coach kan en AI-intervjuare ställa frågan och följa upp med ”Men vad skulle din chef säga om det?”
+Det här svaret blir bättre av att sägas högt några gånger, eftersom du vänjer dig vid att säga positiva saker om dig själv utan att börja svaja. Spela in dig med mobilen och lyssna efter ”väl”, ”kanske” och ”typ” som urholkar beviset. I Speaking Coach kan en AI-intervjuare ställa frågan och följa upp med ”Men vad skulle din chef säga om det?”
 
 ## Vanliga frågor
 

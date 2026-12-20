@@ -72,7 +72,7 @@ These are examples with made-up company details. Describe the preparation you ac
 
 ## Practice it out loud
 
-Saying "I practised my answers out loud" is only convincing if you did. Run through your main answers once or twice before the interview, ideally with someone who asks follow-ups. Speaking Coach's mock interviews can read your CV or the job post and ask about your real experience, and the [interview answer review](/speaking-coach/tools/interview-answer-review/) checks your pace and filler words for free. Then you can describe your practice honestly.
+Saying "I practised my answers out loud" is only convincing if you did. Run through your main answers once or twice before the interview, ideally with someone who asks follow-ups. Speaking Coach's mock interviews can read your CV or the job post and ask about your real experience, then show your pace and filler words. Then you can describe your practice honestly.
 
 ## Questions people ask
 

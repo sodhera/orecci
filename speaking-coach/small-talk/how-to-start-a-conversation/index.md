@@ -78,7 +78,7 @@ If they give a short polite answer and look away, that's fine too. Say "Enjoy th
 Freezing usually happens in the two seconds before you speak, while you search for the perfect line. Two fixes:
 
 - **Decide your first line before you walk over.** It only needs to be one of the three types above.
-- **Practice saying openers out loud.** Ordinary lines feel strange the first time you say them, and easy by the fifth. The free [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. In Speaking Coach, the Meet someone new scene lets you open a conversation with an AI partner who responds to what you said.
+- **Practice saying openers out loud.** Ordinary lines feel strange the first time you say them, and easy by the fifth. Record a few on your phone and listen back to hear which ones sound like you. In Speaking Coach, the Meet someone new scene lets you open a conversation with an AI partner who responds to what you said.
 
 ## Questions people ask
 

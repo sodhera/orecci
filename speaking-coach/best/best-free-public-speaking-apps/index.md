@@ -1,6 +1,6 @@
 # Best Free Public Speaking Apps in 2026: What's Actually Free?
 
-Truly free, as of November 2026: PowerPoint's Speaker Coach (free preview, English, for slide rehearsals), Huru (free mock interviews for job seekers), the free voice review on this site and in the Speaking Coach app in ChatGPT (two reviews a day, English), and visiting a Toastmasters club. Yoodli's free plan stops after 5 lifetime sessions and Interviews by AI's after 3 questions a month. Orai and Speeko are free to download, with the full apps paid.
+Truly free, as of November 2026: PowerPoint's Speaker Coach (free preview, English, for slide rehearsals), Huru (free mock interviews for job seekers) and visiting a Toastmasters club. Yoodli's free plan stops after 5 lifetime sessions and Interviews by AI's after 3 questions a month. Orai and Speeko are free to download, with the full apps paid.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-free-public-speaking-apps/
 
@@ -12,17 +12,14 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: 
 - **Free for a few sessions.** Enough to try it, not to build a habit.
 - **Free to download.** The useful parts are paid, or the store page doesn't say what's free.
 
-We make Speaking Coach. Its phone app is paid, with no free tier; two of the free tools below are ours, and we say so where they appear.
+We make Speaking Coach. It's a paid phone app with no free tier, so it isn't in the free list below.
 
 ## The free list at a glance
 
 | Tool | What you get for $0, as of November 2026 | Limit | Account or install | Language |
 | --- | --- | --- | --- | --- |
 | PowerPoint Speaker Coach | Rehearsal report on pace, pitch, fillers, reading slides | Free preview, end date not stated | Microsoft account on web and Android | English |
-| Free voice review on this site (ours) | Pace, fillers, long pauses, plus quoted feedback | 2 per network per day | None | English |
-| Speaking Coach in ChatGPT (ours) | Voice review of a recording, with quoted feedback | 2 per network per day | Inside ChatGPT | English |
 | Huru | Live AI mock interviews with follow-ups | "Every feature is free for job seekers" | Account; iOS app or browser | 5 languages |
-| Browser tools on this site | Pace checker, filler word counter | None | None | The page's language |
 | Toastmasters club visit | A real audience | Visits; joining is paid | None | Varies |
 | Yoodli Starter | AI roleplays on the web | 5 sessions, lifetime | Account | Not stated |
 | Interviews by AI Basic | Answer interview questions, get scored | 3 questions a month | Account | Not stated |
@@ -34,13 +31,7 @@ We make Speaking Coach. Its phone app is paid, with no free tier; two of the fre
 
 **PowerPoint Speaker Coach.** Microsoft's support page says it is in free preview for everyone, even without an Office subscription, on Windows, Mac, the web, iPhone, iPad and Android. It flags pace, pitch, filler words, informal speech and reading your slides aloud, then gives a report. English only, and only when your Microsoft 365 language is English. The catch: it is built around a slide deck, so it's less useful for a toast or an interview answer.
 
-**The free voice review on this site (ours).** You answer out loud for up to 2 minutes, or 3 for a speech, on our [free speech review](/speaking-coach/tools/free-speech-review/) page or on the English interview, speech, presentation and small-talk pages. You get your measured pace, filler words and long pauses, plus feedback that quotes your own words: one thing to keep, one change, and one sentence rewritten more clearly. Two free reviews per network per day, English only, no account and no install. Audio goes to Speaking Coach's server for transcription and isn't kept.
-
-**Speaking Coach in ChatGPT (ours).** The same kind of review inside ChatGPT: record or upload your voice, get measured pace, fillers and pauses with one change to try, then try again and compare. English, two reviews per network per day, subject to shared capacity. See [Speaking Coach in ChatGPT](/speaking-coach/chatgpt/).
-
 **Huru.** If your speaking goal is a job interview, this is the most generous free tool we found. Its site says "Every feature is free for job seekers": a live AI interviewer that asks follow-ups, three pressure levels and sessions of 5 to 20 minutes, in five languages. It has an iOS app and a web app; we saw no native Android app listed.
-
-**The browser tools here.** The [pace checker](/speaking-coach/tools/pace-checker/) and [filler word counter](/speaking-coach/tools/filler-word-counter/) run in your browser using its own speech recognition. They measure, they don't coach, and they have no limit.
 
 **Toastmasters.** Its joining page says "Visiting is completely free", in person or online. Joining costs $72 every six months plus a $25 new member fee, so it moves to paid once you commit.
 
@@ -58,12 +49,12 @@ We make Speaking Coach. Its phone app is paid, with no free tier; two of the fre
 
 ## A free practice routine that works
 
-You don't need a paid app to improve. This plan uses only free tools:
+You don't need a paid app to improve. This plan needs only your phone:
 
 1. **Monday:** Record a 2-minute talk on your phone's voice recorder and listen once. Our guide to [recording yourself](/speaking-coach/guides/record-yourself-speaking/) says what to listen for.
-2. **Tuesday:** Run it through the free voice review. Write down the one change it suggests.
-3. **Wednesday:** Practice only that change, five short runs, with the pace checker open.
-4. **Thursday:** Second voice review. Compare the numbers and the quoted sentence with Tuesday's.
+2. **Tuesday:** Listen again and count your "um"s and long pauses. Write down one change to make.
+3. **Wednesday:** Practice only that change, five short runs, timing each with your phone's stopwatch.
+4. **Thursday:** Record the talk again. Compare it with Monday's: fewer fillers, and does it still fit in 2 minutes?
 5. **Weekend:** Give the talk to one real person, or visit a Toastmasters club.
 
 ## When paying is worth it
@@ -74,7 +65,7 @@ Free tools listen; very few talk back. If you freeze when someone asks a follow-
 
 ### Is there a completely free public speaking app?
 
-Yes, a few. As of November 2026, PowerPoint Speaker Coach is free in preview, Huru is free for job seekers, and the free voice review on this site gives two reviews a day with no account. Most others are free to download with paid features.
+Yes, a few. As of November 2026, PowerPoint Speaker Coach is free in preview and Huru is free for job seekers. Most others are free to download with paid features.
 
 ### Is Orai free?
 
@@ -86,11 +77,7 @@ Partly. Its pricing page lists a free Starter plan with 5 lifetime roleplay sess
 
 ### Which free app gives feedback on what I said, not just my pace?
 
-The free voice review on this site and Speaking Coach in ChatGPT quote your own words and suggest one change, in English. Speaker Coach flags phrases like informal speech and reading slides, but doesn't rewrite your sentences.
-
-### Is the free voice review private?
-
-Your audio goes to Speaking Coach's server to be turned into text and isn't kept. The pace checker and filler word counter on this site use your browser's own speech recognition instead.
+Few free ones do. Interviews by AI's free plan gives instant AI feedback on three interview answers a month. Speaker Coach flags phrases like informal speech and reading slides, but doesn't rewrite your sentences.
 
 ---
 Speaking Coach on the App Store: https://apps.apple.com/app/id6767124039

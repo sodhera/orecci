@@ -83,7 +83,7 @@ Se disserem que não precisa, ofereça uma segunda vez, com jeito. Muitas famíl
 
 ## Ensaie se o nervosismo for grande
 
-Se você trava em situações assim, ensaiar em voz alta as respostas sobre você e algumas perguntas ajuda. O [treino de conversa](/speaking-coach/pt/tools/conversation-drill/) tem situações para responder falando. No app Speaking Coach, você pode descrever a situação, como o primeiro almoço com os pais da sua namorada, e um parceiro de IA faz o papel do pai ou da mãe e responde ao que você diz.
+Se você trava em situações assim, ensaiar em voz alta as respostas sobre você e algumas perguntas ajuda. No app Speaking Coach, você pode descrever a situação, como o primeiro almoço com os pais da sua namorada, e um parceiro de IA faz o papel do pai ou da mãe e responde ao que você diz.
 
 ## Perguntas frequentes
 

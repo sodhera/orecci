@@ -20,7 +20,7 @@ Türkiye'de mezuniyet töreninde öğrenci adına konuşmayı genellikle bölüm
 | Teşekkür | Ailelere, hocalara, görünmeyen emektarlara | 45–60 sn |
 | Kapanış | Arkadaşlarına geleceğe dönük bir cümle | 20–30 sn |
 
-Toplam 3,5–4,5 dakika. Sakin bir tempoda kabaca 400–500 kelime eder. Kendi metnin kaç dakika sürecek, [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile bak.
+Toplam 3,5–4,5 dakika. Sakin bir tempoda kabaca 400–500 kelime eder. Kendi metnin kaç dakika sürecek, sesli okuyup telefonundaki kronometreyle süre tutarak gör.
 
 ## Hitabı kısa tut
 
@@ -72,7 +72,7 @@ Bu, yapıyı göstermek için yazılmış uydurma bir örnektir.
 
 ## Büyük salonda konuşmak
 
-Kalabalık ve yankılı bir salonda normal konuşma hızın bile hızlı gelir. Bir bölümü kaydedip [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile hızına bak; heyecanla hızlanıyorsan metne duraklama işaretleri koy. Mikrofonun önünde dik dur ve her paragrafın ilk cümlesinde salonun farklı bir köşesine bak.
+Kalabalık ve yankılı bir salonda normal konuşma hızın bile hızlı gelir. Bir bölümü telefonuna kaydedip dinle ve hızına bak; heyecanla hızlanıyorsan metne duraklama işaretleri koy. Mikrofonun önünde dik dur ve her paragrafın ilk cümlesinde salonun farklı bir köşesine bak.
 
 Tören öncesi bir dinleyiciye karşı prova yapmak istersen, Speaking Coach'ta konuşmanı yapay zekâ bir dinleyiciye Türkçe söyleyebilir, ardından hızını, dolgu kelimelerini ve uzun duraklamalarını görebilirsin.
 

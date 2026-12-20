@@ -11,7 +11,6 @@ related:
   - /speaking-coach/de/small-talk/how-to-start-a-conversation/
   - /speaking-coach/de/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/de/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/de/tools/small-talk-drill/
 ---
 ## Das Thema ist nur der Türöffner
 
@@ -86,7 +85,7 @@ Du musst kein neues Thema finden. Greif ein Wort aus der letzten Antwort auf und
 
 ## Üben, bevor es zählt
 
-Themen im Kopf zu haben ist das eine. Sie im richtigen Moment locker auszusprechen, das andere. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du im Browser laut auf typische Einstiege. In der Speaking-Coach-App spielt ein KI-Gesprächspartner auf Deutsch zum Beispiel einen Kollegen an der Kaffeemaschine, geht auf das ein, was du sagst, und zeigt dir danach, wo du ins Stocken geraten bist.
+Themen im Kopf zu haben ist das eine. Sie im richtigen Moment locker auszusprechen, das andere. Lies dir ein paar typische Einstiege vor und antworte jeweils laut darauf. In der Speaking-Coach-App spielt ein KI-Gesprächspartner auf Deutsch zum Beispiel einen Kollegen an der Kaffeemaschine, geht auf das ein, was du sagst, und zeigt dir danach, wo du ins Stocken geraten bist.
 
 ## Häufige Fragen
 

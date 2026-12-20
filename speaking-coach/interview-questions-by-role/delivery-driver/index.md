@@ -57,7 +57,7 @@ Other door situations to be ready for:
 - Saying you'd leave packages anywhere to finish your route.
 - Arguing with customers at the door.
 
-If the interview is by phone, practice your answers out loud so they come out short and clear. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows whether you ramble. Speaking Coach can play a hiring manager and follow up on your answers too.
+If the interview is by phone, practice your answers out loud so they come out short and clear. Record them on your phone and listen back to hear whether you ramble. Speaking Coach can play a hiring manager and follow up on your answers too.
 
 ## Questions people ask
 

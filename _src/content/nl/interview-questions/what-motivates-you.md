@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/nl/interview-questions/what-are-you-passionate-about/
   - /speaking-coach/nl/interview-questions/where-do-you-see-yourself-in-five-years/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer wil weten
 

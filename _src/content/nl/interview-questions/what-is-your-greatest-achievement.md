@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/nl/interview-questions/what-are-your-strengths/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-showed-leadership/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer eruit haalt
 
@@ -71,7 +70,7 @@ Dit zijn verzonnen voorbeelden. Gebruik je eigen prestatie en cijfers.
 
 ## Hardop oefenen
 
-Trots zijn klinkt in het Nederlands snel als opscheppen, waardoor veel mensen hun eigen resultaat met "zeg maar" of "best wel" afzwakken. Zeg je antwoord hardop en let erop of je het resultaat helder uitspreekt. De [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) laat zien welke stopwoordjes je gebruikt.
+Trots zijn klinkt in het Nederlands snel als opscheppen, waardoor veel mensen hun eigen resultaat met "zeg maar" of "best wel" afzwakken. Zeg je antwoord hardop en let erop of je het resultaat helder uitspreekt. Neem jezelf op met je telefoon, dan hoor je bij het terugluisteren welke stopwoordjes je gebruikt.
 
 ## Veelgestelde vragen
 

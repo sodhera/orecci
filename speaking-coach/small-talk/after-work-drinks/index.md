@@ -77,7 +77,7 @@ Say goodbye to the person you were talking to, and wave to the rest. Leaving aft
 
 ## Practice the turning question
 
-The hardest part for many people is the shift from work talk to personal talk, because it feels forward. Say your turning questions out loud a few times so they come out naturally. In the Speaking Coach app, the "Keep a conversation going" scene gives you a partner who answers and follows up, and afterwards you get tips that quote what you actually said. You can also try the free [conversation drill](/speaking-coach/tools/conversation-drill/) in your browser.
+The hardest part for many people is the shift from work talk to personal talk, because it feels forward. Say your turning questions out loud a few times so they come out naturally. In the Speaking Coach app, the "Keep a conversation going" scene gives you a partner who answers and follows up, and afterwards you get tips that quote what you actually said.
 
 ## Questions people ask
 

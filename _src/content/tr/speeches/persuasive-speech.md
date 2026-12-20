@@ -10,8 +10,6 @@ practice_prompt: "Bölüm toplantısında yeni bir öneriyi savunacağım. Şüp
 related:
   - /speaking-coach/tr/speeches/graduation-speech/
   - /speaking-coach/tr/speeches/self-introduction-speech/
-  - /speaking-coach/tr/tools/speech-length-calculator/
-  - /speaking-coach/tr/tools/free-speech-review/
 ---
 ## İkna edici konuşma ne zaman karşına çıkar
 
@@ -29,7 +27,7 @@ Bu yapı, iletişim derslerinde sıkça öğretilen beş adımlı ikna sırasın
 | 4. Resim | Çözüm uygulandığında hayat nasıl değişecek | 45–60 sn |
 | 5. Eylem | Dinleyiciden istediğin tek şey | 15–20 sn |
 
-Sakin bir tempoda beş dakika kabaca 550–650 kelime eder. Hocan süreyi dakika olarak verdiyse metnini [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kontrol et.
+Sakin bir tempoda beş dakika kabaca 550–650 kelime eder. Hocan süreyi dakika olarak verdiyse metnini sesli okuyup telefonundaki kronometreyle süre tut.
 
 ## Örnek taslak: kampüste gece ring seferleri
 
@@ -73,7 +71,7 @@ En güçlü itirazı karşı taraf söylemeden sen söylemek, dinleyicide “bun
 - **Rakamları yavaş söyle.** Bir sayıyı hızlı söylersen kimse hatırlamaz. Söyle, dur, tekrar et.
 - **“Bence”, “sanki”, “galiba” ile başlama.** Kendinden emin olmayan bir dil ikna etmez. “Önerim şu” de.
 - **Kâğıda değil insanlara bak.** Özellikle eylem cümlesinde.
-- **Dolgu kelimelerini izle.** “Yani”, “işte”, “şey” çok sık gelirse, söylediğin şey sağlamken bile güvensiz duyulur. Bir provayı [ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) ile kaydedip sayılarına bak.
+- **Dolgu kelimelerini izle.** “Yani”, “işte”, “şey” çok sık gelirse, söylediğin şey sağlamken bile güvensiz duyulur. Bir provayı telefonuna kaydet ve dinlerken bunları say.
 
 ## Sık yapılan hatalar
 

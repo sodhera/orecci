@@ -62,7 +62,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva med lite press
 
-Svaret om stress är svårt att säga lugnt om du är stressad i intervjun, vilket många är. Öva högt tills första meningen sitter. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och kolla tempot: många pratar fortare när de pratar om stress. I Speaking Coach kan du välja en tuffare intervjuare, och om du fastnar kan du säga ”Jag behöver en stund” för att pausa.
+Svaret om stress är svårt att säga lugnt om du är stressad i intervjun, vilket många är. Öva högt tills första meningen sitter. Spela in dig med mobilen och lyssna på tempot: många pratar fortare när de pratar om stress. I Speaking Coach kan du välja en tuffare intervjuare, och om du fastnar kan du säga ”Jag behöver en stund” för att pausa.
 
 ## Vanliga frågor
 

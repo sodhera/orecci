@@ -67,7 +67,7 @@ Exemplo com detalhes inventados, de uma analista de RH:
 
 Pegue sua semana mais cheia dos últimos meses e conte em voz alta, como no exemplo. Se você não consegue explicar por que fez uma coisa antes da outra, seu critério ainda não está claro, nem para você.
 
-No Speaking Coach, o entrevistador de IA pode te dar duas demandas urgentes ao mesmo tempo e perguntar o que você faria, num nível de pressão que você escolhe. Para conferir a duração da resposta, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, o entrevistador de IA pode te dar duas demandas urgentes ao mesmo tempo e perguntar o que você faria, num nível de pressão que você escolhe. Para conferir a duração da resposta, use o cronômetro do celular.
 
 ## Perguntas frequentes
 

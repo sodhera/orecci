@@ -23,13 +23,13 @@ sources:
 
 When we checked in October 2026, grow.google/interview-warmup redirected to a Grow with Google article, "How to Prepare for an Interview", which suggests Gemini Live for AI practice and doesn't mention Warmup.
 
-**Speaking Coach** is an app we make, for iPhone and Android: an AI voice interviewer reads your CV, the job post or your notes, asks about your real experience, and follows up on what you said. There's also a free Speaking Coach app inside ChatGPT that reviews a recording in English.
+**Speaking Coach** is an app we make, for iPhone and Android: an AI voice interviewer reads your CV, the job post or your notes, asks about your real experience, and follows up on what you said.
 
 ## Side by side
 
 | | Google Interview Warmup (as described by Google) | Speaking Coach |
 | --- | --- | --- |
-| Cost | Free | Phone app: subscription. In ChatGPT: free, two reviews per connection per day |
+| Cost | Free | Subscription |
 | Questions | Set lists by field, plus general | From your CV and job post, or classic questions; any situation you describe |
 | Follow-up questions | Not described | Yes, about what you just said |
 | Fields covered | Certificate fields and general | Any role |
@@ -38,7 +38,7 @@ When we checked in October 2026, grow.google/interview-warmup redirected to a Gr
 | What to change | Patterns to notice | Tips: "You said … / Try …", then a 90-second retry |
 | Pressure | None; ungraded | Gentle, Realistic or Tough |
 | Languages | Not stated in the posts we read | 20 |
-| Where | Browser (Chrome, Safari on iOS) | iPhone and Android apps; ChatGPT |
+| Where | Browser (Chrome, Safari on iOS) | iPhone and Android apps |
 
 ## When Warmup was the right start
 
@@ -61,15 +61,14 @@ Move on when any of these is true:
 
 ## Where Warmup is honestly better
 
-- **It was free with no daily cap described.** Speaking Coach's phone app is a subscription, and its free ChatGPT version allows two reviews a day.
+- **It was free with no daily cap described.** Speaking Coach is a subscription.
 - **Zero pressure.** For a very anxious beginner, no follow-ups and no grading can be the right first step.
 - **Google's field-specific question sets** were written by industry experts for certificate learners.
 
 ## Free ways to get similar value now
 
 - **Gemini Live**, which Google's tips page now suggests for interview practice; tell it your role and to ask one follow-up per answer.
-- **Our [questions by role](/speaking-coach/tools/interview-questions-by-role/) finder**, then answer out loud with the free [interview answer review](/speaking-coach/tools/interview-answer-review/), which shows pace, fillers and pauses in your browser.
-- **Speaking Coach in ChatGPT**, for a free measured review of your best answer, in English.
+- **Your phone's recorder.** Answer the common questions for your role out loud, record yourself, and listen back for pace, fillers and pauses.
 
 ## Questions people ask
 
@@ -87,7 +86,7 @@ Yes. It builds the interview from your CV, the job post or your notes, so it wor
 
 ### Is there a free version of Speaking Coach?
 
-The Speaking Coach app in ChatGPT is free: two reviews per network connection per day, English only. The phone app is a subscription; new subscribers may get a free trial.
+No. Speaking Coach is a subscription on iPhone and Android; new subscribers may get a free trial. See the App Store or Google Play for the price in your country.
 
 ### What replaced Interview Warmup?
 

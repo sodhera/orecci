@@ -81,7 +81,7 @@ Exemplen har påhittade detaljer. Ändra dem så att de stämmer med vad du fakt
 
 ## Öva högt
 
-Svaret är kort, men många låter ursäktande när de säger sin gräns. Säg det högt tills gränsen låter lika lugn som ditt ja. Testa en gång med någon som trycker på: ”Men om vi verkligen behöver dig just den söndagen?” Hjälper det att höra hur du låter, spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du öva frågan med en intervjuare på nivån Varsamt, Realistiskt eller Tufft.
+Svaret är kort, men många låter ursäktande när de säger sin gräns. Säg det högt tills gränsen låter lika lugn som ditt ja. Testa en gång med någon som trycker på: ”Men om vi verkligen behöver dig just den söndagen?” Hjälper det att höra hur du låter, spela in dig med mobilen och lyssna. I Speaking Coach kan du öva frågan med en intervjuare på nivån Varsamt, Realistiskt eller Tufft.
 
 ## Vanliga frågor
 

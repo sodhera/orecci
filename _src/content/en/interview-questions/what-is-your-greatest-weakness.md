@@ -88,7 +88,7 @@ The same answer works for all of them. For the feedback version, it helps to als
 
 ## How to practise it
 
-This is the answer people most often deliver too fast, because they want it over with. Say yours out loud, time it, and check the fix takes at least as long as the weakness. A free tool like the [pace checker](/speaking-coach/tools/pace-checker/) shows whether nerves are pushing your words per minute up. In Speaking Coach you can set the interviewer to Tough and see how your answer holds when they ask "Can you give me another example?"
+This is the answer people most often deliver too fast, because they want it over with. Say yours out loud, time it, and check the fix takes at least as long as the weakness. Record it on your phone and count the words in one minute to see whether nerves are pushing your pace up. In Speaking Coach you can set the interviewer to Tough and see how your answer holds when they ask "Can you give me another example?"
 
 ## Questions people ask
 

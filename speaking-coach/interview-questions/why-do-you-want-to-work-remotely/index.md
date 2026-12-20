@@ -61,7 +61,7 @@ These are examples with made-up details. Replace them with your own experience.
 
 ## Practice it out loud
 
-Remote interviews usually happen on video, so practice there too. Say your answer to your camera, not the screen, in about 60 seconds. Watch the recording for pace and eye contact. The [video interview guide](/speaking-coach/interviews/video-interview/) covers setup, and the [interview answer review](/speaking-coach/tools/interview-answer-review/) checks your pace and filler words for free.
+Remote interviews usually happen on video, so practice there too. Say your answer to your camera, not the screen, in about 60 seconds. Watch the recording for pace and eye contact. The [video interview guide](/speaking-coach/interviews/video-interview/) covers setup.
 
 ## Questions people ask
 

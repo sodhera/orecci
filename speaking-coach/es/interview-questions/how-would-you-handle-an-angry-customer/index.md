@@ -72,7 +72,7 @@ Si trabajas en España y te piden la hoja de reclamaciones, dásela sin discutir
 
 ## Practica con enfado de verdad, no con una versión educada
 
-Lo difícil de esta pregunta no es saberse los pasos, sino decirlos con calma cuando alguien te está levantando la voz. Si practicas con alguien que se mantiene educado, no te preparas para eso. En la app Speaking Coach hay una escena para atender a un cliente maleducado, y con el nivel exigente puedes practicar cómo mantener la voz firme. Cronometra tu respuesta con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) y prepara también [cómo manejas el estrés y la presión](/speaking-coach/es/interview-questions/how-do-you-handle-stress-and-pressure/), que es fácil que te pregunten a continuación.
+Lo difícil de esta pregunta no es saberse los pasos, sino decirlos con calma cuando alguien te está levantando la voz. Si practicas con alguien que se mantiene educado, no te preparas para eso. En la app Speaking Coach hay una escena para atender a un cliente maleducado, y con el nivel exigente puedes practicar cómo mantener la voz firme. Cronometra tu respuesta con el móvil y prepara también [cómo manejas el estrés y la presión](/speaking-coach/es/interview-questions/how-do-you-handle-stress-and-pressure/), que es fácil que te pregunten a continuación.
 
 ## Preguntas frecuentes
 

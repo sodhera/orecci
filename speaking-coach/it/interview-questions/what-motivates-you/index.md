@@ -71,7 +71,7 @@ I soldi motivano tutti, e il selezionatore lo sa. Il problema non è dirlo, è d
 
 ## Come allenarti
 
-Scrivi tre momenti in cui sei uscito dal lavoro soddisfatto. Guarda cosa hanno in comune: quella è la tua motivazione. Poi di' la risposta ad alta voce con l'episodio, e controlla con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) che stia sotto il minuto e mezzo. Collegala a [dove ti vedi tra cinque anni](/speaking-coach/it/interview-questions/where-do-you-see-yourself-in-five-years/): le due risposte devono raccontare la stessa persona. Nell'app Speaking Coach puoi provarla con un selezionatore IA che ti chiede «E se questa cosa nel nuovo lavoro mancasse?».
+Scrivi tre momenti in cui sei uscito dal lavoro soddisfatto. Guarda cosa hanno in comune: quella è la tua motivazione. Poi di' la risposta ad alta voce con l'episodio, e controlla con il cronometro del telefono che stia sotto il minuto e mezzo. Collegala a [dove ti vedi tra cinque anni](/speaking-coach/it/interview-questions/where-do-you-see-yourself-in-five-years/): le due risposte devono raccontare la stessa persona. Nell'app Speaking Coach puoi provarla con un selezionatore IA che ti chiede «E se questa cosa nel nuovo lavoro mancasse?».
 
 ## Domande frequenti
 

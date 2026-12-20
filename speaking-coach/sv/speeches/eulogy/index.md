@@ -32,7 +32,7 @@ Det betyder två saker för dig:
 | Vad hen lämnar | Det som lever kvar hos er | 30–45 s |
 | Farväl | Några ord direkt till personen | 15–20 s |
 
-Vill du räkna om ett färdigt manus till minuter kan du klistra in antalet ord i [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) och välja långsamt tempo.
+Vill du veta hur lång tid ett färdigt manus tar, läs det högt i det lugna tempo du tänker hålla och ta tid med mobilen.
 
 ## Exempel: minnestal för en morfar
 
@@ -72,7 +72,7 @@ Det är vanligt att rösten bryts, och ingen i rummet tycker att det är konstig
 - **Hitta ett vänligt ansikte** i rummet och tala till det.
 - **Öva högt flera gånger.** Första gången du läser talet högt är det tyngst. Det är bättre att den gången är hemma.
 
-Det hjälper att höra sig själv innan. Läser du in talet med [tempomätaren](/speaking-coach/sv/tools/pace-checker/) ser du om du rusar när du blir rörd, vilket många gör.
+Det hjälper att höra sig själv innan. Spelar du in talet med mobilen hör du om du rusar när du blir rörd, vilket många gör.
 
 ## Vanliga frågor
 

@@ -79,7 +79,7 @@ Wenn dein eigentlicher Traum weit weg von dieser Stelle liegt, musst du nicht l�
 2. Such das Gemeinsame: eine Art von Aufgabe, eine Art von Problem, eine Art von Mensch, dem du geholfen hast.
 3. Mach daraus einen Satz: „Mein Traumjob wäre einer, in dem ich …“
 4. Lies die Stellenanzeige und such zwei Punkte, die dazu passen.
-5. Sag die Antwort laut. Sie sollte unter einer Minute bleiben und nach dir klingen, nicht nach Anschreiben. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du, wie lang sie wirklich ist und wo Füllwörter stören.
+5. Sag die Antwort laut. Sie sollte unter einer Minute bleiben und nach dir klingen, nicht nach Anschreiben. Stopp die Zeit und nimm dich mit dem Handy auf, dann hörst du, wie lang sie wirklich ist und wo Füllwörter stören.
 
 Was dich antreibt, steckt oft schon in deiner Antwort auf [„Was motiviert Sie?“](/speaking-coach/de/interview-questions/what-motivates-you/). Nutz dieselben Momente für beide Fragen.
 

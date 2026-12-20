@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/tr/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/tr/interview-questions/why-do-you-want-this-job/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı aslında ne soruyor
 
@@ -88,7 +87,7 @@ Bu cevap, hemen ardından gelebilecek “[Neden bizimle çalışmak istiyorsunuz
 
 ## Nasıl çalışırsın
 
-Üç bilgini bir kez oku, sonra notları kaldır ve cevabını sesli söyle. Notsuz söyleyemiyorsan, görüşmede okuyor gibi duyulur. 45 saniyelik bir versiyon yap ve orada dur. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip ne kadar sürdüğüne ve nerede takıldığına bakabilirsin.
+Üç bilgini bir kez oku, sonra notları kaldır ve cevabını sesli söyle. Notsuz söyleyemiyorsan, görüşmede okuyor gibi duyulur. 45 saniyelik bir versiyon yap ve orada dur. Kendini telefonuna kaydedip ne kadar sürdüğüne ve nerede takıldığına bakabilirsin.
 
 Speaking Coach'taki deneme mülakatlarına iş ilanını ekleyebilirsin; yapay zekâ mülakatçı ilanı okur, bu şirketle ilgili sorar ve söylediğin şeyin üstüne ek soru getirir.
 

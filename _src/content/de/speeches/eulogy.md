@@ -9,8 +9,6 @@ practice_heading: "Lies deine Trauerrede einmal laut, bevor der Tag kommt"
 practice_prompt: "Hör dir die Trauerrede für meinen Großvater an und sag mir, wo ich langsamer werden und eine Pause machen sollte."
 related:
   - /speaking-coach/de/speeches/retirement-speech/
-  - /speaking-coach/de/tools/speech-length-calculator/
-  - /speaking-coach/de/tools/pace-checker/
   - /speaking-coach/de/speeches/
 ---
 ## Bevor du schreibst: Klär deine Rolle
@@ -41,7 +39,7 @@ Bei vielen Trauerfeiern in Deutschland hält eine Pfarrerin, ein Pfarrer oder ei
 | Was bleibt | Was du und andere von ihm mitnehmen | 30–45 Sekunden |
 | Abschied | Ein direkter Satz an ihn oder an die Trauernden | 10–20 Sekunden |
 
-Bei einer Trauerrede sprichst du langsamer als sonst, eher 110 bis 120 Wörter pro Minute. Für fünf Minuten reichen deshalb rund 550 bis 600 Wörter. Mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) kannst du das für deinen Text nachrechnen.
+Bei einer Trauerrede sprichst du langsamer als sonst, eher 110 bis 120 Wörter pro Minute. Für fünf Minuten reichen deshalb rund 550 bis 600 Wörter. Lies deinen Text einmal in Ruhe laut und stopp die Zeit, dann weißt du, ob er passt.
 
 ## Beispielsätze
 
@@ -81,7 +79,7 @@ Das passiert, und niemand im Raum wird es dir übelnehmen. Ein paar Dinge helfen
 - **Fremde Zitate als Hauptteil.** Ein Vers, den er mochte, ist gut. Drei Kalendersprüche ersetzen keine Erinnerung.
 - **Den Satz „Er hätte nicht gewollt, dass wir traurig sind.“** Die Menschen dürfen heute traurig sein.
 
-Wenn du hören willst, wie schnell du sprichst, lies einen Abschnitt in den [Sprechtempo-Messer](/speaking-coach/de/tools/pace-checker/). Das läuft im Browser, und die Rede bleibt bei dir.
+Wenn du hören willst, wie schnell du sprichst, nimm einen Abschnitt mit dem Handy auf und hör ihn dir an. Die Aufnahme bleibt auf deinem Handy.
 
 ## Häufige Fragen
 

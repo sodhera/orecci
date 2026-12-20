@@ -8,9 +8,9 @@ updated: 2026-10-22
 ---
 ## Vilka vi är
 
-Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [orecci.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), och dessutom som en gratis röstgenomgång i ChatGPT.
+Speaking Coach utvecklas av Sodhera Intelligence Private Limited, som också ger ut andra appar som finns listade på [orecci.com](/). Appen finns i [App Store](https://apps.apple.com/app/id6767124039) och på [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach).
 
-Appen fungerar på 20 språk, bland annat svenska: skärmar, AI-partner och feedback. Versionen i ChatGPT finns bara på engelska.
+Appen fungerar på 20 språk, bland annat svenska: skärmar, AI-partner och feedback.
 
 ## Hur sidorna skrivs
 
@@ -21,10 +21,6 @@ Varje sida svarar på en fråga som människor faktiskt ställer, som ”Vad sva
 - **Exempel är exempel.** Exempelsvar och exempeltal visar en struktur. De är inte riktiga människors ord, och du bör byta ut detaljerna mot dina egna.
 - **Vi säger vad vi säljer.** Speaking Coach är vår egen produkt. Där vi jämför den med andra verktyg säger vi det, och vi tar upp när ett annat verktyg passar bättre.
 - **Daterade och granskade.** Varje sida visar när den senast uppdaterades, och vi går igenom sidorna regelbundet.
-
-## Vad de gratis verktygen kan och inte kan
-
-De [gratis verktygen](/speaking-coach/sv/tools/) på de här sidorna körs i din webbläsare. Webbläsarens taligenkänning gör om din röst till text, och ingenting skickas till oss. Verktygen mäter tempo, utfyllnadsord och pauser, men de ger ingen AI-feedback. Den finns i appen och, på engelska, gratis i ChatGPT.
 
 ## Så når du oss
 

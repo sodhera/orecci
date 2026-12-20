@@ -56,7 +56,7 @@ Dit zijn voorbeelden van de opbouw. Vul je eigen taken en ervaring in.
 
 ## Hardop oefenen
 
-Dit antwoord klinkt pas echt als je het enthousiast én concreet zegt. Zeg het hardop en neem jezelf op. Klinkt het alsof je de vacature voorleest, of alsof je over iets vertelt wat je graag doet? Met de [antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo en hoeveel "eh" je zegt.
+Dit antwoord klinkt pas echt als je het enthousiast én concreet zegt. Zeg het hardop en neem jezelf op. Klinkt het alsof je de vacature voorleest, of alsof je over iets vertelt wat je graag doet? Let bij het terugluisteren ook op je tempo en op hoeveel "eh" je zegt.
 
 ## Veelgestelde vragen
 

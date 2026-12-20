@@ -11,7 +11,6 @@ related:
   - /speaking-coach/de/interview-questions/how-do-you-prioritize-your-work/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/de/interview-questions/how-would-you-describe-your-work-style/
-  - /speaking-coach/de/tools/pace-checker/
 ---
 ## Was eigentlich gefragt wird
 
@@ -68,7 +67,7 @@ Ausgedachte Beispiele mit erfundenen Details.
 
 ## Die Frage als Stresstest
 
-Manchmal wird die Frage selbst unter Druck gestellt: Das Gegenüber unterbricht dich, schaut auf die Uhr oder fragt scharf nach. Das ist selten persönlich gemeint. Hier hilft, langsamer zu sprechen statt schneller. Wer unter Druck rast, klingt gestresst, auch wenn der Inhalt stimmt. Miss dein Tempo bei einer Probeantwort mit dem [Tempo-Messer](/speaking-coach/de/tools/pace-checker/); wenn du deutlich schneller sprichst als sonst, plane bewusste Pausen nach jedem Teil ein.
+Manchmal wird die Frage selbst unter Druck gestellt: Das Gegenüber unterbricht dich, schaut auf die Uhr oder fragt scharf nach. Das ist selten persönlich gemeint. Hier hilft, langsamer zu sprechen statt schneller. Wer unter Druck rast, klingt gestresst, auch wenn der Inhalt stimmt. Nimm eine Probeantwort mit dem Handy auf und hör sie dir an; wenn du deutlich schneller sprichst als sonst, plane bewusste Pausen nach jedem Teil ein.
 
 In der Speaking-Coach-App kannst du den Druck einstellen, von sanft bis hart, und mit „Ich brauche einen Moment“ eine Pause nehmen. So übst du genau das, was im Gespräch zählt: ruhig weitersprechen, wenn es ungemütlich wird.
 

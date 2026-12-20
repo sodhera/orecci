@@ -91,7 +91,7 @@ Kimsenin aklını okuyamazsın ama bazı işaretler oldukça güvenilirdir:
 Heyecan genellikle iki şekilde kendini gösterir: ya çok konuşursun ya da kafan bomboş kalır. İki şey yardımcı olur:
 
 - **Hazırda üç kısa hikâye tut.** Son zamanlarda başına gelen komik bir şey, heyecanla beklediğin bir şey ve çok sevdiğin bir yer. Her biri bir dakikadan kısa sürsün. Onları ezberden okumayacaksın, ama var olduklarını bilmek sessizliği daha az korkutucu yapar.
-- **Buluşmadan önce sesli söyle.** Birkaç soruyu ve hikâyeyi sadece kafanda değil, sesli olarak denemek o akşam daha rahat çıkmalarını sağlar. [Sohbet alıştırması](/speaking-coach/tr/tools/conversation-drill/) sorulara sesli cevap verip hızını görmeni sağlar. Speaking Coach'ta da bir ilk buluşma sahnesi var; yapay zekâ partner buluştuğun kişiyi oynar ve söylediklerine göre soru sorar.
+- **Buluşmadan önce sesli söyle.** Birkaç soruyu ve hikâyeyi sadece kafanda değil, sesli olarak denemek o akşam daha rahat çıkmalarını sağlar. Kendini telefonuna kaydedip dinlersen hızını da duyarsın. Speaking Coach'ta da bir ilk buluşma sahnesi var; yapay zekâ partner buluştuğun kişiyi oynar ve söylediklerine göre soru sorar.
 
 Bir sessizlik olursa sorun değil. Bir yudum al, etrafa bak, daha önce açılan bir konuya geri dön. Bunun için [sohbeti nasıl sürdürürsün](/speaking-coach/tr/small-talk/how-to-keep-a-conversation-going/) rehberine bakabilirsin.
 

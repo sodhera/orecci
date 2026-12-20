@@ -10,7 +10,6 @@ related:
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
   - /speaking-coach/de/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
-  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Was die Frage eigentlich prüft
 
@@ -73,7 +72,7 @@ Der letzte Fehler ist häufig und leicht zu testen: Erzähl die Geschichte jeman
 
 ## Üb es laut
 
-Bei dieser Frage beweist eine klare Antwort die Fähigkeit gleich doppelt. Sprich deine Geschichte laut und hör auf Fachbegriffe, die dir beim Aufschreiben nicht aufgefallen sind. Mit dem kostenlosen [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du dein Tempo, deine Füllwörter und lange Pausen. In der Speaking-Coach-App beschreibst du einen fachfremden Zuhörer, und der KI-Gesprächspartner spielt ihn und hakt nach, wo du ihn verlierst. Das hilft für die Geschichte im Vorstellungsgespräch und für die echten Erklärungen im Job.
+Bei dieser Frage beweist eine klare Antwort die Fähigkeit gleich doppelt. Sprich deine Geschichte laut und hör auf Fachbegriffe, die dir beim Aufschreiben nicht aufgefallen sind. Nimm dich dabei mit dem Handy auf und achte beim Anhören auf Tempo, Füllwörter und lange Pausen. In der Speaking-Coach-App beschreibst du einen fachfremden Zuhörer, und der KI-Gesprächspartner spielt ihn und hakt nach, wo du ihn verlierst. Das hilft für die Geschichte im Vorstellungsgespräch und für die echten Erklärungen im Job.
 
 ## Häufige Fragen
 

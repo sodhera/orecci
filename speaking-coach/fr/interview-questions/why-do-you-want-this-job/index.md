@@ -63,7 +63,7 @@ Exemples inventés pour montrer la méthode.
 
 1. Soulignez les trois missions principales de l'offre.
 2. Remplissez le tableau mission, expérience, envie.
-3. Dites votre réponse à voix haute deux ou trois fois, avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) pour vérifier la durée.
+3. Dites votre réponse à voix haute deux ou trois fois, avec le chronomètre de votre téléphone pour vérifier la durée.
 4. Préparez une relance : « Et la partie du poste qui vous plaît le moins ? ». Répondez honnêtement en une phrase, puis dites comment vous la gérerez.
 
 Dans Speaking Coach, vous pouvez ajouter l'offre d'emploi : le recruteur IA vous questionne sur les missions réelles du poste.

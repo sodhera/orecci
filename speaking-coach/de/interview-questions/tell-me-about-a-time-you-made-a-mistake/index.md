@@ -61,7 +61,7 @@ Die Beispiele sind ausgedacht. Nimm deinen eigenen Fehler.
 
 Viele werden bei dieser Antwort leiser und schneller, als wollten sie es hinter sich bringen, und streuen „irgendwie“ und „sozusagen“ ein. Das klingt nach schlechtem Gewissen. Sag den Fehlersatz ruhig, in normaler Lautstärke, und mach danach eine kurze Pause. Dann erzähl den Rest im selben Ton wie jede andere Arbeitsgeschichte.
 
-Sprich die Antwort einmal laut und prüf sie mit dem [Füllwortzähler](/speaking-coach/de/tools/filler-word-counter/). Im Gespräch kommt fast immer eine Nachfrage, zum Beispiel „Wie hat Ihre Chefin reagiert?“. In der Speaking-Coach-App übst du mit einem KI-Interviewer auf Deutsch, der genau so nachfragt, und kannst den heiklen Moment danach gezielt noch einmal üben.
+Sprich die Antwort einmal laut, nimm sie mit dem Handy auf und zähl beim Anhören deine Füllwörter. Im Gespräch kommt fast immer eine Nachfrage, zum Beispiel „Wie hat Ihre Chefin reagiert?“. In der Speaking-Coach-App übst du mit einem KI-Interviewer auf Deutsch, der genau so nachfragt, und kannst den heiklen Moment danach gezielt noch einmal üben.
 
 ## Häufige Fragen
 

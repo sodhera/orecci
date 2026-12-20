@@ -15,7 +15,7 @@ Both use AI that talks back. The real differences are where you practice, who it
 
 | | Yoodli (as of October 2026) | Speaking Coach |
 | --- | --- | --- |
-| Where you use it | Web app; integrations with Zoom, Google Meet, Teams, Slack and more | iPhone and Android app; free voice review inside ChatGPT |
+| Where you use it | Web app; integrations with Zoom, Google Meet, Teams, Slack and more | iPhone and Android app |
 | Built mainly for | Companies: sales, L&D, training providers; plus individuals | Individuals |
 | Practice partner | AI roleplays and audiences, scored against criteria | AI voice partner who plays the other side and follows up |
 | Real-meeting feedback | Yoodli Coach sends a weekly digest on how you came across in real meetings | No; practice only |
@@ -56,7 +56,7 @@ Run the same task in both: a two-minute answer to [tell me about yourself](/spea
 2. Is the feedback something you can act on in the next attempt?
 3. Would you actually open it tomorrow, where you practice?
 
-The tool you'll use five times this week beats the better-featured one you open once. Yoodli's free Starter plan and Speaking Coach's free review in ChatGPT both let you try without committing.
+The tool you'll use five times this week beats the better-featured one you open once. Yoodli's free Starter plan lets you try it without committing.
 
 ## Questions people ask
 
@@ -66,7 +66,7 @@ As of October 2026, its pricing page lists a free Starter plan with 5 lifetime s
 
 ### Is Speaking Coach free?
 
-The phone app is a subscription; new subscribers may get a free trial. The Speaking Coach app inside ChatGPT is free, in English, with two reviews per network connection per day.
+The phone app is a subscription; new subscribers may get a free trial. See the App Store or Google Play for the price in your country.
 
 ### Which is better for presentations?
 

@@ -51,7 +51,7 @@ Exercises build skills one at a time. Real speaking is messier: someone asks a q
 
 ## A cheaper option
 
-If you like Speeko's analysis and don't need the coaching content, **Orai** is the most direct, cheaper swap: its App Store listing describes feedback on fillers, pace, clarity, energy, confidence and conciseness, at $12.99 a month or $49.99 a year (English only, as of October 2026). For presentations, **PowerPoint Speaker Coach** is free in preview. For a single quick check, our free [pace checker](/speaking-coach/tools/pace-checker/) and [filler word counter](/speaking-coach/tools/filler-word-counter/) need no account.
+If you like Speeko's analysis and don't need the coaching content, **Orai** is the most direct, cheaper swap: its App Store listing describes feedback on fillers, pace, clarity, energy, confidence and conciseness, at $12.99 a month or $49.99 a year (English only, as of October 2026). For presentations, **PowerPoint Speaker Coach** is free in preview. For a single quick check, record yourself on your phone and listen back for your pace and filler words.
 
 ## Interviews and small talk instead of speeches
 

@@ -32,7 +32,7 @@ In many weddings, the father of the bride speaks at the reception and the groom'
 6. **The toast (10 seconds).**
 7. **Open the floor, if planned.** "Anyone who'd like to say a few words, now's your chance." Then sit down.
 
-At about three minutes, that's 350 to 450 words. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts your draft into minutes.
+At about three minutes, that's 350 to 450 words. Check your draft by reading it aloud with your phone's stopwatch running.
 
 ## Example: father of the groom hosting the rehearsal dinner (about 3 minutes)
 
@@ -84,7 +84,7 @@ The father of the bride often gives the biggest parent speech at the reception. 
 
 - **Speak early in the evening**, once people have a drink but before dessert.
 - **Stand where everyone can see you** and wait for quiet before you start.
-- **Say it out loud a few times.** Most people speed up during the story. To check, use the [pace checker](/speaking-coach/tools/pace-checker/); a relaxed toast sits around 120 to 150 words a minute.
+- **Say it out loud a few times.** Most people speed up during the story. To check, record yourself on your phone and count the words in one minute; a relaxed toast sits around 120 to 150 words a minute.
 
 You can also rehearse with Speaking Coach, which plays a listening audience and shows your pace and filler words afterwards.
 

@@ -71,7 +71,7 @@ Forgetting the name of someone you see regularly (a neighbour, a parent at the s
 4. **Write it down after:** a note in your phone with the name and the detail.
 5. **Use it when you say goodbye:** "Good to meet you, Daniel."
 
-If you freeze when you have to ask, the recovery line can be practiced like any other. Saying "I'm so sorry, your name has gone" out loud a few times makes it come out lightly when you need it. Speaking Coach's "Meet someone new" scene lets you practice introductions and recoveries with a partner who reacts, and you can use the free [small talk drill](/speaking-coach/tools/small-talk-drill/) to practice openers. For first meetings, see [how to introduce yourself to someone new](/speaking-coach/small-talk/introduce-yourself-to-someone-new/).
+If you freeze when you have to ask, the recovery line can be practiced like any other. Saying "I'm so sorry, your name has gone" out loud a few times makes it come out lightly when you need it. Speaking Coach's "Meet someone new" scene lets you practice introductions and recoveries with a partner who reacts. For first meetings, see [how to introduce yourself to someone new](/speaking-coach/small-talk/introduce-yourself-to-someone-new/).
 
 ## Questions people ask
 

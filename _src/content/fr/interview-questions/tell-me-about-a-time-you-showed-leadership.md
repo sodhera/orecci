@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/fr/interview-questions/what-is-your-greatest-achievement/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Leadership sans titre
 
@@ -70,7 +69,7 @@ Exemples inventés pour illustrer la méthode.
 
 ## Préparez-vous
 
-Racontez votre histoire à voix haute et vérifiez que la partie « comment j'ai entraîné les autres » prend au moins la moitié du temps. Mesurez-vous dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). La relance classique, « Et si quelqu'un avait refusé de suivre ? », est plus difficile que la question : préparez-la, ou faites-vous-la poser par le recruteur IA de Speaking Coach, qui rebondit sur ce que vous racontez.
+Racontez votre histoire à voix haute et vérifiez que la partie « comment j'ai entraîné les autres » prend au moins la moitié du temps. Chronométrez-vous avec votre téléphone pour le vérifier. La relance classique, « Et si quelqu'un avait refusé de suivre ? », est plus difficile que la question : préparez-la, ou faites-vous-la poser par le recruteur IA de Speaking Coach, qui rebondit sur ce que vous racontez.
 
 ## Les questions qu'on se pose
 

@@ -75,7 +75,7 @@ Many interviewers pair this with the opposite question. Have a second story read
 
 ## Practise the numbers out loud
 
-Numbers are easy to write and surprisingly easy to fumble when you're speaking. Say your answer out loud and check that each number comes out clearly, without "like, around maybe". The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your filler words and pace, which is useful here because deadline stories tend to speed up. Speaking Coach's interviewer asks follow-ups such as "What did you cut?" based on what you actually said.
+Numbers are easy to write and surprisingly easy to fumble when you're speaking. Say your answer out loud and check that each number comes out clearly, without "like, around maybe". Record it on your phone and listen for filler words and pace, which is useful here because deadline stories tend to speed up. Speaking Coach's interviewer asks follow-ups such as "What did you cut?" based on what you actually said.
 
 ## Questions people ask
 

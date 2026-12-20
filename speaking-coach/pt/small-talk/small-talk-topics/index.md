@@ -64,7 +64,7 @@ O padrão é o mesmo: comentário, conexão pessoal, pergunta aberta. Em três f
 
 Depois de escolher o assunto, a conversa só anda se você ouvir a resposta e perguntar sobre ela. Assunto é a porta. O que mantém a conversa é o guia de [como manter uma conversa](/speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/): puxar o fio do que a pessoa disse e contar algo seu de volta.
 
-Se você trava na hora de abrir, o [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz aberturas para responder em voz alta. No app Speaking Coach, há cenas de conversa no café do trabalho e de conhecer alguém novo, com um parceiro de IA que responde ao que você diz, em português.
+Se você trava na hora de abrir, ensaie duas ou três aberturas em voz alta antes de sair. No app Speaking Coach, há cenas de conversa no café do trabalho e de conhecer alguém novo, com um parceiro de IA que responde ao que você diz, em português.
 
 ## Perguntas frequentes
 

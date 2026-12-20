@@ -56,7 +56,7 @@ Eine gute Rede auf dem Papier kann im Raum verpuffen. Diese fünf Dinge machen d
 1. **Mach nach der These eine Pause von zwei Sekunden.** Das Publikum braucht einen Moment, um sich eine Meinung zu bilden, die du gleich ändern willst.
 2. **Sprich die Argumente mit Nummer an.** „Mein zweiter Punkt …“ hilft Zuhörern, mitzuzählen.
 3. **Schau beim Zwecksatz die Menschen an, die entscheiden.** Die Lehrkraft, die Chefin, die Vorsitzende.
-4. **Werde nicht schneller, wenn es spannend wird.** Aufregung beschleunigt. Prüf dein Tempo vorher mit dem kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/).
+4. **Werde nicht schneller, wenn es spannend wird.** Aufregung beschleunigt. Nimm vorher einen Probelauf mit dem Handy auf und hör, wo du schneller wirst.
 5. **Bleib bei den Gegenargumenten freundlich.** Wer Einwände abwertet, verliert die Unentschlossenen.
 
 ## Typische Fehler
@@ -65,7 +65,7 @@ Eine gute Rede auf dem Papier kann im Raum verpuffen. Diese fünf Dinge machen d
 - **Fünf schwache statt zwei starker Argumente.** Das stärkste Argument gehört an Position zwei oder ans Ende, nicht in die Mitte.
 - **Das Gegenargument fehlt.** Wer den stärksten Einwand selbst anspricht, wirkt fair und nimmt ihn den Kritikern weg.
 - **Der Schluss fasst nur zusammen.** Ein Zwecksatz fordert etwas, eine Zusammenfassung nicht.
-- **Zu lang.** Eine Überzeugungsrede von vier Minuten sind etwa 550 Wörter. Prüf das mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/).
+- **Zu lang.** Eine Überzeugungsrede von vier Minuten sind etwa 550 Wörter. Lies deinen Entwurf laut mit Stoppuhr.
 
 Wenn du testen willst, ob deine Argumente Nachfragen standhalten: In der Speaking-Coach-App hältst du die Rede auf Deutsch, das KI-Publikum stellt danach die Fragen, die echte Zuhörer stellen würden, und du bekommst Feedback zu Tempo, Füllwörtern und Pausen.
 

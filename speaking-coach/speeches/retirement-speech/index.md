@@ -19,7 +19,7 @@ At a retirement party, people have already heard someone else praise you. When y
 | What's next | Plans, briefly | 20–30 seconds |
 | Close | A wish for the people staying, a toast | 15–30 seconds |
 
-That's about 3 to 5 minutes. At a relaxed pace of around 130 words per minute, that's roughly 400 to 650 words. You can convert any draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+That's about 3 to 5 minutes. At a relaxed pace of around 130 words per minute, that's roughly 400 to 650 words. You can check any draft by timing one read-through out loud.
 
 ## Thanking people without reading a list
 

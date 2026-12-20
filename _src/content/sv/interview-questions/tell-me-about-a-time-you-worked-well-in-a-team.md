@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/sv/interview-questions/do-you-prefer-working-alone-or-in-a-team/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Problemet med de flesta svar om samarbete
 

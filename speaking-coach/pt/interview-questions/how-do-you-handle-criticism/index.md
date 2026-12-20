@@ -63,7 +63,7 @@ Se a sua empresa faz avaliação de desempenho, avaliação 360 ou PDI (plano de
 
 O conteúdo dessa resposta costuma sair bem. O que trai é o tom ao contar a crítica: um "aí ela falou que…" com voz irônica muda tudo. Grave e escute só o tom com que você descreve quem te criticou. Deve soar neutro ou até grato.
 
-No Speaking Coach, você pode treinar com um entrevistador de IA e, no fim, receber o próprio tipo de feedback de que essa pergunta trata: dicas que citam o que você disse, com uma sugestão do que tentar. Você pode refazer o trecho por 90 segundos e ver o que mudou. Para uma checagem rápida do ritmo, use o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/).
+No Speaking Coach, você pode treinar com um entrevistador de IA e, no fim, receber o próprio tipo de feedback de que essa pergunta trata: dicas que citam o que você disse, com uma sugestão do que tentar. Você pode refazer o trecho por 90 segundos e ver o que mudou. Para uma checagem rápida do ritmo, grave uma resposta no celular e ouça.
 
 ## Perguntas frequentes
 

@@ -42,7 +42,7 @@ People usually leave for one of three reasons:
 | --- | --- | --- | --- |
 | Huru | AI mock interviewer | Live AI interviewer that asks follow-ups; audio or video; scored answers | Free for job seekers, per its site |
 | Aced peer mocks (formerly Exponent, where Pramp moved) | Free human practice | Matched with another candidate; you take turns interviewing | Free monthly credits; AI feedback needs a paid membership |
-| Speaking Coach | AI voice partner | Interviewer reads your CV or job post and follows up; pace, fillers, quoted tips | Phone app is a subscription; a limited free version runs in ChatGPT |
+| Speaking Coach | AI voice partner | Interviewer reads your CV or job post and follows up; pace, fillers, quoted tips | Phone app is a subscription |
 | Yoodli | AI roleplay | Roleplays and speaking reports; web based | Free starter (5 sessions), paid plans billed annually |
 | Big Interview | Lessons plus recorded practice | 170 video lessons, practice questions, AI feedback | One-time packages, 30-day money-back guarantee |
 | interviewing.io | Human mock | Anonymous mocks with engineers from large tech companies | From $179 per interview, per its FAQ |
@@ -60,7 +60,7 @@ People usually leave for one of three reasons:
 
 These are the closest replacements for Final Round AI's practice mode, without the copilot.
 
-- **Speaking Coach** (ours). On iPhone and Android, you add your CV, the job post or notes, and an AI voice interviewer asks about your real experience and follows up on what you actually said. You choose Gentle, Realistic or Tough pressure. Afterwards you see your pace in words per minute, filler words, long pauses, and tips that quote your words. It works in 20 languages. It is a subscription; if you just want to test one answer, the free Speaking Coach app in ChatGPT reviews a recording in English, two reviews a day.
+- **Speaking Coach** (ours). On iPhone and Android, you add your CV, the job post or notes, and an AI voice interviewer asks about your real experience and follows up on what you actually said. You choose Gentle, Realistic or Tough pressure. Afterwards you see your pace in words per minute, filler words, long pauses, and tips that quote your words. It works in 20 languages. It is a subscription; see the App Store or Google Play for the price in your country.
 - **Yoodli.** Strong if you also practice presentations and sales conversations. As of October 2026 its individual plans run on the web, starting with five free lifetime sessions.
 - **Big Interview.** Better if you want structured lessons first: it pairs video lessons with practice questions and AI feedback, and sells one-time access rather than open-ended monthly billing.
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/fr/small-talk/talking-to-strangers/
   - /speaking-coach/fr/small-talk/small-talk-topics/
-  - /speaking-coach/fr/tools/small-talk-drill/
 ---
 ## Les trois accroches qui marchent partout
 
@@ -82,7 +81,7 @@ Votre détail (« je ne connais presque personne ») donne une raison de continu
 
 ## S'entraîner pour que ça devienne naturel
 
-Le plus difficile n'est pas de trouver la phrase, c'est de la dire sans hésiter. L'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance une phrase d'inconnu ; vous répondez à voix haute et vous voyez vos hésitations. Dans l'app Speaking Coach, un partenaire IA joue la personne qui vous dit bonjour, rebondit sur votre réponse, puis vous montre une chose à changer.
+Le plus difficile n'est pas de trouver la phrase, c'est de la dire sans hésiter. Répétez-la à voix haute devant un ami, ou enregistrez-vous sur votre téléphone pour entendre vos hésitations. Dans l'app Speaking Coach, un partenaire IA joue la personne qui vous dit bonjour, rebondit sur votre réponse, puis vous montre une chose à changer.
 
 ## Les questions qu'on se pose
 

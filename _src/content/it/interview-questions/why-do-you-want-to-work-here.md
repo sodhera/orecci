@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/it/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Il vero significato della domanda
 
@@ -76,7 +75,7 @@ Esempi della struttura con aziende e dettagli inventati.
 
 ## Come allenarti
 
-Prepara due fatti per ogni azienda e dilli ad alta voce prima di ogni colloquio, perché il collegamento con la tua esperienza cambia ogni volta. Ascolta se suoni sincero o se stai leggendo una brochure: la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra trascrizione, pause e intercalari. Nell'app Speaking Coach puoi caricare l'annuncio, e il selezionatore IA ti chiede di approfondire proprio i motivi che hai dato.
+Prepara due fatti per ogni azienda e dilli ad alta voce prima di ogni colloquio, perché il collegamento con la tua esperienza cambia ogni volta. Ascolta se suoni sincero o se stai leggendo una brochure: registrati con il telefono e riascoltati, facendo caso anche a pause e intercalari. Nell'app Speaking Coach puoi caricare l'annuncio, e il selezionatore IA ti chiede di approfondire proprio i motivi che hai dato.
 
 Alla fine del colloquio, una buona [domanda da fare al selezionatore](/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/) può riprendere lo stesso fatto e dimostrare che il tuo interesse è vero.
 

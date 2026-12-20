@@ -70,7 +70,7 @@ Sono esempi inventati. Cambia nomi, numeri e dettagli con i tuoi.
 4. **Le informazioni pratiche leggile, non impararle.** Puoi tranquillamente guardare un cartoncino per numeri di sala e orari.
 5. **Rallenta sul nome del relatore.** È la frase che tutti devono sentire bene.
 
-Quando siamo nervosi acceleriamo: il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/) ti dice quante parole al minuto dici nella tua prova. Se vuoi un pubblico che ti ascolta, nell'app Speaking Coach, che funziona in italiano, il partner IA può fare la parte del pubblico e dopo la prova ti mostra velocità, intercalari e pause lunghe.
+Quando siamo nervosi acceleriamo: registra la tua prova con il telefono e riascoltala per capire se corri. Se vuoi un pubblico che ti ascolta, nell'app Speaking Coach, che funziona in italiano, il partner IA può fare la parte del pubblico e dopo la prova ti mostra velocità, intercalari e pause lunghe.
 
 ## Gli errori da evitare
 

@@ -58,7 +58,7 @@ Ausgedachte Beispiele für den Aufbau, mit erfundenen Details.
 | Ein Konflikt, bei dem nur andere schuld sind | Wirkt wie Abrechnung | Zeig, was du selbst beeinflusst hast |
 | Ein hypothetisches „Ich würde …“ | Die Frage fragt nach etwas, das passiert ist | Ein echtes Beispiel, auch ein kleines |
 
-Beim Erzählen schleichen sich gern „und dann, ähm, haben wir halt …“ ein, vor allem im Handlungsteil, weil man dort am meisten erzählen muss. Prüf eine Aufnahme mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) und achte darauf, wo du stockst. Meistens fehlt dir genau dort ein klarer nächster Schritt in der Geschichte.
+Beim Erzählen schleichen sich gern „und dann, ähm, haben wir halt …“ ein, vor allem im Handlungsteil, weil man dort am meisten erzählen muss. Nimm dich mit dem Handy auf und achte beim Anhören darauf, wo du stockst. Meistens fehlt dir genau dort ein klarer nächster Schritt in der Geschichte.
 
 ## Wenn nachgefragt wird
 

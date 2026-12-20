@@ -71,7 +71,7 @@ Das letzte Beispiel zeigt einen Kniff, der fast immer funktioniert: **das Produk
 
 ## Laut üben
 
-Recherche, die nur auf dem Zettel steht, klingt im Gespräch oft hölzern. Sag deine drei Sätze laut, ohne den Zettel, und prüf, ob sie wie deine eigenen Worte klingen. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du Tempo und Füllwörter. In der Speaking-Coach-App kannst du die Stellenanzeige hinzufügen und das Gespräch mit einem Interviewer durchspielen, der auf deine Antwort eingeht.
+Recherche, die nur auf dem Zettel steht, klingt im Gespräch oft hölzern. Sag deine drei Sätze laut, ohne den Zettel, und prüf, ob sie wie deine eigenen Worte klingen. Eine Handyaufnahme zeigt dir, ob du zu schnell wirst und wo Füllwörter stören. In der Speaking-Coach-App kannst du die Stellenanzeige hinzufügen und das Gespräch mit einem Interviewer durchspielen, der auf deine Antwort eingeht.
 
 ## Häufige Fragen
 

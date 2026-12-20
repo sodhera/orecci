@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/it/interview-questions/walk-me-through-your-resume/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Già fuori: una domanda diversa
 
@@ -71,7 +70,7 @@ Quest'ultimo è il caso più difficile. Non nasconderlo, non drammatizzarlo: una
 
 ## Come allenarti
 
-Scrivi la tua risposta in tre frasi e leggila ad alta voce. Poi dilla senza guardare, finché suona neutra come se stessi dicendo l'ora. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare che stia sotto i 40 secondi e che non ci siano lunghe pause prima del motivo. Se dopo l'uscita c'è stato un periodo senza lavoro, prepara anche la risposta su [un buco nel CV](/speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/). Nell'app Speaking Coach il selezionatore IA, se la risposta è vaga, ti chiede «Sì, ma esattamente cosa è successo?», come farebbe uno vero.
+Scrivi la tua risposta in tre frasi e leggila ad alta voce. Poi dilla senza guardare, finché suona neutra come se stessi dicendo l'ora. Registrati con il telefono e riascoltati: controlla che stia sotto i 40 secondi e che non ci siano lunghe pause prima del motivo. Se dopo l'uscita c'è stato un periodo senza lavoro, prepara anche la risposta su [un buco nel CV](/speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/). Nell'app Speaking Coach il selezionatore IA, se la risposta è vaga, ti chiede «Sì, ma esattamente cosa è successo?», come farebbe uno vero.
 
 ## Domande frequenti
 

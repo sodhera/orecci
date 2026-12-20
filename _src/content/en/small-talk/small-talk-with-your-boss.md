@@ -12,7 +12,6 @@ related:
   - /speaking-coach/small-talk/how-was-your-weekend/
   - /speaking-coach/small-talk/coffee-machine-chat/
   - /speaking-coach/guides/how-to-speak-up-in-meetings/
-  - /speaking-coach/tools/conversation-drill/
 ---
 ## Why it feels awkward (and why it matters)
 
@@ -100,7 +99,7 @@ On video, small talk usually happens in the first minute of a call. Ask about th
 
 ## Practice the first minute
 
-The first sixty seconds of a one-to-one set the tone. If they usually feel stiff, say a couple of openers out loud before the meeting. The [conversation drill](/speaking-coach/tools/conversation-drill/) gives you prompts to answer out loud. You can also describe the situation to Speaking Coach, and an AI partner plays your manager while you practise.
+The first sixty seconds of a one-to-one set the tone. If they usually feel stiff, say a couple of openers out loud before the meeting. You can also describe the situation to Speaking Coach, and an AI partner plays your manager while you practise.
 
 ## Questions people ask
 

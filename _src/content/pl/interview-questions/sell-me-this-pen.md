@@ -10,7 +10,6 @@ related:
   - /speaking-coach/pl/interview-questions/why-should-we-hire-you/
   - /speaking-coach/pl/interview-questions/how-would-you-handle-an-angry-customer/
   - /speaking-coach/pl/speeches/persuasive-speech/
-  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Co naprawdę sprawdza to zadanie
 

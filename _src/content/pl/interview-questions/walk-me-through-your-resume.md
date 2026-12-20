@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pl/interview-questions/tell-me-about-yourself/
   - /speaking-coach/pl/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/pl/interview-questions/why-did-you-leave-your-last-job/
-  - /speaking-coach/pl/tools/speech-length-calculator/
 ---
 ## Czym to się różni od autoprezentacji
 
@@ -26,7 +25,7 @@ related:
 
 ## Jak rozłożyć czas
 
-Dwie minuty to mniej więcej 260–300 słów przy spokojnym tempie. Ile dokładnie wychodzi u ciebie, policzysz w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
+Dwie minuty to mniej więcej 260–300 słów przy spokojnym tempie. Ile dokładnie wychodzi u ciebie, sprawdzisz, mówiąc całość na głos ze stoperem w telefonie.
 
 | Etap | Ile czasu | Co mówisz |
 | --- | --- | --- |

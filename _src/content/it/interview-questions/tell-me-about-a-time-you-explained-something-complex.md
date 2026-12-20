@@ -10,7 +10,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa vuole capire il selezionatore
 
@@ -73,7 +72,7 @@ L'ultimo errore è più frequente di quanto sembri, e conviene metterlo alla pro
 
 ## Provala ad alta voce
 
-Questa domanda premia chi fa quello che chiede: se la tua risposta è chiara, dimostra la capacità due volte. Dilla ad alta voce e ascolta i termini tecnici che non avevi notato. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) vedi anche se acceleri nei passaggi tecnici, che è il punto in cui di solito si corre.
+Questa domanda premia chi fa quello che chiede: se la tua risposta è chiara, dimostra la capacità due volte. Dilla ad alta voce e ascolta i termini tecnici che non avevi notato. Registrati con il telefono e riascoltati: senti anche se acceleri nei passaggi tecnici, che è il punto in cui di solito si corre.
 
 Nell'app Speaking Coach, che funziona in italiano, puoi descrivere la situazione e chiedere al partner IA di fare la parte di chi non è del settore e di fermarti quando non ti segue più. È un buon allenamento sia per la storia del colloquio sia per le spiegazioni vere che dai al lavoro.
 

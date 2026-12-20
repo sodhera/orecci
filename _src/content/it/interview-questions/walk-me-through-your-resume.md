@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-yourself/
   - /speaking-coach/it/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/it/interview-questions/why-did-you-leave-your-last-job/
-  - /speaking-coach/it/tools/speech-length-calculator/
 ---
 ## In cosa è diversa da «Mi parli di sé»
 
@@ -74,7 +73,7 @@ Nota come ogni paragrafo finisce con il motivo del passaggio successivo: è quel
 
 ## Come allenarti
 
-Scrivi le tappe in una colonna e, accanto a ognuna, il motivo del passaggio in una frase. Poi racconta tutto ad alta voce con il cronometro. Se superi i due minuti, accorcia le tappe più vecchie. Il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/) ti dice quante parole stanno in due minuti. Nell'app Speaking Coach puoi caricare il tuo CV: il selezionatore IA lo legge e ti chiede proprio dei passaggi che hai raccontato in fretta.
+Scrivi le tappe in una colonna e, accanto a ognuna, il motivo del passaggio in una frase. Poi racconta tutto ad alta voce con il cronometro. Se superi i due minuti, accorcia le tappe più vecchie. A un ritmo normale, in due minuti stanno circa 260–300 parole. Nell'app Speaking Coach puoi caricare il tuo CV: il selezionatore IA lo legge e ti chiede proprio dei passaggi che hai raccontato in fretta.
 
 ## Domande frequenti
 

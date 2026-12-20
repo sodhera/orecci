@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/sv/interview-questions/what-are-your-strengths/
   - /speaking-coach/sv/interview-questions/what-makes-you-unique/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad frågan är till för
 
@@ -81,7 +80,7 @@ Ibland säger rekryteraren ”Bara orden, tack”. Säg då bara tre ord, lugnt,
 
 ## Öva svaret
 
-Att säga tre ord är lätt. Att säga dem utan att ta tillbaka dem (”…eller ja, kanske”) är svårare. Säg dem högt några gånger och öva följdfrågorna. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach följer AI-intervjuaren upp på det ord du själv valde.
+Att säga tre ord är lätt. Att säga dem utan att ta tillbaka dem (”…eller ja, kanske”) är svårare. Säg dem högt några gånger och öva följdfrågorna. Spela in dig med mobilen och lyssna efter sådana tillägg. I Speaking Coach följer AI-intervjuaren upp på det ord du själv valde.
 
 ## Vanliga frågor
 

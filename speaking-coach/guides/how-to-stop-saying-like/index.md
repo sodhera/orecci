@@ -56,7 +56,7 @@ The second versions aren't stiff. They're just shorter, and the point arrives so
 
 You can't fix a habit you don't hear. This drill takes about ten minutes a day for a week.
 
-1. **Day 1: Record and count.** Talk for two minutes about something easy: your job, your weekend, a film. Paste or speak it into the [filler word counter](/speaking-coach/tools/filler-word-counter/), or listen back and tally by hand.
+1. **Day 1: Record and count.** Talk for two minutes about something easy: your job, your weekend, a film. Listen back and tally each filler by hand.
 2. **Find your top one.** Most people have one or two fillers that make up most of the count. Ignore the rest for now.
 3. **Identify its job.** Use the table above. Is your "like" quoting, softening or thinking?
 4. **Days 2–6: One filler, one replacement.** Record two minutes each day on a new topic. Each time you feel your filler coming, use the replacement instead. Expect it to feel slow.
@@ -92,9 +92,9 @@ Sometimes. "So" at the start of an answer often just means "I'm starting now". B
 
 It varies. Many people notice a clear drop within a week or two of focused daily practice on one filler, especially if they record themselves and count.
 
-### Does the filler word counter catch "like" when it isn't a filler?
+### Should I count every "like" when I listen back?
 
-It can't always tell "I like coffee" from a filler "like". Read the highlighted transcript, not just the number, and count only the ones that were fillers.
+No. "I like coffee" isn't a filler. Count only the ones doing a filler's job, such as softening, quoting or buying time.
 
 ---
 Speaking Coach on the App Store: https://apps.apple.com/app/id6767124039

@@ -84,7 +84,7 @@ Mehr Varianten für verschiedene Situationen findest du unter [Gespräch höflic
 
 ## Üben, wo es niemand sieht
 
-Wenn dich schon der Gedanke an ein Gespräch mit Fremden lähmt, hilft es, die ersten Sätze laut zu üben, ganz ohne Publikum. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du im Browser laut auf Einstiege. In der Speaking-Coach-App sagt eine fremde Person Hallo, auf Deutsch, und du übst, das Gespräch weiterzuführen. Danach siehst du, wie schnell du angefangen hast und was du beim nächsten Mal ändern kannst.
+Wenn dich schon der Gedanke an ein Gespräch mit Fremden lähmt, hilft es, die ersten Sätze laut zu üben, ganz ohne Publikum. Sag deine Einstiege ein paarmal zu Hause, bis sie sich normal anfühlen. In der Speaking-Coach-App sagt eine fremde Person Hallo, auf Deutsch, und du übst, das Gespräch weiterzuführen. Danach siehst du, wie schnell du angefangen hast und was du beim nächsten Mal ändern kannst.
 
 ## Häufige Fragen
 

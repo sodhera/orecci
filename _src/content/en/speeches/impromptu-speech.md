@@ -99,7 +99,7 @@ For more, see [what to do when your mind goes blank](/speaking-coach/guides/mind
 
 ## Build the skill before you need it
 
-You get better at impromptu speaking by doing it, not by reading about it. Once a day for a week, pick a random topic (your morning, a person you admire, a recent decision) and speak for 60 seconds using one of the structures above. Record it, or use the [free speech review](/speaking-coach/tools/free-speech-review/) to see your pace and filler words. Speaking Coach also has a daily 30-second speaking prompt, which is a good fit for this kind of habit.
+You get better at impromptu speaking by doing it, not by reading about it. Once a day for a week, pick a random topic (your morning, a person you admire, a recent decision) and speak for 60 seconds using one of the structures above. Record it and listen back for your pace and filler words. Speaking Coach also has a daily 30-second speaking prompt, which is a good fit for this kind of habit.
 
 ## Questions people ask
 

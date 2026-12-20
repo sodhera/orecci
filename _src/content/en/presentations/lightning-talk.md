@@ -11,7 +11,6 @@ related:
   - /speaking-coach/presentations/5-minute-presentation/
   - /speaking-coach/presentations/conference-talk/
   - /speaking-coach/glossary/pecha-kucha/
-  - /speaking-coach/tools/speech-length-calculator/
 sources:
   - About Ignite | https://www.ignitetalks.io/about
 ---
@@ -42,7 +41,7 @@ That means there's no warm-up, no agenda slide and no "a bit about me". You have
 | 3:30–4:30 | What the audience can do | One action they can take this week |
 | 4:30–5:00 | The point again | Repeat it, plus where to find you or the code |
 
-In 5 minutes you'll speak roughly 650–750 words at a typical pace. Aim lower, around 600, so you're never rushing. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) will convert your draft. For timed talks without auto-advancing slides, the [5-minute presentation guide](/speaking-coach/presentations/5-minute-presentation/) goes deeper on what to cut.
+In 5 minutes you'll speak roughly 650–750 words at a typical pace. Aim lower, around 600, so you're never rushing. Read your draft aloud with a stopwatch running to see where it lands. For timed talks without auto-advancing slides, the [5-minute presentation guide](/speaking-coach/presentations/5-minute-presentation/) goes deeper on what to cut.
 
 ## Auto-advancing slides
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/nl/interview-questions/what-are-your-salary-expectations/
   - /speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom deze laatste vraag telt
 
@@ -66,7 +65,7 @@ Eindig met een korte zin die het gesprek rond maakt:
 
 > "Dank u voor het gesprek. Wat ik vandaag hoorde over de nieuwe planningssoftware maakt me nog enthousiaster. Ik hoor graag van u."
 
-Oefen je vragen en die afsluitende zin ook hardop. In de [antwoordcheck voor sollicitatievragen](/speaking-coach/nl/tools/interview-answer-review/) staat "Heb je zelf nog vragen voor ons?" als oefenvraag. In Speaking Coach kun je een volledig gesprek oefenen tot en met dit laatste moment, met een interviewer die echt antwoord geeft op je vragen.
+Oefen je vragen en die afsluitende zin ook hardop. Neem jezelf op met je telefoon en luister terug of je vragen natuurlijk klinken. In Speaking Coach kun je een volledig gesprek oefenen tot en met dit laatste moment, met een interviewer die echt antwoord geeft op je vragen.
 
 ## Veelgestelde vragen
 

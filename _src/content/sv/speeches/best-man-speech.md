@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/speeches/maid-of-honor-speech/
   - /speaking-coach/sv/speeches/wedding-toast/
   - /speaking-coach/sv/speeches/father-of-the-bride-speech/
-  - /speaking-coach/sv/tools/speech-length-calculator/
 ---
 ## Börja med toastmastern
 
@@ -36,7 +35,7 @@ Exemplen utgår från en brudgum och hans partner, men upplägget fungerar för 
 | Till paret | En uppriktig önskan | 20–30 s | 40–60 |
 | Skålen | Glasen upp och deras namn | 10 s | 10–15 |
 
-Siffrorna utgår från ett lugnt tempo på ungefär 120 ord i minuten, vilket passar den som är nervös och står i en festlokal med eko. Vill du räkna om ditt manus till minuter kan du använda [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/).
+Siffrorna utgår från ett lugnt tempo på ungefär 120 ord i minuten, vilket passar den som är nervös och står i en festlokal med eko. Vill du veta hur långt ditt manus är, läs det högt och ta tid med mobilen.
 
 ## Skriv talet steg för steg
 
@@ -84,7 +83,7 @@ Ett påhittat exempel som visar formen. Byt ut namn och historier mot dina egna.
 - **Titta upp i skålen.** Se paret och gästerna i ögonen när ni skålar. Det märks om du stirrar ner i glaset.
 - **Drick inte dig modig.** Ett glas för nerverna blir lätt tre när talen drar ut på tiden.
 
-Öva högt minst fem gånger, sista gången gärna med någon som lyssnar. Spelar du in dig med [verktyget för gratis talgenomgång](/speaking-coach/sv/tools/free-speech-review/) ser du ditt tempo och hur ofta du säger ”eh” eller ”liksom”. I Speaking Coach kan du hålla talet för en AI-publik på svenska och få tips som citerar exakt det du sa.
+Öva högt minst fem gånger, sista gången gärna med någon som lyssnar. Spelar du in dig med mobilen hör du ditt tempo och hur ofta du säger ”eh” eller ”liksom”. I Speaking Coach kan du hålla talet för en AI-publik på svenska och få tips som citerar exakt det du sa.
 
 ## Vanliga frågor
 

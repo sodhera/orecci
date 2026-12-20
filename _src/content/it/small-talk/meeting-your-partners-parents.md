@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/small-talk/small-talk-topics/
   - /speaking-coach/it/small-talk/first-date-conversation/
   - /speaking-coach/it/small-talk/how-to-keep-a-conversation-going/
-  - /speaking-coach/it/tools/conversation-drill/
 ---
 ## Prima di andare: fai tre domande al tuo partner
 
@@ -105,7 +104,7 @@ Per una lista più completa di temi sicuri e da evitare, guarda gli [argomenti p
 
 ## Come prepararti
 
-Il primo incontro è una conversazione in cui vuoi fare bella figura con persone che non conosci: è normale essere nervosi. Prova ad alta voce le prime frasi e le risposte alle domande più probabili, magari mentre vai a casa loro in macchina. Il [drill di conversazione](/speaking-coach/it/tools/conversation-drill/) ti aiuta ad abituarti a rispondere senza preparare.
+Il primo incontro è una conversazione in cui vuoi fare bella figura con persone che non conosci: è normale essere nervosi. Prova ad alta voce le prime frasi e le risposte alle domande più probabili, magari mentre vai a casa loro in macchina. Chiedi al tuo partner di fare la parte dei genitori: ti abitui a rispondere senza preparare.
 
 Con Speaking Coach, che funziona in italiano, puoi descrivere la situazione e un partner IA fa la parte del genitore curioso: ti fa domande, anche scomode, e dopo vedi una risposta che hai dato e come renderla più naturale.
 

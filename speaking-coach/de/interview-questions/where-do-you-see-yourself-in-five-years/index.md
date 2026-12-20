@@ -64,7 +64,7 @@ Persönliche Pläne wie Familie oder Hausbau gehören nicht in die Antwort. Dana
 
 ## So übst du sie
 
-Die Frage kommt oft ohne Vorwarnung, mitten im Gespräch. Viele antworten dann mit einem langen „Ähm, also, das ist schwer zu sagen …“. Leg dir den ersten Satz zurecht und sprich die ganze Antwort laut, mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) zur Kontrolle der Dauer. 30 bis 60 Sekunden reichen. In der Speaking-Coach-App kannst du die Frage auf der Stufe „Tough“ üben, dann hakt der KI-Interviewer auch nach, ob du wirklich bleiben willst.
+Die Frage kommt oft ohne Vorwarnung, mitten im Gespräch. Viele antworten dann mit einem langen „Ähm, also, das ist schwer zu sagen …“. Leg dir den ersten Satz zurecht und sprich die ganze Antwort laut, mit der Stoppuhr am Handy zur Kontrolle der Dauer. 30 bis 60 Sekunden reichen. In der Speaking-Coach-App kannst du die Frage auf der Stufe „Tough“ üben, dann hakt der KI-Interviewer auch nach, ob du wirklich bleiben willst.
 
 ## Häufige Fragen
 

@@ -12,7 +12,6 @@ related:
   - /speaking-coach/pt/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/pt/small-talk/party-where-you-know-no-one/
   - /speaking-coach/pt/small-talk/networking-event/
-  - /speaking-coach/pt/tools/small-talk-drill/
 ---
 ## Isso não é um discurso
 
@@ -99,7 +98,7 @@ O próprio nome é a parte que a gente mais atropela, porque já disse mil vezes
 
 ## Treine em voz alta
 
-Uma apresentação descontraída precisa parecer natural, e é justamente por isso que vale ensaiar. Fale a sua versão em voz alta para duas ou três situações que você vai viver em breve. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz aberturas para você responder falando. No app Speaking Coach há cenas para se apresentar e para conhecer alguém novo, com um parceiro de IA que pergunta algo de volta, para você treinar o que vem depois da primeira frase.
+Uma apresentação descontraída precisa parecer natural, e é justamente por isso que vale ensaiar. Fale a sua versão em voz alta para duas ou três situações que você vai viver em breve. No app Speaking Coach há cenas para se apresentar e para conhecer alguém novo, com um parceiro de IA que pergunta algo de volta, para você treinar o que vem depois da primeira frase.
 
 ## Perguntas frequentes
 

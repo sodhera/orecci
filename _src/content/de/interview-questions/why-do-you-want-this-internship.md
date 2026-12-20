@@ -84,7 +84,7 @@ Eine Viertelstunde Recherche macht aus einer austauschbaren Antwort eine eigene.
 
 ## Sag es laut, nicht nur auf Papier
 
-Antworten im Praktikumsgespräch geraten oft zu schnell, weil Studierende alles unterbringen wollen. Sprich deine Antwort laut und stopp die Zeit. Liegt sie über einer Minute, kürz den Hintergrund. Mit dem kostenlosen [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du dein Tempo und deine Füllwörter.
+Antworten im Praktikumsgespräch geraten oft zu schnell, weil Studierende alles unterbringen wollen. Sprich deine Antwort laut und stopp die Zeit. Liegt sie über einer Minute, kürz den Hintergrund. Wenn du dich dabei mit dem Handy aufnimmst, hörst du auch dein Tempo und deine Füllwörter.
 
 Rechne außerdem mit Fragen zu Hobbys, Ehrenamt und Nebenjobs; wie du darüber sprichst, steht unter [Engagement neben dem Studium](/speaking-coach/de/interview-questions/tell-me-about-your-extracurricular-activities/). In der Speaking-Coach-App kannst du ein kurzes Probegespräch für ein Praktikum führen, auch auf Deutsch. Der KI-Interviewer hakt bei dem nach, was du beitragen willst, und zeigt dir danach dein Sprechtempo, damit du merkst, ob du gehetzt hast.
 

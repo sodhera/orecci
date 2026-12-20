@@ -81,7 +81,7 @@ Name specific equipment and habits, and the reason behind them.
 | Guessing on weld symbols | Wrong welds are expensive | Say you'd ask the lead |
 | Skipping safety details | Shops have to protect everyone | Name your gear and habits |
 
-Before the interview, say your process-and-position list out loud until it comes out clearly in about 30 seconds. The [pace checker](/speaking-coach/tools/pace-checker/) helps you see whether you rush it.
+Before the interview, say your process-and-position list out loud until it comes out clearly in about 30 seconds. Recording it on your phone helps you hear whether you rush it.
 
 ## Questions people ask
 

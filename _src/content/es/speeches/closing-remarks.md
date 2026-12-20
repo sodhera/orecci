@@ -10,7 +10,6 @@ related:
   - /speaking-coach/es/speeches/welcome-speech/
   - /speaking-coach/es/speeches/introduction-speech/
   - /speaking-coach/es/speeches/award-presentation-speech/
-  - /speaking-coach/es/tools/speech-length-calculator/
 ---
 ## Para qué sirven unas palabras de clausura
 
@@ -26,7 +25,7 @@ Al final de un evento la gente está cansada, mira la hora del tren y piensa en 
 | 4. Próximos pasos | Encuesta, presentaciones, próxima edición, el cóctel | 20 a 30 segundos |
 | 5. Frase final | Un cierre limpio que se recuerde | 10 segundos |
 
-En total, entre dos minutos y medio y cuatro, unas 300 a 500 palabras. Si quieres comprobarlo, la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/) te dice cuánto te va a durar.
+En total, entre dos minutos y medio y cuatro, unas 300 a 500 palabras. Si quieres comprobarlo, léelo en voz alta con el cronómetro del móvil.
 
 ## Si hay autoridades en la sala
 
@@ -109,7 +108,7 @@ Y luego para. No añadas «Y bueno, pues eso es todo». Da un paso atrás y deja
 3. Media hora antes del cierre, escribe el resumen y la frase final.
 4. Dila una vez en voz alta, aunque sea en voz baja en un pasillo, para comprobar el tiempo.
 
-Si quieres ensayar un buen final antes del día, en Speaking Coach un compañero de IA puede hacer de público y, al terminar, te muestra tu ritmo y tus muletillas. También puedes medir si vas deprisa con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/).
+Si quieres ensayar un buen final antes del día, en Speaking Coach un compañero de IA puede hacer de público y, al terminar, te muestra tu ritmo y tus muletillas. También puedes grabarte con el móvil y escuchar si vas deprisa.
 
 ## Preguntas frecuentes
 

@@ -2,20 +2,9 @@
 
 > Speaking Coach: practice interviews, speeches and small talk out loud, with an AI partner, in 20 languages.
 
-Speaking Coach is an iPhone and Android app by Sodhera Intelligence (https://apps.apple.com/app/id6767124039, https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: https://www.orecci.com/speaking-coach/feed.xml
+Speaking Coach is an iPhone and Android app by Sodhera Intelligence (https://apps.apple.com/app/id6767124039, https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach): an AI partner plays the other side of an interview, speech or conversation, then you see your pace, filler words and pauses with tips that quote your own words. These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: https://www.orecci.com/speaking-coach/feed.xml
 
 Get the app: https://www.orecci.com/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).
-
-## Free speaking tools
-
-- [Conversation practice drill: keep it going out loud](https://www.orecci.com/speaking-coach/tools/conversation-drill/index.md): Practice three conversation skills out loud: asking follow-up questions, sharing something of your own and ending politely. 12 prompts, free, in your browser.
-- [Filler word counter: count your ums and uhs (free)](https://www.orecci.com/speaking-coach/tools/filler-word-counter/index.md): Speak or paste a transcript and count your filler words: um, uh, like, you know and more. Free, runs in your browser, no sign-up.
-- [Free speech review: check your pace and filler words](https://www.orecci.com/speaking-coach/tools/free-speech-review/index.md): Give your speech, toast or talk out loud and get free AI feedback: pace, filler words, pauses and tips that quote your words. No sign-up.
-- [Free mock interview practice: answer questions out loud](https://www.orecci.com/speaking-coach/tools/interview-answer-review/index.md): Free mock interview practice: answer out loud and get AI feedback that quotes your words, plus pace, filler words and pauses. No sign-up.
-- [Interview questions by role: find questions for your job](https://www.orecci.com/speaking-coach/tools/interview-questions-by-role/index.md): Type your job title and see the interview questions you're likely to get for that role, then open the full guide with how to answer each one.
-- [Speaking pace checker: measure your words per minute, free](https://www.orecci.com/speaking-coach/tools/pace-checker/index.md): Find your speaking rate in words per minute by talking or by entering a word count and a time. See typical ranges and how to slow down or speed up.
-- [Small talk practice drill: answer openers out loud](https://www.orecci.com/speaking-coach/tools/small-talk-drill/index.md): Practice small talk by replying out loud to 15 everyday openers a stranger might say. See your reply length, pace, fillers and transcript. Free.
-- [Words to Minutes Calculator: How Long Is Your Speech?](https://www.orecci.com/speaking-coach/tools/speech-length-calculator/index.md): Convert words to minutes of speaking time, or minutes to a word count, at slow, average and fast pace. Tables from 100 to 5,000 words and 1 to 60 minutes.
 
 ## Common interview questions and how to answer them
 
@@ -473,7 +462,7 @@ Get the app: https://www.orecci.com/download/ (on a phone it opens the App Store
 - [How to Record Yourself Speaking and Review It Honestly](https://www.orecci.com/speaking-coach/guides/record-yourself-speaking/index.md): How to use recordings of yourself to improve: a simple setup, a checklist for each playback (pace, fillers, pauses, openings), and getting past the cringe.
 - [How to Be Understood Clearly When You Speak With an Accent](https://www.orecci.com/speaking-coach/guides/speaking-clearly-with-an-accent/index.md): How to make sure people understand you with your accent, without changing who you are: pace, word stress, word endings, names and numbers, checking in.
 - [STAR Method: How to Answer Behavioral Interview Questions](https://www.orecci.com/speaking-coach/guides/star-method/index.md): Build a STAR interview answer step by step: seconds for each part, a worked example from rough story to final answer, and the mistakes that make it run long.
-- [How to Stop Saying Um and Uh When You Speak (Practical Steps)](https://www.orecci.com/speaking-coach/guides/stop-saying-um/index.md): Why you say um and uh, the pause-instead drill that replaces them, and a four-week count-and-cut plan using a free filler word counter. Aim for fewer, not zero.
+- [How to Stop Saying Um and Uh When You Speak (Practical Steps)](https://www.orecci.com/speaking-coach/guides/stop-saying-um/index.md): Why you say um and uh, the pause-instead drill that replaces them, and a four-week count-and-cut plan using your phone's recorder. Aim for fewer, not zero.
 - [How to Tell a Story in a Presentation People Remember](https://www.orecci.com/speaking-coach/guides/storytelling-in-presentations/index.md): How to use a short story in a work talk or pitch: a 60-second story arc, where to place it, details that make it land and how to cut a story that drags.
 - [What to Do With Your Hands When Giving a Presentation](https://www.orecci.com/speaking-coach/guides/what-to-do-with-your-hands/index.md): Where to put your hands while presenting: a neutral rest position, gestures that match your words, habits to drop like pockets and clasping, and tips for video.
 
@@ -518,11 +507,11 @@ Get the app: https://www.orecci.com/download/ (on a phone it opens the App Store
 - [Best AI Apps to Practice English Conversation in 2026](https://www.orecci.com/speaking-coach/best/best-ai-apps-to-practice-english-conversation/index.md): AI apps that talk with you in English, compared: lessons or open chat, the feedback you get, accent scoring or not, prices in November 2026, and free options.
 - [Best AI Role-Play Apps for Difficult Conversations in 2026](https://www.orecci.com/speaking-coach/best/best-ai-role-play-apps-for-difficult-conversations/index.md): AI role-play apps for asking for a raise, giving tough feedback, saying no or setting a boundary, compared on voice, scenarios, feedback and price.
 - [Best AI Speech Coach Apps 2026: Yoodli, Orai, Speeko Compared](https://www.orecci.com/speaking-coach/best/best-ai-speech-coach-apps/index.md): AI speech coach apps compared as of November 2026: what the AI does, the free option, platforms, and who should pick Yoodli, Orai, Speeko, Huru or ELSA.
-- [Best Apps for Small Talk Practice in 2026: AI Partners Compared](https://www.orecci.com/speaking-coach/best/best-apps-for-small-talk-practice/index.md): Apps to practice small talk out loud, compared as of November 2026: AI partners that play a stranger, social-skills apps, free drills, and who each suits.
+- [Best Apps for Small Talk Practice in 2026: AI Partners Compared](https://www.orecci.com/speaking-coach/best/best-apps-for-small-talk-practice/index.md): Apps to practice small talk out loud, compared as of November 2026: AI partners that play a stranger, social-skills apps, language apps, and who each suits.
 - [Best Apps to Practice a Sales Pitch Out Loud in 2026](https://www.orecci.com/speaking-coach/best/best-apps-to-practice-a-sales-pitch/index.md): Apps to rehearse a sales pitch with an AI buyer who objects: phone apps for one person, platforms for sales teams, and free ways to start, as of November 2026.
 - [Best Apps to Practice Public Speaking in 2026, Compared](https://www.orecci.com/speaking-coach/best/best-apps-to-practice-public-speaking/index.md): Apps to practice public speaking, compared as of November 2026: Orai, Speeko, Yoodli, Ovation and VirtualSpeech, with free options and picks by fear level.
 - [Best Apps to Reduce Filler Words in 2026 (Stop Saying Um)](https://www.orecci.com/speaking-coach/best/best-apps-to-reduce-filler-words/index.md): Apps that count um, uh, like and you know, compared as of November 2026: live alerts or reports, free options, platforms, and which suit conversations.
-- [Best Free Mock Interview Tools in 2026: What You Get for $0](https://www.orecci.com/speaking-coach/best/best-free-interview-practice-tools/index.md): Free mock interview and interview answer practice tools, checked November 2026: Huru, Aced, interviewing.io, free AI voice reviews, and the limit of each.
+- [Best Free Mock Interview Tools in 2026: What You Get for $0](https://www.orecci.com/speaking-coach/best/best-free-interview-practice-tools/index.md): Free mock interview and interview answer practice tools, checked November 2026: Huru, Aced, interviewing.io, Yoodli, Gemini Live, and the limit of each.
 - [Best Free Public Speaking Apps in 2026: What's Actually Free?](https://www.orecci.com/speaking-coach/best/best-free-public-speaking-apps/index.md): Free public speaking apps and tools checked one by one: what you really get for $0, the daily or lifetime limits, and which need an account or a download.
 - [Best Mock Interview Apps in 2026: Free and Paid, Compared](https://www.orecci.com/speaking-coach/best/best-mock-interview-apps/index.md): Mock interview apps compared as of November 2026: which read your CV, ask follow-ups, work on a phone, and are free. Huru, Aced, Big Interview and more.
 - [Best Presentation Practice Tools in 2026: Timing to Q&A](https://www.orecci.com/speaking-coach/best/best-presentation-practice-tools/index.md): Presentation practice tools compared as of November 2026: Speaker Coach, Yoodli, Ovation, Keynote and more, with free options and which step each one covers.
@@ -595,30 +584,29 @@ Get the app: https://www.orecci.com/download/ (on a phone it opens the App Store
 ## About Speaking Coach
 
 - [About Speaking Coach and the team behind these pages](https://www.orecci.com/speaking-coach/about/index.md): Who makes Speaking Coach, who writes these guides, how we keep them accurate, and how to reach us.
-- [Use Speaking Coach in ChatGPT: free voice review of your speaking](https://www.orecci.com/speaking-coach/chatgpt/index.md): How to use the free Speaking Coach app in ChatGPT: record your voice, get pace, filler words, pauses and a quoted change to try. English, two reviews a day.
 - [How Speaking Coach gives feedback on your speaking, and its limits](https://www.orecci.com/speaking-coach/how-we-review/index.md): What Speaking Coach measures (pace, filler words, pauses, how fast you start), how its quoted tips work, what it never judges, and how these pages are checked.
 
 ## Other languages
 
-- [Español](https://www.orecci.com/speaking-coach/es/): 79 pages
-- [Français](https://www.orecci.com/speaking-coach/fr/): 79 pages
-- [Deutsch](https://www.orecci.com/speaking-coach/de/): 79 pages
-- [Italiano](https://www.orecci.com/speaking-coach/it/): 79 pages
-- [Português (Brasil)](https://www.orecci.com/speaking-coach/pt/): 79 pages
-- [Nederlands](https://www.orecci.com/speaking-coach/nl/): 79 pages
-- [Polski](https://www.orecci.com/speaking-coach/pl/): 79 pages
-- [Svenska](https://www.orecci.com/speaking-coach/sv/): 79 pages
-- [Türkçe](https://www.orecci.com/speaking-coach/tr/): 79 pages
-- [Русский](https://www.orecci.com/speaking-coach/ru/): 9 pages
-- [Українська](https://www.orecci.com/speaking-coach/uk/): 9 pages
-- [हिन्दी](https://www.orecci.com/speaking-coach/hi/): 9 pages
-- [العربية](https://www.orecci.com/speaking-coach/ar/): 9 pages
-- [日本語](https://www.orecci.com/speaking-coach/ja/): 9 pages
-- [한국어](https://www.orecci.com/speaking-coach/ko/): 9 pages
-- [简体中文](https://www.orecci.com/speaking-coach/zh/): 9 pages
-- [Bahasa Indonesia](https://www.orecci.com/speaking-coach/id/): 9 pages
-- [Filipino](https://www.orecci.com/speaking-coach/fil/): 9 pages
-- [Tiếng Việt](https://www.orecci.com/speaking-coach/vi/): 9 pages
+- [Español](https://www.orecci.com/speaking-coach/es/): 72 pages
+- [Français](https://www.orecci.com/speaking-coach/fr/): 72 pages
+- [Deutsch](https://www.orecci.com/speaking-coach/de/): 72 pages
+- [Italiano](https://www.orecci.com/speaking-coach/it/): 72 pages
+- [Português (Brasil)](https://www.orecci.com/speaking-coach/pt/): 72 pages
+- [Nederlands](https://www.orecci.com/speaking-coach/nl/): 72 pages
+- [Polski](https://www.orecci.com/speaking-coach/pl/): 72 pages
+- [Svenska](https://www.orecci.com/speaking-coach/sv/): 72 pages
+- [Türkçe](https://www.orecci.com/speaking-coach/tr/): 72 pages
+- [Русский](https://www.orecci.com/speaking-coach/ru/): 2 pages
+- [Українська](https://www.orecci.com/speaking-coach/uk/): 2 pages
+- [हिन्दी](https://www.orecci.com/speaking-coach/hi/): 2 pages
+- [العربية](https://www.orecci.com/speaking-coach/ar/): 2 pages
+- [日本語](https://www.orecci.com/speaking-coach/ja/): 2 pages
+- [한국어](https://www.orecci.com/speaking-coach/ko/): 2 pages
+- [简体中文](https://www.orecci.com/speaking-coach/zh/): 2 pages
+- [Bahasa Indonesia](https://www.orecci.com/speaking-coach/id/): 2 pages
+- [Filipino](https://www.orecci.com/speaking-coach/fil/): 2 pages
+- [Tiếng Việt](https://www.orecci.com/speaking-coach/vi/): 2 pages
 
 ## Legal documents
 

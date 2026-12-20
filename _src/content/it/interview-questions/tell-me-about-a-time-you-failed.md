@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/it/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/it/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Una parola pesante
 
@@ -75,7 +74,7 @@ In Italia tanti candidati hanno avuto una partita IVA, un negozio, un locale. Ra
 
 ## Come allenarti
 
-Questa è la risposta in cui si sente di più il tono. Raccontala ad alta voce e ascoltati: devi sembrare tranquillo, non in colpa né sulla difensiva. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi vedere dove rallenti e dove esiti: spesso è proprio sulla frase della responsabilità. Nell'app Speaking Coach c'è una scena apposta per spiegare un errore, e il partner IA ti fa le domande scomode che arriverebbero in un colloquio vero.
+Questa è la risposta in cui si sente di più il tono. Raccontala ad alta voce e ascoltati: devi sembrare tranquillo, non in colpa né sulla difensiva. Una registrazione fatta con il telefono ti fa sentire dove rallenti e dove esiti: spesso è proprio sulla frase della responsabilità. Nell'app Speaking Coach c'è una scena apposta per spiegare un errore, e il partner IA ti fa le domande scomode che arriverebbero in un colloquio vero.
 
 ## Domande frequenti
 

@@ -75,7 +75,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 1. Seni tanıyan üç kişiye (eski bir yönetici, bir iş arkadaşı, bir arkadaş) seni üç kelimeyle tarif etmelerini iste.
 2. Ortak çıkan kelimeleri işaretle; bunlar genellikle en doğru olanlardır.
 3. İlanla en çok örtüşen iki üçünü seç ve her biri için bir olay bul.
-4. Sesli söyle ve [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile “yani”, “işte” sayısına bak.
+4. Sesli söyle, telefonuna kaydet ve dinlerken “yani”, “işte” sayısına bak.
 
 Kısa versiyon için [kendinizi üç kelimeyle anlatın](/speaking-coach/tr/interview-questions/describe-yourself-in-three-words/) rehberi var. Speaking Coach'ta yapay zekâ mülakatçı, söylediğin her özellik için “Buna bir örnek verir misiniz?” diye sorabilir; kanıtların hazır mı, orada anlarsın.
 

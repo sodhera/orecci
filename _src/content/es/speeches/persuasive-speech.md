@@ -10,8 +10,6 @@ practice_prompt: "Voy a darte un discurso persuasivo de tres minutos para clase.
 related:
   - /speaking-coach/es/speeches/graduation-speech/
   - /speaking-coach/es/speeches/self-introduction-speech/
-  - /speaking-coach/es/tools/free-speech-review/
-  - /speaking-coach/es/tools/speech-length-calculator/
 ---
 ## Qué es y en qué se diferencia de una exposición
 
@@ -29,7 +27,7 @@ La prueba: si al terminar el público puede contestar «¿Y qué quieres que hag
 | 4. Objeción y respuesta | La mejor razón en contra, y por qué no basta | 40–50 segundos |
 | 5. Llamada a la acción | Qué tiene que hacer el público, y cuándo | 20–30 segundos |
 
-Si tu profesor te da un tiempo exacto, pasa el texto por la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/): cuatro minutos son unas 500 a 560 palabras a ritmo normal.
+Si tu profesor te da un tiempo exacto, léelo en voz alta con el cronómetro del móvil: cuatro minutos son unas 500 a 560 palabras a ritmo normal.
 
 ## Cada parte, paso a paso
 
@@ -76,8 +74,8 @@ El mismo texto convence o no según cómo lo digas.
 
 - **Di la tesis despacio y mirando al público.** Es la frase que todos deben recordar. Repítela con otras palabras en el cierre.
 - **Pausa de un segundo antes de cada dato.** Así el público sabe que viene algo importante.
-- **Baja el ritmo.** Con nervios se acelera. Mide tu ritmo con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/); si pasas de 170 palabras por minuto, frena.
-- **Quita muletillas.** Un «o sea» o un «en plan» cada pocos segundos le resta autoridad a cualquier argumento. Grábate y cuéntalas con la [revisión gratuita de tu discurso](/speaking-coach/es/tools/free-speech-review/).
+- **Baja el ritmo.** Con nervios se acelera. Grábate un minuto y cuenta las palabras; si pasas de 170 por minuto, frena.
+- **Quita muletillas.** Un «o sea» o un «en plan» cada pocos segundos le resta autoridad a cualquier argumento. Grábate con el móvil y cuéntalas al escucharte.
 - **Las manos, quietas o con intención.** Puedes contar los argumentos con los dedos: «primero», «segundo», «tercero».
 - **No leas la llamada a la acción.** Apréndetela y dila mirando a la sala.
 

@@ -69,7 +69,7 @@ Esse último erro é comum e vale testar: conte a história para alguém de fora
 
 Essa pergunta premia quem faz o que ela pede. Se a sua resposta for clara, você prova a habilidade duas vezes. Fale em voz alta e preste atenção no jargão que escapa sem você perceber; quem trabalha há anos numa área nem nota que "sprint", "conciliação" ou "SLA" não são palavras do dia a dia.
 
-No Speaking Coach, você descreve a situação e o parceiro de IA faz o papel de alguém de fora da área, perguntando sobre o que você acabou de dizer. Serve para ensaiar a história e também as explicações de verdade que você dá no trabalho. Para ver sua transcrição e suas palavras por minuto depois de uma resposta, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, você descreve a situação e o parceiro de IA faz o papel de alguém de fora da área, perguntando sobre o que você acabou de dizer. Serve para ensaiar a história e também as explicações de verdade que você dá no trabalho. Para conferir seu ritmo depois de uma resposta, grave no celular e ouça.
 
 ## Perguntas frequentes
 

@@ -12,7 +12,6 @@ related:
   - /speaking-coach/speeches/wedding-toast/
   - /speaking-coach/speeches/birthday-toast/
   - /speaking-coach/speeches/farewell-speech/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## A toast in five beats
 
@@ -26,7 +25,7 @@ Most toasts that go wrong are too long, have too many stories, or never quite en
 | **4. What it shows** | The quality the story proves | 15–20 sec | "That's Dev: the person who…" |
 | **5. Wish and raise** | Your hope for them, then the toast | 10–15 sec | "So please raise your glasses… to Dev." |
 
-That's 70 seconds to two minutes. At a relaxed speaking pace, that's roughly 150–280 words. Paste your draft into the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to check.
+That's 70 seconds to two minutes. At a relaxed speaking pace, that's roughly 150–280 words. Read your draft aloud with your phone's stopwatch running to check.
 
 For a shorter, 30-second version for any occasion, see the [four-part toast formula](/speaking-coach/speeches/how-to-give-a-toast/).
 

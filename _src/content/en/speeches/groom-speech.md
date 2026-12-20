@@ -86,7 +86,7 @@ Example (made up):
 | Words to your partner | 60–90 seconds |
 | Toast | 15 seconds |
 
-That's about 650 words at a steady pace. You can check your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+That's about 650 words at a steady pace. You can check your draft by timing one read-through out loud.
 
 ## Mistakes grooms make
 

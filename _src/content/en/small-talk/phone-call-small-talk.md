@@ -11,7 +11,6 @@ related:
   - /speaking-coach/small-talk/video-call-small-talk/
   - /speaking-coach/interviews/phone-interview/
   - /speaking-coach/guides/how-to-stop-sounding-monotone/
-  - /speaking-coach/tools/pace-checker/
 ---
 ## What's different on the phone
 
@@ -42,7 +41,7 @@ Asking "Is now a good time?" or "Have you got a minute?" matters more on the pho
 2. **Use their name** early. It sounds warm and personal.
 3. **React out loud.** On video, a nod is enough. On the phone, you need small sounds and words: "Oh, nice," "Mm-hm," "Really?" Otherwise the other person wonders if you're still there.
 4. **Vary your tone.** A flat voice sounds bored on the phone even when you're not. The [monotone guide](/speaking-coach/guides/how-to-stop-sounding-monotone/) has simple exercises.
-5. **Slow down a little.** Phone audio can be patchy. A calmer pace is easier to follow. You can check your words per minute with the [pace checker](/speaking-coach/tools/pace-checker/).
+5. **Slow down a little.** Phone audio can be patchy. A calmer pace is easier to follow. Record a practice call on your phone and listen back to check your pace.
 
 ## How not to talk over each other
 

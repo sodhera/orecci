@@ -19,7 +19,7 @@ The usual worry is: "What do I say that the groom isn't already saying?" Coordin
 5. **Your new spouse (45 to 60 seconds).** The heart of the speech. Something specific about them.
 6. **A toast (10 seconds).** To your partner, or to everyone in the room.
 
-That's three minutes, or about 400 words. Check with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+That's three minutes, or about 400 words. Check by reading it out loud with a phone stopwatch running.
 
 ## Solo or joint speech?
 

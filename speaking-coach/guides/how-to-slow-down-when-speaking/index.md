@@ -1,6 +1,6 @@
 # How to Slow Down When You Talk Too Fast, Especially When Nervous
 
-Measure your pace first: record a minute of speech and count the words, or use a pace checker. Presentations commonly land around 130–150 words per minute and conversation around 120–160. If you're well above that, slow down by adding pauses rather than stretching words: pause at every full stop, break long sentences into short ones, and slow down most on your first sentence and key points.
+Measure your pace first: record a minute of speech and count the words. Presentations commonly land around 130–150 words per minute and conversation around 120–160. If you're well above that, slow down by adding pauses rather than stretching words: pause at every full stop, break long sentences into short ones, and slow down most on your first sentence and key points.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: https://www.orecci.com/speaking-coach/guides/how-to-slow-down-when-speaking/
 
@@ -10,7 +10,7 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-10-22. Source: 
 
 Two ways to do it:
 
-1. **Use the [pace checker](/speaking-coach/tools/pace-checker/).** Speak for a minute and it shows your words per minute, or type in a word count and a time.
+1. **Time a known passage.** Read a 150-word passage aloud at your normal speed and time it with your phone's stopwatch. Divide 150 by the minutes it took.
 2. **Count by hand.** Record yourself talking for exactly one minute. Transcribe it, or play it back and count the words. That's your words per minute.
 
 Measure three situations, because pace changes with pressure:

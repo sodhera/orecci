@@ -21,7 +21,7 @@ Ty mówisz ostatni. To oznacza dwie rzeczy: nie musisz streszczać swojej karier
 | 5. Co dalej | Działka, wnuki, rower, nic | 15–20 s |
 | 6. Życzenie dla zostających | Jedno zdanie i ewentualnie toast | 10–15 s |
 
-Trzy minuty to po polsku około 330–400 słów. Jeśli napisałeś dwie strony A4, to raczej sześć minut. Sprawdź to w [kalkulatorze długości przemówienia](/speaking-coach/pl/tools/speech-length-calculator/) i tnij w części drugiej.
+Trzy minuty to po polsku około 330–400 słów. Jeśli napisałeś dwie strony A4, to raczej sześć minut. Przeczytaj tekst na głos ze stoperem w telefonie i tnij w części drugiej.
 
 ## Przykładowe fragmenty
 
@@ -67,7 +67,7 @@ Po trzydziestu latach w jednym miejscu wzruszenie przychodzi zwykle w części z
 - **Gdy głos się łamie, zatrzymaj się, weź łyk wody i uśmiechnij się.** Sala klaśnie, a ty wrócisz.
 - **Powiedz całość na głos trzy razy przed pożegnaniem.** Dopiero za trzecim razem przestajesz się zacinać na nazwiskach.
 
-Jeśli chcesz przećwiczyć na spokojnie, w aplikacji Speaking Coach powiesz przemowę po polsku i zobaczysz tempo, wypełniacze i zdania, które warto skrócić. Pojedyncze nagranie sprawdzisz też w [darmowej analizie wystąpienia](/speaking-coach/pl/tools/free-speech-review/).
+Jeśli chcesz przećwiczyć na spokojnie, w aplikacji Speaking Coach powiesz przemowę po polsku i zobaczysz tempo, wypełniacze i zdania, które warto skrócić. Możesz też po prostu nagrać się telefonem i odsłuchać.
 
 ## Najczęstsze pytania
 

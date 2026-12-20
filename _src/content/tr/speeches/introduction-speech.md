@@ -10,7 +10,6 @@ related:
   - /speaking-coach/tr/speeches/welcome-speech/
   - /speaking-coach/tr/speeches/closing-remarks/
   - /speaking-coach/tr/speeches/award-presentation-speech/
-  - /speaking-coach/tr/tools/speech-length-calculator/
 ---
 ## Tek cümleyle işin
 
@@ -36,7 +35,7 @@ Sonra isim: en sonda, yavaş ve net, ardından senin başlattığın bir alkış
 | Vaat | Dinleyenlerin önümüzdeki 30 dakikadan ne kazanacağı | 5–10 sn |
 | İsim ve unvan | “Lütfen … alkışlarınızla karşılayın.” | 5 sn |
 
-Toplam 45–60 saniye, yani yaklaşık 90–120 kelime. Belli bir süreye göre yazıyorsan [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) işini kolaylaştırır.
+Toplam 45–60 saniye, yani yaklaşık 90–120 kelime. Belli bir süreye göre yazıyorsan taslağını sesli oku ve telefonundaki kronometreyle süre tut.
 
 ## İsim neden en sonda?
 

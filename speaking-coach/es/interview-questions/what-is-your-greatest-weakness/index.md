@@ -76,7 +76,7 @@ Prepara también [tus fortalezas](/speaking-coach/es/interview-questions/what-ar
 2. Tacha las que sean imprescindibles para este puesto según la oferta.
 3. De las que quedan, elige una en la que ya hayas hecho algo.
 4. Escribe la prueba con un dato: una fecha, un número, un resultado.
-5. Dila en voz alta varias veces. Cuando hablamos de un defecto tendemos a llenar de «eh» y «o sea» el arranque; comprueba el tuyo con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+5. Dila en voz alta varias veces. Cuando hablamos de un defecto tendemos a llenar de «eh» y «o sea» el arranque; comprueba el tuyo grabándote con el móvil.
 
 Una debilidad bien contada se parece a [hablar de un error](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-mistake/): lo importante es lo que cambiaste después.
 

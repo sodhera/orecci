@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/tr/small-talk/talking-to-strangers/
   - /speaking-coach/tr/small-talk/small-talk-topics/
-  - /speaking-coach/tr/tools/small-talk-drill/
 ---
 ## Üç tür açılış
 
@@ -89,7 +88,7 @@ Kısa ve kibar bir cevap verip başka yere bakıyorsa, bu da sorun değil. “İ
 Donup kalmak genellikle konuşmadan önceki o iki saniyede, mükemmel cümleyi ararken olur. İki çözüm var:
 
 - **Yanına gitmeden önce ilk cümlene karar ver.** Yukarıdaki üç türden biri olması yeter.
-- **Açılış cümlelerini sesli çalış.** Sıradan cümleler ilk söylediğinde tuhaf, beşinci seferde kolay gelir. Ücretsiz [gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sesli cevap vereceğin açılışlar sunar. Speaking Coach'taki yeni biriyle tanışma sahnesinde de sohbeti sen açarsın, yapay zekâ partner söylediğine göre karşılık verir.
+- **Açılış cümlelerini sesli çalış.** Sıradan cümleler ilk söylediğinde tuhaf, beşinci seferde kolay gelir. Birkaçını telefonuna kaydedip dinlersen hangisinin sana doğal geldiğini duyarsın. Speaking Coach'taki yeni biriyle tanışma sahnesinde de sohbeti sen açarsın, yapay zekâ partner söylediğine göre karşılık verir.
 
 ## Sık sorulan sorular
 

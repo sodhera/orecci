@@ -76,7 +76,7 @@ Espere perguntas de aprofundamento, como:
 - "Quem discordou de você?"
 - "Você tomaria a mesma decisão hoje?"
 
-A resposta honesta para a última costuma ser "quase toda, com uma mudança". Isso mostra que você refletiu sem ficar se questionando. Se você trava nessas perguntas, treine a história em voz alta e peça para alguém fazer as três. O [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) mostra a sua transcrição e o seu ritmo, e no Speaking Coach o entrevistador de IA aprofunda em cima do que você acabou de dizer.
+A resposta honesta para a última costuma ser "quase toda, com uma mudança". Isso mostra que você refletiu sem ficar se questionando. Se você trava nessas perguntas, treine a história em voz alta e peça para alguém fazer as três. Gravar a resposta no celular ajuda a ouvir o seu ritmo, e no Speaking Coach o entrevistador de IA aprofunda em cima do que você acabou de dizer.
 
 ## Perguntas frequentes
 

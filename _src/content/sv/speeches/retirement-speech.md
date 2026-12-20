@@ -10,8 +10,6 @@ practice_prompt: "Jag går i pension efter trettio år på samma arbetsplats. Ly
 related:
   - /speaking-coach/sv/speeches/farewell-speech/
   - /speaking-coach/sv/speeches/eulogy/
-  - /speaking-coach/sv/tools/speech-length-calculator/
-  - /speaking-coach/sv/tools/free-speech-review/
 ---
 ## Så brukar avtackningen gå till
 
@@ -78,7 +76,7 @@ Det svåraste i ett pensionstal är ofta namnen. Nämner du tio personer glömme
 | Tala i tio minuter | Folk ska tillbaka till jobbet eller hem | Fyra minuter som mest |
 | Bara internskämt | Nya kollegor förstår inget | Förklara kort eller välj ett annat minne |
 
-Läs talet högt hemma med klockan i handen. Med [verktyget för gratis talgenomgång](/speaking-coach/sv/tools/free-speech-review/) ser du tempo, pauser och utfyllnadsord, och med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) kan du räkna om ditt manus till minuter innan du börjar stryka.
+Läs talet högt hemma med klockan i handen. Spela in dig med mobilen och lyssna efter tempo, pauser och utfyllnadsord innan du börjar stryka.
 
 ## Vanliga frågor
 

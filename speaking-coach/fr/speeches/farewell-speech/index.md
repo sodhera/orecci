@@ -19,7 +19,7 @@ Quand on part à la retraite, on fait le bilan d'une carrière. Quand on quitte 
 | Rester en contact | Comment vous joindre, une invitation | 15 secondes |
 | Le verre levé | Un vœu pour l'équipe | 10 secondes |
 
-Total : environ 2 minutes 30, soit 300 à 350 mots. Vous pouvez vérifier avec le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/).
+Total : environ 2 minutes 30, soit 300 à 350 mots. Vous pouvez vérifier en lisant votre texte à voix haute avec le chronomètre de votre téléphone.
 
 ## Remercier de façon précise
 

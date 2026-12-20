@@ -77,7 +77,7 @@ Son ejemplos inventados para mostrar la estructura.
 1. Repasa la tabla y apunta dos o tres situaciones de cada contexto que te suenen.
 2. Elige la que tenga más personas implicadas y un resultado más claro.
 3. Escribe la parte de acción con verbos concretos: propuse, organicé, expliqué, convencí.
-4. Cuéntala en voz alta y cronométrala con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/). Practica también las repreguntas: «¿Alguien no estaba de acuerdo?», «¿Qué harías distinto?». Una historia de [un conflicto con un compañero](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/) puede servirte para responderlas.
+4. Cuéntala en voz alta y cronométrala con el móvil. Practica también las repreguntas: «¿Alguien no estaba de acuerdo?», «¿Qué harías distinto?». Una historia de [un conflicto con un compañero](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-had-a-conflict/) puede servirte para responderlas.
 
 ## Preguntas frecuentes
 

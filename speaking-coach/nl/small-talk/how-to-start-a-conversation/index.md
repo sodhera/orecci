@@ -68,7 +68,7 @@ Is iemand aanspreken op straat of in de trein voor jou het lastigste, lees dan [
 
 ## Oefenen
 
-Een openingszin oefen je niet door hem te lezen, maar door hem te zeggen en daarna te reageren op een antwoord dat je niet verwachtte. De [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/) geeft je openingszinnen die iemand tegen jou zegt, zodat je leert reageren. In Speaking Coach zegt een AI-gesprekspartner hallo en speel je het gesprek helemaal uit, ook in het Nederlands.
+Een openingszin oefen je niet door hem te lezen, maar door hem te zeggen en daarna te reageren op een antwoord dat je niet verwachtte. Laat een vriend of vriendin daarom onverwachte antwoorden geven, zodat je leert reageren. In Speaking Coach zegt een AI-gesprekspartner hallo en speel je het gesprek helemaal uit, ook in het Nederlands.
 
 ## Veelgestelde vragen
 

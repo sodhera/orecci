@@ -59,7 +59,7 @@ Die Beispiele sind ausgedacht. Nimm deine eigene Geschichte, solange sie zu dein
 
 Bei einer Kündigung wegen Leistung oder Verhalten gilt: ein Satz Verantwortung, ein Satz, was du geändert hast, dann weiter. „Ich habe dort Fehler gemacht, vor allem bei der Termintreue. Seitdem plane ich anders und habe in meinem Aushilfsjob danach genau daran gearbeitet.“ Mehr Details nur, wenn gefragt wird. Bei rechtlichen Fragen zu Zeugnis oder Kündigung hilft eine Beratungsstelle oder ein Fachanwalt, nicht das Vorstellungsgespräch.
 
-Diese Antwort wird beim ersten lauten Versuch fast immer zu lang, weil man sich rechtfertigen will. Sprich sie mehrmals und prüf mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/), ob du unter 45 Sekunden bleibst. In der Speaking-Coach-App kannst du die Situation auf Deutsch beschreiben, und der KI-Interviewer fragt genau dort nach, wo es unangenehm wird.
+Diese Antwort wird beim ersten lauten Versuch fast immer zu lang, weil man sich rechtfertigen will. Sprich sie mehrmals und prüf mit der Stoppuhr am Handy, ob du unter 45 Sekunden bleibst. In der Speaking-Coach-App kannst du die Situation auf Deutsch beschreiben, und der KI-Interviewer fragt genau dort nach, wo es unangenehm wird.
 
 ## Häufige Fragen
 

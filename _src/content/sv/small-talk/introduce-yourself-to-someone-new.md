@@ -12,7 +12,6 @@ related:
   - /speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/sv/small-talk/elevator-small-talk/
   - /speaking-coach/sv/speeches/self-introduction-speech/
-  - /speaking-coach/sv/tools/small-talk-drill/
 ---
 ## Det här är inget tal
 
@@ -99,7 +98,7 @@ Ditt eget namn är det många rusar igenom, eftersom de har sagt det tusen gång
 
 ## Öva högt
 
-En presentation i vardagen ska kännas enkel, och därför lönar det sig att öva. Säg din version högt för två eller tre lägen du snart hamnar i. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) svarar du högt på vanliga öppningsrepliker. I Speaking Coach finns scenerna ”Presentera dig” och ”Träffa någon ny”, där en AI-partner frågar något tillbaka, så att du också övar på det som kommer efter första meningen. Sedan kan du läsa om [hur du håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
+En presentation i vardagen ska kännas enkel, och därför lönar det sig att öva. Säg din version högt för två eller tre lägen du snart hamnar i. Spela in dig med mobilen och lyssna på om det låter avslappnat. I Speaking Coach finns scenerna ”Presentera dig” och ”Träffa någon ny”, där en AI-partner frågar något tillbaka, så att du också övar på det som kommer efter första meningen. Sedan kan du läsa om [hur du håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
 
 ## Vanliga frågor
 

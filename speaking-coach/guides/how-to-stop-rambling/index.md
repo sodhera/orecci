@@ -74,7 +74,7 @@ What changed: the headline (three days behind, still on time) moved to the front
 1. **The 30-second limit.** Have someone ask you everyday questions ("What did you do this weekend?", "What's your job?"). Answer each in under 30 seconds with the point in the first sentence.
 2. **Headline first, five times a day.** In ordinary conversations, notice when you're about to give background and say the conclusion instead.
 3. **Record and cut.** Record a two-minute answer, then say it again in one minute. Then in 30 seconds. You'll find the point.
-4. **Check your pace.** Fast talkers often ramble because the words outrun the thinking. The [free speech review](/speaking-coach/tools/free-speech-review/) shows your words per minute.
+4. **Check your pace.** Fast talkers often ramble because the words outrun the thinking. Record one minute of yourself on your phone and count the words to get your words per minute.
 
 For meetings specifically, the format in [how to give a clear team update](/speaking-coach/presentations/team-meeting-update/) applies the same idea.
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/it/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/it/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Perché te la fanno quasi sempre
 
@@ -27,7 +26,7 @@ related:
 2. **Passato (30–45 secondi).** Due o tre tappe scelte, non tutte. Per ognuna una frase con un risultato o una cosa imparata che serve in questo lavoro.
 3. **Futuro (15–20 secondi).** Perché sei qui: cosa cerchi adesso e perché questo ruolo è il passo logico.
 
-A un ritmo normale, 60–90 secondi sono circa 150–220 parole. Puoi verificare la durata del tuo testo con il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/).
+A un ritmo normale, 60–90 secondi sono circa 150–220 parole. Per verificare la durata del tuo testo, leggilo ad alta voce con il cronometro del telefono.
 
 ## L'abitudine italiana da evitare
 
@@ -73,7 +72,7 @@ Sono esempi della struttura, con dettagli inventati. Cambia i fatti con i tuoi.
 1. Rileggi l'annuncio e sottolinea le due competenze che contano di più.
 2. Scrivi tre righe: presente, due tappe che dimostrano quelle competenze, perché sei qui.
 3. Dilla ad alta voce, cronometrandoti. Se superi i 90 secondi, taglia il passato.
-4. Registrati e ascolta i primi 10 secondi: lì si annidano gli «allora» e i «diciamo». Il [contatore di intercalari](/speaking-coach/it/tools/filler-word-counter/) li conta per te.
+4. Registrati e ascolta i primi 10 secondi: lì si annidano gli «allora» e i «diciamo». Contali e riprova finché diminuiscono.
 5. Provala con qualcuno che ti interrompe con una domanda. Nell'app Speaking Coach, in italiano, il selezionatore IA legge il tuo CV e l'annuncio e ti incalza proprio su quello che hai appena detto.
 
 ## Domande frequenti

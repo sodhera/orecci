@@ -12,7 +12,6 @@ related:
   - /speaking-coach/de/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/de/small-talk/how-to-end-a-conversation/
   - /speaking-coach/de/small-talk/meeting-your-partners-parents/
-  - /speaking-coach/de/tools/conversation-drill/
 ---
 ## Die ersten zwei Minuten
 
@@ -80,7 +79,7 @@ Wenn es nicht gepasst hat, reicht ein freundliches „Danke für den netten Aben
 
 ## Üben, ohne dass es ein echtes Date ist
 
-Wenn dir erste Dates schwerfallen, hilft es, das Gespräch laut durchzuspielen. In der Speaking-Coach-App gibt es eine Übung für das erste Date: Ein KI-Gesprächspartner spielt dein Date auf Deutsch, reagiert auf das, was du sagst, und du bekommst danach Tipps, die deine eigenen Sätze zitieren. Kostenlos im Browser kannst du mit der [Gesprächsübung](/speaking-coach/de/tools/conversation-drill/) üben, auf Einstiege laut zu antworten.
+Wenn dir erste Dates schwerfallen, hilft es, das Gespräch laut durchzuspielen. In der Speaking-Coach-App gibt es eine Übung für das erste Date: Ein KI-Gesprächspartner spielt dein Date auf Deutsch, reagiert auf das, was du sagst, und du bekommst danach Tipps, die deine eigenen Sätze zitieren. Ohne App kannst du dir auch ein paar typische Fragen vorlesen und laut darauf antworten.
 
 ## Häufige Fragen
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/tr/interview-questions/why-should-we-hire-you/
   - /speaking-coach/tr/interview-questions/describe-yourself-in-three-words/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı neyi dinliyor
 
@@ -72,7 +71,7 @@ Bunlar yapıyı göstermek için yazılmış örnekler; isimler ve rakamlar uydu
 2. Her biri için son iki yılından bir olay bul. Olay bulamadığın beceriyi listeden çıkar.
 3. En güçlü iki eşleşmeyi seç.
 4. Her biri için iki cümle kur: güçlü yön ve kanıt.
-5. Sesli söyle, süre tut ve [ücretsiz konuşma analizi](/speaking-coach/tr/tools/free-speech-review/) ile dolgu kelimelerine bak.
+5. Sesli söyle, süre tut, telefonuna kaydet ve dinlerken dolgu kelimelerini say.
 
 Güçlü yönlerin genellikle zayıf yön sorusuyla eş tutulur. İkisini birlikte hazırla; [en büyük zayıf yönünüz](/speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/) rehberi bunun öbür yarısı.
 

@@ -10,7 +10,6 @@ related:
   - /speaking-coach/tr/speeches/closing-remarks/
   - /speaking-coach/tr/speeches/introduction-speech/
   - /speaking-coach/tr/speeches/award-presentation-speech/
-  - /speaking-coach/tr/tools/pace-checker/
 ---
 ## Açılış konuşmasının işi
 
@@ -82,7 +81,7 @@ Resmî bir etkinlikte salondaki makam sahiplerine protokol sırasıyla hitap etm
 4. **Pratik bilgileri ezberleme, oku.** Salon numaraları ve saatler için karta bakmak gayet normal.
 5. **Sözü devrederken ismi yavaş söyle.** İnsanların net duyması gereken cümle odur.
 
-Prova yaparken kendini kaydet ve [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile bak; heyecanlıyken çoğu kişi farkında olmadan hızlanır. Speaking Coach'ta da konuşmanı bir yapay zekâ dinleyiciye Türkçe söyleyip sonunda hızını, dolgu kelimelerini ve uzun duraklamalarını görebilirsin.
+Prova yaparken kendini telefonuna kaydet ve hızını dinle; heyecanlıyken çoğu kişi farkında olmadan hızlanır. Speaking Coach'ta da konuşmanı bir yapay zekâ dinleyiciye Türkçe söyleyip sonunda hızını, dolgu kelimelerini ve uzun duraklamalarını görebilirsin.
 
 ## Kaçınılacak hatalar
 

@@ -31,7 +31,7 @@ This isn't really a contest. Interviewing.io sells **expert human judgment**, pr
 | Interview types | Coding, system design, machine learning, front-end, engineering management, behavioral, staff-level | Behavioral and classic questions from your CV and job post; presentations; workplace conversations |
 | Format | Anonymous, voice but no video, in a shared code editor | Voice conversation on your phone |
 | Feedback | Written feedback on what went well and what to improve | Pace, filler words, long pauses, how quickly you started, tips quoting your words |
-| Free option | AI Interviewer for coding and system design | A free Speaking Coach app in ChatGPT: English, two recorded reviews a day |
+| Free option | AI Interviewer for coding and system design | No free tier |
 | Cost | Human mocks from $179 each, varying by subject and company; full refund if unhappy | Monthly or yearly subscription; see your app store |
 | Languages | Not stated | 20 languages |
 | Scheduling | Book a session | Any time, no booking |
@@ -56,7 +56,7 @@ A sensible split: spend the cheap reps fixing everything you can hear yourself, 
 ## When AI practice is enough
 
 - **Behavioral rounds.** Most failures here are delivery: rambling, too much background, no clear result. Our [software engineer interview questions](/speaking-coach/interview-questions-by-role/software-engineer/) page has the common ones to rehearse.
-- **Early in your search.** Paying $179 to discover you say "um" every five words is expensive. A free check with our [filler word counter](/speaking-coach/tools/filler-word-counter/) will tell you that.
+- **Early in your search.** Paying $179 to discover you say "um" every five words is expensive. Recording one answer on your phone and counting your "um"s will tell you that.
 - **Non-English interviews.** Speaking Coach works in 20 languages.
 - **Coding practice on a budget.** Interviewing.io's own AI Interviewer is free for coding and system design. Use it.
 

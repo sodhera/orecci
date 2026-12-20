@@ -54,7 +54,7 @@ You will be asked for numbers. Have three or four ready, with the period and wha
 | Talking only about volume | Volume says little about quality | Pair req load with hires who stayed |
 | Blaming hiring managers | Sounds like you'll blame theirs | Show how you reset the brief with evidence |
 
-Say your sourcing story out loud before the interview and time it. It should land in about 90 seconds. You can check with the [pace checker](/speaking-coach/tools/pace-checker/), or practice with Speaking Coach, where the interviewer follows up on what you actually said, the way a head of talent would.
+Say your sourcing story out loud before the interview and time it. It should land in about 90 seconds. You can check with a phone stopwatch, or practice with Speaking Coach, where the interviewer follows up on what you actually said, the way a head of talent would.
 
 ## Questions people ask
 

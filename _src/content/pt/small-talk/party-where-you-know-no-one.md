@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pt/small-talk/talking-to-strangers/
   - /speaking-coach/pt/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/pt/tools/small-talk-drill/
 ---
 ## Antes de sair de casa
 
@@ -95,7 +94,7 @@ E quando a pessoa com quem você estava conversando encontrar um amigo, aproveit
 
 ## Treine a primeira frase
 
-Se a trava é abrir a boca, ensaie em voz alta. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) traz aberturas para responder falando, com transcrição e contagem de vícios de linguagem. No app Speaking Coach há uma cena para circular e conhecer gente, com um parceiro de IA que faz o papel dos outros convidados.
+Se a trava é abrir a boca, ensaie em voz alta. No app Speaking Coach há uma cena para circular e conhecer gente, com um parceiro de IA que faz o papel dos outros convidados.
 
 ## Perguntas frequentes
 

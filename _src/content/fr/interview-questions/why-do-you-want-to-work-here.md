@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/fr/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/fr/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur veut savoir
 
@@ -70,7 +69,7 @@ Les entreprises et les détails sont inventés. Remplacez-les par ce que vous av
 
 1. Passez 15 minutes sur le site, l'offre et l'actualité de l'entreprise. Notez trois faits précis.
 2. Pour chaque fait, écrivez une phrase de lien avec votre expérience. Gardez les deux meilleurs.
-3. Dites la réponse à voix haute et chronométrez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/).
+3. Dites la réponse à voix haute et chronométrez-vous avec votre téléphone.
 4. Préparez-vous à la relance : « Et nos concurrents, vous avez postulé chez eux ? ». Répondez honnêtement, sans les dénigrer.
 
 ## Les questions qu'on se pose

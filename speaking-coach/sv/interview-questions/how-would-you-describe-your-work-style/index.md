@@ -69,7 +69,7 @@ Hitta inte på en stil för att den matchar. Ber de om ett exempel behöver du h
 
 ## Öva svaret med en följdfråga
 
-Frågan följs ofta av ”Kan du ge ett exempel?” eller ”Vad gör du när det inte fungerar?” Säg ditt svar högt och svara sedan på de två följdfrågorna utan papper. Med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) ser du ditt tempo och dina utfyllnadsord. Vill du ha någon som faktiskt ställer följdfrågorna kan du öva i Speaking Coach, där intervjuaren svarar på det du sa i stället för att läsa från en lista.
+Frågan följs ofta av ”Kan du ge ett exempel?” eller ”Vad gör du när det inte fungerar?” Säg ditt svar högt och svara sedan på de två följdfrågorna utan papper. Spela in dig med mobilen och lyssna efter tempo och utfyllnadsord. Vill du ha någon som faktiskt ställer följdfrågorna kan du öva i Speaking Coach, där intervjuaren svarar på det du sa i stället för att läsa från en lista.
 
 ## Vanliga frågor
 

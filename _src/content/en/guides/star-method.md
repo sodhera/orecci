@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interviews/behavioral-interview/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/guides/car-method/
-  - /speaking-coach/tools/interview-answer-review/
   - /speaking-coach/glossary/star-method/
 ---
 ## How long each part should take
@@ -84,7 +83,7 @@ Then stop talking. A clean stop invites a follow-up question, and follow-ups are
 
 ## Practice it out loud
 
-Say each of your stories out loud at least three times, timing each one. Check your speed with the [pace checker](/speaking-coach/tools/pace-checker/) or run a full answer through the [interview answer review](/speaking-coach/tools/interview-answer-review/), which shows your words per minute and filler words.
+Say each of your stories out loud at least three times, timing each one. Record one on your phone and listen back: count your "um"s and check that the Result doesn't get rushed at the end.
 
 The harder test is the follow-up: "What would you do differently?" or "What did your manager say?" In the Speaking Coach app, the interviewer follows up on what you actually said, so you find out which parts of your story are thin before a real interviewer does.
 

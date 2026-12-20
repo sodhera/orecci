@@ -10,7 +10,6 @@ practice_prompt: "Fai la parte degli invitati al matrimonio: devo provare il mio
 related:
   - /speaking-coach/it/speeches/maid-of-honor-speech/
   - /speaking-coach/it/speeches/wedding-toast/
-  - /speaking-coach/it/tools/speech-length-calculator/
   - /speaking-coach/it/speeches/father-of-the-bride-speech/
 ---
 ## Chi parla e quando
@@ -33,7 +32,7 @@ Prima di scrivere una riga, chiedi agli sposi tre cose:
 | 4. La sposa | Qualche parola diretta a lei, e alla sua famiglia | 20–30 secondi |
 | 5. Brindisi | Invita tutti ad alzarsi e a brindare | 10–15 secondi |
 
-A circa 140 parole al minuto, 3 minuti sono circa 420 parole e 5 minuti circa 700. Se vuoi un conto preciso, incolla il numero di parole nel [calcolatore della durata del discorso](/speaking-coach/it/tools/speech-length-calculator/).
+A circa 140 parole al minuto, 3 minuti sono circa 420 parole e 5 minuti circa 700. Per un conto preciso, dividi per 140 il numero di parole della bozza (te lo mostra il programma di scrittura), oppure leggila ad alta voce con il cronometro del telefono.
 
 ## Esempio di discorso per il migliore amico
 
@@ -79,7 +78,7 @@ Una regola semplice: per ogni battuta su di lui, una frase sincera. Il discorso 
 5. **Guarda gli sposi nel momento sincero.** Il resto del discorso parla alla sala; la frase per la sposa, guardala negli occhi.
 6. **Bevi poco prima.** Un bicchiere aiuta, tre si sentono.
 
-Se vuoi sentire come suoni, registrati e controlla velocità e intercalari con l'[analisi gratuita del discorso](/speaking-coach/it/tools/free-speech-review/). «Allora, niente, cioè…» detto tre volte all'inizio fa sembrare il testimone impreparato anche quando non lo è. Con Speaking Coach, che funziona in italiano, puoi provare il discorso davanti a un pubblico simulato e ricevere dopo un consiglio che cita le parole che hai usato.
+Se vuoi sentire come suoni, registrati con il telefono e riascoltati, facendo caso a velocità e intercalari. «Allora, niente, cioè…» detto tre volte all'inizio fa sembrare il testimone impreparato anche quando non lo è. Con Speaking Coach, che funziona in italiano, puoi provare il discorso davanti a un pubblico simulato e ricevere dopo un consiglio che cita le parole che hai usato.
 
 ## Errori comuni
 

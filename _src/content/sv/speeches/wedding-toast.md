@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/speeches/best-man-speech/
   - /speaking-coach/sv/speeches/maid-of-honor-speech/
   - /speaking-coach/sv/small-talk/party-where-you-know-no-one/
-  - /speaking-coach/sv/tools/speech-length-calculator/
 ---
 ## Anmäl talet först
 
@@ -75,7 +74,7 @@ Tack för maten-talet hålls traditionellt av brudens bordsherre eller en gäst 
 | Tala efter fjärde glaset | Talet blir längre och rörigare | Håll talet tidigt eller drick vatten tills du talat |
 | Glömma skålen | Talet tar aldrig slut | Säg ”Skål för …” och sätt dig |
 
-Öva talet högt några gånger och ta tid. Två minuter känns kort på papper men längre i en festlokal. Med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) ser du hur många ord som ryms. Vill du öva inför en publik som reagerar, kan Speaking Coach spela gästerna i scenen för att öppna en presentation eller ett skåltal, på svenska.
+Öva talet högt några gånger och ta tid. Två minuter känns kort på papper men längre i en festlokal. Vill du öva inför en publik som reagerar, kan Speaking Coach spela gästerna i scenen för att öppna en presentation eller ett skåltal, på svenska.
 
 ## Vanliga frågor
 

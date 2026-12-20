@@ -70,7 +70,7 @@ An "um" is often called a filled pause: a pause you didn't let yourself take. Re
 1. Take a paragraph you'll actually say and mark it with / and //.
 2. Read it aloud, counting "one" for each / and "one, two" for each //.
 3. Record it and listen. The pauses that felt too long usually sound fine.
-4. Check your pace with the [pace checker](/speaking-coach/tools/pace-checker/): more pauses should bring your words per minute down.
+4. Time a one-minute stretch and count the words: more pauses should bring your words per minute down.
 
 For where to pause in a full talk, see [how to use pauses](/speaking-coach/guides/how-to-use-pauses/).
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pl/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pl/small-talk/how-to-end-a-conversation/
   - /speaking-coach/pl/small-talk/small-talk-topics/
-  - /speaking-coach/pl/tools/conversation-drill/
 ---
 ## Zmień cel, a zmieni się cały wieczór
 
@@ -99,7 +98,7 @@ Szablon „Chciałbym dodać cię do mojej sieci zawodowej” zostaw. Nikt nie p
 | Nie umiem mówić o sobie | Przygotuj jedno zdanie i przećwicz je na głos |
 | Boję się, że utknę w rozmowie | Miej gotowe zdanie na zakończenie |
 
-Zdanie o sobie i pierwsze pytanie warto powiedzieć na głos kilka razy przed eventem. Możesz to zrobić w [ćwiczeniu rozmowy](/speaking-coach/pl/tools/conversation-drill/). W aplikacji Speaking Coach jest scena networkingu: partner AI gra kolejne osoby na evencie, po polsku, i dopytuje o to, co mówisz o swojej pracy.
+Zdanie o sobie i pierwsze pytanie warto powiedzieć na głos kilka razy przed eventem. Nagraj się telefonem i posłuchaj, czy brzmi naturalnie. W aplikacji Speaking Coach jest scena networkingu: partner AI gra kolejne osoby na evencie, po polsku, i dopytuje o to, co mówisz o swojej pracy.
 
 ## Najczęstsze pytania
 

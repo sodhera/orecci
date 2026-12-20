@@ -10,7 +10,6 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
   - /speaking-coach/tr/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/tr/interview-questions/what-are-your-strengths/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## “İkisi de” doğru, ama yetmez
 

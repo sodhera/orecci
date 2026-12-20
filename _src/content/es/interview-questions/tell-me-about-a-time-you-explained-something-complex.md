@@ -10,7 +10,6 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué mide de verdad esta pregunta
 
@@ -75,7 +74,7 @@ El último error es muy habitual y fácil de detectar: cuéntale la historia a a
 
 ## Practícala en voz alta
 
-Esta pregunta premia hacer justo lo que pide: si tu respuesta se entiende bien, demuestras la habilidad dos veces. Dila en voz alta y fíjate en las palabras técnicas que se te escapan sin darte cuenta. Con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) ves tu ritmo, tus muletillas y tus pausas largas.
+Esta pregunta premia hacer justo lo que pide: si tu respuesta se entiende bien, demuestras la habilidad dos veces. Dila en voz alta y fíjate en las palabras técnicas que se te escapan sin darte cuenta. Si te grabas con el móvil y te escuchas, oirás tu ritmo, tus muletillas y tus pausas largas.
 
 En Speaking Coach puedes pedirle al compañero de IA que haga de jefe sin perfil técnico. Te repregunta sobre lo que acabas de decir, así que notarás enseguida en qué punto se pierde. Te sirve para la entrevista y para las explicaciones de verdad que das en el trabajo.
 

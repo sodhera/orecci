@@ -84,7 +84,7 @@ Say the opening sentence of a talk or answer at half speed, breathe at the full 
 
 ## Pace and breath go together
 
-If you speak fast, you'll need more air more often, and you'll skip breaths to keep going. Check your speed with the pace checker. If you're well above the typical conversational range of about 120–160 words per minute, slowing down will help your breathing as much as any exercise. The [slow down guide](/speaking-coach/guides/how-to-slow-down-when-speaking/) has more on that.
+If you speak fast, you'll need more air more often, and you'll skip breaths to keep going. Check your speed: record one minute on your phone and count the words. If you're well above the typical conversational range of about 120–160 words per minute, slowing down will help your breathing as much as any exercise. The [slow down guide](/speaking-coach/guides/how-to-slow-down-when-speaking/) has more on that.
 
 Speaking Coach's feedback after each session shows your pace in words per minute and where you had long pauses, which helps you see whether you're rushing through breath points.
 

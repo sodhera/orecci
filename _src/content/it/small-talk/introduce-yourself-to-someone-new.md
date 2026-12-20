@@ -12,7 +12,6 @@ related:
   - /speaking-coach/it/small-talk/how-to-start-a-conversation/
   - /speaking-coach/it/small-talk/party-where-you-know-no-one/
   - /speaking-coach/it/small-talk/networking-event/
-  - /speaking-coach/it/tools/small-talk-drill/
 ---
 ## Non è un discorso
 
@@ -108,7 +107,7 @@ Il tuo nome è la parte che si dice più di corsa, perché l'hai detto mille vol
 
 ## Allenati ad alta voce
 
-Una presentazione informale deve sembrare spontanea, ed è proprio per questo che conviene provarla. Di' ad alta voce la tua versione per due o tre situazioni in cui ti troverai presto. L'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/) ti dà delle aperture a cui rispondere. In Speaking Coach, che funziona in italiano, nelle scene per presentarti e per conoscere qualcuno di nuovo un partner IA ti fa a sua volta una domanda, così ti alleni anche su quello che viene dopo la prima frase. Per quel dopo, leggi anche [come iniziare una conversazione con chiunque](/speaking-coach/it/small-talk/how-to-start-a-conversation/).
+Una presentazione informale deve sembrare spontanea, ed è proprio per questo che conviene provarla. Di' ad alta voce la tua versione per due o tre situazioni in cui ti troverai presto. In Speaking Coach, che funziona in italiano, nelle scene per presentarti e per conoscere qualcuno di nuovo un partner IA ti fa a sua volta una domanda, così ti alleni anche su quello che viene dopo la prima frase. Per quel dopo, leggi anche [come iniziare una conversazione con chiunque](/speaking-coach/it/small-talk/how-to-start-a-conversation/).
 
 ## Domande frequenti
 

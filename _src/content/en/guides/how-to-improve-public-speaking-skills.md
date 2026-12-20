@@ -9,7 +9,6 @@ practice_heading: "Do today's drill with a partner who listens"
 practice_prompt: "Give me a public speaking drill for today, then listen to me do it out loud and tell me one thing to change."
 related:
   - /speaking-coach/guides/record-yourself-speaking/
-  - /speaking-coach/tools/free-speech-review/
   - /speaking-coach/guides/how-to-practice-a-speech/
   - /speaking-coach/guides/public-speaking-anxiety/
   - /speaking-coach/best/best-apps-to-practice-public-speaking/
@@ -32,7 +31,7 @@ Do the drill out loud every time, even when it feels silly. Whispering or runnin
 | --- | --- | --- |
 | 1 | Baseline | Record a two-minute talk on your baseline topic. Don't watch it yet. |
 | 2 | Self-review | Watch day 1 once. Write down three things you'd change. Pick the biggest. |
-| 3 | Pace | Read a 150-word paragraph out loud and time it. Run your day 1 recording through the [free speech review](/speaking-coach/tools/free-speech-review/) to see your words per minute. |
+| 3 | Pace | Read a 150-word paragraph out loud and time it. Count the words in one minute of your day 1 recording to get your words per minute. |
 | 4 | Fillers | Talk for one minute on any topic. Count your ums, likes and so's. Repeat, replacing each with a silent pause. |
 | 5 | Pauses | Read a paragraph and mark a pause at every full stop. Read it pausing two counts at each mark. |
 | 6 | Volume | Stand at one end of a room. Read to a chair at the other end so it would "hear" every word. |

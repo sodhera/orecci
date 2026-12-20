@@ -10,8 +10,6 @@ practice_prompt: "Je dois me présenter devant ma promo de BTS lundi. Écoute ma
 related:
   - /speaking-coach/fr/interview-questions/tell-me-about-yourself/
   - /speaking-coach/fr/small-talk/first-day-at-work/
-  - /speaking-coach/fr/tools/pace-checker/
-  - /speaking-coach/fr/tools/free-speech-review/
 ---
 ## La formule en quatre temps
 
@@ -73,7 +71,7 @@ En classe et entre étudiants, on se tutoie presque toujours. En formation pour 
 
 1. Écrivez vos quatre temps en une ligne chacun.
 2. Dites-les à voix haute, chronomètre en main. Visez 50 à 60 secondes.
-3. Mesurez votre débit avec le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/) : le trac fait accélérer, et le prénom dit trop vite est le premier à disparaître.
+3. Enregistrez-vous sur votre téléphone et écoutez votre débit : le trac fait accélérer, et le prénom dit trop vite est le premier à disparaître.
 4. Recommencez sans papier. Les mots peuvent changer, l'ordre doit rester.
 5. Préparez une version de 20 secondes, pour les tours de table qui traînent.
 

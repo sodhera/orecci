@@ -7,8 +7,6 @@ updated: 2026-10-22
 practice_heading: "See your pace on a real answer"
 practice_prompt: "Ask me to explain what I do at work, then tell me where my pace sped up."
 related:
-  - /speaking-coach/tools/pace-checker/
-  - /speaking-coach/tools/speech-length-calculator/
   - /speaking-coach/guides/how-to-slow-down-when-speaking/
   - /speaking-coach/glossary/pause/
 ---
@@ -22,7 +20,7 @@ Worked examples:
 - A 90-second interview answer of 240 words: 240 ÷ 1.5 = **160 wpm**.
 - A 5-minute speech of 550 words: 550 ÷ 5 = **110 wpm**.
 
-To get the word count from a recording, use its captions or a transcript. Or use the [pace checker](/speaking-coach/tools/pace-checker/), which listens and calculates for you.
+To get the word count from a recording, use its captions or a transcript. Or record exactly one minute on your phone and count the words: that number is your wpm.
 
 ## Typical ranges
 
@@ -32,13 +30,13 @@ To get the word count from a recording, use its captions or a transcript. Or use
 | Comfortable | About 110–170 | Conversation, interviews, most presentations |
 | Fast | Over 170 | Excited storytelling; hard to follow for long |
 
-The cut-offs above are the pace checker's settings, chosen around the commonly cited ranges, not a scientific line.
+The cut-offs above are rough guides chosen around the commonly cited ranges, not a scientific line.
 
 ## Why the average isn't everything
 
 Two people at 150 wpm can sound very different. One pauses after each point and speaks steadily in between; the other never stops. [Pauses](/speaking-coach/glossary/pause/) lower your average and make the same words easier to follow. Nerves often push pace up in the first minute, so check the start of a recording separately.
 
-Pace also tells you how long a script will run: at 130 wpm, a 650-word speech takes about 5 minutes. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) does the conversion both ways. After each practice session, Speaking Coach's feedback includes your pace in words per minute alongside filler words and long pauses.
+Pace also tells you how long a script will run: at 130 wpm, a 650-word speech takes about 5 minutes. To convert either way: minutes = words ÷ wpm, and words = wpm × minutes. After each practice session, Speaking Coach's feedback includes your pace in words per minute alongside filler words and long pauses.
 
 ## Questions people ask
 

@@ -33,7 +33,7 @@ Spoken aloud, that is about 45 seconds: short enough to leave room for follow-up
 - **"We" all the way through.** The interviewer can't tell what you did yourself.
 - **No Result,** or a result that belongs to the team, not you.
 
-The [full STAR guide](/speaking-coach/guides/star-method/) covers building a set of stories for any interview, and the [interview answer review](/speaking-coach/tools/interview-answer-review/) times one as you say it.
+The [full STAR guide](/speaking-coach/guides/star-method/) covers building a set of stories for any interview. Time one with your phone's stopwatch as you say it.
 
 ## Questions people ask
 

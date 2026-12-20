@@ -77,7 +77,7 @@ Dopo le risposte, chiudi con una frase breve: «La ringrazio, mi ha chiarito mol
 1. Scrivi le domande dopo aver fatto ricerca sull'azienda: la guida su [cosa sai della nostra azienda](/speaking-coach/it/interview-questions/what-do-you-know-about-our-company/) ti dà gli spunti.
 2. Dividile per fase del colloquio, come nella tabella.
 3. Dille ad alta voce: una domanda lunga tre righe va accorciata.
-4. Allenati ad ascoltare la risposta e a fare una seconda domanda che la riprende. Il [drill di conversazione](/speaking-coach/it/tools/conversation-drill/) ti fa esercitare proprio a mandare avanti uno scambio. Nell'app Speaking Coach il selezionatore IA risponde alle tue domande come farebbe un responsabile vero, e puoi provare a ribattere.
+4. Allenati ad ascoltare la risposta e a fare una seconda domanda che la riprende. Chiedi a un amico di fare il responsabile e di risponderti: così ti eserciti proprio a mandare avanti uno scambio. Nell'app Speaking Coach il selezionatore IA risponde alle tue domande come farebbe un responsabile vero, e puoi provare a ribattere.
 
 ## Domande frequenti
 

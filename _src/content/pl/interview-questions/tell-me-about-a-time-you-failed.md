@@ -80,7 +80,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 1. Wypisz dwie, trzy porażki z ostatnich lat i przy każdej zapisz, co od tego czasu robisz inaczej.
 2. Wybierz tę, gdzie zmiana jest najbardziej konkretna.
 3. Powiedz historię na głos. Zwróć uwagę na moment „dlaczego się nie udało”: to tam ludzie zaczynają się tłumaczyć i odpowiedź się rozjeżdża.
-4. Sprawdź w [liczniku słów-wypełniaczy](/speaking-coach/pl/tools/filler-word-counter/), czy przy trudnej części nie pojawia się seria „no, w sensie, jakby”.
+4. Nagraj się telefonem i odsłuchaj, czy przy trudnej części nie pojawia się seria „no, w sensie, jakby”.
 
 O porażce trudno mówić płynnie bez próby. W Speaking Coach partner AI zapyta o porażkę i dopyta o twoją część winy, a potem możesz przez 90 sekund powtórzyć ten fragment i zobaczyć, co się zmieniło.
 

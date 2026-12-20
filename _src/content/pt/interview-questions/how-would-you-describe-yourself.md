@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/pt/interview-questions/tell-me-about-yourself/
   - /speaking-coach/pt/interview-questions/what-are-your-strengths/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Não confunda com "fale sobre você"
 
@@ -78,7 +77,7 @@ Se a sua empresa faz avaliação de desempenho ou feedback formal, use o que apa
 
 ## Como treinar
 
-Fale sua resposta em voz alta e cronometre. Se passou de 40 segundos, provavelmente você escorregou para a trajetória. Corte. Ouça também os vícios: "tipo, acho que sou, sei lá, organizado" tira a força de qualquer traço. O [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) mostra quantos escaparam.
+Fale sua resposta em voz alta e cronometre. Se passou de 40 segundos, provavelmente você escorregou para a trajetória. Corte. Ouça também os vícios: "tipo, acho que sou, sei lá, organizado" tira a força de qualquer traço. Grave no celular e conte quantos escaparam.
 
 No Speaking Coach, o recrutador de IA pode fazer as duas versões da pergunta e pedir mais detalhes sobre os traços que você escolheu.
 

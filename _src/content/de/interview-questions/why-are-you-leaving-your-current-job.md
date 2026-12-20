@@ -11,7 +11,6 @@ related:
   - /speaking-coach/de/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/de/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/de/interview-questions/what-are-your-salary-expectations/
-  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Was hinter der Frage steckt
 
@@ -80,7 +79,7 @@ Auch „Was müsste Ihr Arbeitgeber tun, damit Sie bleiben?“ kommt vor. Die eh
 1. Schreib deinen echten Grund auf, ungeschönt, nur für dich.
 2. Formuliere daraus einen Satz, der mit „Ich möchte …“ oder „Ich suche …“ beginnt.
 3. Sprich die drei Sätze laut und stopp die Zeit. Über 45 Sekunden: Kürze die Ausgangslage.
-4. Übe die Nachfrage. Ein Gegenüber, das zurückfragt, findet die Stelle, an der du ins Schimpfen gerätst. Die Speaking-Coach-App spielt den Interviewer und geht auf das ein, was du tatsächlich sagst; ohne Partner hilft der [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/), um Tempo und Füllwörter zu sehen.
+4. Übe die Nachfrage. Ein Gegenüber, das zurückfragt, findet die Stelle, an der du ins Schimpfen gerätst. Die Speaking-Coach-App spielt den Interviewer und geht auf das ein, was du tatsächlich sagst; ohne Partner hilft eine Handyaufnahme, um Tempo und Füllwörter zu hören.
 
 ## Häufige Fragen
 

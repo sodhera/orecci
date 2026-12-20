@@ -12,7 +12,6 @@ related:
   - /speaking-coach/guides/how-to-end-a-presentation/
   - /speaking-coach/presentations/5-minute-presentation/
   - /speaking-coach/glossary/signposting/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## Start with one sentence
 
@@ -35,7 +34,7 @@ Then decide what you want the audience to do or think afterwards. That decides t
 | Body | ~80% | 4:00 | 8:00 | 16:00 |
 | Close (summary and ask) | ~10% | 0:30 | 1:00 | 2:00 |
 
-At a typical presentation pace of about 130–150 words per minute, a 5-minute talk is roughly 650–750 words, a 10-minute one 1,300–1,500, and 20 minutes 2,600–3,000. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts your draft. Leave Q&A out of these numbers; it's separate time.
+At a typical presentation pace of about 130–150 words per minute, a 5-minute talk is roughly 650–750 words, a 10-minute one 1,300–1,500, and 20 minutes 2,600–3,000. To convert your draft, divide its word count by about 140. Leave Q&A out of these numbers; it's separate time.
 
 ## Outline 1: Problem-solution
 

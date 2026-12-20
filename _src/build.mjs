@@ -18,14 +18,12 @@ const FORCE = process.argv.includes('--force'); // write even with errors (draft
 
 export const LANGS = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'pl', 'sv', 'tr', 'ru', 'uk', 'hi', 'ar', 'ja', 'ko', 'zh', 'id', 'fil', 'vi'];
 const HREFLANG = { pt: 'pt-BR', zh: 'zh-Hans' };
-const SPEECH_LANG = { en: 'en-US', es: 'es-ES', fr: 'fr-FR', de: 'de-DE', it: 'it-IT', pt: 'pt-BR', nl: 'nl-NL', pl: 'pl-PL', sv: 'sv-SE', tr: 'tr-TR', ru: 'ru-RU', uk: 'uk-UA', hi: 'hi-IN', ar: 'ar-SA', ja: 'ja-JP', ko: 'ko-KR', zh: 'zh-CN', id: 'id-ID', fil: 'fil-PH', vi: 'vi-VN' };
 const RTL = new Set(['ar']);
 // Sections in nav/home order. `pages` = loose pages served at /speaking-coach/<slug>/.
 export const SECTIONS = ['tools', 'interview-questions', 'interview-questions-by-role', 'interviews', 'speeches', 'presentations', 'small-talk', 'guides', 'compare', 'best', 'glossary', 'pages'];
 const NAV = ['interview-questions', 'speeches', 'small-talk', 'tools'];
 const APP_STORE = 'https://apps.apple.com/app/id6767124039';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach';
-const CHATGPT = 'https://chatgpt.com/';
 // App Store Connect's provider token (App Analytics → Campaigns). When set, App Store links carry a
 // campaign per page type, so installs from these pages show up by campaign. Empty: plain links;
 // App Store Connect still counts orecci.com under Web Referrers.
@@ -44,9 +42,8 @@ function storeLinks(p, lang, place) {
   const campaign = `${section}-${place}`.slice(0, 40);
   const referrer = `utm_source=orecci&utm_medium=website&utm_campaign=${campaign}&utm_content=${lang}-${slug}`.slice(0, 200);
   const appStore = APPLE_PROVIDER_TOKEN ? `${APP_STORE}?pt=${APPLE_PROVIDER_TOKEN}&ct=${encodeURIComponent(`orecci-${campaign}`)}&mt=8` : APP_STORE;
-  return { appStore, play: `${PLAY}&referrer=${encodeURIComponent(referrer)}`, chatgpt: CHATGPT };
+  return { appStore, play: `${PLAY}&referrer=${encodeURIComponent(referrer)}` };
 }
-const TOOLS = new Set(['speech-checker', 'filler-counter', 'pace-checker', 'speech-length', 'role-questions']);
 
 // The smart download link, www.orecci.com/download/ (the one link in the Instagram bio; /app/ is a short
 // alias). iPhones and iPads go to the App Store, Android to Google Play with the Instagram campaign in the
@@ -74,8 +71,8 @@ function downloadRedirects() {
   const notBot = { type: 'header', key: 'user-agent', value: `.*(?:${BOT_WORDS.map(anyCase).join('|')}).*` };
   const temp = { permanent: false };
   return [
-    { source: '/app', destination: '/download/', permanent: true },
-    { source: '/app/', destination: '/download/', permanent: true },
+    { source: '/app', destination: '/download/', statusCode: 301 },
+    { source: '/app/', destination: '/download/', statusCode: 301 },
     { source: '/download/', has: [{ type: 'query', key: 'os', value: 'ios' }], missing: [stay], destination: DOWNLOAD.appStore, ...temp },
     { source: '/download/', has: [{ type: 'query', key: 'os', value: 'android' }], missing: [stay], destination: DOWNLOAD.play, ...temp },
     { source: '/download/', has: [{ type: 'header', key: 'user-agent', value: `.*(?:${UA_IOS}).*` }], missing: [stay, notBot], destination: DOWNLOAD.appStore, ...temp },
@@ -363,7 +360,6 @@ for (const p of pages) {
   if (p.meta.updated && !/^\d{4}-\d{2}-\d{2}$/.test(p.meta.updated)) err(p.file, 'updated must be YYYY-MM-DD');
   const key = `${p.lang}|${(p.meta.title || '').toLowerCase()}`;
   if (titleSeen.has(key)) err(p.file, `duplicate title with ${titleSeen.get(key)}`); else titleSeen.set(key, p.file);
-  if (p.meta.tool && !TOOLS.has(p.meta.tool)) err(p.file, `unknown tool ${p.meta.tool}`);
 }
 
 // ---------- templates ----------
@@ -413,7 +409,7 @@ function siteHeader(lang, alts = []) {
 }
 
 function siteFooter(lang) {
-  const about = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<li><a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a></li>`).join('');
+  const about = [['pages', 'about'], ['pages', 'how-we-review']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<li><a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a></li>`).join('');
   const practice = ['interview-questions', 'interview-questions-by-role', 'speeches', 'presentations', 'small-talk', 'guides', 'tools'].filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<li><a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a></li>`).join('');
   const apps = LEGAL_APPS.filter(([dir]) => dir !== 'speakingcoach').map(([dir, name]) => `<li><a href="/${dir}/">${esc(name)}</a></li>`).join('');
   return `      <footer class="site-footer">
@@ -515,74 +511,7 @@ function ctaCard(p, lang, place = 'top') {
   return `<aside class="cta cta-end" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
           <h2>${esc(t(lang, 'cta.heading'))}</h2>
           <div class="cta-actions">${stores('')}</div>
-          <p class="cta-alt"><a href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))} →</a>${lang === 'en' ? '' : ` <span>${esc(t(lang, 'cta.chatgpt_english_only'))}</span>`}</p>
         </aside>`;
-}
-
-// The free AI voice review (English pages only): the reader answers this page's question out loud
-// and gets pace, fillers, pauses and quoted feedback from the review server. `review.js` does the work.
-const REVIEW_MODE = { 'interview-questions': 'interview', 'interview-questions-by-role': 'interview', interviews: 'interview', speeches: 'speech', presentations: 'speech', 'small-talk': 'smalltalk' };
-function reviewSetup(p) {
-  const mode = p.meta.review_mode || REVIEW_MODE[p.section];
-  if (!mode || p.lang !== 'en' || p.hub) return null;
-  if (p.meta.review_question) return { mode, question: p.meta.review_question };
-  const title = p.meta.title || '';
-  // Titles are sometimes Title Case ("How Was Your Weekend?"); say the question in sentence case.
-  const sentence = (x) => x.split(' ').map((w, i) => (i === 0 || w === 'I' || /^[A-Z0-9]{2,}/.test(w) ? w : w.toLowerCase())).join(' ');
-  const asked = title.includes('?') ? sentence(title.slice(0, title.indexOf('?') + 1).trim()) : '';
-  // "tell-me-about-a-time-you-failed" -> "Tell me about a time you failed."
-  const fromSlug = (() => { const x = p.slug.replace(/-/g, ' '); return x.charAt(0).toUpperCase() + x.slice(1) + (/^(what|why|how|are|do|does|is|have|where|who|can|would|will|which|did|when)\b/.test(x) ? '?' : '.'); })();
-  const name = (p.meta.breadcrumb || title).replace(/\?$/, '');
-  const lower = name.charAt(0).toLowerCase() + name.slice(1);
-  const question = {
-    'interview-questions': asked || fromSlug,
-    'interview-questions-by-role': (p.meta.questions || [])[0] || `Tell me about yourself and why you want to work as a ${lower}.`,
-    interviews: 'Tell me about yourself.',
-    speeches: `Give the opening of your ${lower}.`,
-    presentations: `Give the first minute of your ${lower}.`,
-    'small-talk': asked && asked.length <= 60 ? `Someone asks you: “${asked}” Answer and keep the conversation going.` : `The moment: ${lower}. Start the conversation the way you would, and keep it going for a minute.`,
-  }[p.section] || 'Tell me about yourself.';
-  return { mode, question: question.slice(0, 600) };
-}
-
-function reviewHtml(p, lang) {
-  const setup = reviewSetup(p);
-  if (!setup) return '';
-  const links = storeLinks(p, lang, 'review');
-  const cfg = { ...setup, slug: p.slug };
-  const followUp = { interview: 'an AI interviewer asks the follow-up questions', speech: 'an AI audience listens and asks questions afterwards', smalltalk: 'an AI partner talks back, so you can keep a real conversation going' }[setup.mode];
-  return `<section class="review" data-review aria-labelledby="review-${esc(p.slug)}">
-          <script type="application/json" class="review-config">${JSON.stringify(cfg).replace(/</g, '\\u003c')}</script>
-          <p class="cta-kicker">${rods('rods-s')}Free · no account</p>
-          <h${p.reviewLevel || 2} id="review-${esc(p.slug)}">${esc(p.reviewHeading || 'Say your answer out loud and get feedback')}</h${p.reviewLevel || 2}>
-          <div class="review-body"><noscript><p>Turn on JavaScript to record your answer.</p></noscript></div>
-          <div class="review-upsell" data-cta="review" hidden>
-            <p><strong>That was one answer.</strong> In the Speaking Coach app, ${followUp}, then you retry the moment and see what changed. Practise any interview, speech or conversation, in 20 languages.</p>
-            <div class="row">
-              ${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'))}
-              ${storeButton('google_play', links.play, t(lang, 'cta.google_play'))}
-            </div>
-          </div>
-        </section>
-        <script src="${BASE}/assets/review.js" defer></script>`;
-}
-
-function toolHtml(p, lang) {
-  const tool = p.meta.tool;
-  const cfg = {
-    tool, mode: p.meta.tool_mode || '', lang, speechLang: SPEECH_LANG[lang],
-    fillers: (p.meta.fillers || t(lang, 'fillers') || []),
-    prompts: p.meta.tool_prompts || [],
-    // The speech length calculator can open on a page's own number (tool_minutes: 5).
-    minutes: Number(p.meta.tool_minutes) || undefined, words: Number(p.meta.tool_words) || undefined,
-    strings: ui[lang].tool || uiEn.tool,
-  };
-  if (tool === 'role-questions') cfg.rolesUrl = `${BASE}/assets/roles-${lang}.json`;
-  return `<section class="tool" data-tool="${esc(tool)}" aria-label="${esc(p.meta.title)}">
-          <script type="application/json" class="tool-config">${JSON.stringify(cfg).replace(/</g, '\\u003c')}</script>
-          <noscript><p>${esc(t(lang, 'tool.noscript'))}</p></noscript>
-        </section>
-        <script src="${BASE}/assets/tools.js" defer></script>`;
 }
 
 const ORG = { '@type': 'Organization', '@id': `${ORIGIN}/#sodhera`, name: 'Sodhera Intelligence', legalName: 'Sodhera Intelligence Private Limited', url: 'https://www.sodhera.com' };
@@ -630,8 +559,7 @@ function renderPage(p) {
   const list = crumbs(p, lang);
   const byline = `${esc(t(lang, 'byline'))} · <time datetime="${esc(p.meta.updated)}">${esc(t(lang, 'updated'))} ${esc(fmtDate(p.meta.updated, lang))}</time>`;
   const homeExtra = p.section === 'home' ? homeSections(lang) : '';
-  const tool = p.meta.tool ? toolHtml(p, lang) : '';
-  const main = `        <article class="page${p.meta.tool ? ' has-tool' : ''}">
+  const main = `        <article class="page">
           ${p.section === 'home' ? '' : crumbHtml(list)}
           <header class="page-head">
             ${p.meta.eyebrow ? `<p class="eyebrow">${esc(p.meta.eyebrow)}</p>` : ''}
@@ -639,7 +567,6 @@ function renderPage(p) {
             <p class="byline">${byline}</p>
           </header>
           <div class="answer">${answerHtml.split(/\n\n/).map((x) => `<p>${x}</p>`).join('')}</div>
-          ${reviewHtml(p, lang)}${tool}
           ${ctaCard(p, lang)}
           <div class="prose">
 ${bodyHtml}
@@ -657,7 +584,6 @@ ${bodyHtml}
   if (isContent) graph.push({ '@type': 'Article', headline: p.meta.title, description: p.meta.description, image: `${ORIGIN}/speaking-coach-logo.png`, inLanguage: HREFLANG[lang] || lang, dateModified: p.meta.updated, datePublished: p.meta.published || p.meta.updated, author: { '@id': ORG['@id'] }, publisher: { '@id': ORG['@id'] }, mainEntityOfPage: ORIGIN + p.url, about: { '@id': APP['@id'] } });
   if (faq.length) graph.push({ '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: plain(q.text.join(' ')) } })) });
   if (p.section === 'glossary') graph.push({ '@type': 'DefinedTerm', '@id': `${ORIGIN}${p.url}#term`, name: p.meta.breadcrumb || p.meta.title, description: plain(p.meta.answer || ''), url: ORIGIN + p.url, inDefinedTermSet: ORIGIN + urlOf(lang, 'glossary', '') });
-  if (p.meta.tool) graph.push({ '@type': 'WebApplication', name: p.meta.breadcrumb || p.meta.title, url: ORIGIN + p.url, description: p.meta.description, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, inLanguage: HREFLANG[lang] || lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: { '@id': ORG['@id'] } });
   const title = p.section === 'home' ? p.meta.title : `${p.meta.title} | Speaking Coach`;
   return layout(p, { title, description: p.meta.description, main, jsonld: { '@context': 'https://schema.org', '@graph': graph }, lang });
 }
@@ -788,19 +714,15 @@ ${siteFooter('en')}
 
 // Small helpers static pages can use, written {{name args}}: {{rods cls}}, {{wave bars seed gap cls}},
 // {{store app_store|google_play place}} (store links tagged like the home page's, campaign root-<place>),
-// {{review mode | question | heading}} (the free voice review box, English).
 function expandMacros(body) {
   return body.replace(/\{\{(\w+)\s*([^}]*)\}\}/g, (all, name, args) => {
     const a = args.trim().split(/\s+/).filter(Boolean);
     if (name === 'rods') return rods(a[0] || '');
+    if (name === 'char') return character(a[0], a[1]);
     if (name === 'wave') return wave(Number(a[0]) || 24, Number(a[1]) || 1, { gap: a[2] === undefined ? -1 : Number(a[2]), cls: a[3] || '' });
     if (name === 'store') {
       const links = storeLinks({ section: 'root', slug: 'root' }, 'en', a[1] || 'top');
       return a[0] === 'google_play' ? storeButton('google_play', links.play, 'Get it on Google Play') : storeButton('app_store', links.appStore, 'Download on the App Store');
-    }
-    if (name === 'review') {
-      const [mode, question, heading] = args.split('|').map((x) => x.trim());
-      return reviewHtml({ lang: 'en', section: 'root', slug: 'home', reviewHeading: heading, reviewLevel: 3, meta: { review_mode: mode, review_question: question } }, 'en');
     }
     err('_src/static', `unknown macro ${all}`);
     return all;
@@ -827,6 +749,19 @@ function wave(n, seed = 1, { gap = -1, cls = '' } = {}) {
 // it listens. They swell on beats travelling outward from the middle (CSS, off under reduced motion).
 function rods(cls = '') {
   return `<span class="rods${cls ? ' ' + cls : ''}" aria-hidden="true">${[0.42, 0.66, 0.86, 1, 0.86, 0.66, 0.42].map((h, i) => `<i style="--h:${h};--i:${Math.abs(i - 3)}"></i>`).join('')}</span>`;
+}
+
+// A talking character from the app's cast (_src/assets/cast/<name>-<mood>.webp). The resting face is
+// always there; during the talking phases the open-mouth "impressed" frame flashes over a smile, and
+// a "surprised" frame (if exported) is the reaction. All timing is CSS (.char), off under reduced motion.
+// `load`: "first" for the hero's front face (fetched first, it's the largest thing on screen),
+// "lazy" below the fold; frames that only show while talking are always low priority.
+function character(name, load = '') {
+  const has = (m) => fs.existsSync(path.join(SRC, 'assets', 'cast', `${name}-${m}.webp`));
+  if (!has('neutral') || !has('impressed')) { err('_src/assets/cast', `no frames for ${name}`); return ''; }
+  const lazy = load === 'lazy' ? ' loading="lazy"' : '';
+  const img = (m, cls = '') => `<img${cls ? ` class="${cls}"` : ''} src="${BASE}/assets/cast/${name}-${m}.webp" alt="" width="300" height="404" decoding="async"${lazy}${m === 'neutral' ? (load === 'first' ? ' fetchpriority="high"' : '') : ' fetchpriority="low"'}>`;
+  return `<span class="char" aria-hidden="true">${img('neutral')}<span class="ph ph-talk">${has('smiling') ? img('smiling') : ''}${img('impressed', 'flap')}</span>${has('surprised') ? `<span class="ph ph-react">${img('surprised')}</span>` : ''}</span>`;
 }
 
 // ---------- the smart download page ----------
@@ -887,8 +822,7 @@ function downloadPage() {
             ${storeButton('app_store', DOWNLOAD.appStore, 'Download on the App Store')}
             ${storeButton('google_play', DOWNLOAD.play, 'Get it on Google Play')}
           </div>
-                    <a class="dl-try glass" href="/speaking-coach/tools/interview-answer-review/">Try it free in your browser&nbsp;→</a>
-          <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
+                    <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
         </div>
       </section>
     </main>
@@ -973,7 +907,6 @@ function main() {
   for (const [url, html] of outputs) write(`${url}index.html`, html);
   for (const p of pages) write(`${p.url}index.md`, markdownCopy(p));
   fs.cpSync(path.join(SRC, 'assets'), path.join(OUT, 'assets'), { recursive: true });
-  for (const [l, r] of Object.entries(roles)) write(`${BASE}/assets/roles-${l}.json`, JSON.stringify(r.sort((a, b) => a.role.localeCompare(b.role, l))));
 
   const statics = staticPages = readStatic();
   for (const sp of statics) write(sp.rel, renderStatic(sp));
@@ -998,7 +931,7 @@ function main() {
   // page has one address (files with an extension are untouched).
   // Then the smart download link's store redirects (see DOWNLOAD). Vercel adds the trailing slash first,
   // so /download answers at /download/.
-  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })), ...downloadRedirects()] }, null, 2) + '\n');
+  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()] }, null, 2) + '\n');
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const en = pages.filter((p) => p.lang === 'en');
@@ -1016,7 +949,7 @@ ${recent.map((p) => `  <entry><title>${esc(p.meta.title)}</title><link href="${O
 `);
   const llmsSections = SECTIONS.map((s) => { const m = en.filter((p) => p.section === s); if (!m.length) return ''; return `\n## ${t('en', `sections.${s}.title`)}\n\n${m.map((p) => `- [${p.meta.title}](${ORIGIN}${p.url}index.md): ${p.meta.description}`).join('\n')}\n`; }).join('');
   const others = Object.keys(ui).filter((l) => l !== 'en').map((l) => `- [${ui[l].language_name}](${ORIGIN}${urlOf(l, 'home', '')}): ${pages.filter((p) => p.lang === l).length} pages`).join('\n');
-  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n\nGet the app: ${ORIGIN}/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
+  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}): an AI partner plays the other side of an interview, speech or conversation, then you see your pace, filler words and pauses with tips that quote your own words. These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n\nGet the app: ${ORIGIN}/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
   console.log(`wrote ${outputs.size} HTML pages, ${pages.length} Markdown copies, sitemap (${entries.length} URLs), robots.txt, llms.txt`);
 }
 

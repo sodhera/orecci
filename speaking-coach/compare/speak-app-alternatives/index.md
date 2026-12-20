@@ -21,7 +21,7 @@ Speak bundles three steps. Most alternatives are stronger at one of them.
 | Apply: open chat | Conversations with Speak Tutor | Loora: English conversation on any topic | $14.99 to $19.99 a month listed |
 | Apply: real situations | Speak for Business has workplace role-play | Speaking Coach: interviews, presentations, small talk, any scene | Subscription; see your store |
 | Apply: a real person | Not offered | Cambly: human tutors | From $12 a month (groups) |
-| Free practice | 7-day trial | ChatGPT voice; the free voice review here | Free |
+| Free practice | 7-day trial | ChatGPT voice | Free |
 
 ## The alternatives, briefly
 
@@ -35,7 +35,7 @@ Speak bundles three steps. Most alternatives are stronger at one of them.
 
 **Cambly.** Human tutors, available "24/7" per its English page, with small groups from $12 a month and private lessons from $28 a month at the discounted rates shown. Best for: people who want a real reaction, not a model's.
 
-**Free options.** ChatGPT's voice page mentions practicing a language; tell it your level and the role you want it to play. For English, the [free speech review](/speaking-coach/tools/free-speech-review/) on this site measures your pace, filler words and long pauses over up to 2 minutes and quotes your words back: one thing to keep, one change, and one sentence rewritten more clearly. Two free reviews per network per day, no account or install, and the audio isn't kept.
+**Free options.** ChatGPT's voice page mentions practicing a language; tell it your level and the role you want it to play. You can also record yourself on your phone and listen back: count your "um"s and long pauses, and notice where you slow down to find a word.
 
 ## Where Speak is still the better pick
 
@@ -59,7 +59,7 @@ As of November 2026, Praktika is the closest alternative: AI tutors, lessons and
 
 ### Is there a free version of Speak?
 
-Speak's site says it offers a 7-day free trial, after which a paid subscription is required. For free practice, ChatGPT's voice mode works as a conversation partner, and the free voice review on this site checks two English answers a day.
+Speak's site says it offers a 7-day free trial, after which a paid subscription is required. For free practice, ChatGPT's voice mode works as a conversation partner.
 
 ### Does Speak teach German or Portuguese?
 

@@ -99,7 +99,7 @@ Glömmer du ett namn, fråga tidigt: ”Förlåt, vad hette du nu igen? Jag har 
 
 ## Öva presentationen innan måndag
 
-Säg din presentation högt några gånger innan första dagen. Det är förvånansvärt lätt att snubbla på sin egen titel när man är nervös. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) svarar du högt på vanliga öppningsrepliker och ser ditt tempo. I Speaking Coach kan du öva på att presentera dig med en AI-partner som ställer följdfrågor, på svenska. Och när du har kommit förbi första frågan hjälper guiden om [hur man håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
+Säg din presentation högt några gånger innan första dagen. Det är förvånansvärt lätt att snubbla på sin egen titel när man är nervös. Spela in dig med mobilen och lyssna på tempot. I Speaking Coach kan du öva på att presentera dig med en AI-partner som ställer följdfrågor, på svenska. Och när du har kommit förbi första frågan hjälper guiden om [hur man håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
 
 ## Vanliga frågor
 

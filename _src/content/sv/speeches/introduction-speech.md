@@ -10,7 +10,6 @@ related:
   - /speaking-coach/sv/speeches/welcome-speech/
   - /speaking-coach/sv/speeches/closing-remarks/
   - /speaking-coach/sv/speeches/award-presentation-speech/
-  - /speaking-coach/sv/tools/pace-checker/
 ---
 ## Ditt jobb i en mening
 
@@ -34,7 +33,7 @@ Sedan namnet, sist, sagt långsamt och tydligt, följt av en applåd som du sjä
 | Löfte | Vad publiken får ut av de kommande 30 minuterna | 5–10 s |
 | Namn och roll | ”Varmt välkommen … [namn].” | 5 s |
 
-Det blir 45–60 sekunder, eller ungefär 100–130 ord. Ska presentationen passa en bestämd tid kan du använda [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/).
+Det blir 45–60 sekunder, eller ungefär 100–130 ord. Ska presentationen passa en bestämd tid, läs den högt och ta tid med mobilen.
 
 ## Därför kommer namnet sist
 
@@ -72,7 +71,7 @@ Exemplen är påhittade. Byt ut detaljerna mot din talares, och stäm av dem med
 ## Framförandet
 
 - **Titta på publiken, inte på talaren**, fram till sista meningen. Vänd dig sedan mot talaren och visa med handen.
-- **Sakta ner på namnet.** Nervositet får folk att rusa igenom det. En kort paus precis före namnet hjälper. Med [tempomätaren](/speaking-coach/sv/tools/pace-checker/) ser du hur snabbt du pratar när du övar.
+- **Sakta ner på namnet.** Nervositet får folk att rusa igenom det. En kort paus precis före namnet hjälper. Spela in dig med mobilen när du övar, så hör du hur snabbt du pratar.
 - **Börja applåden själv** och fortsätt tills talaren är framme.
 - **Stanna kvar vid talarstolen** tills talaren kommer, och kliv sedan åt sidan. Tio sekunder med en tom scen känns långa.
 

@@ -10,7 +10,6 @@ related:
   - /speaking-coach/tr/speeches/welcome-speech/
   - /speaking-coach/tr/speeches/introduction-speech/
   - /speaking-coach/tr/speeches/award-presentation-speech/
-  - /speaking-coach/tr/tools/speech-length-calculator/
 ---
 ## Kapanış konuşması ne işe yarar
 
@@ -28,7 +27,7 @@ Türkiye'de kapanış konuşmasını genellikle düzenleme kurulu başkanı, pro
 | 4. Sonraki adımlar | Anket, sunumlar, toplu fotoğraf, kokteyl, bir sonraki etkinlik | 20–30 sn |
 | 5. Son cümle | Temiz, akılda kalan bir bitiş | 10 sn |
 
-Toplam yaklaşık iki buçuk ile dört dakika, yani 300–500 kelime. Metnin ne kadar süreceğini [konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) ile kontrol edebilirsin.
+Toplam yaklaşık iki buçuk ile dört dakika, yani 300–500 kelime. Metnin ne kadar süreceğini sesli okuyup telefonundaki kronometreyle süre tutarak görebilirsin.
 
 ## Özet: tutanak değil, anlar
 
@@ -89,7 +88,7 @@ Son cümlen, insanların salondan çıkarken yanlarında götürdüğü cümledi
 - **Net bir uğurlama:** “Yolunuz açık olsun, seneye görüşmek üzere.”
 - **Kısa bir teşekkür:** “Hepinize çok teşekkür ederim. İyi akşamlar.”
 
-Sonra dur. “Eee, işte, bu kadar” diye ekleme. Bir adım geri çekil, alkışın ya da müziğin devralmasına izin ver. Son cümleyi kayda alıp [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile dinlersen, heyecanla hızlanıp hızlanmadığını görürsün.
+Sonra dur. “Eee, işte, bu kadar” diye ekleme. Bir adım geri çekil, alkışın ya da müziğin devralmasına izin ver. Son cümleyi telefonuna kaydedip dinlersen, heyecanla hızlanıp hızlanmadığını duyarsın.
 
 ## Kaçınılacak hatalar
 

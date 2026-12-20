@@ -93,7 +93,7 @@ Gerade den eigenen Namen sagen viele zu schnell, weil sie ihn schon tausendmal g
 
 ## Üb es laut
 
-Eine lockere Vorstellung soll mühelos klingen, und genau deshalb lohnt es sich, sie zu üben. Sag deine Version für zwei, drei Situationen, in die du bald kommst, einmal laut. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du laut auf Gesprächseinstiege. In der Speaking-Coach-App gibt es Szenen, in denen du dich vorstellst oder jemand Neues kennenlernst. Ein KI-Gesprächspartner fragt zurück, und du übst genau das, was nach dem ersten Satz kommt.
+Eine lockere Vorstellung soll mühelos klingen, und genau deshalb lohnt es sich, sie zu üben. Sag deine Version für zwei, drei Situationen, in die du bald kommst, einmal laut. Nimm dich dabei mit dem Handy auf und hör, ob es locker klingt oder auswendig gelernt. In der Speaking-Coach-App gibt es Szenen, in denen du dich vorstellst oder jemand Neues kennenlernst. Ein KI-Gesprächspartner fragt zurück, und du übst genau das, was nach dem ersten Satz kommt.
 
 ## Häufige Fragen
 

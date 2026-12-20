@@ -72,7 +72,7 @@ Uczciwość działa w drugą stronę też: jeśli wynik był wspólny, powiedz, 
 
 - **Osiągnięcie bez związku z pracą.** Ukończenie maratonu jest świetne, ale lepiej je zostawić na pytanie o [zainteresowania](/speaking-coach/pl/interview-questions/what-are-you-passionate-about/), chyba że nie masz doświadczenia zawodowego.
 - **Same nagrody i tytuły.** „Zostałem pracownikiem miesiąca” nic nie mówi, dopóki nie powiesz, za co.
-- **Za długa historia.** Powyżej dwóch minut rekruter traci wątek. Ile słów mieści się w 90 sekundach, sprawdzisz w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
+- **Za długa historia.** Powyżej dwóch minut rekruter traci wątek. Czy mieścisz się w 90 sekundach, sprawdzisz, opowiadając historię na głos ze stoperem w telefonie.
 
 ## Jak to przećwiczyć
 

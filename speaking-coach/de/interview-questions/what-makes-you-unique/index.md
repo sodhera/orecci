@@ -66,7 +66,7 @@ Ausgedachte Beispiele für den Aufbau.
 4. Finde eine Szene, in der du die Mischung schon eingesetzt hast.
 5. Sprich die Antwort laut. Wenn sie über 75 Sekunden geht, kürze das Beispiel.
 
-Die Antwort wirkt nur, wenn sie selbstverständlich klingt, nicht wie eine Werbebotschaft. Sprich sie ein paarmal mit unterschiedlichen Worten, bis sie wie ein Gespräch klingt. Mit der Speaking-Coach-App kannst du sie einem Interviewer erzählen, der nachfragt, was das konkret bedeutet. Für eine schnelle Messung von Tempo und Füllwörtern reicht der [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) im Browser.
+Die Antwort wirkt nur, wenn sie selbstverständlich klingt, nicht wie eine Werbebotschaft. Sprich sie ein paarmal mit unterschiedlichen Worten, bis sie wie ein Gespräch klingt. Mit der Speaking-Coach-App kannst du sie einem Interviewer erzählen, der nachfragt, was das konkret bedeutet. Für eine schnelle Kontrolle von Tempo und Füllwörtern reicht eine Aufnahme mit dem Handy.
 
 ## Häufige Fragen
 

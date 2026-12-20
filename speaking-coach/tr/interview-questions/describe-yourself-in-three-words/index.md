@@ -85,7 +85,7 @@ Bunlar yapıyı göstermek için yazılmış uydurma örneklerdir. Kelimeleri ve
 
 ## Nasıl çalışırsın
 
-Önce üç kelimeyi tek başına, sesli söyle. Kelimeler arasında duraksıyorsan henüz karar vermemişsin demektir. Sonra kanıt cümlelerini ekle ve süre tut. Kısa cevaplarda dolgu kelimeleri hemen göze batar; [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile “ıı”, “şey”, “yani”leri say ya da cevabı [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydet. Speaking Coach'taki yapay zekâ mülakatçı söylediğin şeyin üstüne soru sorar; yani kelimelerinden birini daha ayrıntılı kanıtlamanı isteyebilir.
+Önce üç kelimeyi tek başına, sesli söyle. Kelimeler arasında duraksıyorsan henüz karar vermemişsin demektir. Sonra kanıt cümlelerini ekle ve süre tut. Kısa cevaplarda dolgu kelimeleri hemen göze batar; cevabı telefonuna kaydet ve dinlerken “ıı”, “şey”, “yani”leri say. Speaking Coach'taki yapay zekâ mülakatçı söylediğin şeyin üstüne soru sorar; yani kelimelerinden birini daha ayrıntılı kanıtlamanı isteyebilir.
 
 ## Sık sorulan sorular
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-adapted-to-change/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-made-a-difficult-decision/
   - /speaking-coach/interviews/behavioral-interview/
-  - /speaking-coach/tools/interview-answer-review/
 ---
 ## What the interviewer wants to hear
 

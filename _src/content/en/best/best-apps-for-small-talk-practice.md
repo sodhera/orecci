@@ -1,6 +1,6 @@
 ---
 title: "Best Apps for Small Talk Practice in 2026: AI Partners Compared"
-description: "Apps to practice small talk out loud, compared as of November 2026: AI partners that play a stranger, social-skills apps, free drills, and who each suits."
+description: "Apps to practice small talk out loud, compared as of November 2026: AI partners that play a stranger, social-skills apps, language apps, and who each suits."
 answer: "For small talk practice, use an app where an AI plays the stranger and replies to what you say. The Speaking Coach app has scenes for meeting someone new, the coffee machine, working the room and first dates, in 20 languages. Sociabl and Parla pair spoken AI scenarios with social-skills lessons in English, and Speeko now lists small-talk roleplays. Then take it into real life with one low-stakes chat a day."
 breadcrumb: "Apps for small talk practice"
 updated: 2026-11-19
@@ -9,7 +9,6 @@ order: 8
 practice_heading: "Keep a conversation going with a stranger"
 practice_prompt: "You're someone I've just met at a friend's party. Say hi, give me short answers at first, and see if I can keep it going for three minutes."
 related:
-  - /speaking-coach/tools/small-talk-drill/
   - /speaking-coach/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/small-talk/networking-event/
   - /speaking-coach/small-talk/one-word-answers/
@@ -32,13 +31,12 @@ We make Speaking Coach, one of the apps below. We checked each other app's own A
 
 | App | Best for | Free option | Platforms | What the AI does |
 | --- | --- | --- | --- | --- |
-| Speaking Coach app (ours) | Parties, networking, first dates, coworkers, in 20 languages | No free tier; a free AI voice review on this site | iPhone, Android | Plays the stranger by voice, reacts to what you say, quotes your words in its tips |
+| Speaking Coach app (ours) | Parties, networking, first dates, coworkers, in 20 languages | No free tier; subscription | iPhone, Android | Plays the stranger by voice, reacts to what you say, quotes your words in its tips |
 | Sociabl | Lessons plus practice in one place | Free download; reviewers report a paywall | iPhone, iPad | Spoken AI characters; scores confidence, clarity and empathy |
 | Parla | Rapport at work | Free download; Premium from $9.99 a week | iPhone | Unscripted voice scenarios; judges wording, delivery and structure |
 | Speeko | Small talk alongside public speaking | Free tier with basic insights | iOS, Android, Mac, web | AI roleplays (Convos), including small talk |
 | Vocal Image | A voice that goes quiet when nervous | Free trial | iPhone, iPad | Plays a manager or partner; flags filler words |
 | Duolingo Max | Small talk in a language you're learning | Paid tier | iOS, Android | Roleplays like ordering coffee, with AI feedback |
-| [Small talk drill](/speaking-coach/tools/small-talk-drill/) (ours) | Answering openers out loud | Free | Your browser | No AI: pace, fillers, pauses, transcript |
 
 ## Short verdicts
 
@@ -60,15 +58,15 @@ We make Speaking Coach, one of the apps below. We checked each other app's own A
 
 ## Free ways to practice
 
-- **The free AI voice review on this site.** It's built into the English small-talk pages: answer out loud for up to 2 minutes and get your pace, filler words and long pauses, plus feedback that quotes your words, with one thing to keep, one change and one sentence rewritten more clearly. English only, two reviews per network per day, no account. Audio goes to Speaking Coach's server for transcription and is not kept.
-- **The [small talk drill](/speaking-coach/tools/small-talk-drill/) and [conversation drill](/speaking-coach/tools/conversation-drill/)** run in your browser with no AI: they measure your answers to openers but don't talk back.
+- **Record yourself on your phone.** Answer an opener like "So, what do you do?" out loud, then add a follow-up question. Play it back and listen for where you stalled or said "um".
+- **Rehearse with a friend.** Ask them to give short answers on purpose, so you have to keep it going.
 
 ## Pick by situation
 
 | Your situation | What to practice | Good starting point |
 | --- | --- | --- |
 | Networking event | Opening, "What do you do?", leaving politely | Work the room scene; our [networking guide](/speaking-coach/small-talk/networking-event/) |
-| Coffee machine at a new job | 60-second chats with people you'll see again | Chat at the coffee machine scene; the free small talk drill |
+| Coffee machine at a new job | 60-second chats with people you'll see again | Chat at the coffee machine scene |
 | First date | Follow-up questions, sharing back, not interviewing them | First date scene, or Sociabl's lessons |
 | Party where you know no one | Joining a group, keeping it going past three exchanges | Keep a conversation going scene |
 | Work rapport | Disagreeing nicely, reading the room | Parla |
@@ -91,7 +89,7 @@ As of November 2026, pick one where an AI talks back: the Speaking Coach app for
 
 ### Is there a free app for small talk practice?
 
-Sociabl and Parla are free to download but sell subscriptions, and Speeko has a free tier. On this site, the AI voice review gives two free English reviews a day, and the small talk drill is free in your browser.
+Sociabl and Parla are free to download but sell subscriptions, and Speeko has a free tier. Recording yourself on your phone and listening back costs nothing.
 
 ### Can you really practice small talk with an AI?
 

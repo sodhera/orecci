@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/nl/interview-questions/what-is-your-ideal-work-environment/
   - /speaking-coach/nl/interview-questions/how-do-you-prioritize-your-work/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waar deze vraag over gaat
 

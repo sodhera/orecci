@@ -90,7 +90,7 @@ If parties drain you, decide in advance: "I'll stay for an hour and talk to thre
 
 ## Practice before you go
 
-Say your opening lines out loud on the way there, especially "How do you know the host?" and your one-line answer to "How do you know Maya?" The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. Speaking Coach's Meet someone new scene lets you practise the first few minutes with an AI partner who answers like a guest would.
+Say your opening lines out loud on the way there, especially "How do you know the host?" and your one-line answer to "How do you know Maya?" Speaking Coach's Meet someone new scene lets you practise the first few minutes with an AI partner who answers like a guest would.
 
 ## Questions people ask
 

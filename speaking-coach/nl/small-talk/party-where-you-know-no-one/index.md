@@ -74,7 +74,7 @@ Soms klikt het met niemand. Je staat een kwartier alleen, je gesprekken stranden
 
 ## Oefenen
 
-Het eerste gesprek is het spannendst, en dat kun je thuis voorbereiden. Zeg je antwoord op "Hoe ken jij Sarah?" hardop, en reageer op een paar openingszinnen in de [small talk oefening](/speaking-coach/nl/tools/small-talk-drill/), zoals "Hoe ken jij de jarige eigenlijk?". Met Speaking Coach kun je oefenen met iemand nieuw ontmoeten: een AI-gesprekspartner zegt hallo en jij houdt het gaande, in het Nederlands.
+Het eerste gesprek is het spannendst, en dat kun je thuis voorbereiden. Zeg je antwoord op "Hoe ken jij Sarah?" hardop, en reageer ook hardop op een paar openingszinnen, zoals "Hoe ken jij de jarige eigenlijk?". Met Speaking Coach kun je oefenen met iemand nieuw ontmoeten: een AI-gesprekspartner zegt hallo en jij houdt het gaande, in het Nederlands.
 
 ## Veelgestelde vragen
 

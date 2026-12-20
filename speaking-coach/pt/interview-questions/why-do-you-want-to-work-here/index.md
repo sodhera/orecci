@@ -63,7 +63,7 @@ Empresas e detalhes inventados, para mostrar o formato.
 
 Fale a resposta em voz alta duas vezes: uma para a empresa da entrevista e outra para uma concorrente dela. Se a segunda versão sair igual à primeira, sua resposta ainda está genérica.
 
-Depois treine com alguém que pergunte "e o que mais?" ou "mas a concorrente também faz isso". No Speaking Coach, você pode descrever a empresa e a vaga, e o entrevistador de IA segue o que você disse, em português. Para checar se a resposta ficou entre 45 e 60 segundos, use o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/).
+Depois treine com alguém que pergunte "e o que mais?" ou "mas a concorrente também faz isso". No Speaking Coach, você pode descrever a empresa e a vaga, e o entrevistador de IA segue o que você disse, em português. Para checar se a resposta ficou entre 45 e 60 segundos, use o cronômetro do celular.
 
 ## Perguntas frequentes
 

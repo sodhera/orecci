@@ -1,18 +1,16 @@
 # Best Free Mock Interview Tools in 2026: What You Get for $0
 
-For a free AI mock interview, Huru says it is free for job seekers, with no subscription, paywall or trial. To practice interview answers and hear how they sound, the free AI voice review on this site gives two English reviews a day with no account. For a free mock with a person, Aced (formerly Exponent, now home to Pramp) gives monthly credits for peer interviews, and interviewing.io has a free AI Interviewer for coding and system design.
+For a free AI mock interview, Huru says it is free for job seekers, with no subscription, paywall or trial. For a free mock with a person, Aced (formerly Exponent, now home to Pramp) gives monthly credits for peer interviews, and interviewing.io has a free AI Interviewer for coding and system design. To hear how your answers sound, record them on your phone and listen back.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-free-interview-practice-tools/
 
 ## Free interview practice tools compared
 
-"Free" often means a trial. These are the tools we found that you can keep using at no cost, checked on each tool's own site or App Store page in November 2026. We make Speaking Coach, so two entries are ours; they get the same honesty about limits.
+"Free" often means a trial. These are the tools we found that you can keep using at no cost, checked on each tool's own site or App Store page in November 2026. We make Speaking Coach, which has no free tier, so it isn't in this table; see the paid options below.
 
 | Tool | Best for | Free option, and its limit | Platforms | What the AI does |
 | --- | --- | --- | --- | --- |
 | Huru | Behavioral and general interviews | Free for job seekers; no subscription, paywall or trial | Web, iPhone, Chrome extension | Plays an interviewer who follows up; scores each answer out of 100 |
-| Free AI voice review (ours, on this site) | Hearing how one answer sounds | Two reviews per network per day; English only | Any browser, no account | Measures pace, fillers, long pauses; quotes your words with one keep, one change, one rewrite |
-| Speaking Coach in ChatGPT (ours) | Reviewing an answer with your CV as background | Two reviews per network connection per day; English only | ChatGPT | Pace, fillers, pauses, quoted feedback, one change; retry and compare |
 | Aced peer mocks | PM, coding, system design, behavioral, finance | Monthly credits; AI feedback and transcripts are paid | Computer only, not mobile | None by default: a human peer interviews you |
 | interviewing.io AI Interviewer | Coding and system design | Free; human mocks from $179 | Web | Simulates a large-tech-company interview |
 | Yoodli Starter | Trying an AI roleplay | 5 sessions for life | Web | Roleplays with feedback |
@@ -21,10 +19,6 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: 
 ## The free tools, one by one
 
 **Huru: the most free AI practice.** Its site describes a live AI interviewer that probes vague answers, with Supportive, Standard or Demanding pressure, 5 to 20-minute sessions, 242+ roles, and custom interviews from a pasted job post or your own questions. Each answer is scored on relevance, structure, specificity, impact and articulation, and the debrief shows words per minute, filler and hedging words, and long pauses. Its iPhone listing says "100% free", in English, Spanish, Portuguese, German and French. Android users use the web app. **Pick it if** you have a behavioral interview coming. **Skip it if** you need live coding practice. If you only try one tool on this page, try this one.
-
-**The free AI voice review on this site (ours).** Pick an interview question, answer it out loud for up to 2 minutes, and get your measured pace, filler words and long pauses, plus feedback that quotes what you said: one thing to keep, one thing to change, and one of your sentences rewritten more clearly. It's at the [free speech review](/speaking-coach/tools/free-speech-review/) and built into the English interview pages on this site. English only, two reviews per network per day, no account and nothing to install. Your audio is sent to Speaking Coach's server to be transcribed and is not kept. **Pick it if** you want to practice interview answers and hear what to fix today. **Skip it if** you want an interviewer who follows up: it reviews one answer, it doesn't talk back.
-
-**Speaking Coach in ChatGPT (ours).** Type "@Speaking Coach" in ChatGPT, record or upload your answer, and get the same kind of review; you can add a CV or job post as background text and record again to compare. Also English only, two reviews per network connection per day, subject to shared capacity. More on the [ChatGPT app page](/speaking-coach/chatgpt/).
 
 **Aced peer mocks.** You're matched with another candidate on a video call, about 30 minutes each way. Pramp is now Aced, so old Pramp users need an Aced account. Free users get a monthly allotment of credits (the page doesn't say how many); AI feedback and transcripts need a paid membership; mock interviewing doesn't work on a phone. **Pick it if** you're a tech or PM candidate who wants a human across the table. **Skip it if** you want to practice at midnight on your phone.
 
@@ -45,10 +39,10 @@ As of November 2026, Interview Warmup's old address on grow.google opens a gener
 
 ## A $0 interview prep plan for one week
 
-1. **Day 1:** Pick your role in [questions by role](/speaking-coach/tools/interview-questions-by-role/) and choose the five questions you dread most.
-2. **Day 2:** Answer two of them in the free AI voice review. Read the sentence it rewrote and say it out loud.
+1. **Day 1:** Write down the five questions for your role that you dread most.
+2. **Day 2:** Answer two of them out loud and record yourself on your phone. Play it back, count your "um"s, and say your weakest sentence again, more simply.
 3. **Day 3:** One Huru mock on Standard.
-4. **Day 4:** Rework your weakest answer using the [STAR method](/speaking-coach/guides/star-method/), then review it again and compare.
+4. **Day 4:** Rework your weakest answer using the [STAR method](/speaking-coach/guides/star-method/), then record it again and compare.
 5. **Day 5:** Book an Aced peer mock, or ask a friend to interview you from your list.
 6. **Day 6:** One more Huru mock on Demanding.
 7. **Day 7:** Rest. Say your opening answer once, out loud, and stop.
@@ -61,7 +55,7 @@ As of November 2026, Huru offers the most free AI practice: its listing says it 
 
 ### How can I practice interview answers for free?
 
-Answer out loud, then get feedback on that answer. The free AI voice review on this site measures your pace, fillers and pauses and quotes your words with one change, two reviews a day in English. Huru scores answers inside a full mock.
+Answer out loud, then get feedback on that answer. Record yourself on your phone and listen back for your pace and filler words, or ask a friend to listen. Huru scores answers inside a full mock.
 
 ### Is Pramp still free?
 

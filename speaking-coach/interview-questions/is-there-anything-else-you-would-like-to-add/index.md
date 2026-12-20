@@ -79,7 +79,7 @@ Interviewers often ask both, in either order. "Any questions?" is your chance to
 
 ## Practice it out loud
 
-A closing summary sounds easy until you are tired at the end of an hour. Say yours out loud three times before the interview, then once more in the waiting area in your head. Time it with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) or simply a phone timer.
+A closing summary sounds easy until you are tired at the end of an hour. Say yours out loud three times before the interview, then once more in the waiting area in your head. Time it with a phone timer.
 
 If you want to rehearse the whole arc, Speaking Coach can run a mock interview and end with this exact question, so you practice closing when you are already a little tired.
 

@@ -77,7 +77,7 @@ Depois de ouvir as respostas, feche em uma frase: "Obrigada, isso deixou ainda m
 
 Escolha suas cinco perguntas e fale cada uma em voz alta. Pergunta lida da tela soa robótica; dita olhando para a pessoa, soa como interesse. Escute com atenção a resposta e faça uma pergunta de continuação, como "e o que tem dificultado isso hoje?". Isso transforma o fim da entrevista em conversa.
 
-No Speaking Coach, o recrutador de IA pode conduzir uma entrevista inteira até esse momento, e você treina inclusive a parte de perguntar. Se quiser checar se suas perguntas estão claras e sem "né" no meio, grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, o recrutador de IA pode conduzir uma entrevista inteira até esse momento, e você treina inclusive a parte de perguntar. Se quiser checar se suas perguntas estão claras e sem "né" no meio, grave no celular e ouça.
 
 ## Perguntas frequentes
 

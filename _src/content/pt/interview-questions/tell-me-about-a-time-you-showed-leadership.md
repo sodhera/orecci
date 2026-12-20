@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/pt/interview-questions/what-is-your-greatest-achievement/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Você não precisa ter sido chefe
 
@@ -82,7 +81,7 @@ Exemplos com detalhes inventados.
 
 Escolha duas histórias: uma de trabalho e uma de fora dele. Fale cada uma em voz alta e cronometre: entre um minuto e meio e dois minutos. Depois responda à pergunta de continuação que quase sempre vem: "e se as pessoas não quisessem te seguir?".
 
-No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre a sua história e, no fim, mostra seu ritmo, seus vícios de linguagem e uma frase sua com sugestão. Para checar só a duração, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta sobre a sua história e, no fim, mostra seu ritmo, seus vícios de linguagem e uma frase sua com sugestão. Para checar só a duração, use o cronômetro do celular.
 
 ## Perguntas frequentes
 

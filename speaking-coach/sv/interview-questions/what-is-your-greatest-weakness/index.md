@@ -62,7 +62,7 @@ Påhittade exempel som visar upplägget. Använd din egen svaghet.
 
 ## Säg det högt innan intervjun
 
-Det här är en av frågorna där det är svårast att låta lugn, eftersom du säger något negativt om dig själv. Öva tills första meningen kommer utan tvekan. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och kolla om du fyller ut med ”eh” eller ”alltså” precis innan svagheten.
+Det här är en av frågorna där det är svårast att låta lugn, eftersom du säger något negativt om dig själv. Öva tills första meningen kommer utan tvekan. Spela in dig med mobilen och kolla om du fyller ut med ”eh” eller ”alltså” precis innan svagheten.
 
 Rekryteraren följer ofta upp med ”Kan du ge ett exempel till?” eller ”Hur märker dina kollegor det?”. I Speaking Coach kan du välja en tuffare intervjuare som gör just det och sedan se tips som citerar det du sa.
 

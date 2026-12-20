@@ -17,7 +17,7 @@ Autorzy: zespół Speaking Coach w Sodhera Intelligence. Zaktualizowano 2026-10-
 
 ## Jak rozłożyć czas
 
-Dwie minuty to mniej więcej 260–300 słów przy spokojnym tempie. Ile dokładnie wychodzi u ciebie, policzysz w [kalkulatorze długości wystąpienia](/speaking-coach/pl/tools/speech-length-calculator/).
+Dwie minuty to mniej więcej 260–300 słów przy spokojnym tempie. Ile dokładnie wychodzi u ciebie, sprawdzisz, mówiąc całość na głos ze stoperem w telefonie.
 
 | Etap | Ile czasu | Co mówisz |
 | --- | --- | --- |

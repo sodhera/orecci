@@ -36,7 +36,7 @@ Use silent runs only for quick reviews, for example reading your outline on the 
 
 ## Timing runs
 
-Time every full run and write the number down. A speech you planned at five minutes can come in at four when you rush or seven when you add asides. Typical presentation pace in English is around 130–150 words per minute, so a 700-word speech is close to five minutes. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts your word count either way.
+Time every full run and write the number down. A speech you planned at five minutes can come in at four when you rush or seven when you add asides. Typical presentation pace in English is around 130–150 words per minute, so a 700-word speech is close to five minutes.
 
 Rules for timing:
 
@@ -78,7 +78,7 @@ Then stop rehearsing. Changes after the dress rehearsal should be small.
 | Editing after every run | You never practice the same speech twice | Edit in batches, on separate days |
 | Skipping the audience | No one asks the question you're dreading | Run it once for a person, or a partner who asks questions |
 
-If you want an audience before the real one, Speaking Coach can play it: in a presentation session you swipe through your slides as you speak, then answer the questions your audience would ask. For a quick check of pace and filler words on one run, try the [free speech review](/speaking-coach/tools/free-speech-review/).
+If you want an audience before the real one, Speaking Coach can play it: in a presentation session you swipe through your slides as you speak, then answer the questions your audience would ask. For a quick check of pace and filler words on one run, record it on your phone and listen back.
 
 ## Questions people ask
 

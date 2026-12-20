@@ -1,6 +1,6 @@
 # Best Presentation Practice Tools in 2026: Timing to Q&A
 
-Rehearse a deck in three steps, with a tool for each. Time it with Keynote's Rehearse Slideshow or a word count. Fix delivery with PowerPoint's free Speaker Coach, Yoodli's speaking report, or the free AI voice review on this site. Then practice the questions with a tool that listens and asks back: Yoodli's AI follow-up questions on a computer, Ovation's virtual rooms, or the Speaking Coach app with your PDF slides on your phone.
+Rehearse a deck in three steps, with a tool for each. Time it with Keynote's Rehearse Slideshow or a word count. Fix delivery with PowerPoint's free Speaker Coach, Yoodli's speaking report, or a recording on your phone. Then practice the questions with a tool that listens and asks back: Yoodli's AI follow-up questions on a computer, Ovation's virtual rooms, or the Speaking Coach app with your PDF slides on your phone.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-presentation-practice-tools/
 
@@ -18,7 +18,6 @@ We make Speaking Coach, which covers the questions and part of delivery. We chec
 | Yoodli | Delivery and Q&A on your own deck, at a computer | 5 sessions for life | Web | Speaking report; optional AI follow-up questions |
 | Ovation | Q&A in a virtual room | 7-day trial | Web, desktop, VR | AI avatars ask about what you said |
 | VirtualSpeech | Employer-paid presentation training | None listed | Browser, optional VR | Virtual audience asks about what you said |
-| Free AI voice review (ours, on this site) | A quick delivery check | Two reviews a day, English | Any browser | Pace, fillers, pauses; quotes your words with one change |
 | Speaking Coach app (ours) | Q&A on your slides, on your phone | No free tier | iPhone, Android | You swipe your PDF slides as you speak, then it asks audience questions |
 
 ## Short verdicts, by step
@@ -29,7 +28,7 @@ We make Speaking Coach, which covers the questions and part of delivery. We chec
 
 **Google Slides.** Presenter view shows speaker notes and lets you take audience questions. The help page mentions no timer or rehearsal feedback, so use a stopwatch.
 
-**A word count.** Presentations often land around 130–150 words per minute, so a 10-minute slot fits roughly 1,300–1,500 words, fewer if you pause for slides. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) does the sum.
+**A word count.** Presentations often land around 130–150 words per minute, so a 10-minute slot fits roughly 1,300–1,500 words, fewer if you pause for slides. Divide your draft's word count by 140 for a rough length in minutes.
 
 ### Delivery
 
@@ -39,7 +38,7 @@ We make Speaking Coach, which covers the questions and part of delivery. We chec
 
 **Orai** and **Speeko** analyze a recording of you on your phone. Orai is $12.99 a month or $49.99 a year; Speeko now has a free tier. They suit building habits over weeks more than one deck.
 
-**The free AI voice review on this site** is built into the English presentation pages and the [free speech review](/speaking-coach/tools/free-speech-review/): say your opening or one section out loud for up to 2 minutes (3 for a speech) and get your pace, fillers and long pauses, plus feedback that quotes your words, with one thing to keep, one change and one sentence rewritten more clearly. English only, two reviews per network per day, no account; audio goes to Speaking Coach's server for transcription and is not kept.
+**Your phone's voice recorder** costs nothing: record one run-through, listen back, and count your "um"s and the words you say in one minute.
 
 ### Questions
 
@@ -60,7 +59,7 @@ Without any tool, ask a colleague to listen and ask the most annoying question t
 | When | Do this | Tool |
 | --- | --- | --- |
 | 5 days before | Time a full run-through; cut if over | Slide software's rehearsal mode |
-| 4 days before | Two runs focused on delivery | Speaker Coach, Yoodli or the free AI voice review |
+| 4 days before | Two runs focused on delivery | Speaker Coach, Yoodli or a phone recording |
 | 3 days before | Write the five questions you fear most | Pen and paper |
 | 2 days before | Present, then take questions | Yoodli, Ovation, the Speaking Coach app or a colleague |
 | The day before | One calm run, opening and closing twice more | Any |
@@ -71,7 +70,7 @@ Mark where you should be halfway ("slide 6 at 5:00"). If you're behind at the mi
 
 ### What is the best free tool to rehearse a presentation?
 
-As of November 2026, PowerPoint's Speaker Coach is free in preview and covers pace, fillers and reading your slides, in English. Keynote's rehearse mode is free but only times you. The AI voice review on this site gives two free English reviews a day.
+As of November 2026, PowerPoint's Speaker Coach is free in preview and covers pace, fillers and reading your slides, in English. Keynote's rehearse mode is free but only times you. Recording yourself on your phone and listening back is free too.
 
 ### Does Google Slides have a rehearsal coach?
 

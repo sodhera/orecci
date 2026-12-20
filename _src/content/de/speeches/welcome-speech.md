@@ -10,7 +10,6 @@ related:
   - /speaking-coach/de/speeches/closing-remarks/
   - /speaking-coach/de/speeches/introduction-speech/
   - /speaking-coach/de/speeches/award-presentation-speech/
-  - /speaking-coach/de/tools/pace-checker/
 ---
 ## Was eine Begrüßungsrede leisten muss
 
@@ -82,7 +81,7 @@ Die folgenden Texte sind ausgedachte Beispiele. Ersetze Namen, Zahlen und Detail
 2. **Kenn deine ersten zwei Sätze auswendig.** Die Nervosität ist in den ersten Sekunden am größten. Ab dem dritten Satz trägt dich der Text.
 3. **Sprich zur letzten Reihe.** Große Räume schlucken Stimmen. Eine Stimme, die hinten ankommt, ist wichtiger als ein origineller Einstieg.
 4. **Lies das Organisatorische ab.** Raumnummern und Uhrzeiten darfst du ruhig von der Karte ablesen.
-5. **Werde beim Namen der ersten Rednerin langsamer.** Das ist der Satz, den alle deutlich hören müssen. Ob dein Tempo insgesamt passt, misst du vorher mit dem [Tempo-Messer](/speaking-coach/de/tools/pace-checker/).
+5. **Werde beim Namen der ersten Rednerin langsamer.** Das ist der Satz, den alle deutlich hören müssen. Ob dein Tempo insgesamt passt, hörst du vorher in einer Handyaufnahme.
 
 ## Was du vermeidest
 
@@ -94,7 +93,7 @@ Die folgenden Texte sind ausgedachte Beispiele. Ersetze Namen, Zahlen und Detail
 | Eine lange Geschichte, wie die Veranstaltung entstanden ist | Es geht um die Gäste, nicht ums Organisationsteam | Höchstens ein Satz zur Vorgeschichte |
 | Überziehen | Jede Minute fehlt der ersten Rednerin | Mit Stoppuhr proben und kürzen, bis es passt |
 
-Wie viele Wörter in deine Zeit passen, rechnet dir der [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) aus. Und wenn du lieber vor einem Publikum als vor dem Spiegel proben willst: In der Speaking-Coach-App spielt ein KI-Gesprächspartner dein Publikum, und danach siehst du Tempo, Füllwörter und Pausen.
+Wie lang deine Rede wirklich ist, zeigt dir ein Probelauf mit Stoppuhr. Und wenn du lieber vor einem Publikum als vor dem Spiegel proben willst: In der Speaking-Coach-App spielt ein KI-Gesprächspartner dein Publikum, und danach siehst du Tempo, Füllwörter und Pausen.
 
 ## Häufige Fragen
 

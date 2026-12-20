@@ -58,7 +58,7 @@ Asking about home time is a reasonable question, not a red flag.
 | "I don't really do pre-trips" | Instant red flag | Walk through yours briefly |
 | Complaining about past dispatchers | Sounds like you'll complain about theirs | Talk about how you work with dispatch |
 
-Interviews are often by phone. Say your answers out loud before the call so they come out short and steady; the [pace checker](/speaking-coach/tools/pace-checker/) shows how fast you talk when you're nervous.
+Interviews are often by phone. Say your answers out loud before the call so they come out short and steady; recording yourself on your phone shows how fast you talk when you're nervous.
 
 ## Questions people ask
 

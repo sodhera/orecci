@@ -68,7 +68,7 @@ Exemplen är påhittade. Byt ut namn, siffror och detaljer mot dina egna.
 4. **Läs det praktiska, plugga inte in det.** Det är helt okej att titta på en lapp för salnummer och tider.
 5. **Sakta ner vid namnet du lämnar över till.** Det är den mening folk måste höra tydligt.
 
-Läs gärna in talet med [verktyget för gratis talgranskning](/speaking-coach/sv/tools/free-speech-review/) och se om tempot håller. I Speaking Coach finns scenen ”Inled en presentation eller ett tal”, där du kan öva just de första meningarna högt.
+Spela gärna in talet med mobilen och lyssna på om tempot håller. I Speaking Coach finns scenen ”Inled en presentation eller ett tal”, där du kan öva just de första meningarna högt.
 
 ## Vanliga misstag
 
@@ -84,7 +84,7 @@ Läs gärna in talet med [verktyget för gratis talgranskning](/speaking-coach/s
 
 ### Hur långt ska ett välkomsttal vara?
 
-Två till fyra minuter på de flesta event, under en minut på ett möte. Har du mycket praktisk information, lägg den på en bild eller i ett utskick och nämn bara det viktigaste. Med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) ser du hur många ord som ryms.
+Två till fyra minuter på de flesta event, under en minut på ett möte. Har du mycket praktisk information, lägg den på en bild eller i ett utskick och nämn bara det viktigaste. Läs manuset högt och ta tid med mobilen, så vet du var du hamnar.
 
 ### Hur börjar man ett välkomsttal?
 

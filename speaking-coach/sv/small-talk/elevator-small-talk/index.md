@@ -96,7 +96,7 @@ Det är ovanligt, men det händer. Håll dig lugn och vänlig, tryck på larmkna
 
 ## Öva repliken och avslutet
 
-Både öppningen och ”Ha det bra!” känns lättare när du har sagt dem högt några gånger. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) svarar du högt på vanliga öppningsrepliker. I Speaking Coach kan du beskriva situationen, till exempel en hissfärd med din chefs chef, och en AI-partner spelar den personen. Vill du att hissamtalet ska bli något mer, läs om [hur du håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
+Både öppningen och ”Ha det bra!” känns lättare när du har sagt dem högt några gånger. I Speaking Coach kan du beskriva situationen, till exempel en hissfärd med din chefs chef, och en AI-partner spelar den personen. Vill du att hissamtalet ska bli något mer, läs om [hur du håller igång ett samtal](/speaking-coach/sv/small-talk/how-to-keep-a-conversation-going/).
 
 ## Vanliga frågor
 

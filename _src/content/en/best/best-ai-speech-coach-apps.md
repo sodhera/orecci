@@ -9,7 +9,6 @@ order: 1
 practice_heading: "Try a partner who talks back"
 practice_prompt: "Play a skeptical manager while I explain why my project is two weeks late, then tell me what I said that sounded vague."
 related:
-  - /speaking-coach/tools/free-speech-review/
   - /speaking-coach/compare/speaking-coach-vs-yoodli/
   - /speaking-coach/compare/yoodli-alternatives/
   - /speaking-coach/compare/poised-alternatives/
@@ -44,7 +43,7 @@ sources:
 | Speeko | A daily speaking habit | Free tier with basic insights | iOS, Android, Mac, web | Tracks pace, fillers, intonation and word choice in real time; AI roleplays |
 | PowerPoint Speaker Coach | A deck already in PowerPoint | Free preview | Windows, Mac, web, iOS, Android | Live guidance and a report on pace, fillers, monotone, reading slides |
 | Huru | Job interviews on no budget | Free for job seekers | Web, iPhone, Chrome extension | Plays an interviewer who follows up; scores each answer out of 100 |
-| Speaking Coach app (ours) | Rehearsing a real conversation: interview, Q&A, small talk | No free tier in the app; a free AI voice review on this site | iPhone, Android | Plays the other person and follows up; quotes your words in its tips |
+| Speaking Coach app (ours) | Rehearsing a real conversation: interview, Q&A, small talk | No free tier; subscription | iPhone, Android | Plays the other person and follows up; quotes your words in its tips |
 | ELSA Speak | English pronunciation | 7-day Premium trial | iPhone, iPad | Scores how you say words against a chosen accent |
 | Vocal Image | Voice, diction and accent courses | Free trial | iPhone, iPad | Voice analysis, diction scores, AI roleplay |
 | Ovation, VirtualSpeech | A virtual room or audience | Ovation: 7-day trial | Browser and VR | AI audiences who ask about what you said |
@@ -71,8 +70,7 @@ sources:
 
 ## Free ways to get AI feedback
 
-- **The free AI voice review on this site.** Answer out loud for up to 2 minutes (3 for a speech) and get your measured pace, filler words and long pauses, plus feedback that quotes your own words: one thing to keep, one change, and one sentence rewritten more clearly. It's in the [free speech review](/speaking-coach/tools/free-speech-review/) and built into the English interview, speech, presentation and small-talk pages. English only, two reviews per network per day, no account, no install. Your audio goes to Speaking Coach's server to be transcribed and is not kept.
-- **Huru**, free for interview practice. **Speeko's free tier** and **PowerPoint Speaker Coach** for solo delivery. **Yoodli Starter** for 5 sessions.
+**Huru**, free for interview practice. **Speeko's free tier** and **PowerPoint Speaker Coach** for solo delivery. **Yoodli Starter** for 5 sessions.
 
 ## How to choose in two minutes
 
@@ -90,7 +88,7 @@ It depends on the job. As of November 2026, Yoodli is strong for roleplays on a 
 
 ### Is there a free AI speech coach?
 
-Yes. Huru is free for job seekers, Speeko has a free tier, PowerPoint Speaker Coach is free in preview, and Yoodli gives 5 lifetime sessions. The AI voice review on this site gives two free reviews a day in English.
+Yes. Huru is free for job seekers, Speeko has a free tier, PowerPoint Speaker Coach is free in preview, and Yoodli gives 5 lifetime sessions.
 
 ### Is Yoodli free?
 

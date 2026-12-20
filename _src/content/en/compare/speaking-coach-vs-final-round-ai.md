@@ -30,7 +30,7 @@ We make Speaking Coach, so this page has an obvious bias. We've kept Final Round
 | | Final Round AI (as of October 2026) | Speaking Coach |
 | --- | --- | --- |
 | Main purpose | Live help during interviews, plus practice | Practice before conversations |
-| Platforms | Desktop app, macOS and Windows | iPhone and Android; free voice review in ChatGPT |
+| Platforms | Desktop app, macOS and Windows | iPhone and Android |
 | Practice interviews | Eight scenario types, including coding, system design, behavioral, salary negotiation | Mock interviews from your CV and job post; plus presentations, small talk and hard conversations |
 | Coding and system design help | Yes, including on-screen solutions | No |
 | Feedback on how you sound | Automatic debriefs | Pace, fillers, long pauses, how quickly you started, tips quoting your words |

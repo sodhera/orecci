@@ -12,7 +12,6 @@ related:
   - /speaking-coach/small-talk/dog-park/
   - /speaking-coach/small-talk/small-talk-on-a-plane/
   - /speaking-coach/small-talk/small-talk-for-introverts/
-  - /speaking-coach/tools/small-talk-drill/
 ---
 ## Lower the stakes: aim for one line, not a conversation
 
@@ -94,7 +93,7 @@ It's normal for some of these to go nowhere. The aim is repetition, not success 
 
 ## Practice before you're in public
 
-Saying lines out loud at home helps more than you'd expect. Your first "Is this the line for both counters?" will feel stiff. By the tenth, it's ordinary. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. If you'd like a partner who responds, Speaking Coach has a Meet someone new scene where an AI partner plays a stranger who says hi, and you keep it going.
+Saying lines out loud at home helps more than you'd expect. Your first "Is this the line for both counters?" will feel stiff. By the tenth, it's ordinary. If you'd like a partner who responds, Speaking Coach has a Meet someone new scene where an AI partner plays a stranger who says hi, and you keep it going.
 
 For quieter people, [small talk for introverts](/speaking-coach/small-talk/small-talk-for-introverts/) covers how to do this without running out of energy.
 

@@ -90,7 +90,7 @@ Your rabbi or tutor will usually guide the content. This page is about deliverin
 
 ## Practising
 
-Read it aloud at least three times, with a timer, in the week before. Emotional lines get easier with repetition. Nerves speed most people up, so mark pauses on your page; see [how to slow down when speaking](/speaking-coach/guides/how-to-slow-down-when-speaking/). The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) tells you roughly how long your draft will take. If you'd like to rehearse with a listening audience, Speaking Coach's "Open a presentation or toast" scene lets you say it out loud and then shows your pace and filler words.
+Read it aloud at least three times, with a timer, in the week before. Emotional lines get easier with repetition. Nerves speed most people up, so mark pauses on your page; see [how to slow down when speaking](/speaking-coach/guides/how-to-slow-down-when-speaking/). If you'd like to rehearse with a listening audience, Speaking Coach's "Open a presentation or toast" scene lets you say it out loud and then shows your pace and filler words.
 
 ## Questions people ask
 

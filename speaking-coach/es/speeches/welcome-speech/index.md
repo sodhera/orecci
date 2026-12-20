@@ -68,7 +68,7 @@ Son ejemplos inventados. Cambia los nombres, las cifras y los detalles por los t
 4. **Lee la logística, no la memorices.** Es normal mirar una tarjeta para los números de sala y los horarios.
 5. **Ve más despacio al decir el nombre de quien viene después.** Es la frase que todo el mundo necesita oír bien. Si además tienes que presentarle con unas frases, mira [cómo presentar a un ponente](/speaking-coach/es/speeches/introduction-speech/).
 
-Ensáyala de pie y en voz alta un par de veces. Con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/) puedes comprobar si los nervios te aceleran. En Speaking Coach puedes dar la bienvenida a un público de IA y ver después tu ritmo, tus muletillas y tus pausas.
+Ensáyala de pie y en voz alta un par de veces. Si te grabas con el móvil, puedes comprobar si los nervios te aceleran. En Speaking Coach puedes dar la bienvenida a un público de IA y ver después tu ritmo, tus muletillas y tus pausas.
 
 ## Errores frecuentes
 

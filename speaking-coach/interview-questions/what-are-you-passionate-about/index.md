@@ -63,7 +63,7 @@ These are examples with made-up details. Use your real interest.
 
 ## Let the energy show
 
-This is one of the few interview questions where it's fine to smile and speak a bit faster. Many people flatten their voice on every answer because they're nervous, so a real passion ends up sounding as dull as a job title. Record yourself telling a friend about your passion, then record your interview answer. If the second one sounds flatter, bring back some of the first. The [speech review tool](/speaking-coach/tools/free-speech-review/) shows your pace and pauses, and in Speaking Coach the interviewer asks a follow-up about the detail you gave, which is a good test of whether it's real.
+This is one of the few interview questions where it's fine to smile and speak a bit faster. Many people flatten their voice on every answer because they're nervous, so a real passion ends up sounding as dull as a job title. Record yourself telling a friend about your passion, then record your interview answer. If the second one sounds flatter, bring back some of the first. In Speaking Coach, the interviewer asks a follow-up about the detail you gave, which is a good test of whether it's real.
 
 ## Questions people ask
 

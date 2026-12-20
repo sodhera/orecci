@@ -80,7 +80,7 @@ Jeśli nie chcesz, bądź uprzejmy i nie składaj obietnic:
 
 Kwestię rachunku warto rozwiązać zwyczajnie: „Płacimy razem czy osobno?” albo „Ja stawiam, ty następnym razem”. Bez tłumaczenia się.
 
-Jeśli przed randką zjada cię stres, przećwicz pierwsze minuty na głos w [ćwiczeniu rozmowy](/speaking-coach/pl/tools/conversation-drill/). W aplikacji Speaking Coach jest też scena pierwszej randki: partner AI gra osobę, z którą się spotykasz, po polsku, i dopytuje o to, co powiedziałeś.
+Jeśli przed randką zjada cię stres, przećwicz pierwsze minuty na głos, sam albo ze znajomym. W aplikacji Speaking Coach jest też scena pierwszej randki: partner AI gra osobę, z którą się spotykasz, po polsku, i dopytuje o to, co powiedziałeś.
 
 ## Najczęstsze pytania
 

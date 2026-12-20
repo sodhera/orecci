@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/sv/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Varför de frågar om misslyckanden
 
@@ -69,7 +68,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva tonen
 
-Den här frågan avgörs ofta av tonen. Om du låter generad eller försvarar dig hörs det. Säg svaret högt tills du kan säga ”mitt fel var att …” utan att tveka. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du också öva scenen ”Förklara ett misstag” och få tips som citerar exakt det du sa.
+Den här frågan avgörs ofta av tonen. Om du låter generad eller försvarar dig hörs det. Säg svaret högt tills du kan säga ”mitt fel var att …” utan att tveka. Spela in dig med mobilen och lyssna på tonen. I Speaking Coach kan du också öva scenen ”Förklara ett misstag” och få tips som citerar exakt det du sa.
 
 ## Vanliga frågor
 

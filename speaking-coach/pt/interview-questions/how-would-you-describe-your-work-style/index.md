@@ -73,7 +73,7 @@ Exemplos com detalhes inventados.
 
 Pense na sua última semana de trabalho, ou de estudo, e descreva em voz alta como ela foi: como você decidiu o que fazer, como avisou as pessoas e como terminou. Esse é o seu estilo real. Depois organize em três eixos e treine a versão de 60 a 90 segundos.
 
-No Speaking Coach, o entrevistador de IA pede um exemplo concreto sobre o que você disse, como um gestor de verdade faria. Para conferir sua fala sozinho, grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, o entrevistador de IA pede um exemplo concreto sobre o que você disse, como um gestor de verdade faria. Para conferir sua fala sozinho, grave no celular e ouça.
 
 ## Perguntas frequentes
 

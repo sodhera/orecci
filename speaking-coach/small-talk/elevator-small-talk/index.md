@@ -94,7 +94,7 @@ It's rare, but it happens. Keep calm and friendly, press the alarm or call butto
 
 ## Practice the line and the exit
 
-The opener and the "Have a good one" both feel easier once you've said them out loud a few times. The [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. In Speaking Coach, you can describe the situation, such as a lift ride with your skip-level manager, and an AI partner plays that person.
+The opener and the "Have a good one" both feel easier once you've said them out loud a few times. Say them into your phone's recorder and listen back once. In Speaking Coach, you can describe the situation, such as a lift ride with your skip-level manager, and an AI partner plays that person.
 
 ## Questions people ask
 

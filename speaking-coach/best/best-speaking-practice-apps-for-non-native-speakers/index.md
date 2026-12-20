@@ -25,7 +25,7 @@ We make Speaking Coach, one of the apps below. We checked the other apps' own si
 | Speak | Conversation lessons with an AI tutor | 7-day trial | iOS, Android, web | Back-and-forth conversation with feedback on pronunciation and phrasing |
 | Cambly | A human tutor who explains why | No trial mentioned | Not stated on the page | Not AI: native English-speaking tutors |
 | Huru | Job interviews in five languages | Free for job seekers | Web, iPhone | Interviews you with follow-ups; scores each answer |
-| Speaking Coach app (ours) | Meetings, interviews and small talk under pressure, in 20 languages | No free tier; a free AI voice review in English on this site | iPhone, Android | Plays the other person, follows up; never rates your accent |
+| Speaking Coach app (ours) | Meetings, interviews and small talk under pressure, in 20 languages | No free tier | iPhone, Android | Plays the other person, follows up; never rates your accent |
 | Vocal Image | Voice and accent courses | Free trial | iPhone, iPad | Accent test, accent reduction courses, AI roleplay |
 
 ## Short verdicts
@@ -56,14 +56,14 @@ This matters if accent feedback motivates you, or if it makes you feel worse.
 
 ## For languages other than English
 
-Most speaking-skills apps are English only: Orai's listing shows English, and PowerPoint Speaker Coach works only in English for now, with Spanish, French and Japanese planned. If you need to interview in German or present in Japanese, your options narrow to language apps (Praktika, Speak, Duolingo) for fluency, Huru for interviews in its five languages, and the Speaking Coach app in its 20. The free AI voice review on this site is English only.
+Most speaking-skills apps are English only: Orai's listing shows English, and PowerPoint Speaker Coach works only in English for now, with Spanish, French and Japanese planned. If you need to interview in German or present in Japanese, your options narrow to language apps (Praktika, Speak, Duolingo) for fluency, Huru for interviews in its five languages, and the Speaking Coach app in its 20.
 
 ## A weekly plan that works
 
 1. **Twice a week, 10 minutes:** fluency practice in a conversation app or with a tutor. Don't stop for every mistake.
 2. **Once a week:** one session of a real work situation: your next meeting update, an interview question, a client call.
 3. **Before anything important:** say your first two sentences out loud five times. Most freezes happen at the start.
-4. **Every two weeks:** record one minute and check your pace with the free [pace checker](/speaking-coach/tools/pace-checker/). Nervous non-native speakers often rush, which hurts clarity more than accent does.
+4. **Every two weeks:** record one minute on your phone and count the words you said; that's your pace in words per minute. Nervous non-native speakers often rush, which hurts clarity more than accent does.
 
 ## Questions people ask
 

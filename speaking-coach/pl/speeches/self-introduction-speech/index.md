@@ -80,7 +80,7 @@ Najgorsze jest czekanie, gdy kolejka zbliża się do twojej ławki. Kilka rzeczy
 
 - **Przygotuj to wcześniej**, a nie w trakcie, gdy mówią inni. Wtedy możesz ich słuchać i nawiązać: „Też jestem z Lubelszczyzny, jak Ola”.
 - **Powiedz pierwsze zdanie w myślach dwa razy.** Reszta pójdzie sama.
-- **Zacznij od imienia, nie od „yyy”.** Jeśli to nawyk, przećwicz start kilka razy na głos w [ćwiczeniu small talku](/speaking-coach/pl/tools/small-talk-drill/).
+- **Zacznij od imienia, nie od „yyy”.** Jeśli to nawyk, przećwicz start kilka razy na głos i nagraj się telefonem.
 - **Mów wolniej, niż ci się wydaje.** Twoje imię słyszą pierwszy raz.
 
 Autoprezentacja na zajęciach to krewna pytania „Proszę opowiedzieć coś o sobie” z rozmowy kwalifikacyjnej. Jeśli masz przed sobą rekrutację, zajrzyj do poradnika o [odpowiedzi na „Proszę opowiedzieć coś o sobie”](/speaking-coach/pl/interview-questions/tell-me-about-yourself/). W aplikacji Speaking Coach przećwiczysz obie wersje po polsku z partnerem AI, który dopyta o twój szczegół, tak jak zrobi to ktoś z grupy.

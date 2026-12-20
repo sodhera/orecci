@@ -75,7 +75,7 @@ Un discorso persuasivo perde forza se detto in fretta, con la testa bassa sul fo
 - **Taglia gli intercalari all'inizio.** «Allora, praticamente, diciamo che…» prima della tesi ne toglie metà della forza.
 - **Guarda una persona diversa per ogni prova.**
 
-Per capire se vai troppo veloce, leggi il discorso con il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/). Poi registralo con l'[analisi gratuita del discorso](/speaking-coach/it/tools/free-speech-review/) e guarda dove si concentrano gli intercalari.
+Per capire se vai troppo veloce, leggi il discorso con il cronometro del telefono e dividi le parole per i minuti. Poi registralo e riascoltalo per sentire dove si concentrano gli intercalari.
 
 La parte più difficile da provare da soli è l'obiezione: hai bisogno di qualcuno che ti contraddica. In Speaking Coach, che funziona in italiano, puoi descrivere la situazione e un partner IA ti risponde come farebbe un compagno scettico, incalzandoti su quello che hai detto.
 

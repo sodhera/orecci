@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/nl/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/nl/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom ze ernaar vragen
 
@@ -81,7 +80,7 @@ Zo heeft de commissie de vraag al half beantwoord voordat je binnenkomt. Hoe je 
 1. Schrijf je drie zinnen op: reden, wat je deed, waarom je nu klaar bent.
 2. Lees ze hardop. Klinkt het als een verontschuldiging? Schrap woorden als "helaas" en "jammer genoeg".
 3. Zeg het tegen iemand die je niet goed kent, en laat die persoon één keer doorvragen.
-4. Neem jezelf op. Bij een gevoelig onderwerp gaan veel mensen sneller en zachter praten; met de [tempometer](/speaking-coach/nl/tools/pace-checker/) zie je of dat bij jou zo is.
+4. Neem jezelf op. Bij een gevoelig onderwerp gaan veel mensen sneller en zachter praten; bij het terugluisteren hoor je of dat bij jou zo is.
 
 Juist bij deze vraag helpt het om hem tien keer hardop te zeggen, tot hij niet meer spannend klinkt. Speaking Coach geeft je daarvoor een AI-interviewer die naar je cv vraagt, ook naar het gat, en die kan doorvragen zoals een echte commissie.
 

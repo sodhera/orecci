@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/small-talk/how-to-start-a-conversation/
   - /speaking-coach/nl/small-talk/small-talk-topics/
   - /speaking-coach/nl/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/nl/tools/conversation-drill/
 ---
 ## Elk antwoord bevat haakjes
 
@@ -95,7 +94,7 @@ Een lijst met onderwerpen die bijna altijd werken vind je bij [goede small talk 
 
 ## Oefenen
 
-Doorvragen is een reflex, en die train je hardop. De [gespreksoefening](/speaking-coach/nl/tools/conversation-drill/) geeft je zinnen als "Ik ben net verhuisd naar Utrecht" en vraagt om een vervolgvraag, met je tempo en pauzes erbij. In Speaking Coach praat je met een vreemde die hallo zegt, en is het aan jou om het gesprek op gang te houden; daarna krijg je tips die citeren wat je zei.
+Doorvragen is een reflex, en die train je hardop. Neem een zin als "Ik ben net verhuisd naar Utrecht" en bedenk hardop meteen een vervolgvraag, zonder lang na te denken. In Speaking Coach praat je met een vreemde die hallo zegt, en is het aan jou om het gesprek op gang te houden; daarna krijg je tips die citeren wat je zei.
 
 ## Veelgestelde vragen
 

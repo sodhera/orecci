@@ -11,7 +11,6 @@ related:
   - /speaking-coach/glossary/vocal-variety/
   - /speaking-coach/guides/how-to-use-pauses/
   - /speaking-coach/guides/record-yourself-speaking/
-  - /speaking-coach/tools/pace-checker/
 ---
 ## Why voices go flat
 
@@ -89,7 +88,7 @@ Your voice sounds more varied inside your head than it does to other people. The
 4. **Re-record only those parts** with one dial changed.
 5. **Compare the two versions.** If you can't hear a difference, exaggerate more.
 
-The [record yourself guide](/speaking-coach/guides/record-yourself-speaking/) has a full playback checklist. Checking your words per minute with the [pace checker](/speaking-coach/tools/pace-checker/) also helps: a very even, fast pace often goes with a flat delivery.
+The [record yourself guide](/speaking-coach/guides/record-yourself-speaking/) has a full playback checklist. Counting your words per minute on a one-minute stretch also helps: a very even, fast pace often goes with a flat delivery.
 
 ## Common mistakes
 

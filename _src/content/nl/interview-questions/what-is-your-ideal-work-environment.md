@@ -12,7 +12,6 @@ related:
   - /speaking-coach/nl/interview-questions/what-do-you-know-about-our-company/
   - /speaking-coach/nl/interview-questions/why-do-you-want-to-work-here/
   - /speaking-coach/nl/interview-questions/do-you-have-any-questions-for-us/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer eigenlijk vraagt
 

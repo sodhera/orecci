@@ -74,7 +74,7 @@ Avsluta med en mening som knyter ihop: ”Det gemensamma för de här tre är at
 | Skämta på din egen bekostnad | Det kan fastna som en stämpel | Säg något du faktiskt gillar |
 | Läsa från mobilen | Du tittar ner hela tiden | Lär dig första och sista meningen |
 
-Vill du se hur ofta du säger ”typ” och ”liksom” när du är nervös kan du prova [räknaren för utfyllnadsord](/speaking-coach/sv/tools/filler-word-counter/).
+Vill du veta hur ofta du säger ”typ” och ”liksom” när du är nervös, spela in dig med mobilen och räkna dem.
 
 ## Vanliga frågor
 

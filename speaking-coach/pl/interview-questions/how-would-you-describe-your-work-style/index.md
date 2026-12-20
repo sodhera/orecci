@@ -69,7 +69,7 @@ Nie wymyślaj stylu pod ogłoszenie. Jeśli rekruter poprosi o przykład, musisz
 
 ## Przećwicz to z dopytaniem
 
-Po tej odpowiedzi rekruter często pyta: „Może Pan podać przykład?” albo „A co, kiedy to nie działa?”. Powiedz swoją odpowiedź na głos, a potem odpowiedz na te dwa dopytania bez kartki. [Test odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) pokaże ci tempo i słowa-wypełniacze. Jeśli chcesz rozmówcy, który naprawdę dopytuje, rekruter AI w Speaking Coach reaguje na to, co powiedziałeś, zamiast czytać pytania z listy.
+Po tej odpowiedzi rekruter często pyta: „Może Pan podać przykład?” albo „A co, kiedy to nie działa?”. Powiedz swoją odpowiedź na głos, a potem odpowiedz na te dwa dopytania bez kartki. Nagraj się telefonem i odsłuchaj, czy nie przyspieszasz i ile razy pada „yyy”. Jeśli chcesz rozmówcy, który naprawdę dopytuje, rekruter AI w Speaking Coach reaguje na to, co powiedziałeś, zamiast czytać pytania z listy.
 
 ## Najczęstsze pytania
 

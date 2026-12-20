@@ -11,7 +11,6 @@ related:
   - /speaking-coach/de/speeches/best-man-speech/
   - /speaking-coach/de/speeches/wedding-toast/
   - /speaking-coach/de/speeches/father-of-the-bride-speech/
-  - /speaking-coach/de/tools/speech-length-calculator/
 ---
 ## Was die Gäste von dir hören wollen
 
@@ -29,7 +28,7 @@ Die meisten Trauzeuginnen haben ohnehin schon viel gemacht: Junggesellinnenabsch
 | 4. Der Partner | Woran du gemerkt hast, dass er oder sie passt | 45–60 Sekunden |
 | 5. Wunsch und Trinkspruch | Ein Satz an beide, dann Gläser hoch | 20–30 Sekunden |
 
-Das sind gut dreieinhalb Minuten. Bei etwa 140 Wörtern pro Minute entspricht das rund 500 Wörtern. Prüf deinen Entwurf mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/), bevor du weiter feilst.
+Das sind gut dreieinhalb Minuten. Bei etwa 140 Wörtern pro Minute entspricht das rund 500 Wörtern. Lies deinen Entwurf einmal laut mit Stoppuhr, bevor du weiter feilst.
 
 ## Beispielsätze für jeden Teil
 
@@ -82,7 +81,7 @@ Nicht jede Trauzeugin muss eine klassische Rede halten. Auf deutschen Hochzeiten
 1. **Lern die ersten zwei Sätze auswendig.** Wenn der Einstieg sitzt, beruhigt sich die Stimme.
 2. **Schreib auf Karten, nicht aufs Handy.** Ein Handy sperrt sich genau dann, wenn du hinschauen musst.
 3. **Halt Taschentücher bereit.** Wenn du bei Teil 4 weinen musst, ist das kein Fehler. Atme einmal, lächle, lies weiter.
-4. **Sprich langsamer, als es sich richtig anfühlt.** Aufregung macht schnell. Nimm einen Probedurchlauf auf und miss dein Tempo mit dem [Sprechtempo-Messer](/speaking-coach/de/tools/pace-checker/).
+4. **Sprich langsamer, als es sich richtig anfühlt.** Aufregung macht schnell. Nimm einen Probedurchlauf mit dem Handy auf und hör, ob du zu schnell wirst.
 5. **Übe vor einer Person, nicht nur vor dem Spiegel.** Erst ein echtes Gegenüber zeigt dir, wo die Pointe nicht ankommt.
 
 Wenn gerade niemand Zeit hat: In der Speaking-Coach-App hältst du die Rede auf Deutsch vor einem KI-Publikum und bekommst danach Tempo, Füllwörter wie „also“ oder „ähm“ und Tipps, die deine eigenen Sätze zitieren.

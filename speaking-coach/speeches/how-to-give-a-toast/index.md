@@ -72,7 +72,7 @@ Customs vary by family, country and occasion, but these are widely followed:
 | Work milestone or launch | 1 to 2 minutes | 150 to 300 |
 | Wedding, milestone birthday, retirement | 2 to 5 minutes | 300 to 650 |
 
-Word counts assume a relaxed pace of about 130 words a minute. Check your own with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/). For the bigger occasions, see the dedicated pages: [wedding toast](/speaking-coach/speeches/wedding-toast/), [birthday toast](/speaking-coach/speeches/birthday-toast/) or [retirement toast](/speaking-coach/speeches/retirement-toast/).
+Word counts assume a relaxed pace of about 130 words a minute. Check your own by reading out loud for one minute with a phone stopwatch and counting the words. For the bigger occasions, see the dedicated pages: [wedding toast](/speaking-coach/speeches/wedding-toast/), [birthday toast](/speaking-coach/speeches/birthday-toast/) or [retirement toast](/speaking-coach/speeches/retirement-toast/).
 
 ## Mistakes to avoid
 

@@ -75,7 +75,7 @@ Wenn du deine Stunde hinter dir hast und dich nicht wohlfühlst, darfst du gehen
 
 ## Vorher laut ausprobieren
 
-Wenn du weißt, dass dir der erste Satz im Hals stecken bleibt, sag ihn vorher ein paarmal laut. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du im Browser auf Sätze wie „Woher kennst du eigentlich die Gastgeberin?“. In der Speaking-Coach-App spricht dich ein KI-Gesprächspartner auf Deutsch an wie ein Fremder auf der Party, und du übst, das Gespräch weiterzuführen.
+Wenn du weißt, dass dir der erste Satz im Hals stecken bleibt, sag ihn vorher ein paarmal laut. Antworte dabei auch laut auf Sätze wie „Woher kennst du eigentlich die Gastgeberin?“. In der Speaking-Coach-App spricht dich ein KI-Gesprächspartner auf Deutsch an wie ein Fremder auf der Party, und du übst, das Gespräch weiterzuführen.
 
 ## Häufige Fragen
 

@@ -62,7 +62,7 @@ This is general interview preparation, not legal or clinical guidance. In a real
 - Jumping straight to a decision in ethics questions without showing your reasoning.
 - Pretending you'd never need help from a physician.
 
-Say your "why PA" answer out loud until it's under 90 seconds and sounds like you, not a personal statement read aloud. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words; Speaking Coach adds an interviewer who asks a follow-up on what you just said.
+Say your "why PA" answer out loud until it's under 90 seconds and sounds like you, not a personal statement read aloud. Recording yourself on your phone shows your pace and filler words; Speaking Coach adds an interviewer who asks a follow-up on what you just said.
 
 ## Questions people ask
 

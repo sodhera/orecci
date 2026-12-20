@@ -67,7 +67,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 1. Bu pozisyonda iki üç yıl çalışmış birinin nereye geçtiğini LinkedIn'de bak. Bu, şirkette gerçekçi olan yolu gösterir.
 2. O yollardan sana uyanı seç.
 3. Yön, bağlantı, esneklik cümlelerini yaz.
-4. Sesli söyle; 60 saniyeyi geçme. [Konuşma süresi hesaplayıcı](/speaking-coach/tr/tools/speech-length-calculator/) kelime sayını süreye çevirir.
+4. Sesli söyle; 60 saniyeyi geçme. Telefonundaki kronometreyle süre tut.
 
 Bu soru çoğu zaman [sizi ne motive eder](/speaking-coach/tr/interview-questions/what-motivates-you/) sorusuyla birlikte gelir; iki cevabın birbirini tutması gerekir.
 

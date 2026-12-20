@@ -49,7 +49,7 @@ In manchen Fächern, etwa in Deutsch, Englisch oder im ersten Seminar, sollst du
 4. **Was du dir vornimmst (20 Sekunden).** Für dieses Schuljahr, dieses Semester, diesen Kurs.
 5. **Zurück zum Bild (10 Sekunden).** „Und deshalb hängt der Anhänger an meinem Schlüssel und nicht in einer Schublade.“
 
-Bei etwa 130 Wörtern pro Minute sind zweieinhalb Minuten rund 325 Wörter. Rechne nach mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/).
+Bei etwa 130 Wörtern pro Minute sind zweieinhalb Minuten rund 325 Wörter. Lies deinen Text laut und stopp die Zeit.
 
 ## Typische Fehler
 
@@ -67,7 +67,7 @@ Bei etwa 130 Wörtern pro Minute sind zweieinhalb Minuten rund 325 Wörter. Rech
 - **Schau beim Namen in die Runde.** Nicht auf den Tisch.
 - **Hör den anderen zu.** Wenn vor dir jemand etwas Ähnliches erzählt, greif es auf: „Wie Ben spiele ich auch Basketball, aber schlechter.“ Das wirkt locker.
 
-Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) kannst du im Browser laut auf Einstiegsfragen antworten und siehst, wie schnell du sprichst. Wer seine Vorstellung vor einem Gegenüber üben will, das danach nachfragt, kann das in der Speaking-Coach-App auf Deutsch tun.
+Nimm deine Vorstellung einmal mit dem Handy auf und hör, wie schnell du sprichst. Wer seine Vorstellung vor einem Gegenüber üben will, das danach nachfragt, kann das in der Speaking-Coach-App auf Deutsch tun.
 
 ## Häufige Fragen
 

@@ -79,7 +79,7 @@ Nota che l'ultimo esempio non ha un collegamento forzato con il lavoro. Va benis
 
 ## Come allenarti
 
-Raccontare una passione è più vicino a una conversazione che a una risposta da colloquio. Prova a raccontarla ad alta voce a qualcuno, e fatti fare due domande di seguito: è lì che si vede se ne parli con naturalezza. Il [drill di conversazione](/speaking-coach/it/tools/conversation-drill/) ti aiuta a esercitarti a mandare avanti uno scambio, e la guida su [come tenere viva una conversazione](/speaking-coach/it/small-talk/how-to-keep-a-conversation-going/) ti dà spunti per rispondere senza chiuderti. Nell'app Speaking Coach, in italiano, il selezionatore IA ti chiede delle tue passioni e fa domande di approfondimento come in un colloquio vero.
+Raccontare una passione è più vicino a una conversazione che a una risposta da colloquio. Prova a raccontarla ad alta voce a qualcuno, e fatti fare due domande di seguito: è lì che si vede se ne parli con naturalezza. La guida su [come tenere viva una conversazione](/speaking-coach/it/small-talk/how-to-keep-a-conversation-going/) ti dà spunti per rispondere senza chiuderti. Nell'app Speaking Coach, in italiano, il selezionatore IA ti chiede delle tue passioni e fa domande di approfondimento come in un colloquio vero.
 
 ## Domande frequenti
 

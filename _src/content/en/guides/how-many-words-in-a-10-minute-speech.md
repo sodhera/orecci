@@ -4,13 +4,9 @@ description: "A 10-minute speech is about 1,400 words (1,100–1,700 by pace). S
 answer: "A 10-minute speech is about 1,400 words at an average speaking pace of 140 words per minute, and between 1,100 words (slow) and 1,700 words (fast). For a talk with slides, pauses or laughs, write about 1,120 to 1,260 words, which is 80 to 90 percent of 1,400. That is enough for three sections with a point each, an opening and a close."
 breadcrumb: "10-minute speech: word count"
 updated: 2026-11-17
-tool: speech-length
-tool_minutes: 10
 practice_heading: "Rehearse your ten minutes, questions included"
 practice_prompt: "Play the audience at a small conference while I give my 10-minute talk on cutting volunteer no-shows, then ask the questions a skeptical volunteer coordinator would ask."
 related:
-  - /speaking-coach/tools/speech-length-calculator/
-  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/guides/how-many-words-in-a-5-minute-speech/
   - /speaking-coach/guides/how-to-structure-a-presentation/
   - /speaking-coach/interviews/interview-presentation/
@@ -26,7 +22,7 @@ related:
 
 Conversational English is commonly cited at about 120 to 160 words per minute, and presentations often land around 130 to 150. Over ten minutes, slow and fast end up 600 words apart, more than four minutes of talking at an average pace.
 
-Slides cost time that holds no words: the click, the glance at the screen, "as you can see here". With slides, plan near the bottom of the range, around 1,100 to 1,150 words: the slow pace the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) suggests for slide talks.
+Slides cost time that holds no words: the click, the glance at the screen, "as you can see here". With slides, plan near the bottom of the range, around 1,100 to 1,150 words: a slow pace of about 110 words per minute.
 
 **In pages,** 1,400 words is nearly three single-spaced pages, or five to six double-spaced, using the rough rule of thumb of 500 words to a single-spaced page of 12-point text. That is too much to read from: write the script to find your words, then speak from notes.
 
@@ -74,7 +70,7 @@ Your pace is 8,400 divided by your time in seconds. Over ten minutes, the differ
 
 The last column is 80% of the one before it, rounded to the nearest 10: the bottom of the range, because slides cost time. Twenty seconds' difference on the sample becomes 480 words over the whole talk, about 3 minutes 26 seconds at an average pace. A 1,400-word script written for an average pace takes 12 minutes 44 seconds for a slow speaker.
 
-The opening is only a sample, so time one full run with your slides, or measure it with the [pace checker](/speaking-coach/tools/pace-checker/). In Speaking Coach you can add your slides as a PDF, swipe through them while you speak, then answer the questions your audience would ask.
+The opening is only a sample, so time one full run with your slides on your phone's stopwatch. In Speaking Coach you can add your slides as a PDF, swipe through them while you speak, then answer the questions your audience would ask.
 
 ## Slides for a 10-minute presentation
 

@@ -78,7 +78,7 @@ You might hear "What would you do if you saw a coworker giving away free food?" 
 
 ## How to practice
 
-Say your availability and the wrong-order answer out loud a few times. Each answer should take 20 to 40 seconds. The free [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words so you can hear whether you sound sure.
+Say your availability and the wrong-order answer out loud a few times. Each answer should take 20 to 40 seconds. Record them on your phone and listen back for your pace and filler words, so you can hear whether you sound sure.
 
 ## Questions people ask
 

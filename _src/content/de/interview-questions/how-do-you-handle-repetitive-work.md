@@ -10,7 +10,6 @@ related:
   - /speaking-coach/de/interview-questions/what-motivates-you/
   - /speaking-coach/de/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/de/interview-questions/how-do-you-prioritize-your-work/
-  - /speaking-coach/de/tools/interview-answer-review/
 ---
 ## Warum das gefragt wird
 
@@ -75,7 +74,7 @@ Ausgedachte Beispiele mit erfundenen Details. Nimm deine eigenen Gewohnheiten un
 
 ## Üb es laut
 
-Sprich deine Antwort in etwa 45 Sekunden: ein ehrlicher Satz, zwei Gewohnheiten, eine Verbesserung. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du, wie lange du wirklich brauchst und wie oft „also“ oder „halt“ dazwischenrutschen. Übe dann eine wahrscheinliche Nachfrage: „Wie stellen Sie sicher, dass Ihnen keine Fehler passieren, wenn Sie müde sind?“ Wenn das Gegenüber eher wissen will, was dich antreibt, hilft dir auch die Seite zu [„Was motiviert Sie?“](/speaking-coach/de/interview-questions/what-motivates-you/).
+Sprich deine Antwort in etwa 45 Sekunden: ein ehrlicher Satz, zwei Gewohnheiten, eine Verbesserung. Nimm dich mit dem Handy auf: Beim Anhören merkst du, wie lange du wirklich brauchst und wie oft „also“ oder „halt“ dazwischenrutschen. Übe dann eine wahrscheinliche Nachfrage: „Wie stellen Sie sicher, dass Ihnen keine Fehler passieren, wenn Sie müde sind?“ Wenn das Gegenüber eher wissen will, was dich antreibt, hilft dir auch die Seite zu [„Was motiviert Sie?“](/speaking-coach/de/interview-questions/what-motivates-you/).
 
 ## Häufige Fragen
 

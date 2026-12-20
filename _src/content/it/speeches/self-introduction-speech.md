@@ -10,7 +10,6 @@ practice_prompt: "Domani devo presentarmi al primo giorno del master. Fai la par
 related:
   - /speaking-coach/it/small-talk/first-day-at-work/
   - /speaking-coach/it/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/it/tools/pace-checker/
   - /speaking-coach/it/small-talk/how-to-start-a-conversation/
 ---
 ## La formula dei 60 secondi
@@ -83,7 +82,7 @@ Il tono resta lo stesso: semplice, un sorriso, nessuna fretta.
 
 1. Scrivi le quattro parti, una riga ciascuna.
 2. Dilla ad alta voce tre volte, cronometrando. Se superi il minuto, taglia la parte 2.
-3. Controlla la velocità con il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/): se vai oltre le 170 parole al minuto, rallenta.
+3. Controlla la velocità: leggi per un minuto con il cronometro del telefono e conta le parole. Se vai oltre le 170 parole al minuto, rallenta.
 4. Preparati alla domanda che arriverà dopo, sul tuo dettaglio. Avere una seconda frase pronta ti aiuta a trasformare la presentazione in una conversazione.
 
 In Speaking Coach, che funziona in italiano, c'è una scena per presentarsi: un partner IA ti ascolta, ti fa una domanda come farebbe un compagno e dopo ti dice cosa tenere e cosa cambiare.

@@ -63,7 +63,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva berättelsen
 
-Ledarskapsberättelser blir lätt långa eftersom det hände mycket. Säg din högt och korta tills den är under två minuter. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du öva med en intervjuare som frågar vidare om hur du hanterade den som inte ville vara med.
+Ledarskapsberättelser blir lätt långa eftersom det hände mycket. Säg din högt och korta tills den är under två minuter. Spela in dig med mobilen och ta tid. I Speaking Coach kan du öva med en intervjuare som frågar vidare om hur du hanterade den som inte ville vara med.
 
 ## Vanliga frågor
 

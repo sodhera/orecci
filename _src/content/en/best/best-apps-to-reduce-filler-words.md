@@ -1,7 +1,7 @@
 ---
 title: "Best Apps to Reduce Filler Words in 2026 (Stop Saying Um)"
 description: "Apps that count um, uh, like and you know, compared as of November 2026: live alerts or reports, free options, platforms, and which suit conversations."
-answer: "To be warned the moment you say \"um\", use an app that flags fillers live: Speeko (which now has a free tier), PowerPoint Speaker Coach, or The Um Detector, which vibrates your phone. To see patterns afterwards, Orai and Yoodli report fillers after a solo talk, Huru after a free mock interview, and the Speaking Coach app after a real back-and-forth conversation, in 20 languages. The free AI voice review on this site counts fillers in English, two reviews a day."
+answer: "To be warned the moment you say \"um\", use an app that flags fillers live: Speeko (which now has a free tier), PowerPoint Speaker Coach, or The Um Detector, which vibrates your phone. To see patterns afterwards, Orai and Yoodli report fillers after a solo talk, Huru after a free mock interview, and the Speaking Coach app after a real back-and-forth conversation, in 20 languages."
 breadcrumb: "Apps to reduce filler words"
 updated: 2026-11-19
 published: 2026-10-22
@@ -9,8 +9,6 @@ order: 7
 practice_heading: "Count your fillers in a real conversation"
 practice_prompt: "Ask me three questions about my job, keep the conversation going, then tell me which filler words I used most and where."
 related:
-  - /speaking-coach/tools/filler-word-counter/
-  - /speaking-coach/tools/free-speech-review/
   - /speaking-coach/guides/stop-saying-um/
   - /speaking-coach/guides/how-to-stop-saying-like/
   - /speaking-coach/glossary/filler-words/
@@ -45,8 +43,7 @@ We make Speaking Coach, one of the apps below. We checked every other app's own 
 | Orai | A report after a solo speech | Free download; paid plans | iPhone | Scores fillers with pace, clarity, energy; transcript |
 | Yoodli | Reports after talks and roleplays | 5 sessions for life | Web | Speaking report with pacing and fillers |
 | Huru | Fillers in interview answers | Free for job seekers | Web, iPhone | Filler and hedging words per 100 words in the debrief |
-| Speaking Coach app (ours) | Fillers in real conversations, in 20 languages | No free tier; a free AI voice review on this site | iPhone, Android | Counts fillers after a back-and-forth; quotes where they piled up |
-| [Filler word counter](/speaking-coach/tools/filler-word-counter/) (ours) | A quick count, or a pasted transcript | Free | Your browser | No AI: counts fillers for the page's language |
+| Speaking Coach app (ours) | Fillers in real conversations, in 20 languages | No free tier; subscription | iPhone, Android | Counts fillers after a back-and-forth; quotes where they piled up |
 
 ## The live counters
 
@@ -67,8 +64,6 @@ We make Speaking Coach, one of the apps below. We checked every other app's own 
 **Huru** shows filler and hedging words per 100 words in the debrief after a free AI mock interview. **Pick it if** your fillers pile up in interviews.
 
 **The Speaking Coach app (ours)** counts your fillers after a real conversation: an interviewer who follows up, a stranger at a party, a manager asking for an update. You see fillers next to your pace, long pauses and tips that quote what you said, then retry the moment where they piled up. It works in 20 languages, which matters because fillers differ: Spanish speakers say "este" and "o sea", French speakers "euh" and "du coup". It's a subscription. **Skip it if** you only want a free count of a prepared speech.
-
-**Free on this site:** the [free speech review](/speaking-coach/tools/free-speech-review/) gives an AI voice review of up to 2 minutes (3 for a speech): filler words, pace and long pauses, plus feedback that quotes your words, with one thing to keep, one change and one sentence rewritten more clearly. English only, two reviews per network per day, no account. Your audio goes to Speaking Coach's server for transcription and is not kept.
 
 ## Older filler apps you may have read about
 
@@ -94,7 +89,7 @@ As of November 2026: Speeko or The Um Detector for live alerts, Orai for a repor
 
 ### Is there a free app that counts filler words?
 
-Yes. Speeko has a free tier, The Um Detector is free for 5 minutes a day, and PowerPoint Speaker Coach is free in preview. On this site, the filler word counter is free in your browser and the AI voice review gives two free English reviews a day. LikeSo 2.0 is no longer free.
+Yes. Speeko has a free tier, The Um Detector is free for 5 minutes a day, and PowerPoint Speaker Coach is free in preview. You can also count by hand: record yourself on your phone and tally each filler as you listen back. LikeSo 2.0 is no longer free.
 
 ### Which app buzzes when I say um?
 

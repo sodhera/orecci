@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pl/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pl/small-talk/party-where-you-know-no-one/
   - /speaking-coach/pl/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/pl/tools/small-talk-drill/
 ---
 ## Dlaczego to wydaje się dziwne
 
@@ -85,7 +84,7 @@ Jeśli rozmowa się przeciąga, a naturalnego końca nie widać, zajrzyj do pora
 
 Stres przed zagadaniem do obcego jest normalny i nie zniknie po jednej próbie. Pomaga przygotowanie jednego pierwszego zdania do sytuacji, w której często bywasz, na przykład do kolejki w sklepie albo pociągu do pracy. Powiedz je kilka razy na głos w domu. Mózg uspokaja się, gdy coś już kiedyś „się wydarzyło”.
 
-Możesz zacząć od [ćwiczenia small talku](/speaking-coach/pl/tools/small-talk-drill/), w którym odpowiadasz na głos na losowe zagajenia. A jeśli chcesz, żeby ktoś naprawdę odpowiadał, w aplikacji Speaking Coach jest scena, w której nieznajoma osoba mówi „cześć”, a ty prowadzisz rozmowę po polsku. Możesz wybrać poziom presji, od łagodnego (Gentle) po trudny (Tough), i zacząć od tego, przy którym czujesz się pewnie.
+Możesz zacząć sam: powiedz na głos kilka zagajeń i nagraj się telefonem. A jeśli chcesz, żeby ktoś naprawdę odpowiadał, w aplikacji Speaking Coach jest scena, w której nieznajoma osoba mówi „cześć”, a ty prowadzisz rozmowę po polsku. Możesz wybrać poziom presji, od łagodnego (Gentle) po trudny (Tough), i zacząć od tego, przy którym czujesz się pewnie.
 
 ## Najczęstsze pytania
 

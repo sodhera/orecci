@@ -63,7 +63,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Fale sua resposta em voz alta e escute se ela soa verdadeira. Motivação decorada é fácil de perceber: a voz fica plana bem no ponto em que deveria ter mais energia. Grave no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) e preste atenção na parte da história: é ali que a sua voz precisa mostrar que você gosta daquilo.
+Fale sua resposta em voz alta e escute se ela soa verdadeira. Motivação decorada é fácil de perceber: a voz fica plana bem no ponto em que deveria ter mais energia. Grave no celular e preste atenção na parte da história: é ali que a sua voz precisa mostrar que você gosta daquilo.
 
 No Speaking Coach, o recrutador de IA pode perguntar "e se a vaga não tiver isso todo dia?", uma continuação comum, e no fim mostra uma frase sua com uma sugestão de como dizer melhor.
 

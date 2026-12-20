@@ -77,7 +77,7 @@ Bastano quindici minuti di ricerca per trasformare una risposta generica in una 
 
 ## Dilla, non limitarti a scriverla
 
-Ai colloqui per uno stage le risposte escono spesso di corsa, perché si cerca di farci stare tutto. Dilla ad alta voce e cronometrati: se superi il minuto, taglia la premessa. Il [misuratore di velocità](/speaking-coach/it/tools/pace-checker/) ti dice se stai correndo. Se hai poca esperienza di lavoro, preparati anche alla domanda sulle [attività extracurricolari](/speaking-coach/it/interview-questions/tell-me-about-your-extracurricular-activities/), che ai colloqui per gli stage arriva spesso.
+Ai colloqui per uno stage le risposte escono spesso di corsa, perché si cerca di farci stare tutto. Dilla ad alta voce e cronometrati: se superi il minuto, taglia la premessa. Per capire se stai correndo, registrati con il telefono e riascoltati. Se hai poca esperienza di lavoro, preparati anche alla domanda sulle [attività extracurricolari](/speaking-coach/it/interview-questions/tell-me-about-your-extracurricular-activities/), che ai colloqui per gli stage arriva spesso.
 
 Nell'app Speaking Coach, che funziona in italiano, puoi fare un breve colloquio simulato per lo stage: il selezionatore IA ti incalza su quello che hai detto di poter fare e alla fine vedi la tua velocità in parole al minuto, così sai se hai corso.
 

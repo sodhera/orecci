@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/how-do-you-prioritize-your-work/
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que o entrevistador quer saber
 
@@ -77,7 +76,7 @@ Se você tem uma condição de saúde ligada a estresse ou ansiedade, não é ob
 
 ## Como treinar
 
-O conteúdo da resposta é só metade. A outra metade é como você soa ao dizer. Se a voz acelera e os "né" aparecem quando você fala de pressão, o entrevistador percebe. Grave sua resposta e confira seu ritmo no [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/).
+O conteúdo da resposta é só metade. A outra metade é como você soa ao dizer. Se a voz acelera e os "né" aparecem quando você fala de pressão, o entrevistador percebe. Grave sua resposta no celular e ouça seu ritmo.
 
 Para treinar com pressão de verdade, no Speaking Coach você escolhe o nível de pressão do entrevistador de IA, do mais gentil ao mais duro, e pode pedir uma pausa quando precisar pensar.
 

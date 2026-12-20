@@ -10,7 +10,6 @@ related:
   - /speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/it/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa cerca il selezionatore
 
@@ -76,7 +75,7 @@ Accennalo in breve, perché dimostra giudizio:
 
 ## Allenati con la rabbia vera, non con una versione educata
 
-La parte difficile di questa domanda non è conoscere i passi, ma dirli con calma mentre qualcuno alza la voce. Provarla con un amico che resta gentile non ti prepara. Nell'app Speaking Coach, che funziona in italiano, c'è una scena in cui gestisci un cliente maleducato, e puoi alzare la pressione fino al livello duro per allenarti a tenere la voce ferma. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra se acceleri e quanti intercalari aggiungi quando sei sotto tensione. Per la stessa capacità vista da un altro lato, leggi come rispondere a [«Come gestisce lo stress e la pressione?»](/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/).
+La parte difficile di questa domanda non è conoscere i passi, ma dirli con calma mentre qualcuno alza la voce. Provarla con un amico che resta gentile non ti prepara. Nell'app Speaking Coach, che funziona in italiano, c'è una scena in cui gestisci un cliente maleducato, e puoi alzare la pressione fino al livello duro per allenarti a tenere la voce ferma. Se ti registri con il telefono e ti riascolti, senti se acceleri e quanti intercalari aggiungi quando sei sotto tensione. Per la stessa capacità vista da un altro lato, leggi come rispondere a [«Come gestisce lo stress e la pressione?»](/speaking-coach/it/interview-questions/how-do-you-handle-stress-and-pressure/).
 
 ## Domande frequenti
 

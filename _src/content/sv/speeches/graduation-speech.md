@@ -10,8 +10,6 @@ practice_prompt: "Jag ska hålla tal för min klass på studentavslutningen. Var
 related:
   - /speaking-coach/sv/speeches/persuasive-speech/
   - /speaking-coach/sv/speeches/self-introduction-speech/
-  - /speaking-coach/sv/tools/pace-checker/
-  - /speaking-coach/sv/tools/speech-length-calculator/
 ---
 ## Vem talar, och när?
 
@@ -73,7 +71,7 @@ Ett påhittat utdrag för en gymnasieklass. Byt ut detaljerna mot era egna.
 
 Utomhus försvinner rösten snabbt, och glada studenter är inte den mest tålmodiga publiken. Tala långsammare än du tror att du behöver, och gör en paus efter varje minne så att skratten hinner komma. Läs gärna från papper, men titta upp i öppningen och i sista meningen.
 
-Spela in dig själv och kolla tempot med [tempomätaren](/speaking-coach/sv/tools/pace-checker/). Om du pratar mycket fortare än när du berättar något för en kompis, lägg in fler pauser. I Speaking Coach kan du öva talet på svenska inför en AI-publik och sedan göra om samma del för att höra vad som ändrades.
+Spela in dig själv med mobilen och lyssna på tempot. Om du pratar mycket fortare än när du berättar något för en kompis, lägg in fler pauser. I Speaking Coach kan du öva talet på svenska inför en AI-publik och sedan göra om samma del för att höra vad som ändrades.
 
 ## Vanliga frågor
 

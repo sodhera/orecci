@@ -10,7 +10,6 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waar de interviewer echt naar luistert
 
@@ -75,7 +74,7 @@ Die laatste fout komt vaak voor en is makkelijk te testen: vertel je verhaal aan
 
 ## Oefen het hardop
 
-Bij deze vraag laat je de vaardigheid zien terwijl je antwoordt. Is je antwoord helder, dan bewijs je het dus twee keer. Zeg het hardop en luister of er vaktermen in zitten die je zelf niet meer opvallen. Met de [gratis antwoordcheck](/speaking-coach/nl/tools/interview-answer-review/) zie je je tempo, je stopwoordjes en wat je precies zei. In Speaking Coach beschrijf je de situatie en speelt de AI-partner de leek aan de andere kant, die doorvraagt op wat je net zei. Dat helpt voor je sollicitatieverhaal, en ook voor de echte uitleg die je op je werk geeft.
+Bij deze vraag laat je de vaardigheid zien terwijl je antwoordt. Is je antwoord helder, dan bewijs je het dus twee keer. Zeg het hardop en luister of er vaktermen in zitten die je zelf niet meer opvallen. Neem jezelf op met je telefoon; bij het terugluisteren hoor je je tempo, je stopwoordjes en wat je precies zei. In Speaking Coach beschrijf je de situatie en speelt de AI-partner de leek aan de andere kant, die doorvraagt op wat je net zei. Dat helpt voor je sollicitatieverhaal, en ook voor de echte uitleg die je op je werk geeft.
 
 ## Veelgestelde vragen
 

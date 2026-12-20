@@ -65,7 +65,7 @@ Påhittade exempel som visar upplägget.
 
 ## Säg det högt
 
-Det kan kännas pinsamt att säga snälla saker om sig själv. Öva så att du kan säga det utan att skratta bort det. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach följer intervjuaren upp med ”Kan du ge ett exempel?”, precis som en riktig rekryterare.
+Det kan kännas pinsamt att säga snälla saker om sig själv. Öva så att du kan säga det utan att skratta bort det. Spela in dig med mobilen och lyssna. I Speaking Coach följer intervjuaren upp med ”Kan du ge ett exempel?”, precis som en riktig rekryterare.
 
 ## Vanliga frågor
 

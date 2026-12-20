@@ -76,7 +76,7 @@ These are examples with made-up details. Use them for the shape, then put in you
 3. **Look at the couple** when you speak to them, and at the room when you raise the glass.
 4. **Say "to [names]" clearly** and wait for the room to echo it before you drink and sit.
 
-Say the toast out loud at least three times before the wedding, ideally standing up. A one-minute toast feels much shorter in your head than it is out loud, and you'll find the line that trips you up. If you want to check the timing, you can try it with the [free speech review](/speaking-coach/tools/free-speech-review/), which shows your pace and filler words.
+Say the toast out loud at least three times before the wedding, ideally standing up. A one-minute toast feels much shorter in your head than it is out loud, and you'll find the line that trips you up. If you want to check the timing, record yourself on your phone and listen back for your pace and filler words.
 
 ## Questions people ask
 

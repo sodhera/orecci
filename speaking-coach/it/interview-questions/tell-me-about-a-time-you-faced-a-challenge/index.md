@@ -48,7 +48,7 @@ Esempio con dettagli inventati.
 >
 > **Risultato.** «Abbiamo chiuso tutte le pratiche in tempo, nessuna sanzione, e la mia guida è diventata il manuale di inserimento per i nuovi assunti. Ho imparato che in un momento di caos la prima cosa è decidere cosa può aspettare.»
 
-Questo esempio dura circa un minuto e quaranta secondi detto a voce. Puoi misurare i tuoi tempi con il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/).
+Questo esempio dura circa un minuto e quaranta secondi detto a voce. Per misurare la tua versione, cronometrati con il telefono.
 
 ## Esempio per un neolaureato
 
@@ -69,7 +69,7 @@ Questo esempio dura circa un minuto e quaranta secondi detto a voce. Puoi misura
 4. Raccontala ad alta voce con il cronometro. Se la Situazione supera i 20 secondi, tagliala.
 5. Preparati alle domande di approfondimento: «Cosa farebbe di diverso?», «Come ha reagito il suo responsabile?». L'app Speaking Coach ha una scena per allenarsi a raccontare un'esperienza con un esempio: il selezionatore IA ascolta la tua storia e ti fa proprio queste domande.
 
-La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra dove fai pause lunghe: spesso arrivano prima del risultato, perché non l'hai fissato.
+Registrati con il telefono e riascoltati per sentire dove fai pause lunghe: spesso arrivano prima del risultato, perché non l'hai fissato.
 
 ## Domande frequenti
 

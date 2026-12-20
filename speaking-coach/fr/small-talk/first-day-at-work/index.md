@@ -86,7 +86,7 @@ Dans beaucoup d'équipes en France, le nouveau apporte des croissants ou un gât
 - **Dites bonjour à tout le monde le matin**, même à ceux que vous connaissez peu. En France, ne pas dire bonjour en arrivant se remarque.
 - **Demandez de l'aide** : c'est le meilleur moyen de créer des liens. « Tu as cinq minutes pour me montrer comment marche l'outil de congés ? »
 
-Pour préparer ces petits échanges, l'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance des phrases de collègues auxquelles répondre à voix haute. Dans l'app Speaking Coach, un partenaire IA peut jouer un collègue à la machine à café, rebondir sur votre réponse et vous montrer ensuite une chose à changer.
+Pour préparer ces petits échanges, dites vos phrases à voix haute, seul ou avec un ami qui joue le collègue. Dans l'app Speaking Coach, un partenaire IA peut jouer un collègue à la machine à café, rebondir sur votre réponse et vous montrer ensuite une chose à changer.
 
 ## Les questions qu'on se pose
 

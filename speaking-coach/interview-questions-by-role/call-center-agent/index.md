@@ -58,7 +58,7 @@ If you don't know something in the role-play, say what you'd do: "Let me check t
 
 1. Write two stories: a customer you turned around and a time you followed a rule someone disliked.
 2. Do the role-play out loud twice with a friend playing an angry customer.
-3. Check your pace. Many people speed up on the phone; the [pace checker](/speaking-coach/tools/pace-checker/) shows your words per minute.
+3. Check your pace. Many people speed up on the phone; record a practice call and listen back to hear whether you rush.
 4. Practice with a partner that reacts. Speaking Coach has a "Handle a rude customer" scene, and the customer responds to what you actually say.
 
 ## Questions people ask

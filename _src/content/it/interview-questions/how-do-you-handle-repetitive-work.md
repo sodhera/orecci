@@ -10,7 +10,6 @@ related:
   - /speaking-coach/it/interview-questions/what-motivates-you/
   - /speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Perché te lo chiedono
 
@@ -77,7 +76,7 @@ Sono esempi con dettagli inventati. Usa le tue abitudini e, se ce l'hai, un migl
 
 Di' la tua risposta in circa 45 secondi: una frase sincera, due abitudini, un miglioramento. Poi preparati alla domanda che arriva quasi sempre dopo: «E come fa a non sbagliare quando è stanco, a fine turno?». Se il ruolo prevede turni lunghi o picchi stagionali, leggi anche come rispondere a [«È disponibile a fare straordinari?»](/speaking-coach/it/interview-questions/are-you-willing-to-work-overtime/).
 
-La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra quanto dura davvero la tua risposta e quanti intercalari ci metti. Per collegare la routine a quello che ti spinge a lavorare bene, guarda anche [«Cosa la motiva?»](/speaking-coach/it/interview-questions/what-motivates-you/).
+Registrati con il telefono e riascoltati: scoprirai quanto dura davvero la tua risposta e quanti intercalari ci metti. Per collegare la routine a quello che ti spinge a lavorare bene, guarda anche [«Cosa la motiva?»](/speaking-coach/it/interview-questions/what-motivates-you/).
 
 ## Domande frequenti
 

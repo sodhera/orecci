@@ -10,7 +10,6 @@ related:
   - /speaking-coach/fr/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/fr/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur cherche
 

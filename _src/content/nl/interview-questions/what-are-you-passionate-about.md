@@ -88,7 +88,7 @@ Verzonnen voorbeelden van de opbouw. Kies iets uit je eigen leven.
 4. Zeg het hardop tegen iemand die je niet goed kent. Vraagt die door, dan werkt het.
 5. Luister of je zelf enthousiast klinkt. Een vlakke stem met veel "eigenlijk" en "gewoon" ondergraaft het beste onderwerp.
 
-Bij deze vraag telt hoe je klinkt minstens zo zwaar als wat je zegt. In Speaking Coach oefen je hem in het Nederlands met een AI-interviewer die doorvraagt op wat je vertelt. Daarna zie je je tempo, je stopwoordjes en tips die je eigen woorden citeren. Wil je zelf eerst je stopwoordjes tellen, gebruik dan de gratis [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/).
+Bij deze vraag telt hoe je klinkt minstens zo zwaar als wat je zegt. In Speaking Coach oefen je hem in het Nederlands met een AI-interviewer die doorvraagt op wat je vertelt. Daarna zie je je tempo, je stopwoordjes en tips die je eigen woorden citeren. Wil je zelf eerst je stopwoordjes tellen, neem jezelf dan op met je telefoon en luister terug.
 
 ## Veelgestelde vragen
 

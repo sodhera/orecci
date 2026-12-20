@@ -10,7 +10,6 @@ related:
   - /speaking-coach/it/speeches/welcome-speech/
   - /speaking-coach/it/speeches/introduction-speech/
   - /speaking-coach/it/speeches/award-presentation-speech/
-  - /speaking-coach/it/tools/speech-length-calculator/
 ---
 ## A cosa serve il discorso di chiusura
 
@@ -26,7 +25,7 @@ A fine evento la gente è stanca, controlla l'orario del treno e pensa alla cena
 | 4. Le informazioni finali | Questionario, slide, attestati, prossimo evento, aperitivo | 20–30 secondi |
 | 5. L'ultima frase | Una chiusura netta, che resta in mente | 10 secondi |
 
-In tutto, da due minuti e mezzo a quattro, cioè 300–500 parole. Puoi verificare la durata del tuo testo con il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/).
+In tutto, da due minuti e mezzo a quattro, cioè 300–500 parole. Per verificare la durata del tuo testo, leggilo ad alta voce con il cronometro del telefono.
 
 ## Il riepilogo: momenti, non verbale
 

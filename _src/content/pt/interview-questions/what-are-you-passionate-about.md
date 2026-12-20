@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/what-motivates-you/
   - /speaking-coach/pt/interview-questions/how-would-you-describe-yourself/
   - /speaking-coach/pt/interview-questions/what-makes-you-unique/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Por que perguntam isso
 
@@ -80,7 +79,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Essa é uma das poucas respostas em que a energia da voz conta mais que a estrutura. Fale da sua paixão em voz alta e grave. Ouça: você parece animado ou recitando? Se recitando, conte de novo como se estivesse falando com um amigo. Use o [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) se perceber muitos "tipo" e "sabe".
+Essa é uma das poucas respostas em que a energia da voz conta mais que a estrutura. Fale da sua paixão em voz alta e grave. Ouça: você parece animado ou recitando? Se recitando, conte de novo como se estivesse falando com um amigo. Se perceber muitos "tipo" e "sabe", conte quantos aparecem na gravação.
 
 No Speaking Coach, o parceiro de IA segue o que você contou com perguntas, como numa conversa de verdade, e no fim mostra o que manter e uma coisa para tentar.
 

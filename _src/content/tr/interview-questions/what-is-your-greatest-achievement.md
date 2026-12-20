@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/tr/interview-questions/what-are-your-strengths/
   - /speaking-coach/tr/interview-questions/what-makes-you-unique/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı ne öğrenmek istiyor
 
@@ -76,7 +75,7 @@ Bunlar yapıyı göstermek için yazılmış örneklerdir; ayrıntılar uydurmad
 2. Yukarıdaki tablodaki ölçütlere göre puanla.
 3. En yüksek puan alan ikisini seç; biri ana cevap, diğeri yedek.
 4. Dört adımlı yapıyla yaz ve sesli anlat. 90 saniyeyi geçiyorsa “neden zordu” kısmını kısalt.
-5. [Konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kaydet; heyecanlı anlatımlarda hız artar.
+5. Telefonuna kaydedip hızını dinle; heyecanlı anlatımlarda hız artar.
 
 Bu hikâye, [karşılaştığınız zor bir durum](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) sorusu için de kullanılabilir. Speaking Coach'ta yapay zekâ mülakatçı “Bu başarıda sizin payınız tam olarak neydi?” gibi ek sorular sorar; payını net söyleyip söyleyemediğini görürsün.
 

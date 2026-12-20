@@ -65,7 +65,7 @@ Hedef, boşluk açıklamanın senin hakkındaki en az ilginç şey gibi duyulmas
 3. Süre tut. 25 saniyeyi geçiyorsa kısalt.
 4. Birinin sana “Peki o sürede ne yaptınız?” diye sormasını iste ve yeni bahaneler eklemeden cevap ver.
 
-Speaking Coach'ta CV'ni ekleyip mülakatçıdan seni boşluk hakkında sorgulamasını isteyebilirsin; gerçekten söylediğin şeyin üstüne ek soru sorar. Ne kadar hızlı konuştuğunu da [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kontrol edebilirsin.
+Speaking Coach'ta CV'ni ekleyip mülakatçıdan seni boşluk hakkında sorgulamasını isteyebilirsin; gerçekten söylediğin şeyin üstüne ek soru sorar. Seans sonunda dakikada kaç kelime konuştuğunu da görürsün.
 
 ## Sık sorulan sorular
 

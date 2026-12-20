@@ -18,7 +18,7 @@ Am Ende einer Veranstaltung sind die Leute müde, schauen auf die Bahn-App und d
 | 4. Wie es weitergeht | Feedbackbogen, Folien, nächster Termin, Get-together | 20 bis 30 Sekunden |
 | 5. Letzter Satz | Ein klarer Schluss, der hängen bleibt | 10 Sekunden |
 
-Zusammen etwa zweieinhalb bis vier Minuten, also 300 bis 500 Wörter. Mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) prüfst du, ob dein Text in die Zeit passt.
+Zusammen etwa zweieinhalb bis vier Minuten, also 300 bis 500 Wörter. Lies deinen Text einmal laut mit Stoppuhr, dann weißt du, ob er in die Zeit passt.
 
 ## Der Rückblick: Momente statt Protokoll
 
@@ -77,7 +77,7 @@ Den letzten Satz nehmen die Leute mit nach draußen. Plan ihn Wort für Wort. Gu
 - **Eine klare Verabschiedung:** „Kommen Sie gut nach Hause, und allen, die mit der Bahn fahren: viel Glück.“
 - **Ein kurzer Dank:** „Danke Ihnen allen. Einen schönen Abend noch.“
 
-Dann hör auf. Häng kein „Ja, also, das war's dann“ dran. Tritt einen Schritt zurück und überlass den Rest dem Applaus oder der Musik. Wenn du hören willst, ob dein Schluss trägt, sprich ihn einmal in den kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/): Er zeigt dir Tempo, Füllwörter und lange Pausen.
+Dann hör auf. Häng kein „Ja, also, das war's dann“ dran. Tritt einen Schritt zurück und überlass den Rest dem Applaus oder der Musik. Wenn du hören willst, ob dein Schluss trägt, nimm ihn einmal mit dem Handy auf und hör auf Tempo, Füllwörter und lange Pausen.
 
 ## Was du vermeidest
 

@@ -10,7 +10,6 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
   - /speaking-coach/sv/interview-questions/what-are-your-strengths/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad frågan egentligen testar
 
@@ -75,7 +74,7 @@ Det sista misstaget är vanligt och lätt att testa: berätta historien för nå
 
 ## Öva högt
 
-Den här frågan belönar dig för att göra det den frågar om. Är ditt svar tydligt visar du förmågan två gånger. Säg svaret högt och lyssna efter facktermer du inte märkte när du skrev det. Med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) får du det du sa i text, och då syns jargongen svart på vitt.
+Den här frågan belönar dig för att göra det den frågar om. Är ditt svar tydligt visar du förmågan två gånger. Säg svaret högt och lyssna efter facktermer du inte märkte när du skrev det. Spela in dig med mobilen och lyssna efter ord som en utomstående inte skulle förstå.
 
 I Speaking Coach kan du beskriva situationen och låta AI-partnern spela en lyssnare som inte är insatt och som följer upp det du faktiskt sa. Det är bra träning både för intervjusvaret och för förklaringarna du ger på jobbet.
 

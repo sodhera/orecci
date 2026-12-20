@@ -31,7 +31,7 @@ Use these as starting points, not a script. Pick words that are true of you.
 | Trades and technical | Careful, hands-on, safety-minded | A job done right first time, a hazard you flagged |
 | Teaching and training | Patient, clear, encouraging | A learner who finally got it |
 
-If you're not sure what your role values most, the [interview questions by role](/speaking-coach/tools/interview-questions-by-role/) tool shows what interviewers commonly ask for that job.
+If you're not sure what your role values most, reread the job post: the qualities it repeats are the ones they're hiring for.
 
 ## Overused words and sharper swaps
 
@@ -85,7 +85,7 @@ Made-up examples to show the structure. Choose words and proof that are true for
 
 ## How to practise it
 
-Say the three words out loud first, by themselves. If you hesitate between words, you haven't decided yet. Then add the proof sentences and time the whole thing. Short answers expose filler words, so it's worth a quick run through the free [filler word counter](/speaking-coach/tools/filler-word-counter/). Speaking Coach's AI interviewer follows up on what you said, so it may ask you to prove one of your words in more depth.
+Say the three words out loud first, by themselves. If you hesitate between words, you haven't decided yet. Then add the proof sentences and time the whole thing. Short answers expose filler words, so record one run on your phone and count them. Speaking Coach's AI interviewer follows up on what you said, so it may ask you to prove one of your words in more depth.
 
 ## Questions people ask
 

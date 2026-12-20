@@ -8,10 +8,8 @@ order: 7
 practice_heading: "Time your 5-minute talk out loud"
 practice_prompt: "Listen to my 5-minute presentation on why our team should switch to a four-day sprint cycle, then tell me where I ran long."
 related:
-  - /speaking-coach/tools/speech-length-calculator/
   - /speaking-coach/presentations/lightning-talk/
   - /speaking-coach/guides/how-to-structure-a-presentation/
-  - /speaking-coach/tools/pace-checker/
 sources:
   - About Ignite | https://www.ignitetalks.io/about
 ---
@@ -27,7 +25,7 @@ Presentations commonly land around 130–150 words per minute. That gives you a 
 
 Write to the lower end. Real talks run longer than practice: you pause for a laugh, repeat a point someone looked confused by, or wait for a slide. A script of 750 words almost always runs over 5 minutes on the day.
 
-Measure your own pace once with the [pace checker](/speaking-coach/tools/pace-checker/), then use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to turn your draft's word count into minutes.
+Measure your own pace once: read a page aloud for one minute and count the words. Then divide your draft's word count by that number to get minutes.
 
 ## The structure, minute by minute
 

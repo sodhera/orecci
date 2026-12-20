@@ -8,7 +8,6 @@ order: 2
 practice_heading: "Treine manter a conversa com alguém que responde"
 practice_prompt: "Faz o papel de um colega novo que responde curto, e me ajuda a manter a conversa por três minutos."
 related:
-  - /speaking-coach/pt/tools/conversation-drill/
   - /speaking-coach/pt/small-talk/how-to-start-a-conversation/
   - /speaking-coach/pt/small-talk/small-talk-topics/
   - /speaking-coach/pt/small-talk/how-to-end-a-conversation/
@@ -107,7 +106,7 @@ Em conversa presencial, uma pausa curta é natural: alguém toma um gole, olha e
 
 ## Treine em voz alta
 
-Ler sobre isso ajuda, mas a habilidade só aparece quando você responde na hora. O [treino de conversa](/speaking-coach/pt/tools/conversation-drill/) traz frases para você continuar em voz alta. No app Speaking Coach, há uma cena para manter a conversa, em que um parceiro de IA responde ao que você diz, às vezes curto de propósito, e no fim mostra uma frase sua com uma sugestão do que tentar.
+Ler sobre isso ajuda, mas a habilidade só aparece quando você responde na hora. No app Speaking Coach, há uma cena para manter a conversa, em que um parceiro de IA responde ao que você diz, às vezes curto de propósito, e no fim mostra uma frase sua com uma sugestão do que tentar.
 
 ## Perguntas frequentes
 

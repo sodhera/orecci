@@ -11,7 +11,6 @@ related:
   - /speaking-coach/de/small-talk/small-talk-topics/
   - /speaking-coach/de/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/de/small-talk/first-date-conversation/
-  - /speaking-coach/de/tools/conversation-drill/
 ---
 ## Vorher mit deinem Partner sprechen
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/walk-me-through-your-resume/
   - /speaking-coach/it/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/it/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Perché te lo chiedono
 
@@ -76,7 +75,7 @@ Se puoi, scrivi il motivo anche nel CV, in una riga: «2024: pausa per motivi fa
 
 ## Come allenarti
 
-Questa è una risposta da preparare parola per parola, almeno la prima frase, perché è quella in cui si esita di più. Dilla ad alta voce finché non suona come un fatto qualunque. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare che stia sotto i 30 secondi. Nell'app Speaking Coach il selezionatore IA legge il tuo CV e, se vede un periodo vuoto, te lo chiede come farebbe un selezionatore vero.
+Questa è una risposta da preparare parola per parola, almeno la prima frase, perché è quella in cui si esita di più. Dilla ad alta voce finché non suona come un fatto qualunque. Con il cronometro del telefono puoi controllare che stia sotto i 30 secondi. Nell'app Speaking Coach il selezionatore IA legge il tuo CV e, se vede un periodo vuoto, te lo chiede come farebbe un selezionatore vero.
 
 ## Domande frequenti
 

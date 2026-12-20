@@ -73,7 +73,7 @@ Eine Pause von drei, vier Sekunden fühlt sich für dich länger an als für dei
 - „Mir ist gerade eingefallen, du hattest vorhin …“
 - „Ganz anderes Thema, aber …“
 
-Füllwörter wie „also“, „ja, genau“ oder „irgendwie“ sind in solchen Momenten normal. Wenn du wissen willst, wie oft du sie benutzt, sprich eine Antwort in den [Füllwörter-Zähler](/speaking-coach/de/tools/filler-word-counter/).
+Füllwörter wie „also“, „ja, genau“ oder „irgendwie“ sind in solchen Momenten normal. Wenn du wissen willst, wie oft du sie benutzt, nimm eine Antwort mit dem Handy auf und zähl beim Anhören mit.
 
 ## Typische Fehler
 
@@ -86,7 +86,7 @@ Füllwörter wie „also“, „ja, genau“ oder „irgendwie“ sind in solche
 
 ## Laut üben
 
-Das Anknüpfen klappt erst flüssig, wenn du es ein paarmal laut gemacht hast. Mit der kostenlosen [Gesprächsübung](/speaking-coach/de/tools/conversation-drill/) beantwortest du im Browser Gesprächseinstiege laut. In der Speaking-Coach-App gibt es eine Übung dafür, ein Gespräch am Laufen zu halten: Ein KI-Gesprächspartner antwortet auf Deutsch, auch mal knapp, und du übst, nachzufragen.
+Das Anknüpfen klappt erst flüssig, wenn du es ein paarmal laut gemacht hast. Lies dir ein paar typische Einstiege vor und antworte jeweils laut darauf, mit einer Rückfrage am Ende. In der Speaking-Coach-App gibt es eine Übung dafür, ein Gespräch am Laufen zu halten: Ein KI-Gesprächspartner antwortet auf Deutsch, auch mal knapp, und du übst, nachzufragen.
 
 ## Häufige Fragen
 

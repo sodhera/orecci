@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/small-talk/small-talk-topics/
   - /speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/es/small-talk/first-date-conversation/
-  - /speaking-coach/es/tools/conversation-drill/
 ---
 ## Antes de ir: cinco preguntas para tu pareja
 
@@ -89,7 +88,7 @@ Para practicar respuestas que suenen naturales sin ser escuetas, las técnicas d
 
 ## Si te pones nervioso
 
-Es normal: quieres caer bien a gente que importa a tu pareja. Ensaya en voz alta tus respuestas a «¿A qué te dedicas?» y «¿Cómo os conocisteis?» para que te salgan en 20 segundos sin trabarte. En la app Speaking Coach puedes describir la situación (la primera comida con los padres de tu pareja, en su casa) y el compañero de IA hace de suegro o suegra y te repregunta según lo que digas. El [ejercicio de conversación](/speaking-coach/es/tools/conversation-drill/) te sirve para practicar respuestas cortas en voz alta.
+Es normal: quieres caer bien a gente que importa a tu pareja. Ensaya en voz alta tus respuestas a «¿A qué te dedicas?» y «¿Cómo os conocisteis?» para que te salgan en 20 segundos sin trabarte. En la app Speaking Coach puedes describir la situación (la primera comida con los padres de tu pareja, en su casa) y el compañero de IA hace de suegro o suegra y te repregunta según lo que digas.
 
 ## Preguntas frecuentes
 

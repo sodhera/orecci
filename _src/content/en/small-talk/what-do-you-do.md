@@ -10,7 +10,6 @@ related:
   - /speaking-coach/small-talk/introduce-yourself-to-someone-new/
   - /speaking-coach/small-talk/party-where-you-know-no-one/
   - /speaking-coach/presentations/elevator-pitch/
-  - /speaking-coach/tools/small-talk-drill/
 ---
 ## Why the usual answer goes nowhere
 
@@ -89,7 +88,7 @@ The last two are especially good follow-ups. Almost everyone has a story about h
 
 ## Practise it before you need it
 
-You'll be asked this hundreds of times, so it's worth getting one answer you like and saying it aloud until it's easy. Try it a few times in the [small talk drill](/speaking-coach/tools/small-talk-drill/), which shows your pace and filler words, and listen for whether the hook comes out clearly. In the Speaking Coach app, the "Meet someone new" scene has a partner who asks about you and follows up on what you say, which is a good test of whether your hook gives them something to ask about.
+You'll be asked this hundreds of times, so it's worth getting one answer you like and saying it aloud until it's easy. Record it a few times on your phone and listen for whether the hook comes out clearly. In the Speaking Coach app, the "Meet someone new" scene has a partner who asks about you and follows up on what you say, which is a good test of whether your hook gives them something to ask about.
 
 ## Questions people ask
 

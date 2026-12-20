@@ -10,7 +10,6 @@ related:
   - /speaking-coach/guides/elevator-pitch/
   - /speaking-coach/presentations/elevator-pitch/
   - /speaking-coach/small-talk/what-do-you-do/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## What goes in one
 
@@ -31,7 +30,7 @@ At a typical conversational pace of about 130 to 150 words per minute, these are
 | Career fair or recruiter call | 30–45 seconds | 65–110 |
 | Introducing a startup or product | 45–60 seconds | 100–150 |
 
-Use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to check yours.
+To check yours, say it out loud with your phone's stopwatch running.
 
 ## Example script
 

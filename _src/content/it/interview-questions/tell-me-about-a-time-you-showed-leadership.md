@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/it/interview-questions/what-is-your-greatest-achievement/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Leadership senza titolo
 
@@ -68,7 +67,7 @@ Esempi con dettagli inventati.
 
 ## Come allenarti
 
-Fai una lista di tre momenti in cui hai preso l'iniziativa, al lavoro o fuori. Scegli quello in cui hai dovuto convincere qualcuno: è la storia migliore. Raccontala ad alta voce e controlla che l'Azione sia la parte più lunga. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra durata e pause. La stessa storia può servirti per raccontare [una difficoltà affrontata](/speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/), cambiando l'accento. Nell'app Speaking Coach puoi raccontarla a un selezionatore IA che ti chiede «E il collega più scettico come l'ha presa?».
+Fai una lista di tre momenti in cui hai preso l'iniziativa, al lavoro o fuori. Scegli quello in cui hai dovuto convincere qualcuno: è la storia migliore. Raccontala ad alta voce e controlla che l'Azione sia la parte più lunga. Registrati con il telefono e riascoltati per controllare durata e pause. La stessa storia può servirti per raccontare [una difficoltà affrontata](/speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/), cambiando l'accento. Nell'app Speaking Coach puoi raccontarla a un selezionatore IA che ti chiede «E il collega più scettico come l'ha presa?».
 
 ## Domande frequenti
 

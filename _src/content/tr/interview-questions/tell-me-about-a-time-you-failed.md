@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/tr/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçılar başarısızlığı neden sorar
 
@@ -88,7 +87,7 @@ Bunlar yapıyı göstermek için yazılmış uydurma örneklerdir. Kendi gerçek
 
 ## Nasıl çalışırsın
 
-Bu, sesinin seni ele verebileceği bir cevaptır: insanlar sesini alçaltır, başarısızlık kısmını hızla geçer ve bir an önce derse koşar. Başarısızlık cümleni yavaş ve net söylemeyi çalış. Sonra “neyi değiştirdim” kısmının en uzun bölüm olduğundan emin ol. Speaking Coach'ta bir hatayı açıklamayı çalıştığın bir sahne var; karşı taraf onu nasıl sahiplendiğine göre tepki verir. Ücretsiz [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) de nerede hızlandığını gösterir.
+Bu, sesinin seni ele verebileceği bir cevaptır: insanlar sesini alçaltır, başarısızlık kısmını hızla geçer ve bir an önce derse koşar. Başarısızlık cümleni yavaş ve net söylemeyi çalış. Sonra “neyi değiştirdim” kısmının en uzun bölüm olduğundan emin ol. Speaking Coach'ta bir hatayı açıklamayı çalıştığın bir sahne var; karşı taraf onu nasıl sahiplendiğine göre tepki verir. Kendini telefonuna kaydedip dinlersen nerede hızlandığını da duyarsın.
 
 ## Sık sorulan sorular
 

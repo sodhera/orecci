@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/what-is-your-leadership-style/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-took-initiative/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
-  - /speaking-coach/tools/interview-answer-review/
 ---
 ## What counts as leadership when you're not the boss
 

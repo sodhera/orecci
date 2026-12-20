@@ -40,7 +40,7 @@ We make Speaking Coach, which appears below for the behavioral round only. It do
 | Aced coaching | 60-minute sessions with a coach; most people book 3 to 5 | See Aced's pricing page | Coaching on PM, data and engineering roles |
 | interviewing.io human mocks | Anonymous mock with an experienced engineer | From $179 per interview | Final calibration before onsites |
 | Huru | Free AI interviewer for general and behavioral rounds | Free for job seekers, per its site | Behavioral reps |
-| Speaking Coach | AI voice interviewer that uses your CV; measured pace and fillers | Subscription; free review in ChatGPT | Behavioral and communication rounds |
+| Speaking Coach | AI voice interviewer that uses your CV; measured pace and fillers | Subscription | Behavioral and communication rounds |
 
 ## Are cheaper mocks actually good?
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/how-would-you-describe-your-work-style/
   - /speaking-coach/pt/interview-questions/what-motivates-you/
   - /speaking-coach/pt/interview-questions/what-do-you-know-about-our-company/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que essa pergunta testa
 
@@ -86,7 +85,7 @@ Exemplos com detalhes inventados.
 
 Responda em voz alta duas vezes: uma para a empresa da entrevista e outra para uma empresa bem diferente. As duas respostas devem ser diferentes, mas verdadeiras. Se a resposta para a empresa da entrevista parece forçada, talvez valha perguntar mais sobre o ambiente antes de seguir no processo.
 
-No Speaking Coach, você pode descrever a empresa ao entrevistador de IA e treinar a pergunta e as continuações, como "e como você lida quando não tem essas condições?". Para checar a duração, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+No Speaking Coach, você pode descrever a empresa ao entrevistador de IA e treinar a pergunta e as continuações, como "e como você lida quando não tem essas condições?". Para checar a duração, use o cronômetro do celular.
 
 ## Perguntas frequentes
 

@@ -82,7 +82,7 @@ Speaking Coach, which works in 20 languages. Big Interview's App Store page list
 
 ### Can I try Speaking Coach for free?
 
-The phone app is a subscription, and new subscribers may get a free trial. A free Speaking Coach app in ChatGPT reviews a recorded answer in English, two reviews a day; see [Speaking Coach in ChatGPT](/speaking-coach/chatgpt/).
+The phone app is a subscription, and new subscribers may get a free trial. See the App Store or Google Play for the price in your country.
 
 ---
 Speaking Coach on the App Store: https://apps.apple.com/app/id6767124039

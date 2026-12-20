@@ -85,7 +85,7 @@ A volte non dipende da te. Se dopo tre tentativi ricevi solo «sì», «boh», �
 Ascoltare per trovare fili è un'abitudine, e si costruisce a voce, non leggendo. Due modi:
 
 - **Ogni giorno, una conversazione in più.** Con il barista, il collega, il vicino: prova a fare una domanda di approfondimento invece di chiudere.
-- **Ad alta voce, da solo.** Il [drill di conversazione](/speaking-coach/it/tools/conversation-drill/) ti dà frasi a cui rispondere e ti mostra se la tua risposta lascia un aggancio.
+- **Ad alta voce, da solo.** Rispondi ad alta voce a una domanda come «Che hai fatto nel weekend?», registrati con il telefono e riascoltati: senti se la tua risposta lascia un aggancio.
 
 In Speaking Coach, che funziona in italiano, c'è una scena apposta per tenere viva una conversazione: uno sconosciuto IA ti saluta, reagisce a quello che dici e tocca a te rilanciare. Alla fine ricevi consigli che citano le tue parole: cosa hai detto e cosa provare la prossima volta.
 

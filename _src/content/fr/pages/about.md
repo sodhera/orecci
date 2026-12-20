@@ -8,7 +8,7 @@ updated: 2026-10-22
 ---
 ## Qui nous sommes
 
-Speaking Coach est développé par Sodhera Intelligence Private Limited, qui publie aussi d'autres applications présentées sur [orecci.com](/). L'app est disponible sur l'[App Store](https://apps.apple.com/app/id6767124039) et sur [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), en 20 langues dont le français : les écrans, le partenaire vocal et les retours fonctionnent en français. Il existe aussi une version gratuite dans ChatGPT, qui analyse un enregistrement de votre voix, mais elle fonctionne uniquement en anglais.
+Speaking Coach est développé par Sodhera Intelligence Private Limited, qui publie aussi d'autres applications présentées sur [orecci.com](/). L'app est disponible sur l'[App Store](https://apps.apple.com/app/id6767124039) et sur [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), en 20 langues dont le français : les écrans, le partenaire vocal et les retours fonctionnent en français.
 
 ## Ce que fait l'app, et ce qu'elle ne fait pas
 
@@ -25,10 +25,6 @@ Chaque page répond à une seule question que les gens se posent vraiment, comme
 - **Les exemples sont des exemples.** Les réponses et discours types montrent une structure. Ce ne sont pas les mots de vraies personnes : remplacez les détails par les vôtres.
 - **Nous disons ce que nous vendons.** Speaking Coach est notre produit. Quand nous le comparons à d'autres outils, nous le disons et nous indiquons où un autre outil convient mieux.
 - **Datées et relues.** Chaque page indique sa date de mise à jour, et nous les relisons régulièrement.
-
-## Les outils gratuits de ce site
-
-Le [compteur de mots de remplissage](/speaking-coach/fr/tools/filler-word-counter/), le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/) et les autres [outils gratuits](/speaking-coach/fr/tools/) fonctionnent dans votre navigateur. C'est lui qui transforme votre voix en texte ; nos serveurs ne reçoivent rien. Ces outils mesurent, ils ne donnent pas de conseils personnalisés : pour cela, il faut l'app ou la version ChatGPT.
 
 ## Nous contacter
 

@@ -80,7 +80,7 @@ Reading the eulogy out loud two or three times beforehand matters more than poli
 
 ### How long should a eulogy be?
 
-Usually 3 to 7 minutes, or about 400 to 900 words at a slow pace. If there are several speakers, aim for the low end. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts your word count to minutes.
+Usually 3 to 7 minutes, or about 400 to 900 words at a slow pace. If there are several speakers, aim for the low end. Time one read-through out loud to check yours.
 
 ### Can I read a eulogy from paper?
 

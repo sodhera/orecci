@@ -10,7 +10,6 @@ related:
   - /speaking-coach/es/speeches/introduction-speech/
   - /speaking-coach/es/speeches/closing-remarks/
   - /speaking-coach/es/speeches/retirement-speech/
-  - /speaking-coach/es/tools/speech-length-calculator/
 ---
 ## Tu papel: que el momento sea suyo
 
@@ -27,7 +26,7 @@ Vale igual para una gala de empresa, la cena de Navidad con premios, la fiesta d
 | 3. El nombre | Lo anuncias con claridad, tras una pausa breve | 5 segundos |
 | 4. La entrega | Empiezas el aplauso, entregas el premio y te apartas | 10 segundos |
 
-En total, de 60 a 90 segundos, unas 150 a 200 palabras. Un premio a toda una trayectoria o un homenaje importante puede durar dos o tres minutos. Si escribes para un tiempo fijo, comprueba tu borrador con la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
+En total, de 60 a 90 segundos, unas 150 a 200 palabras. Un premio a toda una trayectoria o un homenaje importante puede durar dos o tres minutos. Si escribes para un tiempo fijo, lee tu borrador en voz alta con el cronómetro del móvil.
 
 ## ¿Sorpresa o ganador conocido?
 

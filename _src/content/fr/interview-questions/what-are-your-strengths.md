@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/fr/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/fr/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur vérifie
 
@@ -77,7 +76,7 @@ Exemples inventés pour illustrer la formule.
 3. Dites-les à voix haute et chronométrez-vous : une minute pour les trois.
 4. Faites-vous relancer : « Un autre exemple de rigueur ? ». Avoir deux preuves pour votre première qualité vous évite de sécher.
 
-Pour mesurer votre durée et vos « euh », dites votre réponse dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Si le recruteur vous demande ensuite vos défauts, voyez [comment parler de votre plus grand défaut](/speaking-coach/fr/interview-questions/what-is-your-greatest-weakness/).
+Pour mesurer votre durée et vos « euh », enregistrez votre réponse sur votre téléphone et réécoutez-la. Si le recruteur vous demande ensuite vos défauts, voyez [comment parler de votre plus grand défaut](/speaking-coach/fr/interview-questions/what-is-your-greatest-weakness/).
 
 ## Les questions qu'on se pose
 

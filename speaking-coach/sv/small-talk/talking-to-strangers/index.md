@@ -86,7 +86,7 @@ Det är normalt att en del av försöken inte leder någonstans. Målet är uppr
 
 ## Öva innan du är ute bland folk
 
-Att säga replikerna högt hemma hjälper mer än man tror. Ditt första ”Är det här kön till båda kassorna?” kommer att kännas stelt. Vid det tionde är det helt vardagligt. I [småpratsövningen](/speaking-coach/sv/tools/small-talk-drill/) får du öppningar att svara högt på. Vill du ha någon som svarar kan du öva i Speaking Coach, där en AI-partner spelar en främling som säger hej och du håller igång samtalet. Själva öppningen går vi igenom mer i guiden om [hur man startar ett samtal](/speaking-coach/sv/small-talk/how-to-start-a-conversation/).
+Att säga replikerna högt hemma hjälper mer än man tror. Ditt första ”Är det här kön till båda kassorna?” kommer att kännas stelt. Vid det tionde är det helt vardagligt. Vill du ha någon som svarar kan du öva i Speaking Coach, där en AI-partner spelar en främling som säger hej och du håller igång samtalet. Själva öppningen går vi igenom mer i guiden om [hur man startar ett samtal](/speaking-coach/sv/small-talk/how-to-start-a-conversation/).
 
 ## Vanliga frågor
 

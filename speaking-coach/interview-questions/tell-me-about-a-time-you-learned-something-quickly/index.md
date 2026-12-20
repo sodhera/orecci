@@ -69,7 +69,7 @@ These are examples with made-up details. Replace them with your own situation an
 
 ## Rehearse the method, not just the story
 
-The follow-up to this question is often hypothetical: "So how would you learn our system?" If you can describe your method clearly, you can answer that too. Practice saying your story out loud in about 90 seconds, then answer the follow-up in 30. Speaking Coach's AI interviewer can play that out with you and follow up on your real answer, and the [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words for free.
+The follow-up to this question is often hypothetical: "So how would you learn our system?" If you can describe your method clearly, you can answer that too. Practice saying your story out loud in about 90 seconds, then answer the follow-up in 30. Speaking Coach's AI interviewer can play that out with you, follow up on your real answer, then show your pace and filler words.
 
 ## Questions people ask
 

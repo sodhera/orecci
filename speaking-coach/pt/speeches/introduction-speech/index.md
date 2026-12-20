@@ -26,7 +26,7 @@ Depois o nome, por último, dito devagar e com clareza, seguido dos aplausos que
 | Promessa | O que o público vai ganhar nos próximos 30 minutos | 5 a 10 segundos |
 | Nome e cargo | "Recebam, por favor… [nome]." | 5 segundos |
 
-São de 45 a 60 segundos, ou umas 100 a 130 palavras. Se você precisa caber num tempo fechado, a [calculadora de tempo de discurso](/speaking-coach/pt/tools/speech-length-calculator/) converte palavras em minutos.
+São de 45 a 60 segundos, ou umas 100 a 130 palavras. Se você precisa caber num tempo fechado, leia em voz alta com o cronômetro do celular.
 
 ## Por que o nome vai no final
 

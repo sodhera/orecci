@@ -55,7 +55,7 @@ Have three lengths ready, built from the same parts:
 | 30 seconds (about 75 words) | Career fairs, recruiter calls, meeting someone new | All three parts + a question |
 | 60 seconds (about 150 words) | "Tell me more", the start of an informational chat | Add a second example and why you're moving in this direction |
 
-You can check how long your words will take with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+You can check how long your words will take by saying them out loud with a phone stopwatch running.
 
 ## How to make it sound natural
 

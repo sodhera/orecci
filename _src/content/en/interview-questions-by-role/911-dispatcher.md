@@ -82,7 +82,7 @@ On shift work, be specific and honest: who covers your family commitments, how y
 1. Write three calm-under-pressure stories with real stakes.
 2. Practise the hysterical-caller script out loud until your voice stays low and steady.
 3. Prepare a real answer for shift work and stress, with specifics.
-4. Record yourself answering and listen to your pace. The [pace checker](/speaking-coach/tools/pace-checker/) shows your words per minute.
+4. Record yourself answering and listen to your pace. Count the words in one minute to get your words per minute.
 5. Practise with a partner who interrupts and panics. Speaking Coach can play a frightened caller or a panel member and react to what you actually say.
 
 ## Questions people ask

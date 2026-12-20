@@ -70,7 +70,7 @@ Bunu kısaca söyle; muhakemen olduğunu gösterir:
 
 ## Kibar bir provayla değil, gerçek öfkeyle çalış
 
-Bu sorunun en zor kısmı adımları bilmek değil; biri sana bağırırken onları sakin bir sesle söyleyebilmek. Kibar kalan bir arkadaşla prova yapmak seni buna hazırlamaz. Speaking Coach'ta kaba bir müşteriyle başa çıkmayı çalıştığın bir sahne var; baskı seviyesini en zor ayara getirip sesini sabit tutmayı deneyebilirsin. Mülakat cevabının kendisini de [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip hızına ve dolgu kelimelerine bakabilirsin. Mülakatçı geçmişten bir hikâye isterse [karşılaştığınız zor bir durum](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) rehberindeki STAR yapısını kullan.
+Bu sorunun en zor kısmı adımları bilmek değil; biri sana bağırırken onları sakin bir sesle söyleyebilmek. Kibar kalan bir arkadaşla prova yapmak seni buna hazırlamaz. Speaking Coach'ta kaba bir müşteriyle başa çıkmayı çalıştığın bir sahne var; baskı seviyesini en zor ayara getirip sesini sabit tutmayı deneyebilirsin. Mülakat cevabının kendisini de telefonuna kaydedip dinleyerek hızına ve dolgu kelimelerine bakabilirsin. Mülakatçı geçmişten bir hikâye isterse [karşılaştığınız zor bir durum](/speaking-coach/tr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) rehberindeki STAR yapısını kullan.
 
 ## Sık sorulan sorular
 

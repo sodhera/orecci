@@ -20,7 +20,7 @@ Si tu mujer o tu marido también quiere hablar, repartíos las partes: uno los a
 | La bienvenida a su pareja | Qué viste en él o ella y que ya es de la familia | 30–45 segundos |
 | El brindis | Un deseo y sus nombres | 15 segundos |
 
-En total, de 3 a 4 minutos: unas 400 a 550 palabras a un ritmo tranquilo. Pásalo por la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/) si quieres saber cuánto te va a durar.
+En total, de 3 a 4 minutos: unas 400 a 550 palabras a un ritmo tranquilo. Léelo en voz alta con el cronómetro del móvil si quieres saber cuánto te va a durar.
 
 ## Cada parte, con frases de ejemplo
 

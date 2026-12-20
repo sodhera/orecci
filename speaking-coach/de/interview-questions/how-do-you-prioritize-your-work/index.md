@@ -62,7 +62,7 @@ Fast sicher kommt: **„Und wenn zwei Vorgesetzte gleichzeitig etwas Dringendes 
 
 Wenn es um echte Überlastung geht, passt die Seite [Wie gehen Sie mit Stress um?](/speaking-coach/de/interview-questions/how-do-you-handle-stress-and-pressure/) dazu.
 
-Sprich deine Antwort laut. Bei Beispielen mit drei Aufgaben verliert man beim Sprechen leicht den Faden und landet bei „und dann, ähm, kam noch …“. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du die Länge und die Füllwörter. In der Speaking-Coach-App stellt dir ein KI-Interviewer auf Deutsch genau diese Nachfrage zu den zwei Chefs.
+Sprich deine Antwort laut. Bei Beispielen mit drei Aufgaben verliert man beim Sprechen leicht den Faden und landet bei „und dann, ähm, kam noch …“. Nimm dich dabei mit dem Handy auf und achte beim Anhören auf Länge und Füllwörter. In der Speaking-Coach-App stellt dir ein KI-Interviewer auf Deutsch genau diese Nachfrage zu den zwei Chefs.
 
 ## Häufige Fragen
 

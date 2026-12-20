@@ -142,7 +142,7 @@ To reply, match the verb: *It was…* after "How was", *It went…* after "How d
 
 ## Practising the 10-second answer
 
-If you go blank when asked, say a few versions out loud beforehand. The [small talk drill](/speaking-coach/tools/small-talk-drill/) lets you answer openers aloud. In the Speaking Coach app, the "Chat at the coffee machine" scene has a partner who plays a coworker and reacts to your answer.
+If you go blank when asked, say a few versions out loud beforehand. In the Speaking Coach app, the "Chat at the coffee machine" scene has a partner who plays a coworker and reacts to your answer.
 
 ## Questions people ask
 

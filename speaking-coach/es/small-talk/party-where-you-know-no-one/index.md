@@ -87,7 +87,7 @@ Si has tenido tus dos conversaciones y estás cansado, puedes irte. Busca al anf
 
 ## Cómo practicar antes
 
-Si estas fiestas te generan mucha ansiedad, ensaya en voz alta tus tres primeras frases y tu respuesta a «¿De qué conoces a…?». El [ejercicio de charla casual](/speaking-coach/es/tools/small-talk-drill/) te propone frases de desconocidos para que contestes hablando. En la app Speaking Coach, un desconocido de IA te saluda y tú mantienes la conversación; después te muestra cuánto tardaste en arrancar y qué podrías decir la próxima vez.
+Si estas fiestas te generan mucha ansiedad, ensaya en voz alta tus tres primeras frases y tu respuesta a «¿De qué conoces a…?». En la app Speaking Coach, un desconocido de IA te saluda y tú mantienes la conversación; después te muestra cuánto tardaste en arrancar y qué podrías decir la próxima vez.
 
 ## Preguntas frecuentes
 

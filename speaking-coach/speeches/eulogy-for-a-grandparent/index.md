@@ -31,7 +31,7 @@ If someone else, such as a parent or the officiant, is covering the life story, 
 | What they passed down | What the family still does because of them | 30 to 45 seconds |
 | Goodbye | A last line addressed to them, or to the room | 15 seconds |
 
-That adds up to about four minutes, or roughly 500 words at a gentle pace. Use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to check. Funerals often have several speakers, so ask how long you have.
+That adds up to about four minutes, or roughly 500 words at a gentle pace. Read it aloud with a stopwatch to check. Funerals often have several speakers, so ask how long you have.
 
 ## Example eulogy: for a grandmother (about 4 minutes)
 

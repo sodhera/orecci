@@ -60,14 +60,14 @@ Bijna iedereen is bang om te gaan huilen. Dat mag, en niemand in de zaal zal het
 1. **Print je tekst groot.** Lettergrootte 16 of groter, anderhalve regelafstand. Met tranen in je ogen lees je kleine letters niet.
 2. **Oefen hardop, vaak.** Elke keer dat je de tekst uitspreekt, wordt het emotionele moment iets kleiner. De eerste keer huil je misschien; de vijfde keer kun je het meestal wel zeggen.
 3. **Weet waar het moeilijk wordt.** Zet een streepje voor de zin waar je bij het oefenen brak. Adem daar bewust uit voor je begint.
-4. **Spreek langzaam.** Zenuwen en verdriet maken je sneller. Mik op een rustig tempo, ruim onder je normale spreektempo. Met de [tempochecker](/speaking-coach/nl/tools/pace-checker/) kun je meten hoe snel je praat.
+4. **Spreek langzaam.** Zenuwen en verdriet maken je sneller. Mik op een rustig tempo, ruim onder je normale spreektempo. Neem jezelf op met je telefoon en luister hoe snel je praat.
 5. **Zet water klaar** en laat jezelf pauzes nemen. Tien seconden stilte voelt voor jou als een eeuwigheid, voor de zaal niet.
 6. **Regel een vervanger.** Geef een kopie van je tekst aan iemand die naast je zit of vlakbij staat. Spreek af: als ik knik, lees jij verder. Alleen al weten dat die afspraak er is, geeft rust.
 7. **Kijk naar één vriendelijk gezicht** in de zaal, niet naar de kist of de eerste rij als dat te zwaar is.
 
 ## Hoe lang mag het zijn?
 
-Drie tot vijf minuten is gebruikelijk. Bij een rustig spreektempo is dat ongeveer 350 tot 600 woorden. Heb je je tekst al geschreven, plak het aantal woorden dan in de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/). Is het te lang, schrap dan opsommingen en houd de verhalen.
+Drie tot vijf minuten is gebruikelijk. Bij een rustig spreektempo is dat ongeveer 350 tot 600 woorden. Heb je je tekst al geschreven, lees hem dan rustig hardop voor en meet de tijd. Is het te lang, schrap dan opsommingen en houd de verhalen.
 
 Wil je oefenen voor een luisteraar zonder dat je familie het steeds hoeft te horen? In Speaking Coach kun je je toespraak hardop houden; je ziet daarna je tempo, je lange pauzes en waar je versnelde.
 

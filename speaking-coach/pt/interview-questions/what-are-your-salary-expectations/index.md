@@ -80,7 +80,7 @@ São modelos com valores inventados. Troque pelos da sua pesquisa.
 
 O mais difícil não é saber o número, é dizê-lo em voz alta sem hesitar. Fale sua frase dez vezes, até ela sair num tom normal, como quem informa o horário. Depois do número, faça silêncio. Quem fala primeiro depois do número geralmente cede.
 
-Grave sua resposta no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) e veja se entraram "hum" ou "né" antes do valor. No Speaking Coach, você pode treinar a conversa com um recrutador de IA no nível mais duro, que tenta baixar a sua pretensão.
+Grave sua resposta no celular e ouça se entraram "hum" ou "né" antes do valor. No Speaking Coach, você pode treinar a conversa com um recrutador de IA no nível mais duro, que tenta baixar a sua pretensão.
 
 ## Perguntas frequentes
 

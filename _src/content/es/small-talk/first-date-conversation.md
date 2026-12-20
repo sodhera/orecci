@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/es/small-talk/how-to-start-a-conversation/
   - /speaking-coach/es/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/es/tools/conversation-drill/
 ---
 ## Los primeros cinco minutos
 

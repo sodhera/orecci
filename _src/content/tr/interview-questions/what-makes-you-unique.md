@@ -78,7 +78,7 @@ Yöntemi göstermek için yazılmış uydurma örneklerdir. Kendi birleşimini k
 
 ## Nasıl çalışırsın
 
-Cevabını sesli söyle ve kendine dürüstçe sor: bu cümleyi başka bir aday da söyleyebilir mi? Evetse, keskinleştir. Sonra “Bu, bu pozisyon için neden önemli?” ek sorusunu tek nefeste cevaplayabilene kadar çalış. Kendini [mülakat cevabı kontrolü](/speaking-coach/tr/tools/interview-answer-review/) ile kaydedip süreni de görebilirsin. Speaking Coach'taki yapay zekâ mülakatçı gerçekten söylediğin şeyin üstüne soru sorar; birleşiminin ayakta kalıp kalmadığını görmenin hızlı bir yolu.
+Cevabını sesli söyle ve kendine dürüstçe sor: bu cümleyi başka bir aday da söyleyebilir mi? Evetse, keskinleştir. Sonra “Bu, bu pozisyon için neden önemli?” ek sorusunu tek nefeste cevaplayabilene kadar çalış. Kendini telefonuna kaydedip süreni de görebilirsin. Speaking Coach'taki yapay zekâ mülakatçı gerçekten söylediğin şeyin üstüne soru sorar; birleşiminin ayakta kalıp kalmadığını görmenin hızlı bir yolu.
 
 ## Sık sorulan sorular
 

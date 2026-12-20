@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-gave-difficult-feedback/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
   - /speaking-coach/glossary/situational-interview/
-  - /speaking-coach/tools/interview-answer-review/
 ---
 ## What the question is testing
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/what-motivates-you/
   - /speaking-coach/es/interview-questions/what-makes-you-unique/
   - /speaking-coach/es/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/es/tools/filler-word-counter/
 ---
 ## Por qué lo preguntan
 
@@ -90,7 +89,7 @@ Ejemplos inventados, con detalles realistas. Cuenta lo tuyo.
 2. **Elige la que tenga más detalles.** No la más impresionante, la que más sabes contar.
 3. **Escribe un detalle concreto:** una cifra, un nombre, una fecha.
 4. **Escribe el puente** en una sola frase.
-5. **Dilo en voz alta.** Hablar de algo que te gusta acelera el ritmo y llena la frase de «en plan» o «o sea». El [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/) te dice cuántas se te escapan.
+5. **Dilo en voz alta.** Hablar de algo que te gusta acelera el ritmo y llena la frase de «en plan» o «o sea». Grábate con el móvil y, al escucharte, cuenta cuántas se te escapan.
 
 Si la pregunta aparece al principio, puede funcionar como cierre de tu [presentación personal](/speaking-coach/es/interview-questions/tell-me-about-yourself/): una frase sobre lo que te apasiona hace que te recuerden.
 

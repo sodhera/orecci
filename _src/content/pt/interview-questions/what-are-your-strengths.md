@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/pt/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/pt/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que essa pergunta mede
 
@@ -70,7 +69,7 @@ Detalhes inventados para mostrar o formato.
 
 Escreva cada ponto forte numa linha e, embaixo, o exemplo em uma frase. Depois fale em voz alta, sem ler. Se o exemplo demorar mais de 20 segundos para ser contado, ele está detalhado demais.
 
-Ouça como você soa. Ponto forte dito com "tipo, sei lá, acho que sou organizado" perde força. Grave uma vez no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/) e veja quantos vícios de linguagem apareceram. Para treinar com alguém que pede "me dá um exemplo disso", o Speaking Coach tem um recrutador de IA que pergunta sobre o que você acabou de dizer.
+Ouça como você soa. Ponto forte dito com "tipo, sei lá, acho que sou organizado" perde força. Grave uma vez no celular e conte quantos vícios de linguagem apareceram. Para treinar com alguém que pede "me dá um exemplo disso", o Speaking Coach tem um recrutador de IA que pergunta sobre o que você acabou de dizer.
 
 ## Perguntas frequentes
 

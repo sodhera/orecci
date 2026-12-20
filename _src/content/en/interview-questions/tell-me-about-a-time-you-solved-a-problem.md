@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/interview-questions/tell-me-about-a-time-you-used-data-to-make-a-decision/
   - /speaking-coach/interviews/technical-interview/
-  - /speaking-coach/tools/interview-answer-review/
 ---
 ## Why the reasoning matters more than the fix
 

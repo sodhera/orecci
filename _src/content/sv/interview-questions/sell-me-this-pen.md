@@ -10,7 +10,6 @@ related:
   - /speaking-coach/sv/interview-questions/why-should-we-hire-you/
   - /speaking-coach/sv/interview-questions/how-would-you-handle-an-angry-customer/
   - /speaking-coach/sv/speeches/persuasive-speech/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad övningen egentligen testar
 
@@ -115,7 +114,7 @@ Vanliga invändningar och hur du kan bemöta dem:
 1. Välj tre vardagssaker: en penna, en vattenflaska, ett anteckningsblock.
 2. Skriv fem frågor och tre möjliga behov för varje.
 3. Öva högt med en vän som spelar köpare, och be hen säga emot minst en gång.
-4. Öva avslutet tills det kommer naturligt. För många är just den repliken svårast att få ur sig. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna på om frågan låter självklar eller osäker.
+4. Öva avslutet tills det kommer naturligt. För många är just den repliken svårast att få ur sig. Spela in dig med mobilen och lyssna på om frågan låter självklar eller osäker.
 
 Här behöver du en motpart som reagerar på det du faktiskt säger, eftersom en inpluggad pitch faller ihop första gången köparen svarar något oväntat. Har du ingen vän till hands kan du beskriva övningen i Speaking Coach, så spelar AI-partnern intervjuaren som köpare och följer upp dina frågor. I ett säljjobb möter du också missnöjda kunder, så förbered gärna frågan om hur du skulle [hantera en arg kund](/speaking-coach/sv/interview-questions/how-would-you-handle-an-angry-customer/) samtidigt.
 

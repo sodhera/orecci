@@ -10,8 +10,6 @@ practice_prompt: "Sou orador da minha turma de Direito. Escuta meu discurso de f
 related:
   - /speaking-coach/pt/speeches/persuasive-speech/
   - /speaking-coach/pt/speeches/self-introduction-speech/
-  - /speaking-coach/pt/tools/speech-length-calculator/
-  - /speaking-coach/pt/tools/pace-checker/
 ---
 ## O que é diferente numa formatura brasileira
 
@@ -88,7 +86,7 @@ Como paraninfo ou professor homenageado, você fala para a turma, não em nome d
 
 ## Como ensaiar num auditório
 
-Em auditório, fale mais devagar do que parece natural. O microfone e o eco embolam as palavras rápidas. Ensaie em voz alta e confira suas palavras por minuto no [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/). Para saber quantas palavras cabem no seu tempo, use a [calculadora de duração de discurso](/speaking-coach/pt/tools/speech-length-calculator/). No app Speaking Coach, você pode ensaiar a fala inteira com um parceiro de IA como plateia e ver onde acelerou e onde fez pausas longas.
+Em auditório, fale mais devagar do que parece natural. O microfone e o eco embolam as palavras rápidas. Ensaie em voz alta e grave no celular para ouvir se está correndo. Para saber quantas palavras cabem no seu tempo, multiplique os minutos por 130. No app Speaking Coach, você pode ensaiar a fala inteira com um parceiro de IA como plateia e ver onde acelerou e onde fez pausas longas.
 
 ## Perguntas frequentes
 

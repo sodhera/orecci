@@ -85,7 +85,7 @@ Il nome è il momento verso cui porta tutto il discorso. Fallo bene:
 
 - **Guarda il pubblico** mentre crei l'attesa e il vincitore quando dici il nome.
 - **Tieni pronti premio e nome.** Se c'è una busta, aprila prima di cominciare a parlare, a meno che aprirla non faccia parte del momento.
-- **Prova una volta ad alta voce con il cronometro.** Un minuto sembra lungo quando lo scrivi e corto quando lo dici. Il [calcolatore della durata di un discorso](/speaking-coach/it/tools/speech-length-calculator/) ti aiuta a controllare la bozza.
+- **Prova una volta ad alta voce con il cronometro.** Un minuto sembra lungo quando lo scrivi e corto quando lo dici. Per controllare la bozza, contane le parole: per sessanta-novanta secondi ne servono 150–200.
 
 Se vuoi provarlo davanti a qualcuno che ascolta, Speaking Coach, che funziona in italiano, può fare la parte della sala e mostrarti com'erano la tua velocità e le pause. Se sei tu a condurre tutta la serata, leggi anche come [presentare un relatore](/speaking-coach/it/speeches/introduction-speech/) e come fare il [discorso di chiusura](/speaking-coach/it/speeches/closing-remarks/).
 

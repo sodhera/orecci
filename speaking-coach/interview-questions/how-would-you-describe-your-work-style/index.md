@@ -69,7 +69,7 @@ Don't invent a style to match. If they ask for an example, you need one ready.
 
 ## Rehearse it with a follow-up
 
-Interviewers often follow this with "Can you give me an example?" or "What happens when that doesn't work?" Practise your answer out loud, then answer those two follow-ups without notes. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words. For a partner who actually asks the follow-ups, Speaking Coach's interviewer responds to what you said rather than reading from a list.
+Interviewers often follow this with "Can you give me an example?" or "What happens when that doesn't work?" Practise your answer out loud, then answer those two follow-ups without notes. Record yourself on your phone and listen back for your pace and filler words. For a partner who actually asks the follow-ups, Speaking Coach's interviewer responds to what you said rather than reading from a list.
 
 ## Questions people ask
 

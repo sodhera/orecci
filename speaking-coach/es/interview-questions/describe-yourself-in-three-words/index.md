@@ -74,7 +74,7 @@ Son ejemplos inventados; usa tus palabras y tus hechos.
 2. Cruza sus palabras con la oferta y con la tabla de arriba.
 3. Elige tres distintas: una técnica, una de trato con personas y una de forma de trabajar.
 4. Escribe una frase con un hecho para cada una.
-5. Dilas en voz alta varias veces. Al ser tan corta, se nota mucho una muletilla al principio, como «pues» o «a ver». Comprueba tu arranque con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+5. Dilas en voz alta varias veces. Al ser tan corta, se nota mucho una muletilla al principio, como «pues» o «a ver». Grábate con el móvil y escucha cómo arrancas.
 
 Si te preguntan qué te diferencia de los demás, no repitas estas palabras: busca [la combinación que solo tienes tú](/speaking-coach/es/interview-questions/what-makes-you-unique/).
 

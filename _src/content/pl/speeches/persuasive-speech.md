@@ -10,8 +10,6 @@ practice_prompt: "Chcę przekonać zebranie wspólnoty, żeby zamontować stojak
 related:
   - /speaking-coach/pl/speeches/graduation-speech/
   - /speaking-coach/pl/speeches/self-introduction-speech/
-  - /speaking-coach/pl/tools/pace-checker/
-  - /speaking-coach/pl/tools/free-speech-review/
 ---
 ## Czym różni się od zwykłego przemówienia
 
@@ -79,9 +77,9 @@ Przemówienie, które ma tylko logos, nudzi. Tylko patos brzmi jak manipulacja. 
 
 ## Jak wygłosić, żeby przekonać
 
-- **Zwolnij przed tezą i wezwaniem.** Pauza na dwie sekundy przed najważniejszym zdaniem robi więcej niż podniesiony głos. Sprawdź swoje tempo w [mierniku tempa mówienia](/speaking-coach/pl/tools/pace-checker/).
+- **Zwolnij przed tezą i wezwaniem.** Pauza na dwie sekundy przed najważniejszym zdaniem robi więcej niż podniesiony głos. Nagraj się telefonem i posłuchaj, czy ta pauza naprawdę tam jest.
 - **Pytania retoryczne tylko na początku.** Jedno działa, trzy z rzędu brzmią jak reklama.
-- **Wycinaj „wydaje mi się” i „tak jakby”.** Osłabiają tezę bardziej, niż myślisz. Nagraj próbę i przejrzyj ją w [darmowej analizie wystąpienia](/speaking-coach/pl/tools/free-speech-review/).
+- **Wycinaj „wydaje mi się” i „tak jakby”.** Osłabiają tezę bardziej, niż myślisz. Nagraj próbę i przy odsłuchu policz, ile razy je mówisz.
 - **Ćwicz z kimś, kto się nie zgadza.** Każde trudne pytanie usłyszane wcześniej to jedno mniej zaskoczenie na sali.
 
 Najlepiej sprawdza się próba z przeciwnikiem. W aplikacji Speaking Coach opiszesz sytuację po polsku, a partner AI zagra sceptycznego słuchacza i dopyta o to, co naprawdę powiedziałeś.

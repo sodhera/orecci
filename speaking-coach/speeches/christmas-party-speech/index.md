@@ -18,7 +18,7 @@ At a holiday party, people want to hear three things: that their year was notice
 | 4. Organisers | The people who arranged tonight | 10 seconds |
 | 5. Send-off | A toast or "enjoy your night" | 10 seconds |
 
-That's about two to two and a half minutes, or 250 to 350 words. Use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to check your draft.
+That's about two to two and a half minutes, or 250 to 350 words. Check your draft by reading it aloud with your phone's stopwatch running.
 
 ## Example speeches
 

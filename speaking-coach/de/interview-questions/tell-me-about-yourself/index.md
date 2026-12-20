@@ -18,7 +18,7 @@ Die Antwort setzt außerdem den Ton für das ganze Gespräch. Was du hier erwäh
 2. **Vergangenheit (20–30 Sekunden).** Die eine oder zwei Stationen, die erklären, wie du dorthin gekommen bist. Ausbildung, Studium oder ein Wechsel, aber nur das, was zur Stelle führt.
 3. **Zukunft (15–20 Sekunden).** Warum diese Stelle jetzt passt. „Jetzt möchte ich mehr Verantwortung im Abschluss übernehmen, und genau das beschreibt Ihre Ausschreibung.“
 
-Zusammen sind das 60 bis 90 Sekunden. Wenn du wissen willst, wie viel Text das ist, rechne deinen Entwurf mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) um. Fast alle Entwürfe sind beim ersten Mal zu lang.
+Zusammen sind das 60 bis 90 Sekunden. Wenn du wissen willst, wie viel Text das ist, lies deinen Entwurf laut und stopp die Zeit. Fast alle Entwürfe sind beim ersten Mal zu lang.
 
 ## Beispielantworten
 
@@ -57,7 +57,7 @@ Die folgenden Antworten sind ausgedachte Beispiele für den Aufbau. Nimm deine e
 
 1. Schreib drei Stichpunkte auf: Gegenwart, eine Station, Zukunft. Keine ganzen Sätze.
 2. Sprich die Antwort laut und stopp die Zeit. Über 90 Sekunden? Kürze bei der Vergangenheit, nie beim Schluss.
-3. Hör dir die Aufnahme an oder prüf sie mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/). Achte auf „also“, „halt“ und „genau“ am Satzende.
+3. Nimm die Antwort mit dem Handy auf und hör sie dir an. Achte auf „also“, „halt“ und „genau“ am Satzende.
 4. Übe einmal mit jemandem, der nachfragt, etwa „Warum gerade Logistik?“. In der Speaking-Coach-App gibt es genau diese Szene, auch auf Deutsch; der KI-Interviewer liest auf Wunsch deinen Lebenslauf und die Stellenanzeige mit.
 
 ## Häufige Fragen

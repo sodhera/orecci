@@ -71,7 +71,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 
 1. Zapisz dwa konflikty i przy każdym jedno zdanie o racjach drugiej strony. Jeśli nie umiesz go napisać, wybierz inny konflikt.
 2. Powiedz historię na głos i posłuchaj swojego tonu przy opisie drugiej osoby. Złość słychać nawet w neutralnych słowach.
-3. Sprawdź tempo w [mierniku tempa mówienia](/speaking-coach/pl/tools/pace-checker/). W historiach o konflikcie ludzie często przyspieszają.
+3. Nagraj się telefonem i posłuchaj swojego tempa. W historiach o konflikcie ludzie często przyspieszają.
 4. Przygotuj odpowiedź na dopytanie: „A co by Pan zrobił, gdyby ta rozmowa nie pomogła?”.
 
 W Speaking Coach możesz też przećwiczyć samą trudną rozmowę, na przykład jak nie zgodzić się na zebraniu albo poruszyć problem z kolegą. Partner AI gra drugą stronę i odpowiada na to, co mówisz.

@@ -73,7 +73,7 @@ Estas frases ayudan a contar el momento clave con naturalidad:
 1. Piensa en dos o tres desacuerdos con compañeros de tu nivel.
 2. Elige el que tenga mejor final para la relación, no solo para el trabajo.
 3. Escribe en una frase el punto de vista de la otra persona. Si no puedes, no lo entendiste del todo.
-4. Cuéntalo en voz alta en menos de dos minutos con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+4. Cuéntalo en voz alta en menos de dos minutos, con el cronómetro del móvil en marcha.
 5. Prepara las repreguntas: «¿Qué harías diferente?», «¿Y si no hubiera aceptado?».
 
 Puedes usar la misma estructura para hablar de [un reto que superaste](/speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/) o de [cómo recibes las críticas](/speaking-coach/es/interview-questions/how-do-you-handle-criticism/).

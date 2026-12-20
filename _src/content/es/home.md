@@ -1,7 +1,7 @@
 ---
 title: "Speaking Coach: practica entrevistas, discursos y charlas en voz alta"
-description: "Guías y herramientas gratis para entrevistas, discursos y charla casual, y Speaking Coach, la app donde un compañero de IA practica contigo en voz alta."
-answer: "Speaking Coach te ayuda a practicar en voz alta las conversaciones que importan, antes de que ocurran. Aquí encontrarás guías gratis sobre preguntas de entrevista, discursos y charla casual, herramientas gratis para medir tu ritmo y tus muletillas, y la app Speaking Coach, donde un compañero de IA hace del otro lado y te muestra una cosa que cambiar."
+description: "Guías para entrevistas, discursos y charla casual, y Speaking Coach, la app para iPhone y Android donde un compañero de IA practica contigo en voz alta."
+answer: "Speaking Coach te ayuda a practicar en voz alta las conversaciones que importan, antes de que ocurran. Aquí encontrarás guías sobre preguntas de entrevista, discursos y charla casual, y la app Speaking Coach para iPhone y Android, donde un compañero de IA hace del otro lado y te muestra una cosa que cambiar."
 updated: 2026-10-22
 eyebrow: "Speaking Coach"
 practice_prompt: "Ayúdame a practicar «Háblame de ti» en voz alta."
@@ -19,16 +19,16 @@ La app funciona en español, con la interfaz, la voz del compañero y los coment
 - **[Preguntas de entrevista](/speaking-coach/es/interview-questions/):** qué busca de verdad cada pregunta típica, desde «Háblame de ti» hasta «¿Cuáles son tus expectativas salariales?», con respuestas de ejemplo y los errores más comunes.
 - **[Discursos](/speaking-coach/es/speeches/):** estructura, duración y frases de ejemplo para brindis, discursos de boda, despedidas de trabajo, graduaciones y elogios fúnebres.
 - **[Charla casual](/speaking-coach/es/small-talk/):** cómo empezar una conversación, cómo seguirla y cómo despedirte con educación en eventos, trabajos nuevos y fiestas donde no conoces a nadie.
-- **[Herramientas gratis](/speaking-coach/es/tools/):** un contador de muletillas, un medidor de ritmo, una calculadora de duración de discursos y ejercicios para practicar respuestas en voz alta, todo en tu navegador.
 
 ## La app Speaking Coach
 
-| | En la app (iPhone y Android) | Gratis en ChatGPT |
-| --- | --- | --- |
-| Compañero que te contesta | Sí, en 23 escenas incluidas o en cualquier situación que describas | Revisión de una grabación de tu voz |
-| Comentarios que citan tus palabras | Sí | Sí |
-| Idiomas | 20, entre ellos el español | Solo inglés |
-| Tu CV, la oferta de empleo o tus diapositivas | Sí | El texto de un documento |
-| Precio | Suscripción; las nuevas suscripciones pueden incluir una prueba gratis | Gratis, dos revisiones al día |
+| | En la app (iPhone y Android) |
+| --- | --- |
+| Compañero que te contesta | Sí, en 23 escenas incluidas o en cualquier situación que describas |
+| Comentarios que citan tus palabras | Sí, con tu ritmo, tus muletillas y tus pausas largas |
+| Repetir el momento | 90 segundos sobre el mismo momento, y después ves qué cambió |
+| Idiomas | 20, entre ellos el español |
+| Tu CV, la oferta de empleo o tus diapositivas | Sí |
+| Precio | Suscripción; las nuevas suscripciones pueden incluir una prueba gratis |
 
 Consulta el precio para tu país en el App Store o en Google Play.

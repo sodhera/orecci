@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/it/small-talk/how-to-start-a-conversation/
   - /speaking-coach/it/small-talk/meeting-your-partners-parents/
-  - /speaking-coach/it/tools/small-talk-drill/
 ---
 ## La regola generale
 
@@ -102,7 +101,7 @@ Succede: il collega parte con la politica, lo zio con la domanda sul matrimonio.
 
 ## Come allenarti
 
-Avere una lista di argomenti aiuta, ma la differenza la fa la velocità con cui ti vengono in mente. Rispondere ad alta voce a frasi d'apertura, come nell'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/), ti abitua a trovare il gancio in un secondo invece che in dieci.
+Avere una lista di argomenti aiuta, ma la differenza la fa la velocità con cui ti vengono in mente. Rispondere ad alta voce a frasi d'apertura, da solo o con un amico, ti abitua a trovare il gancio in un secondo invece che in dieci.
 
 In Speaking Coach, che funziona in italiano, puoi allenare le chiacchiere alla macchinetta del caffè con un partner IA che fa il collega e risponde a quello che dici.
 

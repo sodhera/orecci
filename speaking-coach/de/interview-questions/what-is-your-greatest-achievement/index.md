@@ -59,7 +59,7 @@ Ausgedachte Beispiele mit erfundenen Zahlen, nur für den Aufbau.
 | Übertreiben | Nachfragen bringen dich in Verlegenheit | Nur sagen, was du belegen kannst |
 | Mehrere Erfolge aufzählen | Keiner bleibt hängen | Einen ausführlich, einen zweiten nur auf Nachfrage |
 
-Achte beim Sprechen auf das Ende. Viele werden beim Ergebnis leiser und schneller, als wäre es ihnen unangenehm, und hängen ein „genau, ja“ an. Sag die Zahl deutlich und mach danach eine kurze Pause. Wie oft du Füllwörter einstreust, zeigt dir der [Füllwortzähler](/speaking-coach/de/tools/filler-word-counter/).
+Achte beim Sprechen auf das Ende. Viele werden beim Ergebnis leiser und schneller, als wäre es ihnen unangenehm, und hängen ein „genau, ja“ an. Sag die Zahl deutlich und mach danach eine kurze Pause. Wie oft du Füllwörter einstreust, hörst du, wenn du dich mit dem Handy aufnimmst und mitzählst.
 
 ## Wenn du glaubst, keinen großen Erfolg zu haben
 

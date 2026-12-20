@@ -11,7 +11,6 @@ related:
   - /speaking-coach/guides/how-to-speak-clearly/
   - /speaking-coach/best/best-speaking-practice-apps-for-non-native-speakers/
   - /speaking-coach/compare/speaking-coach-vs-elsa-speak/
-  - /speaking-coach/tools/pace-checker/
 ---
 ## Your accent isn't the problem
 
@@ -39,7 +38,7 @@ You don't need to speak slowly everywhere. Slow down on:
 - Technical terms and acronyms
 - The main point of each answer
 
-A typical conversational range in English is about 120–160 words per minute. If you measure yourself well above that with the [pace checker](/speaking-coach/tools/pace-checker/), slowing slightly is the easiest clarity win.
+A typical conversational range in English is about 120–160 words per minute. If you record a minute of yourself, count the words and land well above that, slowing slightly is the easiest clarity win.
 
 ## 2. Stress the key word in each phrase
 

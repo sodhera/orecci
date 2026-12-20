@@ -75,7 +75,7 @@ Exemplos inventados. Use uma situação real sua, sem nomes e sem detalhes que i
 
 ## Treine a frase difícil
 
-Quase todo mundo consegue contar essa história, mas tropeça quando o entrevistador pergunta "e o que exatamente você disse?". Treine essa frase em voz alta até ela soar natural, não decorada. No Speaking Coach, há uma cena para dar um feedback difícil, em que um parceiro de IA faz o papel de quem recebe e reage às suas palavras. É um bom jeito de achar a frase antes da entrevista. Para checar o tempo da história completa, use o [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/). Se a pessoa do seu exemplo discordou e virou um desentendimento, a pergunta sobre [conflito no trabalho](/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/) também pode servir.
+Quase todo mundo consegue contar essa história, mas tropeça quando o entrevistador pergunta "e o que exatamente você disse?". Treine essa frase em voz alta até ela soar natural, não decorada. No Speaking Coach, há uma cena para dar um feedback difícil, em que um parceiro de IA faz o papel de quem recebe e reage às suas palavras. É um bom jeito de achar a frase antes da entrevista. Para checar o tempo da história completa, use o cronômetro do celular. Se a pessoa do seu exemplo discordou e virou um desentendimento, a pergunta sobre [conflito no trabalho](/speaking-coach/pt/interview-questions/tell-me-about-a-time-you-had-a-conflict/) também pode servir.
 
 ## Perguntas frequentes
 

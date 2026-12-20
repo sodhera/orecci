@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/es/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué buscan con esta pregunta
 
@@ -85,7 +84,7 @@ Son ejemplos inventados para mostrar la estructura.
 2. Descarta las que sean demasiado grandes o pequeñas según la tabla.
 3. Escribe en una frase cuál fue tu parte. Si no la encuentras, ese fracaso no sirve.
 4. Busca la prueba del cambio.
-5. Cuéntalo en voz alta. Al hablar de un fracaso es normal acelerar o rellenar con «o sea» y «la verdad es que…»; compruébalo con la [revisión gratis de tu discurso](/speaking-coach/es/tools/free-speech-review/).
+5. Cuéntalo en voz alta. Al hablar de un fracaso es normal acelerar o rellenar con «o sea» y «la verdad es que…»; grábate con el móvil y compruébalo al escucharte.
 
 ## Preguntas frecuentes
 

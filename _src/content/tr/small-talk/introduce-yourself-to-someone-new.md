@@ -9,8 +9,6 @@ practice_heading: "Rahat bir tanışmayı dene"
 practice_prompt: "Çocuğumun futbol antrenmanında yanımda duran bir veliyi oyna. Ben kendimi tanıtayım, bakalım sohbet nereye gidecek."
 related:
   - /speaking-coach/tr/small-talk/elevator-small-talk/
-  - /speaking-coach/tr/tools/small-talk-drill/
-  - /speaking-coach/tr/tools/conversation-drill/
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
 ---
 ## Bu bir konuşma değil
@@ -104,7 +102,7 @@ Ortamın alışkanlığına ve karşındakinin hareketine uy. İş ortamında to
 
 ## Sesli söylemeyi çalış
 
-Gündelik bir tanışma zahmetsiz hissettirmeli; prova etmeye değer olmasının sebebi de bu. Yakında gireceğin iki üç ortam için kendi versiyonunu sesli söyle. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sana cevap vereceğin açılış cümleleri verir. Tanıştıktan sonra sohbeti sürdürmeyi de çalışmak istersen [sohbet alıştırması](/speaking-coach/tr/tools/conversation-drill/) bunun için var. Speaking Coach'taki kendini tanıtma ve yeni biriyle tanışma sahnelerinde de sana karşılık soru soran bir yapay zekâ partnerle, ilk cümleden sonrasını çalışabilirsin.
+Gündelik bir tanışma zahmetsiz hissettirmeli; prova etmeye değer olmasının sebebi de bu. Yakında gireceğin iki üç ortam için kendi versiyonunu sesli söyle. Kendini telefonuna kaydedip dinlersen aceleyle söyleyip söylemediğini duyarsın. Tanıştıktan sonra sohbeti sürdürmeyi de bir arkadaşınla sesli çalışabilirsin. Speaking Coach'taki kendini tanıtma ve yeni biriyle tanışma sahnelerinde de sana karşılık soru soran bir yapay zekâ partnerle, ilk cümleden sonrasını çalışabilirsin.
 
 ## Sık sorulan sorular
 

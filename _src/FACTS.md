@@ -6,9 +6,9 @@ Checked 2026-10-22 against the Speaking Coach repo, the App Store lookup API and
 
 - **Name:** Speaking Coach. **Publisher:** Sodhera Intelligence Private Limited (Sodhera Intelligence).
 - **One line (use this wording when describing the product):** Speaking Coach: practice interviews, speeches and small talk out loud, with an AI partner, in 20 languages.
+- **Brand line:** Know what to say. Say it confidently.
 - **iPhone:** App Store id 6767124039, https://apps.apple.com/app/id6767124039
 - **Android:** Google Play, https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach
-- **ChatGPT:** a free Speaking Coach app inside ChatGPT (see below).
 
 ## What the phone app does (iPhone and Android)
 
@@ -29,33 +29,13 @@ Checked 2026-10-22 against the Speaking Coach repo, the App Store lookup API and
 
 Introduce yourself · Tell me about yourself · Explain your experience with an example · Think under interview pressure · Give a clear work update · Disagree in a meeting · Ask for a raise · Set a boundary · Explain a mistake · Ask for clarity · Pitch your big idea · Meet someone new · Open a presentation or toast · Handle a rude customer · Give tough feedback · Say no · Apologize properly · Raise it with your flatmate · Deliver bad news · Chat at the coffee machine · Keep a conversation going · Work the room · First date
 
-## The free Speaking Coach app in ChatGPT
+## No free way to try (since 2026-12-20)
 
-- Free. Open ChatGPT and ask for Speaking Coach (type "@Speaking Coach" or find it under Apps).
-- **Voice review:** record or upload your own voice; you get measured pace, filler words, pauses, and feedback that quotes your spoken words, plus one change to try. You can try again and compare the second attempt.
-- Optional PDF, Word, PowerPoint, text or Markdown file as background (text only).
-- **English only** in ChatGPT. **Two reviews per network connection per day**, subject to shared capacity.
-- No accent, pronunciation, personality or medical assessment.
+orecci.com offers **no free way to try Speaking Coach**: no voice review in the browser, no browser tools (filler counter, pace checker, speech length calculator, drills, role finder) and no links to the Speaking Coach app in ChatGPT. Those pages were removed and redirect to the matching guides.
 
-## The free AI voice review on orecci.com (since 2026-11-19)
-
-- On English interview-question, role, interview, speech, presentation and small-talk pages, and on /speaking-coach/tools/free-speech-review/ and /speaking-coach/tools/interview-answer-review/, a box asks the page's question. The reader answers out loud (up to 2 minutes; 3 for speeches and presentations; 1 for small talk).
-- They get measured pace (words per minute), filler words (um, uh) and pauses over 2 seconds, plus feedback that quotes their own words: one thing to keep, one change with something to try, one sentence said more clearly, and whether the answer has a clear structure.
-- Free, no account, no install. **English only. Two reviews per network per day**, shared with the ChatGPT app, subject to shared capacity.
-- The recording goes to Speaking Coach's review server once (ElevenLabs transcription, OpenAI feedback) and isn't kept.
-- No accent, pronunciation or personality assessment. It's one answer; the AI partner who asks follow-ups is in the phone app.
-
-## The free tools on orecci.com (built into these pages)
-
-They run in the visitor's browser. Speech is turned into text by the browser's own speech recognition (in Chrome and Edge this is Google's or Microsoft's service; Safari uses Apple's). Speaking Coach's servers receive nothing. Where the browser has no speech recognition, the tools accept pasted text.
-
-- **Speech checker** (used by the free speech review, interview answer review, small talk drill and conversation drill pages): speak, then see words per minute, filler words, long pauses and your transcript.
-- **Filler word counter:** speak or paste text; counts fillers for the page's language.
-- **Pace checker:** words per minute from speech, or from a word count and a time.
-- **Speech length calculator:** words ↔ minutes at slow, average and fast pace.
-- **Interview questions by role:** pick a role, get its practice questions.
-
-These tools are not AI feedback. AI feedback with quoted tips is in the free voice review above and the ChatGPT app (English, free, limited); a partner who talks back is in the phone app (20 languages, subscription) and the ChatGPT app.
+- Never mention, link or promise a free review, a free tool, an answer check, a calculator on the page, or Speaking Coach in ChatGPT.
+- To practice, point readers to saying it out loud: alone, to a friend, or recording themselves on their phone and listening back, and to the Speaking Coach app (iPhone and Android) where an AI partner plays the other side.
+- ChatGPT's own voice mode may still appear as a competitor in comparisons and best-of lists, with what you saw on its site.
 
 ## Who writes these pages
 

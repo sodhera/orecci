@@ -32,7 +32,7 @@ The most common mistake is a chronological life story: "I was born in…, went t
 | Story 3 (optional) | Where you are now | 45 to 60 seconds | 100 to 130 |
 | Close | Why you joined, what you hope to get, a callback to the opening | 30 to 45 seconds | 70 to 100 |
 
-At a comfortable 120 to 140 words per minute, 600 to 650 words lands around five minutes, in the middle of the window. Check your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+At a comfortable 120 to 140 words per minute, 600 to 650 words lands around five minutes, in the middle of the window. Check your draft by reading it aloud with your phone's stopwatch running.
 
 ## Example outline: theme "always the new kid"
 
@@ -77,7 +77,7 @@ The Toastmasters article on surviving your first Ice Breaker also suggests choos
 - **If you're under four,** add one more specific detail to each story, not more stories.
 - **Practise with notes on one card**: three or four key words per section. See [how to practise a speech](/speaking-coach/guides/how-to-practice-a-speech/).
 
-Most people speed up when nervous, so aim for the middle of the window, not the edge. You can check your speaking rate with the [pace checker](/speaking-coach/tools/pace-checker/), or practise the full speech with Speaking Coach, which listens and then shows your pace, filler words and long pauses.
+Most people speed up when nervous, so aim for the middle of the window, not the edge. You can check your speaking rate by recording yourself on your phone and counting the words in one minute, or practise the full speech with Speaking Coach, which listens and then shows your pace, filler words and long pauses.
 
 ## Mistakes to avoid
 

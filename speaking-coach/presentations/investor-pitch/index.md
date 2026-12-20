@@ -49,7 +49,7 @@ Notice the details: one customer type, one person with the problem, a concrete o
 - **Don't read your slides.** The slide shows the chart; you say what it means.
 - **Plan for being interrupted.** Know which three slides you'd keep if you only got five minutes.
 
-You can check your pace with the [pace checker](/speaking-coach/tools/pace-checker/). Nervous founders often speed up during traction, which is exactly where you want to slow down.
+You can check your pace by recording a run on your phone and counting the words in one minute. Nervous founders often speed up during traction, which is exactly where you want to slow down.
 
 ## Investor questions to prepare for
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/tools/interview-questions-by-role/
 ---
 ## Start from the job, not from yourself
 
@@ -31,7 +30,7 @@ Here's how that mapping looks in practice:
 | "Explain technical concepts to non-technical users" | Making complicated things simple | A guide or session you created that reduced questions |
 | "Self-starter" | Finding and fixing problems without being asked | Something you improved that wasn't in your job description |
 
-If you're unsure what a role values, the [interview questions by role](/speaking-coach/tools/interview-questions-by-role/) tool shows what interviewers commonly ask for that job.
+If you're unsure what a role values, look for the words the job post repeats.
 
 ## Structure: name, prove, link
 
@@ -86,7 +85,7 @@ These words aren't wrong, but everyone uses them and they prove nothing on their
 
 ## How to practise it
 
-Write your strengths and proofs on one card, then say the answer out loud until you can do it without the card. Listen for whether the proof sounds like a real story or a list. Speaking Coach's AI interviewer follows up on what you actually said, so it will ask "Can you give me an example?" if your proof is too thin. For timing and filler words, try the free [interview answer review](/speaking-coach/tools/interview-answer-review/).
+Write your strengths and proofs on one card, then say the answer out loud until you can do it without the card. Listen for whether the proof sounds like a real story or a list. Speaking Coach's AI interviewer follows up on what you actually said, so it will ask "Can you give me an example?" if your proof is too thin. For timing and filler words, record one run on your phone and listen back.
 
 ## Questions people ask
 

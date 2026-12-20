@@ -64,7 +64,7 @@ To przykłady schematu z wymyślonymi szczegółami. Podstaw własną słabość
 
 Tak bywa, zwłaszcza na rozmowach z agencją. Podaj jedną rozbudowaną według schematu powyżej, a dwie kolejne krócej, po jednym zdaniu z tym, co z nimi robisz. Nie wymyślaj trzech wielkich wad. Wystarczą rzeczy w rodzaju „na początku nowej pracy wolno zadaję pytania” czy „za długo dopracowuję prezentacje”.
 
-Zanim pójdziesz na rozmowę, powiedz swoją odpowiedź na głos i nagraj ją w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/). Przy tym pytaniu ludzie często zaczynają od długiego „yyy, no, to jest trudne…”, a to pierwsze pięć sekund najmocniej zapada w pamięć. Jeśli wolisz rozmowę, w której ktoś dopyta „A skąd Pan wie, że jest lepiej?”, przećwicz ją w Speaking Coach.
+Zanim pójdziesz na rozmowę, powiedz swoją odpowiedź na głos i nagraj ją telefonem. Przy tym pytaniu ludzie często zaczynają od długiego „yyy, no, to jest trudne…”, a to pierwsze pięć sekund najmocniej zapada w pamięć. Jeśli wolisz rozmowę, w której ktoś dopyta „A skąd Pan wie, że jest lepiej?”, przećwicz ją w Speaking Coach.
 
 ## Najczęstsze pytania
 

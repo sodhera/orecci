@@ -88,7 +88,7 @@ Transition lines matter most, because moving between slides is where speakers st
 
 ## How many words per slide?
 
-As cues: three to five lines, about 15 to 40 words, so you can take them in at a glance. If you must script a slide word for word, such as for a recorded webinar, allow about 130 to 150 words for each minute you spend on it, a typical presenting pace. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts words to minutes.
+As cues: three to five lines, about 15 to 40 words, so you can take them in at a glance. If you must script a slide word for word, such as for a recorded webinar, allow about 130 to 150 words for each minute you spend on it, a typical presenting pace. Read the slide aloud with your phone's stopwatch running to check.
 
 ## How to see your notes while presenting
 

@@ -43,7 +43,7 @@ We didn't see certificates or accreditation for learners mentioned on the pages 
 
 - **Your employer pays.** Use what they provide. If it's VirtualSpeech, you get courses and roleplays at no cost to you.
 - **You pay yourself.** Compare VirtualSpeech's $45 a month (October 2026) with Speaking Coach's price in your app store, and with what you'll actually use. A course library is worth more if you'll work through it; daily short reps are worth more if your event is soon.
-- **You want to spend nothing.** Our free browser tools, like the [pace checker](/speaking-coach/tools/pace-checker/) and [free speech review](/speaking-coach/tools/free-speech-review/), measure pace and filler words without an account. They aren't AI feedback, but they're a start.
+- **You want to spend nothing.** Record yourself on your phone and listen back: count your "um"s and the words you say in one minute. It isn't AI feedback, but it's a start.
 
 ## Where each is stronger
 

@@ -86,7 +86,7 @@ Bazılarının hiçbir yere varmaması normal. Amaç her seferinde başarmak de�
 
 ## Dışarı çıkmadan önce çalış
 
-Cümleleri evde sesli söylemek, beklediğinden çok daha fazla işe yarar. İlk “Bu sıra iki gişe için de mi?” cümlen tutuk çıkacak. Onuncusunda sıradan gelecek. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sesli cevap vereceğin açılışlar sunar. Sana cevap veren bir partner istersen, Speaking Coach'taki yeni biriyle tanışma sahnesinde yapay zekâ partner sana merhaba diyen bir yabancıyı oynar, sohbeti sürdürmek sana kalır.
+Cümleleri evde sesli söylemek, beklediğinden çok daha fazla işe yarar. İlk “Bu sıra iki gişe için de mi?” cümlen tutuk çıkacak. Onuncusunda sıradan gelecek. Sana cevap veren bir partner istersen, Speaking Coach'taki yeni biriyle tanışma sahnesinde yapay zekâ partner sana merhaba diyen bir yabancıyı oynar, sohbeti sürdürmek sana kalır.
 
 Daha fazla açılış cümlesi için [sohbet nasıl başlatılır](/speaking-coach/tr/small-talk/how-to-start-a-conversation/), hangi konuların güvenli olduğu için [gündelik sohbet konuları](/speaking-coach/tr/small-talk/small-talk-topics/) sayfasına bakabilirsin.
 

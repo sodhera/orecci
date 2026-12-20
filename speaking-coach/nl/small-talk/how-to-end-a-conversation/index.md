@@ -71,7 +71,7 @@ Bij een collega op werk kun je ook een moment voorstellen: "Vertel het me bij de
 
 ## Oefenen
 
-Afronden is een zin die je vooraf kunt kiezen en een paar keer hardop zeggen, tot hij soepel klinkt. De [gespreksoefening](/speaking-coach/nl/tools/conversation-drill/) heeft een opdracht waarin je een netwerkgesprek moet afronden. Voor borrels en congressen zie ook [netwerken als je er een hekel aan hebt](/speaking-coach/nl/small-talk/networking-event/). In Speaking Coach beschrijf je de situatie, bijvoorbeeld een collega die maar blijft doorpraten, en speelt een AI-gesprekspartner die rol. Zo merk je hoe het voelt om toch netjes af te ronden.
+Afronden is een zin die je vooraf kunt kiezen en een paar keer hardop zeggen, tot hij soepel klinkt. Neem je afsluitzin op met je telefoon en luister of hij vriendelijk klinkt en niet afgeraffeld. Voor borrels en congressen zie ook [netwerken als je er een hekel aan hebt](/speaking-coach/nl/small-talk/networking-event/). In Speaking Coach beschrijf je de situatie, bijvoorbeeld een collega die maar blijft doorpraten, en speelt een AI-gesprekspartner die rol. Zo merk je hoe het voelt om toch netjes af te ronden.
 
 ## Veelgestelde vragen
 

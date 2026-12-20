@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-yourself/
   - /speaking-coach/it/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Non è la stessa domanda di «Mi parli di sé»
 
@@ -78,7 +77,7 @@ Usa la stessa struttura, ma con le parole degli altri: «Penso che direbbero che
 
 ## Come allenarti
 
-Scrivi i tuoi tratti con la prova, poi dilli ad alta voce. In 30 secondi devi arrivare a due prove complete. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra la durata e la trascrizione: controlla che ogni tratto abbia la sua prova. Nell'app Speaking Coach puoi provarla con un selezionatore IA che, dopo ogni aggettivo, ti chiede «Mi fa un esempio?».
+Scrivi i tuoi tratti con la prova, poi dilli ad alta voce. In 30 secondi devi arrivare a due prove complete. Registrati con il telefono e riascoltati: controlla la durata e che ogni tratto abbia la sua prova. Nell'app Speaking Coach puoi provarla con un selezionatore IA che, dopo ogni aggettivo, ti chiede «Mi fa un esempio?».
 
 ## Domande frequenti
 

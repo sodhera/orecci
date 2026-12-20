@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/sv/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-showed-leadership/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad frågan prövar
 
@@ -70,7 +69,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-En konfliktberättelse kan lätt låta anklagande när du säger den, även om den ser neutral ut på papper. Säg den högt och lyssna på tonen. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach finns också scener som ”Säga emot på ett möte” och ”Ge tuff återkoppling”, där du kan öva själva samtalet, inte bara berättelsen om det.
+En konfliktberättelse kan lätt låta anklagande när du säger den, även om den ser neutral ut på papper. Säg den högt och lyssna på tonen. Spela in dig med mobilen, så hör du den tydligare. I Speaking Coach finns också scener som ”Säga emot på ett möte” och ”Ge tuff återkoppling”, där du kan öva själva samtalet, inte bara berättelsen om det.
 
 ## Vanliga frågor
 

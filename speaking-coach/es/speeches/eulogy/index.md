@@ -24,7 +24,7 @@ Si hablan varias personas, poneos de acuerdo para no repetir la misma historia y
 | Lo que deja | Qué aprendimos de ella, qué seguimos haciendo por ella | 30–60 segundos |
 | La despedida | Una frase dirigida a ella o a quienes están en la sala | 15–30 segundos |
 
-Calcula unas 130 palabras por minuto, o algo menos: en un funeral se habla más despacio y con más pausas. Si escribes en el ordenador, mira el número de palabras y pásalo por la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/).
+Calcula unas 130 palabras por minuto, o algo menos: en un funeral se habla más despacio y con más pausas. Si escribes en el ordenador, mira el número de palabras y divídelo entre 130 para hacerte una idea de los minutos.
 
 ## Cómo escribirlo paso a paso
 
@@ -67,7 +67,7 @@ Nadie espera que lo digas sin emoción. Lo que puedes hacer es prepararte para s
 6. **Si te quiebras, para.** Respira, mira el papel, bebe agua y sigue con la frase siguiente. Diez segundos de silencio en un funeral no incomodan a nadie.
 7. **Busca una cara amable** en la sala, alguien que te dé fuerzas, y mírala en los momentos difíciles.
 
-Si te ayuda, mide tu ritmo leyendo un párrafo con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/). Con nervios casi todos aceleramos, y en un funeral lo que más ayuda a la sala es que vayas despacio.
+Si te ayuda, mide tu ritmo: lee en voz alta durante un minuto con el cronómetro del móvil y cuenta las palabras. Con nervios casi todos aceleramos, y en un funeral lo que más ayuda a la sala es que vayas despacio.
 
 ## Errores frecuentes
 

@@ -68,7 +68,7 @@ Las empresas y los datos de estos ejemplos son inventados. Sustitúyelos por lo 
 2. Elige el que mejor conecte con tu experiencia.
 3. Escribe una frase de cada parte de la fórmula.
 4. Dila en voz alta y comprueba que no suena a folleto. Si podrías decirla igual en la empresa de la competencia, cámbiala.
-5. Practica la respuesta con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) para medir el tiempo y las muletillas.
+5. Practica la respuesta en voz alta y grábate con el móvil para revisar el tiempo y las muletillas.
 
 ## Preguntas frecuentes
 

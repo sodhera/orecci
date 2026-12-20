@@ -69,7 +69,7 @@ Ne citez une phrase d'un collègue que si elle a vraiment été dite. Le recrute
 
 ## Préparez-vous
 
-Écrivez votre portrait, dites-le à voix haute et chronométrez-le : au-delà de 40 secondes, coupez. Testez-le dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Si on vous demande seulement trois mots, voyez [comment se décrire en trois mots](/speaking-coach/fr/interview-questions/describe-yourself-in-three-words/).
+Écrivez votre portrait, dites-le à voix haute et chronométrez-le : au-delà de 40 secondes, coupez. Puis enregistrez-vous sur votre téléphone et réécoutez-vous. Si on vous demande seulement trois mots, voyez [comment se décrire en trois mots](/speaking-coach/fr/interview-questions/describe-yourself-in-three-words/).
 
 ## Les questions qu'on se pose
 

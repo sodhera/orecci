@@ -98,7 +98,7 @@ Votre propre prénom est ce qu'on précipite le plus, parce qu'on l'a dit des mi
 
 ## Entraînez-vous à voix haute
 
-Une présentation doit paraître naturelle, et c'est justement pour ça qu'elle vaut la peine d'être répétée. Dites votre version à voix haute pour deux ou trois situations que vous allez bientôt vivre. L'[exercice de small talk](/speaking-coach/fr/tools/small-talk-drill/) vous lance des phrases d'inconnus auxquelles répondre. Dans l'app Speaking Coach, un partenaire IA joue une personne que vous rencontrez pour la première fois et vous répond par une question, pour vous entraîner à ce qui vient après la première phrase. Pour la suite de l'échange, voyez [comment engager la conversation](/speaking-coach/fr/small-talk/how-to-start-a-conversation/).
+Une présentation doit paraître naturelle, et c'est justement pour ça qu'elle vaut la peine d'être répétée. Dites votre version à voix haute pour deux ou trois situations que vous allez bientôt vivre. Enregistrez-vous sur votre téléphone, puis réécoutez-vous. Dans l'app Speaking Coach, un partenaire IA joue une personne que vous rencontrez pour la première fois et vous répond par une question, pour vous entraîner à ce qui vient après la première phrase. Pour la suite de l'échange, voyez [comment engager la conversation](/speaking-coach/fr/small-talk/how-to-start-a-conversation/).
 
 ## Les questions qu'on se pose
 

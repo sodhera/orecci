@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-stress-and-pressure/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waarom deze vraag een competentievraag is
 
@@ -77,7 +76,7 @@ Dit is een verzonnen voorbeeld om de opbouw te laten zien.
 
 ## Hardop oefenen
 
-Een STAR-verhaal moet je vaker vertellen om het onder twee minuten te krijgen. Zeg het hardop en meet de tijd met de [tempometer](/speaking-coach/nl/tools/pace-checker/). Wil je oefenen met doorvragen zoals "En wat deed jij precies?", dan kan dat met de AI-interviewer in Speaking Coach, die doorvraagt op wat je net zei.
+Een STAR-verhaal moet je vaker vertellen om het onder twee minuten te krijgen. Zeg het hardop en meet de tijd met de stopwatch op je telefoon. Wil je oefenen met doorvragen zoals "En wat deed jij precies?", dan kan dat met de AI-interviewer in Speaking Coach, die doorvraagt op wat je net zei.
 
 ## Veelgestelde vragen
 

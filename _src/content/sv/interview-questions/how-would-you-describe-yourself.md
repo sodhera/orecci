@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/describe-yourself-in-three-words/
   - /speaking-coach/sv/interview-questions/tell-me-about-yourself/
   - /speaking-coach/sv/interview-questions/how-would-you-describe-your-work-style/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad som skiljer den här frågan från ”Berätta om dig själv”
 
@@ -74,7 +73,7 @@ Påhittade exempel som visar upplägget.
 
 ## Säg det högt
 
-Det kan kännas pinsamt att säga snälla saker om sig själv. Öva så att du kan säga det utan att skratta bort det. Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach följer intervjuaren upp med ”Kan du ge ett exempel?”, precis som en riktig rekryterare.
+Det kan kännas pinsamt att säga snälla saker om sig själv. Öva så att du kan säga det utan att skratta bort det. Spela in dig med mobilen och lyssna. I Speaking Coach följer intervjuaren upp med ”Kan du ge ett exempel?”, precis som en riktig rekryterare.
 
 ## Vanliga frågor
 

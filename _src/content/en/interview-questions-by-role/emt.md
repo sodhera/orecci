@@ -78,7 +78,7 @@ Giving a worried relative a job, like gathering medications, calms them and help
 - Skipping scene safety in your scenario answer.
 - Saying you'd ignore a bystander or a family member completely.
 
-Answer the scenario out loud a few times. Nerves make most people rush and skip steps. The [pace checker](/speaking-coach/tools/pace-checker/) shows if you're speeding up, and Speaking Coach's interviewer follows up on what you said, so you can practice the "what next?" questions.
+Answer the scenario out loud a few times. Nerves make most people rush and skip steps. Record one run on your phone to hear if you're speeding up, and Speaking Coach's interviewer follows up on what you said, so you can practice the "what next?" questions.
 
 ## Questions people ask
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/pt/interview-questions/what-is-your-greatest-weakness/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que essa pergunta procura
 
@@ -77,7 +76,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Escreva os quatro passos em uma linha cada e fale em voz alta. Uma resposta boa cabe em 60 a 90 segundos. Preste atenção na primeira frase: ela precisa dizer o erro sem rodeio. Se você começa com "então, assim, o que aconteceu foi que…", o entrevistador sente que você está se preparando para se defender. O [contador de vícios de linguagem](/speaking-coach/pt/tools/filler-word-counter/) mostra se isso está acontecendo.
+Escreva os quatro passos em uma linha cada e fale em voz alta. Uma resposta boa cabe em 60 a 90 segundos. Preste atenção na primeira frase: ela precisa dizer o erro sem rodeio. Se você começa com "então, assim, o que aconteceu foi que…", o entrevistador sente que você está se preparando para se defender. Grave no celular e ouça para ver se isso está acontecendo.
 
 No Speaking Coach, o entrevistador de IA pergunta "e se isso tivesse passado sem ninguém ver?" ou "o que você faria diferente?", e depois você pode refazer só o trecho em que travou.
 

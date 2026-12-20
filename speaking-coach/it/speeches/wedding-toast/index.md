@@ -53,7 +53,7 @@ Succede: il microfono gira per i tavoli e arriva a te. Prima di alzarti:
 3. **Non scusarti a lungo.** «Non sono preparato» detto una volta va bene, detto tre volte allunga il brindisi senza aggiungere niente.
 4. **Fermati prima che finisca l'idea.** Se dici il nome degli sposi e alzi il calice, la sala applaude anche se avevi in mente un'altra frase.
 
-Allenarti a rispondere a voce a una domanda improvvisa ti aiuta anche qui: l'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/) ti fa rispondere in pochi secondi senza preparare.
+Allenarti a rispondere a voce a una domanda improvvisa ti aiuta anche qui: chiedi a un amico di fartene qualcuna e rispondi in pochi secondi, senza preparare.
 
 ## Cosa non dire in un brindisi da invitato
 
@@ -64,7 +64,7 @@ Allenarti a rispondere a voce a una domanda improvvisa ti aiuta anche qui: l'[es
 
 ## Come provarlo
 
-Scrivilo, poi dillo ad alta voce in piedi con il cronometro. Un minuto è più corto di quanto sembri: 140 parole circa. Se superi i due minuti, togli tutto quello che viene prima del dettaglio vero. Il [calcolatore della durata](/speaking-coach/it/tools/speech-length-calculator/) trasforma le parole in minuti.
+Scrivilo, poi dillo ad alta voce in piedi con il cronometro. Un minuto è più corto di quanto sembri: 140 parole circa. Se superi i due minuti, togli tutto quello che viene prima del dettaglio vero.
 
 Se vuoi provarlo davanti a qualcuno, Speaking Coach in italiano ti fa provare un brindisi con un partner IA che fa la parte degli invitati, e dopo ti mostra velocità, intercalari e una frase da cambiare.
 

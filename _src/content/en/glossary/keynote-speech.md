@@ -12,7 +12,6 @@ related:
   - /speaking-coach/presentations/ted-style-talk/
   - /speaking-coach/presentations/conference-talk/
   - /speaking-coach/glossary/speech-hook/
-  - /speaking-coach/tools/speech-length-calculator/
 sources:
   - keynote (Wiktionary) | https://en.wiktionary.org/wiki/keynote
 ---
@@ -50,7 +49,7 @@ It is also called a keynote address, and the person giving it is the keynote spe
 | What it means for this room | 24–28 min | How the idea applies to their work |
 | Close | 28–30 min | Return to the opening story; one clear ask |
 
-At a typical presentation pace of about 130 to 150 words per minute, 30 minutes is roughly 3,900 to 4,500 spoken words. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts other lengths.
+At a typical presentation pace of about 130 to 150 words per minute, 30 minutes is roughly 3,900 to 4,500 spoken words. For other lengths, multiply the minutes by 130 to 150.
 
 ## Keynote speech examples
 

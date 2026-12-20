@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/small-talk/how-to-start-a-conversation/
   - /speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/es/small-talk/party-where-you-know-no-one/
-  - /speaking-coach/es/tools/conversation-drill/
 ---
 ## Cómo elegir un tema en tres segundos
 
@@ -86,7 +85,7 @@ Si un tema te está metiendo en terreno incómodo, el puente también te saca: �
 
 Antes de una cena, una boda o un evento, piensa en tres cosas que te hayan pasado esa semana y que puedas contar en dos frases: una serie que estés viendo, un plan que tengas, algo que te haya hecho gracia. No es para soltarlas sin venir a cuento, sino para tener qué compartir cuando te pregunten «¿Y tú qué?» y no quedarte en blanco.
 
-Dilas en voz alta una vez antes de salir. El [ejercicio de conversación](/speaking-coach/es/tools/conversation-drill/) te da una frase de la otra persona y tú contestas hablando; así compruebas si tu anécdota cabe en 20 segundos o si se te va a un minuto. En la app Speaking Coach puedes describir la situación (una cena con compañeros nuevos, por ejemplo) y el compañero de IA hace de la otra persona y te contesta según lo que digas.
+Dilas en voz alta una vez antes de salir. Cronométrate con el móvil para comprobar si tu anécdota cabe en 20 segundos o si se te va a un minuto. En la app Speaking Coach puedes describir la situación (una cena con compañeros nuevos, por ejemplo) y el compañero de IA hace de la otra persona y te contesta según lo que digas.
 
 ## Preguntas frecuentes
 

@@ -10,7 +10,6 @@ related:
   - /speaking-coach/de/interview-questions/why-should-we-hire-you/
   - /speaking-coach/de/interview-questions/what-makes-you-unique/
   - /speaking-coach/de/interview-questions/how-would-you-handle-an-angry-customer/
-  - /speaking-coach/de/tools/conversation-drill/
 ---
 ## Was die Übung wirklich prüft
 
@@ -117,7 +116,7 @@ Typische Einwände und mögliche Antworten:
 3. Übe laut mit jemandem, der den Käufer spielt, und bitte ihn, mindestens einmal zu widersprechen.
 4. Übe den Abschluss, bis er ganz natürlich rauskommt. Für viele ist genau dieser eine Satz der schwerste.
 
-Ein Gegenüber, das auf deine tatsächlichen Worte reagiert, ist hier unverzichtbar, denn ein auswendig gelernter Pitch fällt beim ersten unerwarteten Satz in sich zusammen. Wenn gerade niemand Zeit hat, kann der KI-Gesprächspartner in der Speaking-Coach-App den Interviewer und Käufer spielen und auf deine Fragen eingehen. Wie du im Gespräch nicht nur einen Stift, sondern dich selbst überzeugend verkaufst, steht unter [Warum sollten wir Sie einstellen?](/speaking-coach/de/interview-questions/why-should-we-hire-you/). Und wenn du üben willst, auf das Gesagte einzugehen, statt dein Programm abzuspulen, hilft die [Gesprächsübung](/speaking-coach/de/tools/conversation-drill/).
+Ein Gegenüber, das auf deine tatsächlichen Worte reagiert, ist hier unverzichtbar, denn ein auswendig gelernter Pitch fällt beim ersten unerwarteten Satz in sich zusammen. Wenn gerade niemand Zeit hat, kann der KI-Gesprächspartner in der Speaking-Coach-App den Interviewer und Käufer spielen und auf deine Fragen eingehen. Wie du im Gespräch nicht nur einen Stift, sondern dich selbst überzeugend verkaufst, steht unter [Warum sollten wir Sie einstellen?](/speaking-coach/de/interview-questions/why-should-we-hire-you/). Und wenn du üben willst, auf das Gesagte einzugehen, statt dein Programm abzuspulen, bitte jemanden, den Käufer zu spielen und mit unerwarteten Einwänden zu kommen.
 
 ## Häufige Fragen
 

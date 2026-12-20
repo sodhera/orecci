@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/pt/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/pt/interview-questions/what-is-your-greatest-weakness/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## Por que alguém perguntaria isso
 
@@ -79,7 +78,7 @@ Exemplos com detalhes inventados.
 
 ## Como treinar
 
-Falar de fracasso em voz alta é mais difícil do que parece. Muita gente acelera, ri de nervoso ou baixa a voz. Grave sua resposta e ouça: o tom deve ser o de quem conta algo que já resolveu. O [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) mostra se você está correndo.
+Falar de fracasso em voz alta é mais difícil do que parece. Muita gente acelera, ri de nervoso ou baixa a voz. Grave sua resposta e ouça: o tom deve ser o de quem conta algo que já resolveu. Ao ouvir, repare também se você está correndo.
 
 No Speaking Coach, o entrevistador de IA pergunta "e o que você faria diferente hoje?" sobre a história que você contou. Depois da sessão você vê uma frase sua com uma sugestão, e pode refazer só aquele momento.
 

@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/why-should-we-hire-you/
   - /speaking-coach/fr/interview-questions/how-would-you-handle-an-angry-customer/
   - /speaking-coach/fr/interview-questions/what-makes-you-unique/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que l'exercice teste vraiment
 

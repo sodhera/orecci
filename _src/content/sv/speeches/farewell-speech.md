@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/speeches/retirement-speech/
   - /speaking-coach/sv/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/sv/small-talk/first-day-at-work/
-  - /speaking-coach/sv/tools/free-speech-review/
 ---
 ## Kort är rätt
 
@@ -74,7 +73,7 @@ Kollegorna kan fråga varför du slutar, både före och på avtackningen. Ha et
 
 ## Säg det högt innan
 
-Även ett tal på en minut blir bättre om du har sagt det högt en gång. Prova att spela in dig med [verktyget för gratis talgenomgång](/speaking-coach/sv/tools/free-speech-review/) och se om du hamnar runt 90 sekunder och hur ofta du säger ”alltså”. I Speaking Coach kan du också öva svåra samtal på svenska, till exempel när du berättar för chefen att du har sagt upp dig.
+Även ett tal på en minut blir bättre om du har sagt det högt en gång. Prova att spela in dig med mobilen och se om du hamnar runt 90 sekunder och hur ofta du säger ”alltså”. I Speaking Coach kan du också öva svåra samtal på svenska, till exempel när du berättar för chefen att du har sagt upp dig.
 
 ## Vanliga frågor
 

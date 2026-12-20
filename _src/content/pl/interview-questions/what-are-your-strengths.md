@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pl/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/pl/interview-questions/why-should-we-hire-you/
   - /speaking-coach/pl/interview-questions/describe-yourself-in-three-words/
-  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Problem z przymiotnikami z CV
 
@@ -73,7 +72,7 @@ To przykłady z wymyślonymi szczegółami. Struktura się przyda, treść musi 
 
 ## Powiedz to na głos
 
-Mówienie o sobie dobrze to dla wielu osób w Polsce najbardziej niewygodna część rozmowy. Kusi, żeby zbagatelizować („no, staram się…”) albo szybko przejść dalej. Nagraj swoją odpowiedź w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i posłuchaj, czy fakty brzmią jak fakty, czy jak przeprosiny. Jeśli rekruter poprosi o [trzy słowa, które cię opisują](/speaking-coach/pl/interview-questions/describe-yourself-in-three-words/), mocne strony będą dobrym punktem wyjścia. W Speaking Coach rekruter AI zapyta o mocne strony, a potem o przykład do tej, którą podałeś.
+Mówienie o sobie dobrze to dla wielu osób w Polsce najbardziej niewygodna część rozmowy. Kusi, żeby zbagatelizować („no, staram się…”) albo szybko przejść dalej. Nagraj swoją odpowiedź telefonem i posłuchaj, czy fakty brzmią jak fakty, czy jak przeprosiny. Jeśli rekruter poprosi o [trzy słowa, które cię opisują](/speaking-coach/pl/interview-questions/describe-yourself-in-three-words/), mocne strony będą dobrym punktem wyjścia. W Speaking Coach rekruter AI zapyta o mocne strony, a potem o przykład do tej, którą podałeś.
 
 ## Najczęstsze pytania
 

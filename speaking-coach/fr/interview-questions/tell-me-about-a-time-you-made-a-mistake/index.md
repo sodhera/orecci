@@ -58,7 +58,7 @@ Une erreur sur une compétence centrale du poste n'est pas interdite, au contrai
 
 ## Préparez-vous
 
-Écrivez les quatre étapes en une ligne chacune, puis racontez votre erreur à voix haute. Évitez de multiplier les « enfin », « bon », « du coup » : sur ce sujet, ils trahissent la gêne. L'outil [compteur de mots de remplissage](/speaking-coach/fr/tools/filler-word-counter/) les repère pour vous. Speaking Coach a aussi une scène pour expliquer une erreur, où votre interlocuteur réagit et vous pose des questions.
+Écrivez les quatre étapes en une ligne chacune, puis racontez votre erreur à voix haute. Évitez de multiplier les « enfin », « bon », « du coup » : sur ce sujet, ils trahissent la gêne. Enregistrez-vous sur votre téléphone et comptez-les à la réécoute. Speaking Coach a aussi une scène pour expliquer une erreur, où votre interlocuteur réagit et vous pose des questions.
 
 ## Les questions qu'on se pose
 

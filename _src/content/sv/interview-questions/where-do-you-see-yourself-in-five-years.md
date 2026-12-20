@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/what-motivates-you/
   - /speaking-coach/sv/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/sv/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Varför de frågar
 
@@ -68,7 +67,7 @@ Om du faktiskt planerar att plugga vidare om några år behöver du inte ljuga, 
 
 ## Öva svaret
 
-Fem-års-frågan är lätt att svamla sig igenom, eftersom du tänker högt. Bestäm första meningen i förväg och håll dig under 45 sekunder. Ta tid med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). Det som ofta följer är ”Och om det inte finns någon chefstjänst ledig då?”. Den följdfrågan kan du öva på med en AI-intervjuare i Speaking Coach.
+Fem-års-frågan är lätt att svamla sig igenom, eftersom du tänker högt. Bestäm första meningen i förväg och håll dig under 45 sekunder. Ta tid med mobilen. Det som ofta följer är ”Och om det inte finns någon chefstjänst ledig då?”. Den följdfrågan kan du öva på med en AI-intervjuare i Speaking Coach.
 
 ## Vanliga frågor
 

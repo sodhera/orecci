@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-showed-leadership/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/fr/interview-questions/do-you-prefer-working-alone-or-in-a-team/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Le problème de la plupart des réponses
 

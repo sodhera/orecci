@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pl/speeches/best-man-speech/
   - /speaking-coach/pl/speeches/father-of-the-bride-speech/
   - /speaking-coach/pl/speeches/maid-of-honor-speech/
-  - /speaking-coach/pl/tools/pace-checker/
 ---
 ## Kiedy gość w ogóle mówi na weselu
 
@@ -33,7 +32,7 @@ Jeśli wiesz, że będziesz mówić, zapytaj parę albo świadków, czy ktoś je
 3. **Jedno życzenie (10–15 s).** Takie, które pasuje akurat do tej pary.
 4. **Toast (5 s).** Kieliszek w górę i „Zdrowie Młodej Pary!” albo „Za Kasię i Tomka!”.
 
-Minuta po polsku to mniej więcej 110–130 słów. Wydaje się, że to mało. Na sali, gdzie ktoś woła kelnera, a dzieci biegają między stołami, to w sam raz. Sprawdź swoje tempo w [mierniku tempa mówienia](/speaking-coach/pl/tools/pace-checker/): pod stresem mówi się szybciej, niż się wydaje.
+Minuta po polsku to mniej więcej 110–130 słów. Wydaje się, że to mało. Na sali, gdzie ktoś woła kelnera, a dzieci biegają między stołami, to w sam raz. Nagraj się telefonem i posłuchaj swojego tempa: pod stresem mówi się szybciej, niż się wydaje.
 
 ## Przykładowe toasty
 

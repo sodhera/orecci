@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/es/interview-questions/what-is-your-greatest-weakness/
   - /speaking-coach/es/interview-questions/how-do-you-handle-criticism/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué quieren comprobar
 
@@ -86,7 +85,7 @@ La segunda es un cambio que quien te entrevista puede imaginarte haciendo en su 
 2. Descarta los demasiado graves o los que no tuvieron consecuencias.
 3. Para el que quede, escribe una frase por cada paso de la estructura.
 4. Revisa que la comprobación sea una acción concreta.
-5. Dilo en voz alta. Hablar de un error propio suele llenar la respuesta de «o sea» y «bueno, la verdad es que…»; compruébalo con el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/).
+5. Dilo en voz alta. Hablar de un error propio suele llenar la respuesta de «o sea» y «bueno, la verdad es que…»; grábate con el móvil y cuéntalas al escucharte.
 
 Esta respuesta puede servirte también para preguntas sobre [tu mayor debilidad](/speaking-coach/es/interview-questions/what-is-your-greatest-weakness/): ambas valoran lo que hiciste después.
 

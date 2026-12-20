@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/small-talk/how-to-start-a-conversation/
   - /speaking-coach/tr/small-talk/how-to-end-a-conversation/
   - /speaking-coach/tr/small-talk/talking-to-strangers/
-  - /speaking-coach/tr/tools/small-talk-drill/
 ---
 ## Geç değil, erken git
 
@@ -99,7 +98,7 @@ Partiler seni yoruyorsa önceden karar ver: “Bir saat kalacağım ve üç kiş
 
 ## Gitmeden önce çalış
 
-Açılış cümlelerini yolda sesli söyle; özellikle “Ev sahibini nereden tanıyorsun?” sorusunu ve aynı soruya senin vereceğin tek cümlelik cevabı. [Gündelik sohbet alıştırması](/speaking-coach/tr/tools/small-talk-drill/) sesli cevap vereceğin açılışlar sunar. Speaking Coach'taki yeni biriyle tanışma sahnesinde de ilk birkaç dakikayı, bir misafir gibi cevap veren bir yapay zekâ partnerle çalışabilirsin.
+Açılış cümlelerini yolda sesli söyle; özellikle “Ev sahibini nereden tanıyorsun?” sorusunu ve aynı soruya senin vereceğin tek cümlelik cevabı. Speaking Coach'taki yeni biriyle tanışma sahnesinde de ilk birkaç dakikayı, bir misafir gibi cevap veren bir yapay zekâ partnerle çalışabilirsin.
 
 ## Sık sorulan sorular
 

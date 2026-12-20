@@ -10,8 +10,6 @@ practice_prompt: "Écoute mon discours de départ à la retraite et dis-moi si j
 related:
   - /speaking-coach/fr/speeches/farewell-speech/
   - /speaking-coach/fr/speeches/eulogy/
-  - /speaking-coach/fr/tools/speech-length-calculator/
-  - /speaking-coach/fr/tools/free-speech-review/
 ---
 ## Vous parlez en dernier
 
@@ -29,7 +27,7 @@ Ce qu'on attend de vous : un merci sincère, un souvenir, une idée de la suite,
 | La suite | Ce que vous allez faire, avec humour | 30 secondes | 70 |
 | Le mot de la fin | Un vœu pour ceux qui restent, le verre levé | 15 à 20 secondes | 30 à 45 |
 
-Total : environ 3 à 4 minutes, 400 à 550 mots à un débit moyen. Le [calculateur de durée](/speaking-coach/fr/tools/speech-length-calculator/) convertit votre texte en minutes.
+Total : environ 3 à 4 minutes, 400 à 550 mots à un débit moyen. Pour vérifier, lisez votre texte à voix haute avec le chronomètre de votre téléphone.
 
 ## Remercier sans faire l'appel
 
@@ -83,7 +81,7 @@ Les collègues adorent cette partie, parce qu'ils s'y projettent. Soyez concret 
 
 ## Répéter, même si vous parlez en public depuis trente ans
 
-Un discours de départ ne ressemble pas à une réunion : vous parlez de vous, devant des gens que vous aimez, et la voix peut flancher au moment des remerciements. Dites-le à voix haute trois ou quatre fois. Une répétition avec l'[analyse gratuite de prise de parole](/speaking-coach/fr/tools/free-speech-review/) vous montre votre débit et vos silences. Dans l'app Speaking Coach, un partenaire IA peut jouer votre public et vous indiquer ensuite une chose à changer.
+Un discours de départ ne ressemble pas à une réunion : vous parlez de vous, devant des gens que vous aimez, et la voix peut flancher au moment des remerciements. Dites-le à voix haute trois ou quatre fois. Enregistrez une répétition sur votre téléphone pour réécouter votre débit et vos silences. Dans l'app Speaking Coach, un partenaire IA peut jouer votre public et vous indiquer ensuite une chose à changer.
 
 ## Les questions qu'on se pose
 

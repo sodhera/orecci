@@ -10,7 +10,6 @@ related:
   - /speaking-coach/sv/interview-questions/what-motivates-you/
   - /speaking-coach/sv/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/sv/interview-questions/what-are-your-strengths/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Därför frågar de
 
@@ -75,7 +74,7 @@ Exemplen har påhittade detaljer. Använd dina egna vanor och en verklig förbä
 
 ## Öva högt
 
-Säg svaret på ungefär 45 sekunder: en ärlig mening, två vanor, en förbättring. Öva sedan på en trolig följdfråga: ”Hur ser du till att du inte gör fel när du är trött?” Spela in dig med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/), så hör du om svaret låter lugnt eller ursäktande. Frågan hänger ofta ihop med [vad som motiverar dig](/speaking-coach/sv/interview-questions/what-motivates-you/), så förbered de två svaren tillsammans. I Speaking Coach kan du lägga till annonsen och öva med en AI-intervjuare som följer upp det du faktiskt sa.
+Säg svaret på ungefär 45 sekunder: en ärlig mening, två vanor, en förbättring. Öva sedan på en trolig följdfråga: ”Hur ser du till att du inte gör fel när du är trött?” Spela in dig med mobilen, så hör du om svaret låter lugnt eller ursäktande. Frågan hänger ofta ihop med [vad som motiverar dig](/speaking-coach/sv/interview-questions/what-motivates-you/), så förbered de två svaren tillsammans. I Speaking Coach kan du lägga till annonsen och öva med en AI-intervjuare som följer upp det du faktiskt sa.
 
 ## Vanliga frågor
 

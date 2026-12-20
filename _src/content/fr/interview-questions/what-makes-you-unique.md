@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/why-should-we-hire-you/
   - /speaking-coach/fr/interview-questions/what-are-your-strengths/
   - /speaking-coach/fr/interview-questions/describe-yourself-in-three-words/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que la question demande vraiment
 
@@ -76,7 +75,7 @@ Exemples inventés pour illustrer la méthode.
 
 ## Préparez-vous
 
-Votre combinaison doit tenir en une phrase que vous pourriez dire sans réfléchir. Écrivez-la, dites-la à voix haute, puis ajoutez l'exemple. Vérifiez la durée dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Cette réponse complète bien celle à [« Pourquoi devrions-nous vous recruter ? »](/speaking-coach/fr/interview-questions/why-should-we-hire-you/), qui porte sur l'adéquation au poste.
+Votre combinaison doit tenir en une phrase que vous pourriez dire sans réfléchir. Écrivez-la, dites-la à voix haute, puis ajoutez l'exemple. Vérifiez la durée avec le chronomètre de votre téléphone. Cette réponse complète bien celle à [« Pourquoi devrions-nous vous recruter ? »](/speaking-coach/fr/interview-questions/why-should-we-hire-you/), qui porte sur l'adéquation au poste.
 
 ## Les questions qu'on se pose
 

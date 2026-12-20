@@ -68,7 +68,7 @@ Ces exemples sont inventés. Remplacez les noms, les chiffres et les détails pa
 4. **Lisez les infos pratiques, ne les apprenez pas.** Jeter un œil à une fiche pour un numéro de salle ou un horaire est tout à fait normal.
 5. **Ralentissez sur le nom du premier intervenant.** C'est la phrase que tout le monde doit entendre clairement.
 
-Pour vérifier que vous ne parlez pas trop vite sous l'effet du trac, passez votre ouverture dans le [mesureur de débit](/speaking-coach/fr/tools/pace-checker/). Dans l'app Speaking Coach, un partenaire IA peut jouer votre public et vous indiquer ensuite une chose à changer.
+Pour vérifier que vous ne parlez pas trop vite sous l'effet du trac, enregistrez votre ouverture sur votre téléphone et réécoutez-la. Dans l'app Speaking Coach, un partenaire IA peut jouer votre public et vous indiquer ensuite une chose à changer.
 
 ## Les erreurs à éviter
 

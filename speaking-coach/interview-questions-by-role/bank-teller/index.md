@@ -58,7 +58,7 @@ For more on the general version, see [how to handle an angry customer](/speaking
 
 1. Write out your cash-handling routine from your last job in four or five steps. You'll use it in several answers.
 2. Prepare one story each for: a mistake you caught, an unhappy customer, and a time you followed a rule someone didn't like.
-3. Practice the drawer, fraud and fee scenarios out loud until the steps come in order. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words when you say them.
+3. Practice the drawer, fraud and fee scenarios out loud until the steps come in order. Record yourself on your phone and listen back for your pace and filler words.
 4. Have one reason for this bank: its community role, its hours or a branch you've used.
 
 ## Questions people ask

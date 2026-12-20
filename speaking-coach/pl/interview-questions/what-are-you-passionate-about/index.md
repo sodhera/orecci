@@ -67,7 +67,7 @@ Jeśli dopiero kończysz studia, zobacz też, [jak mówić o działalności poza
 
 ## Niech będzie słychać, że to lubisz
 
-To jedno z niewielu pytań na rozmowie, przy których można się uśmiechnąć i mówić trochę szybciej. Wiele osób ze stresu mówi każdą odpowiedź tym samym płaskim głosem i nawet prawdziwa pasja brzmi wtedy jak nazwa stanowiska. Nagraj się, kiedy opowiadasz o swojej pasji znajomemu, a potem nagraj odpowiedź na rozmowę. Jeśli druga brzmi bardziej płasko, przenieś do niej trochę z pierwszej. [Darmowa analiza wystąpienia](/speaking-coach/pl/tools/free-speech-review/) pokaże ci tempo i pauzy, a w Speaking Coach rekruter AI dopyta o szczegół, który podałeś. To dobry test, czy jest prawdziwy.
+To jedno z niewielu pytań na rozmowie, przy których można się uśmiechnąć i mówić trochę szybciej. Wiele osób ze stresu mówi każdą odpowiedź tym samym płaskim głosem i nawet prawdziwa pasja brzmi wtedy jak nazwa stanowiska. Nagraj się, kiedy opowiadasz o swojej pasji znajomemu, a potem nagraj odpowiedź na rozmowę. Jeśli druga brzmi bardziej płasko, przenieś do niej trochę z pierwszej. W Speaking Coach rekruter AI dopyta o szczegół, który podałeś. To dobry test, czy jest prawdziwy.
 
 ## Najczęstsze pytania
 

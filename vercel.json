@@ -2,14 +2,1534 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/speaking-coach/tools/",
+      "destination": "/speaking-coach/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/conversation-drill/",
+      "destination": "/speaking-coach/guides/how-to-keep-a-conversation-going/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/guides/how-to-keep-a-conversation-going/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/filler-word-counter/",
+      "destination": "/speaking-coach/guides/stop-saying-um/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/guides/stop-saying-um/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/free-speech-review/",
+      "destination": "/speaking-coach/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/interview-answer-review/",
+      "destination": "/speaking-coach/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/interview-questions-by-role/",
+      "destination": "/speaking-coach/interview-questions-by-role/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/interview-questions-by-role/index.md",
+      "destination": "/speaking-coach/interview-questions-by-role/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/pace-checker/",
+      "destination": "/speaking-coach/guides/how-to-slow-down-when-speaking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/guides/how-to-slow-down-when-speaking/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/small-talk-drill/",
+      "destination": "/speaking-coach/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/guides/how-many-words-in-a-5-minute-speech/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/guides/how-many-words-in-a-5-minute-speech/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/",
+      "destination": "/speaking-coach/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/conversation-drill/",
+      "destination": "/speaking-coach/es/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/es/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/filler-word-counter/",
+      "destination": "/speaking-coach/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/free-speech-review/",
+      "destination": "/speaking-coach/es/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/es/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/interview-answer-review/",
+      "destination": "/speaking-coach/es/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/es/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/pace-checker/",
+      "destination": "/speaking-coach/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/small-talk-drill/",
+      "destination": "/speaking-coach/es/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/es/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/es/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/es/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/es/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/",
+      "destination": "/speaking-coach/fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/conversation-drill/",
+      "destination": "/speaking-coach/fr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/fr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/filler-word-counter/",
+      "destination": "/speaking-coach/fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/free-speech-review/",
+      "destination": "/speaking-coach/fr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/fr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/interview-answer-review/",
+      "destination": "/speaking-coach/fr/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/fr/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/pace-checker/",
+      "destination": "/speaking-coach/fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/fr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/small-talk-drill/",
+      "destination": "/speaking-coach/fr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/fr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/fr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fr/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/fr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/",
+      "destination": "/speaking-coach/de/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/conversation-drill/",
+      "destination": "/speaking-coach/de/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/de/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/filler-word-counter/",
+      "destination": "/speaking-coach/de/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/de/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/free-speech-review/",
+      "destination": "/speaking-coach/de/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/de/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/interview-answer-review/",
+      "destination": "/speaking-coach/de/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/de/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/pace-checker/",
+      "destination": "/speaking-coach/de/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/de/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/small-talk-drill/",
+      "destination": "/speaking-coach/de/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/de/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/de/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/de/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/de/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/",
+      "destination": "/speaking-coach/it/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/conversation-drill/",
+      "destination": "/speaking-coach/it/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/it/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/filler-word-counter/",
+      "destination": "/speaking-coach/it/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/it/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/free-speech-review/",
+      "destination": "/speaking-coach/it/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/it/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/interview-answer-review/",
+      "destination": "/speaking-coach/it/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/it/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/pace-checker/",
+      "destination": "/speaking-coach/it/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/it/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/small-talk-drill/",
+      "destination": "/speaking-coach/it/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/it/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/it/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/it/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/it/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/",
+      "destination": "/speaking-coach/pt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/conversation-drill/",
+      "destination": "/speaking-coach/pt/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/pt/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/filler-word-counter/",
+      "destination": "/speaking-coach/pt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/pt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/free-speech-review/",
+      "destination": "/speaking-coach/pt/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/pt/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/interview-answer-review/",
+      "destination": "/speaking-coach/pt/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/pt/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/pace-checker/",
+      "destination": "/speaking-coach/pt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/pt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/small-talk-drill/",
+      "destination": "/speaking-coach/pt/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/pt/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/pt/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pt/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/pt/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/",
+      "destination": "/speaking-coach/nl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/conversation-drill/",
+      "destination": "/speaking-coach/nl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/nl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/filler-word-counter/",
+      "destination": "/speaking-coach/nl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/nl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/free-speech-review/",
+      "destination": "/speaking-coach/nl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/nl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/interview-answer-review/",
+      "destination": "/speaking-coach/nl/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/nl/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/pace-checker/",
+      "destination": "/speaking-coach/nl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/nl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/small-talk-drill/",
+      "destination": "/speaking-coach/nl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/nl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/nl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/nl/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/nl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/",
+      "destination": "/speaking-coach/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/conversation-drill/",
+      "destination": "/speaking-coach/pl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/pl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/filler-word-counter/",
+      "destination": "/speaking-coach/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/free-speech-review/",
+      "destination": "/speaking-coach/pl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/pl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/interview-answer-review/",
+      "destination": "/speaking-coach/pl/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/pl/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/pace-checker/",
+      "destination": "/speaking-coach/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/small-talk-drill/",
+      "destination": "/speaking-coach/pl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/pl/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/pl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/pl/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/pl/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/",
+      "destination": "/speaking-coach/sv/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/conversation-drill/",
+      "destination": "/speaking-coach/sv/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/sv/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/filler-word-counter/",
+      "destination": "/speaking-coach/sv/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/sv/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/free-speech-review/",
+      "destination": "/speaking-coach/sv/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/sv/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/interview-answer-review/",
+      "destination": "/speaking-coach/sv/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/sv/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/pace-checker/",
+      "destination": "/speaking-coach/sv/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/sv/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/small-talk-drill/",
+      "destination": "/speaking-coach/sv/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/sv/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/sv/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/sv/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/sv/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/",
+      "destination": "/speaking-coach/tr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/conversation-drill/",
+      "destination": "/speaking-coach/tr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/tr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/filler-word-counter/",
+      "destination": "/speaking-coach/tr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/tr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/free-speech-review/",
+      "destination": "/speaking-coach/tr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/tr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/interview-answer-review/",
+      "destination": "/speaking-coach/tr/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/tr/interview-questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/pace-checker/",
+      "destination": "/speaking-coach/tr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/tr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/small-talk-drill/",
+      "destination": "/speaking-coach/tr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/tr/small-talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/tr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/tr/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/tr/speeches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/conversation-drill/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/filler-word-counter/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/free-speech-review/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/interview-answer-review/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/pace-checker/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/small-talk-drill/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ru/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/ru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/conversation-drill/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/filler-word-counter/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/free-speech-review/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/interview-answer-review/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/pace-checker/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/small-talk-drill/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/uk/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/conversation-drill/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/filler-word-counter/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/free-speech-review/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/interview-answer-review/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/pace-checker/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/small-talk-drill/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/hi/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/hi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/conversation-drill/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/filler-word-counter/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/free-speech-review/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/interview-answer-review/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/pace-checker/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/small-talk-drill/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ar/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/conversation-drill/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/filler-word-counter/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/free-speech-review/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/interview-answer-review/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/pace-checker/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/small-talk-drill/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ja/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/ja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/conversation-drill/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/filler-word-counter/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/free-speech-review/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/interview-answer-review/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/pace-checker/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/small-talk-drill/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/ko/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/ko/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/conversation-drill/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/filler-word-counter/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/free-speech-review/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/interview-answer-review/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/pace-checker/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/small-talk-drill/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/zh/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/zh/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/conversation-drill/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/filler-word-counter/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/free-speech-review/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/interview-answer-review/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/pace-checker/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/small-talk-drill/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/id/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/id/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/conversation-drill/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/filler-word-counter/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/free-speech-review/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/interview-answer-review/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/pace-checker/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/small-talk-drill/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/fil/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/fil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/conversation-drill/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/conversation-drill/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/filler-word-counter/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/filler-word-counter/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/free-speech-review/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/free-speech-review/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/interview-answer-review/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/interview-answer-review/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/pace-checker/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/pace-checker/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/small-talk-drill/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/small-talk-drill/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/speech-length-calculator/",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/vi/tools/speech-length-calculator/index.md",
+      "destination": "/speaking-coach/vi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/chatgpt/",
+      "destination": "/speaking-coach/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/speaking-coach/chatgpt/index.md",
+      "destination": "/speaking-coach/about/",
+      "statusCode": 301
+    },
+    {
       "source": "/app",
       "destination": "/download/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/app/",
       "destination": "/download/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/download/",

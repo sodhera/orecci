@@ -96,7 +96,7 @@ Small talk customs vary between countries, but in many English-speaking settings
 
 ## Speak slower, not faster
 
-Many non-native speakers speed up when nervous, which makes an accent harder to follow. Slowing down slightly, pausing between ideas and finishing each sentence clearly helps more than perfect pronunciation. Conversational English is commonly around 120–160 words per minute; you can check your own speed with the free [pace checker](/speaking-coach/tools/pace-checker/). For more on being understood, see [speaking clearly with an accent](/speaking-coach/guides/speaking-clearly-with-an-accent/).
+Many non-native speakers speed up when nervous, which makes an accent harder to follow. Slowing down slightly, pausing between ideas and finishing each sentence clearly helps more than perfect pronunciation. Conversational English is commonly around 120–160 words per minute; to check your own speed, record one minute and count the words. For more on being understood, see [speaking clearly with an accent](/speaking-coach/guides/speaking-clearly-with-an-accent/).
 
 ## Common mistakes and fixes
 
@@ -110,7 +110,7 @@ Many non-native speakers speed up when nervous, which makes an accent harder to 
 
 ## Practice where it's safe
 
-Short, predictable moments are the best practice: buying coffee, chatting in a lift, saying hello to a neighbour. The [small talk drill](/speaking-coach/tools/small-talk-drill/) lets you answer openers out loud in your browser and shows your pace and filler words. For a full conversation, Speaking Coach works in 20 languages, including English, and never rates your accent; its partner follows up on what you say, so you get used to real back-and-forth, not just phrases.
+Short, predictable moments are the best practice: buying coffee, chatting in a lift, saying hello to a neighbour. Say your opener out loud before each one, or record it on your phone and listen back. For a full conversation, Speaking Coach works in 20 languages, including English, and never rates your accent; its partner follows up on what you say, so you get used to real back-and-forth, not just phrases.
 
 ## Questions people ask
 

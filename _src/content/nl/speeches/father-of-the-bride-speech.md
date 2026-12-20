@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/speeches/best-man-speech/
   - /speaking-coach/nl/speeches/maid-of-honor-speech/
   - /speaking-coach/nl/speeches/wedding-toast/
-  - /speaking-coach/nl/tools/speech-length-calculator/
 ---
 ## Jouw rol: gastheer en vader tegelijk
 
@@ -74,9 +73,9 @@ Houd het glas pas omhoog als je de laatste zin zegt, en kijk dan naar het stel, 
 ## Oefenen
 
 1. Schrijf je speech uit en lees hem hardop. Zinnen die je niet zo zou zeggen, herschrijf je.
-2. Meet de tijd. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je vooraf al hoe lang je tekst ongeveer duurt.
+2. Meet de tijd met de stopwatch op je telefoon.
 3. Oefen het emotionele stuk vaker. Veel vaders hebben het het moeilijkst bij de herinnering of bij het welkom aan de partner.
-4. Neem jezelf op en luister naar je tempo en je "eh's". Of laat de [gratis speechreview](/speaking-coach/nl/tools/free-speech-review/) meekijken.
+4. Neem jezelf op en luister naar je tempo en je "eh's".
 
 In Speaking Coach kun je je speech hardop houden en krijg je daarna je tempo, je stopwoordjes en tips met citaten uit wat je zei.
 

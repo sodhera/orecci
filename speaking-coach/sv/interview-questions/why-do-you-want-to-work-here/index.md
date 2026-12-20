@@ -59,7 +59,7 @@ Påhittade exempel. Arbetsgivarna och detaljerna är uppdiktade, byt ut mot det 
 
 ## Säg det högt
 
-Det är lätt att låta inövad på den här frågan, eftersom du har läst så mycket om arbetsgivaren. Öva tills du kan säga det med egna ord. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach kan du lägga in annonsen och dina anteckningar om arbetsgivaren, så följer AI-intervjuaren upp om ditt svar blir för allmänt.
+Det är lätt att låta inövad på den här frågan, eftersom du har läst så mycket om arbetsgivaren. Öva tills du kan säga det med egna ord. Spela in dig med mobilen och lyssna. I Speaking Coach kan du lägga in annonsen och dina anteckningar om arbetsgivaren, så följer AI-intervjuaren upp om ditt svar blir för allmänt.
 
 ## Vanliga frågor
 

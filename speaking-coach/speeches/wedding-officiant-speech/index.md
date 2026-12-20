@@ -154,7 +154,7 @@ Who can legally officiate a wedding, and what must be said or signed, depends on
 3. **End on why this marriage makes sense,** in a sentence or two.
 4. **Leave out** exes and anything the couple hasn't approved.
 
-Three to five minutes is roughly 400 to 650 words; check your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+Three to five minutes is roughly 400 to 650 words; check your draft by timing a read-through out loud.
 
 ## Delivery tips for the day
 

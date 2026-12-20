@@ -67,7 +67,7 @@ Son ejemplos con datos inventados. Usa tus propios hábitos y, si la tienes, una
 
 ## Practícala en voz alta
 
-Di tu respuesta en unos 45 segundos: una frase sincera, dos hábitos y una mejora. Después prepara la repregunta más probable: «¿Y cómo te aseguras de no equivocarte cuando estás cansado, al final del turno?». Con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/) puedes decirla en voz alta y ver tu ritmo y tus muletillas.
+Di tu respuesta en unos 45 segundos: una frase sincera, dos hábitos y una mejora. Después prepara la repregunta más probable: «¿Y cómo te aseguras de no equivocarte cuando estás cansado, al final del turno?». Grábate con el móvil al decirla y, al escucharte, fíjate en tu ritmo y en tus muletillas.
 
 En estas entrevistas suelen caer seguidas varias preguntas cortas. Prepara también [qué te motiva](/speaking-coach/es/interview-questions/what-motivates-you/) y [cómo describirías tu forma de trabajar](/speaking-coach/es/interview-questions/how-would-you-describe-your-work-style/), porque tus hábitos de precisión encajan en las tres. En Speaking Coach puedes añadir la oferta, y el entrevistador de IA te pregunta por lo que acabas de contar, igual que haría quien te entreviste.
 

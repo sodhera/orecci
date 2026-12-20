@@ -66,7 +66,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-Det här är en av de frågor där det hjälper mest att ha sagt svaret förut. Första gången låter det ofta osäkert eller överdrivet. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och lyssna efter om du drar ner det med ”kanske” och ”lite”. I Speaking Coach kan intervjuaren ifrågasätta ditt svar, så att du vänjer dig vid att stå för det.
+Det här är en av de frågor där det hjälper mest att ha sagt svaret förut. Första gången låter det ofta osäkert eller överdrivet. Spela in dig med mobilen och lyssna efter om du drar ner det med ”kanske” och ”lite”. I Speaking Coach kan intervjuaren ifrågasätta ditt svar, så att du vänjer dig vid att stå för det.
 
 ## Vanliga frågor
 

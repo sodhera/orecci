@@ -11,7 +11,6 @@ related:
   - /speaking-coach/tr/interview-questions/what-are-your-strengths/
   - /speaking-coach/tr/interview-questions/what-makes-you-unique/
   - /speaking-coach/tr/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/tr/tools/interview-answer-review/
 ---
 ## Mülakatçı ne duymak istiyor
 
@@ -29,7 +28,7 @@ Zayıf cevap işin sana ne katacağını anlatır: “Kendimi geliştirmek için
 2. **Kanıt.** Kısa bir örnek: durum neydi, sen ne yaptın, sonuç ne oldu. Gerçek bir rakamın varsa kullan.
 3. **Bağlantı.** “Buraya getireceğim şey bu; ilk aylarda da şununla başlarım…” İlk birkaç ayda yapacağın tek bir şeyi söyle.
 
-Hedef 45–60 saniye; normal hızda kabaca 100–140 kelime. Süreni [konuşma hızı ölçer](/speaking-coach/tr/tools/pace-checker/) ile kontrol edebilirsin.
+Hedef 45–60 saniye; normal hızda kabaca 100–140 kelime. Süreni telefonundaki kronometreyle kontrol edebilirsin.
 
 ## İhtiyacı nereden bulursun
 

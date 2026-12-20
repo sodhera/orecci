@@ -10,8 +10,6 @@ practice_prompt: "Hör dir meine Abirede für die Zeugnisübergabe an und sag mi
 related:
   - /speaking-coach/de/speeches/persuasive-speech/
   - /speaking-coach/de/speeches/self-introduction-speech/
-  - /speaking-coach/de/tools/speech-length-calculator/
-  - /speaking-coach/de/tools/filler-word-counter/
 ---
 ## Warum die meisten Abireden gleich klingen
 
@@ -41,7 +39,7 @@ Frag in der Stufengruppe: „Was ist das Erste, woran ihr bei unserer Schulzeit 
 | Ausblick | Was ihr mitnehmt, zurück zum roten Faden | 1 Minute |
 | Schluss | Ein Satz, dann Applaus | 10 Sekunden |
 
-Bei etwa 140 Wörtern pro Minute sind sechs Minuten rund 840 Wörter. Rechne deinen Entwurf mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) um und frag vorher, wie viel Zeit ihr wirklich habt.
+Bei etwa 140 Wörtern pro Minute sind sechs Minuten rund 840 Wörter. Lies deinen Entwurf laut mit Stoppuhr und frag vorher, wie viel Zeit ihr wirklich habt.
 
 ## Beispielsätze
 
@@ -80,7 +78,7 @@ Gemeinsame Abireden sind häufig. Teilt nach Teilen auf, nicht Satz für Satz: e
 ## Vortrag: die letzten zwei Wochen
 
 1. **Sprich die Rede jeden Tag einmal laut.** Nach einer Woche brauchst du nur noch Stichpunkte.
-2. **Nimm einen Durchlauf auf** und zähl, wie oft „halt“, „also“ und „ähm“ vorkommen. Der kostenlose [Füllwörter-Zähler](/speaking-coach/de/tools/filler-word-counter/) erledigt das für dich.
+2. **Nimm einen Durchlauf auf** und zähl, wie oft „halt“, „also“ und „ähm“ vorkommen.
 3. **Plan Lacher ein.** Nach einer Pointe wartest du, bis es ruhig wird.
 4. **Sprich langsamer als in einem Referat.** Eine Aula hallt, und Großeltern in der letzten Reihe wollen auch etwas hören.
 

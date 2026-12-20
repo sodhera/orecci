@@ -25,7 +25,7 @@ Ask the couple which they prefer, and find out who else is speaking so you don't
 4. **The other family (20 seconds).** Welcome them by name. This is the line they'll remember.
 5. **A wish and a toast (20 seconds).**
 
-About three minutes, or 350 to 450 words. Check your draft with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+About three minutes, or 350 to 450 words. Check your draft by reading it aloud with your phone's stopwatch running.
 
 ## Example speech at the rehearsal dinner (about 3 minutes)
 

@@ -6,13 +6,11 @@ Bài viết của đội ngũ Speaking Coach tại Sodhera Intelligence. Cập n
 
 ## Chúng tôi là ai
 
-Speaking Coach do Sodhera Intelligence Private Limited phát triển; công ty còn phát hành một số ứng dụng khác, bạn có thể xem trên [orecci.com](/). Ứng dụng có trên [App Store](https://apps.apple.com/app/id6767124039) và [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), và có thêm phần nhận xét giọng nói miễn phí ngay trong ChatGPT.
+Speaking Coach do Sodhera Intelligence Private Limited phát triển; công ty còn phát hành một số ứng dụng khác, bạn có thể xem trên [orecci.com](/). Ứng dụng có trên [App Store](https://apps.apple.com/app/id6767124039) và [Google Play](https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach).
 
 ## Speaking Coach bằng tiếng Việt
 
 Ứng dụng dùng được bằng 20 ngôn ngữ, trong đó có tiếng Việt: giao diện, giọng của bạn luyện và phần nhận xét đều bằng tiếng Việt. Bạn có thể tập buổi phỏng vấn ở một công ty phần mềm tại Đà Nẵng hay một ngân hàng ở Hà Nội, lời phát biểu trong đám cưới của bạn thân, hay cuộc nói chuyện xin tăng lương với sếp. Bạn luyện đáp lại bằng tiếng Việt và hỏi tiếp dựa trên chính điều bạn vừa nói. Ứng dụng không chấm giọng vùng miền hay tính cách của bạn.
-
-Riêng bản miễn phí trong ChatGPT thì chỉ dùng được bằng tiếng Anh.
 
 Các trang tiếng Việt trên website này không phải bản dịch từng chữ từ tiếng Anh. Chúng được viết cho người đọc tiếng Việt, với ví dụ và thói quen quen thuộc ở Việt Nam: xưng “em” hay “tôi” khi phỏng vấn, nói lương gross hay net, lời chúc ở tiệc cưới có hàng trăm khách, hay câu “Quê bạn ở đâu?” khi mới gặp.
 
@@ -25,10 +23,6 @@ Mỗi trang trả lời một câu hỏi mà người ta thật sự hỏi, như
 - **Ví dụ chỉ là ví dụ.** Các câu trả lời và bài phát biểu mẫu để cho thấy bố cục. Đó không phải lời của người thật, và bạn nên thay chi tiết bằng chuyện của mình.
 - **Nói rõ mình bán gì.** Speaking Coach là sản phẩm của chúng tôi. Khi so sánh với công cụ khác, chúng tôi nói rõ điều đó và chỉ ra khi nào công cụ khác hợp hơn.
 - **Có ngày cập nhật.** Mỗi trang ghi lần cập nhật gần nhất, và chúng tôi xem lại các trang thường xuyên.
-
-## Các công cụ miễn phí
-
-Các [công cụ miễn phí](/speaking-coach/vi/tools/) trên website, như [đếm từ đệm](/speaking-coach/vi/tools/filler-word-counter/) hay [đo tốc độ nói](/speaking-coach/vi/tools/pace-checker/), chạy ngay trong trình duyệt của bạn. Trình duyệt dùng dịch vụ giọng nói của chính nó để chuyển lời thành chữ, và việc tính toán làm trên máy của bạn; máy chủ của chúng tôi không nhận gì cả. Các công cụ này đo tốc độ, từ đệm và khoảng lặng, nhưng không phải nhận xét bằng AI.
 
 ## Liên hệ với chúng tôi
 

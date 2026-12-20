@@ -65,7 +65,7 @@ To przykłady pokazujące schemat. Szczegóły są zmyślone.
 1. Wypisz trzy błędy z ostatnich dwóch lat. Przy każdym zapisz zmianę, którą wprowadziłeś potem.
 2. Wybierz ten ze zmianą, która najlepiej pasuje do nowego stanowiska.
 3. Powiedz historię na głos. Pierwsze zdanie powinno brzmieć prosto: „Wystawiłam fakturę z błędną stawką VAT”. Bez „no więc, tak trochę, zdarzyło się, że…”.
-4. Nagraj się w [teście odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) i sprawdź, czy przy części o błędzie nie przyspieszasz i nie dorzucasz wypełniaczy.
+4. Nagraj się telefonem i odsłuchaj, czy przy części o błędzie nie przyspieszasz i nie dorzucasz wypełniaczy.
 
 Jedna z wbudowanych scen w Speaking Coach to wyjaśnianie błędu: partner AI gra przełożonego, a ty ćwiczysz, jak powiedzieć o pomyłce i co dalej. Przydaje się zarówno przed rozmową, jak i przed prawdziwą rozmową z szefem.
 

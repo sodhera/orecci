@@ -84,7 +84,7 @@ These are examples of the structure. Use a book you have actually read; the inte
 
 ## Practice it out loud
 
-Explaining an idea from a book is harder out loud than in your head. Say your answer once, then imagine two follow-ups: "What did you disagree with?" and "Would you recommend it to our team?" Answer both aloud. The [interview answer review](/speaking-coach/tools/interview-answer-review/) can show if you're rushing or filling pauses with "um."
+Explaining an idea from a book is harder out loud than in your head. Say your answer once, then imagine two follow-ups: "What did you disagree with?" and "Would you recommend it to our team?" Answer both aloud. Recording it on your phone can show if you're rushing or filling pauses with "um."
 
 ## Questions people ask
 

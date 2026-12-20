@@ -74,7 +74,7 @@ Esempi con dettagli inventati.
 
 ## Come allenarti
 
-Scrivi tre condizioni in cui hai lavorato bene in passato e tre in cui hai fatto fatica. Poi confrontale con quello che sai dell'azienda e scegli le due che combaciano. Dilla ad alta voce, includendo la frase sulla flessibilità. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi controllare durata e trascrizione. Questa domanda va spesso insieme a [come descriveresti il tuo modo di lavorare](/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/). Nell'app Speaking Coach puoi aggiungere l'annuncio, e il selezionatore IA ti chiede come ti troveresti con le condizioni descritte.
+Scrivi tre condizioni in cui hai lavorato bene in passato e tre in cui hai fatto fatica. Poi confrontale con quello che sai dell'azienda e scegli le due che combaciano. Dilla ad alta voce, includendo la frase sulla flessibilità. Registrati con il telefono e riascoltati per controllare la durata. Questa domanda va spesso insieme a [come descriveresti il tuo modo di lavorare](/speaking-coach/it/interview-questions/how-would-you-describe-your-work-style/). Nell'app Speaking Coach puoi aggiungere l'annuncio, e il selezionatore IA ti chiede come ti troveresti con le condizioni descritte.
 
 ## Domande frequenti
 

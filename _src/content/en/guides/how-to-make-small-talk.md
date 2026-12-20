@@ -11,7 +11,6 @@ related:
   - /speaking-coach/small-talk/small-talk-topics/
   - /speaking-coach/small-talk/how-to-start-a-conversation/
   - /speaking-coach/guides/how-to-keep-a-conversation-going/
-  - /speaking-coach/tools/small-talk-drill/
   - /speaking-coach/small-talk/small-talk-for-introverts/
 ---
 ## Small talk has a simple shape
@@ -96,7 +95,7 @@ The full list of good topics is in [small talk topics](/speaking-coach/small-tal
 
 ## Practice before the event
 
-Small talk is a reflex, and reflexes need repetition. Say openers out loud before you go, so the first one isn't the first time your mouth has made those words. The free [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud and shows your pace and filler words. Speaking Coach's "Meet someone new" and "Chat at the coffee machine" scenes let you practice with an AI partner who replies, which is closer to the real thing.
+Small talk is a reflex, and reflexes need repetition. Say openers out loud before you go, so the first one isn't the first time your mouth has made those words. Record a few on your phone and listen back: you'll hear which ones sound like you. Speaking Coach's "Meet someone new" and "Chat at the coffee machine" scenes let you practice with an AI partner who replies, which is closer to the real thing.
 
 ## Questions people ask
 

@@ -80,7 +80,7 @@ Example answer:
 
 1. Visit the cafe once and notice what's popular and how busy it gets.
 2. Prepare three short stories: a busy time, a mistake you fixed, and a team moment.
-3. Say your answers out loud, with a smile. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows your pace and filler words.
+3. Say your answers out loud, with a smile. Record them on your phone and listen for rushing and "um"s.
 4. Know your availability before you walk in.
 
 ## Questions people ask

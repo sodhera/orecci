@@ -11,7 +11,6 @@ related:
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-showed-leadership/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-worked-well-in-a-team/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad intervjuaren kontrollerar
 
@@ -76,7 +75,7 @@ Exemplen är påhittade. Använd en verklig situation från ditt eget liv, utan 
 
 ## Öva den svåra meningen
 
-De flesta kan berätta historien, men snubblar när intervjuaren frågar: ”Vad sa du exakt?” Öva den repliken högt tills den låter naturlig och inte inövad. I Speaking Coach finns scenen ”Ge tuff återkoppling”, där en AI-partner spelar den som får feedbacken och reagerar på dina ord. Det är ett bra sätt att hitta meningen innan intervjun. Vill du sedan höra hur hela berättelsen låter kan du spela in den med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/).
+De flesta kan berätta historien, men snubblar när intervjuaren frågar: ”Vad sa du exakt?” Öva den repliken högt tills den låter naturlig och inte inövad. I Speaking Coach finns scenen ”Ge tuff återkoppling”, där en AI-partner spelar den som får feedbacken och reagerar på dina ord. Det är ett bra sätt att hitta meningen innan intervjun. Vill du sedan höra hur hela berättelsen låter kan du spela in den med mobilen.
 
 ## Vanliga frågor
 

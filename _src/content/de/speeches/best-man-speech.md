@@ -11,8 +11,6 @@ related:
   - /speaking-coach/de/speeches/maid-of-honor-speech/
   - /speaking-coach/de/speeches/wedding-toast/
   - /speaking-coach/de/speeches/father-of-the-bride-speech/
-  - /speaking-coach/de/tools/speech-length-calculator/
-  - /speaking-coach/de/tools/free-speech-review/
 ---
 ## Wann die Rede dran ist und was du vorher klären solltest
 
@@ -35,7 +33,7 @@ Die Gäste wollen ein bisschen lachen, etwas Wahres über den Bräutigam erfahre
 | 4. Ans Paar | Ein ernst gemeinter Wunsch, direkt an beide | 30 Sekunden |
 | 5. Trinkspruch | Alle stehen auf, Gläser hoch, ein klarer Satz | 10 Sekunden |
 
-Bei mittlerem Tempo von etwa 140 Wörtern pro Minute sind drei Minuten rund 420 Wörter, fünf Minuten rund 700. Rechne mit dem [Redezeit-Rechner](/speaking-coach/de/tools/speech-length-calculator/) nach und plane Zeit für Lacher ein.
+Bei mittlerem Tempo von etwa 140 Wörtern pro Minute sind drei Minuten rund 420 Wörter, fünf Minuten rund 700. Lies deinen Entwurf laut mit Stoppuhr und plane Zeit für Lacher ein.
 
 ## Beispielsätze für jeden Teil
 
@@ -82,7 +80,7 @@ Die Faustregel: Würdest du den Satz auch sagen, wenn die Großeltern der Braut 
 3. **Stopp die Zeit.** Liegst du über fünf Minuten, kürze in Teil 2, nie beim Paar oder beim Trinkspruch.
 4. **Warte nach einer Pointe.** Lass das Lachen ausklingen, bevor du weitersprichst. Wer weiterredet, verschluckt den nächsten Satz.
 5. **Trink vorher wenig.** Ein Glas Sekt beruhigt, drei machen die Rede länger.
-6. **Achte auf Füllwörter.** „Also“, „äh“ und „genau“ häufen sich bei Aufregung. Nimm einen Durchlauf auf und prüf ihn mit dem kostenlosen [Rede-Check](/speaking-coach/de/tools/free-speech-review/).
+6. **Achte auf Füllwörter.** „Also“, „äh“ und „genau“ häufen sich bei Aufregung. Nimm einen Durchlauf mit dem Handy auf und zähl beim Anhören mit.
 
 Wenn du vorher mit einem Gegenüber üben willst: In der Speaking-Coach-App kannst du die Rede vor einem KI-Publikum auf Deutsch halten und bekommst danach dein Tempo, deine Füllwörter und Tipps, die deine eigenen Sätze zitieren.
 

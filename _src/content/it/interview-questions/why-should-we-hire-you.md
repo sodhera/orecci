@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/what-are-your-strengths/
   - /speaking-coach/it/interview-questions/what-makes-you-unique/
   - /speaking-coach/it/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa c'è dietro la domanda
 

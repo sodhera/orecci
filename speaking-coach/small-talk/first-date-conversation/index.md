@@ -91,7 +91,7 @@ Signs it's not landing: short answers that don't open anything, checking the pho
 Nerves usually show up as either talking too much or going blank. Two things help:
 
 - **Have three short stories ready.** Something funny that happened recently, something you're excited about, and a place you love. Each should take under a minute to tell. You won't recite them, but knowing they exist makes silence less scary.
-- **Say things out loud before the date.** Running a few questions and stories out loud, not just in your head, makes them come out more easily on the night. The [conversation drill](/speaking-coach/tools/conversation-drill/) lets you answer prompts out loud and check your pace. Speaking Coach also has a First date scene, where an AI partner plays your date and follows up on what you actually say.
+- **Say things out loud before the date.** Running a few questions and stories out loud, not just in your head, makes them come out more easily on the night. Speaking Coach also has a First date scene, where an AI partner plays your date and follows up on what you actually say.
 
 If there is a pause, it is fine. Take a sip, look around, and pick up a thread from earlier. More on that in [how to keep a conversation going](/speaking-coach/small-talk/how-to-keep-a-conversation-going/).
 

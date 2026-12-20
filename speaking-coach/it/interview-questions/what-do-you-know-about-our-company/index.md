@@ -58,7 +58,7 @@ Esempi con aziende e dettagli inventati.
 
 ## Come allenarti
 
-Dopo la ricerca, prova a raccontare l'azienda a voce, senza guardare il foglio, in un minuto. Se ti blocchi, vuol dire che hai letto ma non hai scelto. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra durata e pause. Questa domanda spesso è seguita da [perché vuoi lavorare da noi](/speaking-coach/it/interview-questions/why-do-you-want-to-work-here/), e i fatti che hai trovato ti servono anche per le [domande da fare alla fine](/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/). Nell'app Speaking Coach puoi aggiungere i tuoi appunti sull'azienda: il selezionatore IA li legge e ti fa domande su quello.
+Dopo la ricerca, prova a raccontare l'azienda a voce, senza guardare il foglio, in un minuto. Se ti blocchi, vuol dire che hai letto ma non hai scelto. Registrati con il telefono e riascoltati per controllare durata e pause. Questa domanda spesso è seguita da [perché vuoi lavorare da noi](/speaking-coach/it/interview-questions/why-do-you-want-to-work-here/), e i fatti che hai trovato ti servono anche per le [domande da fare alla fine](/speaking-coach/it/interview-questions/do-you-have-any-questions-for-us/). Nell'app Speaking Coach puoi aggiungere i tuoi appunti sull'azienda: il selezionatore IA li legge e ti fa domande su quello.
 
 ## Domande frequenti
 

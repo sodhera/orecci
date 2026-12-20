@@ -69,7 +69,7 @@ Busca la motivación en tus estudios, prácticas, voluntariado o en un trabajo d
 1. Piensa en tres momentos de tu vida laboral o académica en los que te sentiste con energía.
 2. Busca qué tenían en común: ¿personas, problemas, objetivos, crear algo?
 3. Comprueba que eso está en el día a día del puesto.
-4. Elige la historia más clara y cuéntala en voz alta en menos de un minuto con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+4. Elige la historia más clara y cuéntala en voz alta en menos de un minuto, con el cronómetro del móvil en marcha.
 5. Escucha cómo suena. Una motivación real se nota en la voz; si suena a frase de manual, cambia el ejemplo.
 
 Esta pregunta se parece a [qué te apasiona](/speaking-coach/es/interview-questions/what-are-you-passionate-about/), que puede ir más allá del trabajo, y conecta con [por qué quieres este puesto](/speaking-coach/es/interview-questions/why-do-you-want-this-job/).

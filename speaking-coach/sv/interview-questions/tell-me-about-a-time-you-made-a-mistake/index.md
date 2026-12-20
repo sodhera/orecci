@@ -60,7 +60,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva högt
 
-Det kan vara obehagligt att säga ”jag gjorde fel” högt, även om det är länge sedan. Öva tills den meningen kommer lugnt. Spela in med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/). I Speaking Coach finns scenen ”Förklara ett misstag”, där du kan öva själva samtalet med en chef som reagerar.
+Det kan vara obehagligt att säga ”jag gjorde fel” högt, även om det är länge sedan. Öva tills den meningen kommer lugnt. Spela in dig med mobilen och lyssna. I Speaking Coach finns scenen ”Förklara ett misstag”, där du kan öva själva samtalet med en chef som reagerar.
 
 ## Vanliga frågor
 

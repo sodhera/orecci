@@ -61,7 +61,7 @@ Ebenfalls schwierig: Stärken, die mit der Stelle nichts zu tun haben, und Stär
 | Zu bescheiden („ganz okay in Excel“) | Unterschätzt dich | Sachlich sagen, was du kannst |
 | Stärke passt nicht zur Stelle | Wirkt, als hättest du die Anzeige nicht gelesen | Vorher abgleichen |
 
-Übe die Antwort laut. Viele schwächen ihre Stärken beim Sprechen mit „eigentlich“, „ganz gut“ oder „sag ich mal“ ab. Mit dem [Antwort-Check](/speaking-coach/de/tools/interview-answer-review/) siehst du, wie oft das passiert. Ein Gegenüber, das bei jeder Stärke „Woran merkt man das?“ fragt, findest du in der Speaking-Coach-App.
+Übe die Antwort laut. Viele schwächen ihre Stärken beim Sprechen mit „eigentlich“, „ganz gut“ oder „sag ich mal“ ab. Nimm dich mit dem Handy auf, dann hörst du, wie oft das passiert. Ein Gegenüber, das bei jeder Stärke „Woran merkt man das?“ fragt, findest du in der Speaking-Coach-App.
 
 ## Häufige Fragen
 

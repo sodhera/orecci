@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/fr/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/fr/interview-questions/how-would-you-describe-your-work-style/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur observe
 
@@ -68,7 +67,7 @@ Exemples inventés pour illustrer la structure. Les prénoms sont fictifs.
 
 ## Le ton
 
-Racontez sans rancune. Si l'agacement revient en le racontant, il s'entendra : choisissez un conflit plus ancien ou mieux réglé. Dites votre histoire à voix haute et réécoutez-vous avec l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Vous voulez vous entraîner à un vrai désaccord avant d'en raconter un ? Speaking Coach a une scène pour exprimer son désaccord en réunion, où votre interlocuteur réagit à ce que vous dites.
+Racontez sans rancune. Si l'agacement revient en le racontant, il s'entendra : choisissez un conflit plus ancien ou mieux réglé. Dites votre histoire à voix haute en vous enregistrant sur votre téléphone, puis réécoutez-vous. Vous voulez vous entraîner à un vrai désaccord avant d'en raconter un ? Speaking Coach a une scène pour exprimer son désaccord en réunion, où votre interlocuteur réagit à ce que vous dites.
 
 ## Les questions qu'on se pose
 

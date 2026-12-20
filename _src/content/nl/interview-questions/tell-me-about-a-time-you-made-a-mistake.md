@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-failed/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/nl/interview-questions/what-is-your-greatest-weakness/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer wil horen
 
@@ -92,7 +91,7 @@ Verzonnen voorbeelden van de opbouw. Gebruik een fout uit je eigen werk.
 4. Zeg het hardop. Let op of je bij de fout zelf versnelt of zachter gaat praten; dat doen veel mensen, en het valt op.
 5. Bereid een antwoord voor op "Wat als je het niet zelf had gemerkt?"
 
-Over een fout vertellen is ongemakkelijk, en dat hoor je aan veel "eh" en "eigenlijk". Met de [stopwoordjesteller](/speaking-coach/nl/tools/filler-word-counter/) zie je hoeveel het er zijn. In Speaking Coach kun je oefenen hoe je een fout uitlegt, in het Nederlands, met een gesprekspartner die doorvraagt zoals een interviewer of leidinggevende dat zou doen.
+Over een fout vertellen is ongemakkelijk, en dat hoor je aan veel "eh" en "eigenlijk". Neem jezelf op met je telefoon en tel bij het terugluisteren hoeveel het er zijn. In Speaking Coach kun je oefenen hoe je een fout uitlegt, in het Nederlands, met een gesprekspartner die doorvraagt zoals een interviewer of leidinggevende dat zou doen.
 
 ## Veelgestelde vragen
 

@@ -21,7 +21,7 @@ Ett argumenterande tal är ett vanligt muntligt moment i svenska på gymnasiet, 
 
 **Det starkaste argumentet sist** är en gammal retorikregel. Det publiken hör sist minns de bäst. Vissa lägger det starkaste först i stället för att fånga en trött publik, men börja aldrig med det svagaste.
 
-Vill du räkna om ditt manus till minuter, använd [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/).
+Vill du veta hur många minuter ditt manus tar, läs det högt och ta tid med mobilen.
 
 ## Ethos, logos och patos
 
@@ -83,7 +83,7 @@ Ett argumenterande tal som läses upp med blicken i papperet övertygar ingen. N
 - **Ställ en retorisk fråga**, men bara en eller två. Fler blir en frågesport.
 - **Håll tempot nere.** Nervösa talare rusar, särskilt i argumenten.
 
-Utfyllnadsord som ”eh”, ”liksom” och ”typ” gör att du låter mindre säker än du är. Läs talet högt med [räknaren för utfyllnadsord](/speaking-coach/sv/tools/filler-word-counter/) och se vilka du använder mest. I Speaking Coach kan du hålla talet för en AI-publik på svenska och sedan svara på de frågor en skeptisk publik skulle ställa.
+Utfyllnadsord som ”eh”, ”liksom” och ”typ” gör att du låter mindre säker än du är. Spela in dig med mobilen när du läser talet högt och lyssna efter vilka du använder mest. I Speaking Coach kan du hålla talet för en AI-publik på svenska och sedan svara på de frågor en skeptisk publik skulle ställa.
 
 ## Vanliga misstag
 

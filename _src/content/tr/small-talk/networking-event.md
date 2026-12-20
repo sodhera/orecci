@@ -12,7 +12,6 @@ related:
   - /speaking-coach/tr/small-talk/how-to-end-a-conversation/
   - /speaking-coach/tr/small-talk/party-where-you-know-no-one/
   - /speaking-coach/tr/speeches/self-introduction-speech/
-  - /speaking-coach/tr/tools/small-talk-drill/
 ---
 ## Hedefini değiştir
 

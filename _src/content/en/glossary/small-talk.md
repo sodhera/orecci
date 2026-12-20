@@ -10,7 +10,6 @@ practice_prompt: "Play a stranger at a friend's birthday party who says hi first
 related:
   - /speaking-coach/guides/how-to-make-small-talk/
   - /speaking-coach/small-talk/small-talk-topics/
-  - /speaking-coach/tools/small-talk-drill/
   - /speaking-coach/glossary/icebreaker/
   - /speaking-coach/small-talk/small-talk-before-an-interview/
 ---
@@ -91,7 +90,7 @@ Money, politics, religion, health, looks and relationship status ("Why aren't yo
 2. This week, answer every "How are you?" with a detail instead of "Fine".
 3. After each answer you get, ask one follow-up.
 4. Choose one exit line and say it until it's automatic.
-5. Try openers out loud in the [small talk drill](/speaking-coach/tools/small-talk-drill/), or with Speaking Coach, where a stranger says hi and you keep it going.
+5. Try openers out loud, alone or with a friend, or with Speaking Coach, where a stranger says hi and you keep it going.
 
 The full method is in [how to make small talk](/speaking-coach/guides/how-to-make-small-talk/).
 

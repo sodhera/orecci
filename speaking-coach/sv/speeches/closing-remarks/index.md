@@ -20,7 +20,7 @@ Oftast är det moderatorn, arrangören eller ordföranden som håller talet, gä
 | 4. Vad händer nu | Utvärdering, presentationer, nästa tillfälle, minglet | 20–30 s |
 | 5. Sista meningen | Ett tydligt slut som fastnar | 10 s |
 
-Totalt ungefär två och en halv till fyra minuter, eller 300–500 ord. Med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/) kan du räkna om ditt manus till minuter.
+Totalt ungefär två och en halv till fyra minuter, eller 300–500 ord. Läs manuset högt och ta tid med mobilen för att se var du hamnar.
 
 ## Sammanfattningen: ögonblick, inte protokoll
 
@@ -99,7 +99,7 @@ Sedan tystnar du. Lägg inte till ”Ja … så det var väl det.” Ta ett steg
 3. En halvtimme innan avslutningen skriver du sammanfattningen och sista meningen.
 4. Säg talet högt en gång, tyst för dig själv, för att kolla tiden.
 
-Vill du öva på avslutningen innan dagen kan du läsa in den med [verktyget för gratis talgranskning](/speaking-coach/sv/tools/free-speech-review/) och se ditt tempo och dina utfyllnadsord. I Speaking Coach kan AI-partnern spela publiken, och efteråt ser du hur du lät.
+Vill du öva på avslutningen innan dagen kan du spela in den med mobilen och lyssna efter tempo och utfyllnadsord. I Speaking Coach kan AI-partnern spela publiken, och efteråt ser du hur du lät.
 
 ## Vanliga frågor
 

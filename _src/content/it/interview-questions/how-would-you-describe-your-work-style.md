@@ -11,7 +11,6 @@ related:
   - /speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/
   - /speaking-coach/it/interview-questions/what-is-your-ideal-work-environment/
   - /speaking-coach/it/interview-questions/how-would-you-describe-yourself/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa vuole sapere il selezionatore
 
@@ -65,7 +64,7 @@ Il tuo modo di lavorare è tuo, ma puoi scegliere su cosa mettere l'accento. In 
 
 ## Come allenarti
 
-Scrivi i tre momenti (pianificare, comunicare, portare a termine) e accanto a ognuno l'abitudine più concreta che hai. Dilla ad alta voce e controlla che ogni parte abbia un esempio, non un aggettivo. Con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) puoi vedere durata e trascrizione. Se il selezionatore approfondisce la pianificazione, prepara anche [come organizzi le priorità](/speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/). Nell'app Speaking Coach puoi provare la risposta con un selezionatore IA che ti chiede «E se il suo responsabile le cambia le priorità a metà settimana?».
+Scrivi i tre momenti (pianificare, comunicare, portare a termine) e accanto a ognuno l'abitudine più concreta che hai. Dilla ad alta voce e controlla che ogni parte abbia un esempio, non un aggettivo. Registrati con il telefono e riascoltati per controllare la durata. Se il selezionatore approfondisce la pianificazione, prepara anche [come organizzi le priorità](/speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/). Nell'app Speaking Coach puoi provare la risposta con un selezionatore IA che ti chiede «E se il suo responsabile le cambia le priorità a metà settimana?».
 
 ## Domande frequenti
 

@@ -64,8 +64,8 @@ Ten preparada la versión de 30 segundos y alárgala o acórtala según lo que h
 1. Escribe una frase para cada pieza. Una sola.
 2. Lee la pieza 4 a alguien de confianza y pregúntale si se acordaría mañana.
 3. Dila en voz alta tres veces con el cronómetro del móvil. Si pasa de 70 segundos, recorta la pieza 3.
-4. Mide si vas rápido con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/). Con nervios casi todo el mundo acelera, y al presentarte es cuando más importa que se entienda tu nombre.
-5. Ensaya la primera frase hasta que salga sin «eh». Puedes contar tus muletillas con el [contador de muletillas](/speaking-coach/es/tools/filler-word-counter/).
+4. Grábate con el móvil y escucha si vas rápido. Con nervios casi todo el mundo acelera, y al presentarte es cuando más importa que se entienda tu nombre.
+5. Ensaya la primera frase hasta que salga sin «eh». Al escuchar la grabación, cuenta tus muletillas.
 
 En la app Speaking Coach hay una escena para presentarte: el compañero de IA te escucha, te hace una pregunta sobre lo que has contado y después te enseña tu ritmo y tus muletillas, en español.
 

@@ -61,7 +61,7 @@ If you're early in your career, say what you have, what you're saving for next, 
 - Claiming certifications or experience you don't have.
 - Using heavy jargon when they ask you to explain a repair simply.
 
-Practice explaining one repair in plain words out loud. It's harder than it sounds. The [filler word counter](/speaking-coach/tools/filler-word-counter/) shows how often you say "um" while you search for the simple version. Speaking Coach can play a confused customer so you can test your explanation on someone who asks follow-up questions.
+Practice explaining one repair in plain words out loud. It's harder than it sounds. Record yourself on your phone and count how often you say "um" while you search for the simple version. Speaking Coach can play a confused customer so you can test your explanation on someone who asks follow-up questions.
 
 ## Questions people ask
 

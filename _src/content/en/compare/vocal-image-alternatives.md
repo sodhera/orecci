@@ -84,7 +84,7 @@ It helps the voice side: pitch, tone, articulation and breathing, plus some role
 
 ### Is there a free alternative to Vocal Image?
 
-Vocal Image offers free voice tests. For speaking practice, Huru is free for interviews, and our free [speech review](/speaking-coach/tools/free-speech-review/) shows pace, fillers and pauses in your browser.
+Vocal Image offers free voice tests. For speaking practice, Huru is free for interviews, and recording yourself on your phone shows your pace and filler words at no cost.
 
 ### Does Speaking Coach train my voice?
 

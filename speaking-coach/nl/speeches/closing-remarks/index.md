@@ -20,7 +20,7 @@ Meestal doet de dagvoorzitter of de organisator dit, vaak dezelfde persoon die '
 | 4. Praktische info | Evaluatieformulier, presentaties, volgende editie, de borrel | 20 tot 30 seconden |
 | 5. Laatste zin | Een heldere afsluiting die blijft hangen | 10 seconden |
 
-Samen ongeveer tweeënhalf tot vier minuten, zo'n 300 tot 500 woorden. Met de [calculator voor spreektijd](/speaking-coach/nl/tools/speech-length-calculator/) zie je hoe lang jouw tekst duurt.
+Samen ongeveer tweeënhalf tot vier minuten, zo'n 300 tot 500 woorden. Lees je tekst hardop voor met de stopwatch op je telefoon aan, dan weet je hoe lang hij duurt.
 
 ## De terugblik: momenten, geen notulen
 

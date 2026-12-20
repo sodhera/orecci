@@ -78,7 +78,7 @@ Você vai conhecer muita gente. Algumas táticas simples:
 
 ## Treine antes
 
-Se você trava na hora de puxar papo, ensaie em voz alta sua apresentação de 15 segundos e duas ou três perguntas para o almoço. O [treino de bate-papo](/speaking-coach/pt/tools/small-talk-drill/) tem aberturas para responder falando. No app Speaking Coach há uma cena de conversa no café do trabalho, em que um parceiro de IA faz o papel de um colega e responde ao que você diz.
+Se você trava na hora de puxar papo, ensaie em voz alta sua apresentação de 15 segundos e duas ou três perguntas para o almoço. No app Speaking Coach há uma cena de conversa no café do trabalho, em que um parceiro de IA faz o papel de um colega e responde ao que você diz.
 
 ## Perguntas frequentes
 

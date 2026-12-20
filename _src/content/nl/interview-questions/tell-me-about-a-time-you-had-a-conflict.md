@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/nl/interview-questions/how-do-you-handle-criticism/
   - /speaking-coach/nl/interview-questions/tell-me-about-a-time-you-showed-leadership/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Wat de interviewer wil horen
 

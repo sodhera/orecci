@@ -1,6 +1,6 @@
 # Best Public Speaking Apps for Students in 2026 (Free and Paid)
 
-For a class presentation, start free: PowerPoint's Speaker Coach rehearses your slides in English, and the free voice review on this site checks pace, fillers and pauses in two minutes. If the hard part is the questions afterwards, use an app that asks them, such as Speaking Coach, which reads your slides and works in 20 languages including Filipino. Orai and Speeko suit daily delivery drills, and VirtualSpeech or Bodyswaps are worth it when your university pays.
+For a class presentation, start free: PowerPoint's Speaker Coach rehearses your slides in English, and recording your opening on your phone shows where you rush or fill pauses. If the hard part is the questions afterwards, use an app that asks them, such as Speaking Coach, which reads your slides and works in 20 languages including Filipino. Orai and Speeko suit daily delivery drills, and VirtualSpeech or Bodyswaps are worth it when your university pays.
 
 By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-19. Source: https://www.orecci.com/speaking-coach/best/best-public-speaking-apps-for-students/
 
@@ -19,7 +19,6 @@ We make Speaking Coach, which is one of the options below. For every other tool 
 | App | Best for | Free part, as of November 2026 | Asks you questions | Languages |
 | --- | --- | --- | --- | --- |
 | PowerPoint Speaker Coach | Rehearsing a deck you made in PowerPoint | Free preview, no Office subscription needed | No | English |
-| Free voice review on this site | A quick check of one opening or answer | Two reviews a day, no account | No | English |
 | Orai | Five-minute delivery drills on your phone | Free download; paid plans listed | No | English |
 | Speeko | Daily exercises and warm-ups | Free exercises; Pro is paid | Roleplays for interviews and small talk | English |
 | Speaking Coach | Practicing the talk and the Q&A from your slides | No free tier in the app | Yes, about your slides | 20, including Filipino |
@@ -30,8 +29,6 @@ We make Speaking Coach, which is one of the options below. For every other tool 
 ## The apps, one by one
 
 **PowerPoint Speaker Coach.** Microsoft's support page says it is in free preview for everyone, even without an Office subscription; on the web and Android you sign in with a personal Microsoft account or a school account. It flags pace, pitch, filler words, informal phrases and reading your slides aloud, then gives a report. It runs on Windows, Mac, the web, iPhone, iPad and Android, in English only. Best for: anyone whose deck is already in PowerPoint. This is the first thing to try if your school gives you Microsoft 365.
-
-**The free voice review on this site.** Our [free speech review](/speaking-coach/tools/free-speech-review/) listens to you answer out loud, for up to 2 minutes (3 for a speech), and shows your measured pace, filler words and long pauses. You also get feedback that quotes your own words: one thing to keep, one change, and one of your sentences rewritten more clearly. It is English only, allows two free reviews per network per day, and needs no account or install. Your audio goes to Speaking Coach's server to be transcribed and isn't kept. Best for: checking your opening minute the night before.
 
 **Orai.** Its App Store listing describes feedback on filler words, pace, clarity, energy, confidence and conciseness, with short lessons and scripted or freestyle practice for presentations, speeches and more. The listing doesn't say which features are free; in-app prices shown were $12.99 a month, $49.99 a year or $99.99 lifetime. English only. Best for: practicing a memorized script alone.
 
@@ -47,7 +44,7 @@ We make Speaking Coach, which is one of the options below. For every other tool 
 
 ## A week before a class presentation
 
-1. **Day 1:** Time a full run with your notes. If it's over, use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) to see how many words to cut.
+1. **Day 1:** Time a full run with your notes. If it's over, cut about 130 to 150 words for each extra minute, a typical presentation pace.
 2. **Day 2:** Rehearse with your slides in Speaker Coach or a recording, and fix the slide you keep reading from.
 3. **Day 3:** Practice only the first 60 seconds, three times. A strong opening carries the nervous part.
 4. **Day 4:** Write the five questions your teacher is most likely to ask, and answer each out loud in under 45 seconds.
@@ -64,7 +61,7 @@ Start alone, where nobody is watching: a recording or a delivery app. Then add o
 
 ### What is the best free public speaking app for students?
 
-As of November 2026, PowerPoint's Speaker Coach is free in preview and works with a school Microsoft account, in English. For a quick check of pace and filler words with quoted feedback, the free voice review on this site allows two reviews a day without an account. Our [free public speaking apps](/speaking-coach/best/best-free-public-speaking-apps/) list gives the exact limits of each.
+As of November 2026, PowerPoint's Speaker Coach is free in preview and works with a school Microsoft account, in English. For a quick check of pace and filler words, record your opening on your phone and listen back. Our [free public speaking apps](/speaking-coach/best/best-free-public-speaking-apps/) list gives the exact limits of each.
 
 ### Can an app help me prepare for questions after my presentation?
 

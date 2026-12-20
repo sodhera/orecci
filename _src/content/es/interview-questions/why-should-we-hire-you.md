@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/what-makes-you-unique/
   - /speaking-coach/es/interview-questions/what-are-your-strengths/
   - /speaking-coach/es/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué te están pidiendo
 
@@ -75,7 +74,7 @@ Son ejemplos inventados para mostrar la estructura; pon tus datos.
 2. Rellena la tabla de arriba con tus ejemplos.
 3. Elige las dos filas más fuertes y escribe una frase para cada una.
 4. Añade una frase de cierre con algo concreto que harías.
-5. Dila en voz alta y cronométrate con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/). Si pasas del minuto, recorta.
+5. Dila en voz alta y cronométrate con el móvil. Si pasas del minuto, recorta.
 6. Practícala con alguien que te repregunte «¿Y cómo lo hiciste?». Con Speaking Coach puedes hacerlo con un entrevistador de IA que te pregunta por lo que acabas de decir.
 
 Si te piden lo que te hace distinto de otros perfiles, la respuesta cambia: busca [la combinación que solo tienes tú](/speaking-coach/es/interview-questions/what-makes-you-unique/).

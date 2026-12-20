@@ -78,7 +78,7 @@ Lots of students don't find their people in the first week, and that's normal. G
 
 ## Practice the first lines
 
-If starting conversations makes you nervous, say your openers and your invitation line out loud a few times before you arrive. The free [small talk drill](/speaking-coach/tools/small-talk-drill/) gives you openers to answer out loud. The Speaking Coach app has a "Meet someone new" scene, where a partner plays another student and follows up on what you say. For the long game of turning acquaintances into real friends, see [making friends as an adult](/speaking-coach/small-talk/making-friends-as-an-adult/).
+If starting conversations makes you nervous, say your openers and your invitation line out loud a few times before you arrive. The Speaking Coach app has a "Meet someone new" scene, where a partner plays another student and follows up on what you say. For the long game of turning acquaintances into real friends, see [making friends as an adult](/speaking-coach/small-talk/making-friends-as-an-adult/).
 
 ## Questions people ask
 

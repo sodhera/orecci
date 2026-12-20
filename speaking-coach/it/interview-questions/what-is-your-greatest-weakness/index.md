@@ -64,7 +64,7 @@ Esempi della struttura con dettagli inventati. Usa il tuo difetto vero.
 1. Scrivi tre difetti veri. Cancella quelli che toccano il cuore del ruolo.
 2. Per quello che resta, trova un episodio reale e una cosa concreta che hai cambiato.
 3. Dilla ad alta voce e cronometrati: la parte sul miglioramento deve occupare almeno metà del tempo.
-4. Ascolta il tono. Se ti scusi o ridi nervosamente, riprova. La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra pause e intercalari.
+4. Ascolta il tono. Se ti scusi o ridi nervosamente, riprova. Registrati con il telefono: riascoltandoti senti anche pause e intercalari.
 5. Preparati alla domanda successiva: «E se succedesse qui?». Nell'app Speaking Coach il selezionatore IA ti fa proprio questo tipo di approfondimento, in italiano.
 
 ## Domande frequenti

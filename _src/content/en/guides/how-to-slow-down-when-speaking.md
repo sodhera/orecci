@@ -1,14 +1,13 @@
 ---
 title: "How to Slow Down When You Talk Too Fast, Especially When Nervous"
 description: "Stop talking too fast: measure your words per minute, learn the target range for talks and conversation, and use marked pauses and sentence breaks to slow down."
-answer: "Measure your pace first: record a minute of speech and count the words, or use a pace checker. Presentations commonly land around 130–150 words per minute and conversation around 120–160. If you're well above that, slow down by adding pauses rather than stretching words: pause at every full stop, break long sentences into short ones, and slow down most on your first sentence and key points."
+answer: "Measure your pace first: record a minute of speech and count the words. Presentations commonly land around 130–150 words per minute and conversation around 120–160. If you're well above that, slow down by adding pauses rather than stretching words: pause at every full stop, break long sentences into short ones, and slow down most on your first sentence and key points."
 breadcrumb: "Slow down when speaking"
 updated: 2026-10-22
 order: 20
 practice_heading: "Measure your pace under pressure"
 practice_prompt: "Ask me a tough interview question and tell me my words per minute afterwards, and whether I sped up toward the end."
 related:
-  - /speaking-coach/tools/pace-checker/
   - /speaking-coach/glossary/words-per-minute/
   - /speaking-coach/guides/how-to-use-pauses/
   - /speaking-coach/guides/public-speaking-anxiety/
@@ -20,7 +19,7 @@ related:
 
 Two ways to do it:
 
-1. **Use the [pace checker](/speaking-coach/tools/pace-checker/).** Speak for a minute and it shows your words per minute, or type in a word count and a time.
+1. **Time a known passage.** Read a 150-word passage aloud at your normal speed and time it with your phone's stopwatch. Divide 150 by the minutes it took.
 2. **Count by hand.** Record yourself talking for exactly one minute. Transcribe it, or play it back and count the words. That's your words per minute.
 
 Measure three situations, because pace changes with pressure:

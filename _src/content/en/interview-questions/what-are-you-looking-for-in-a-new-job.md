@@ -80,7 +80,7 @@ These are examples with made-up details. Use what's true for you and the job.
 
 ## Say it with the numbers
 
-Signposting your three points out loud ("first… second… and third…") makes them easier to follow and remember. It can feel stiff on paper but sounds clear when spoken. Practise until each point takes about 15–20 seconds, and time yourself with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) if you've written it out. In Speaking Coach, you can add the job post so the interviewer knows what the role offers, and it follows up on the point that sounds weakest.
+Signposting your three points out loud ("first… second… and third…") makes them easier to follow and remember. It can feel stiff on paper but sounds clear when spoken. Practise until each point takes about 15–20 seconds, and time yourself with your phone's stopwatch. In Speaking Coach, you can add the job post so the interviewer knows what the role offers, and it follows up on the point that sounds weakest.
 
 ## Questions people ask
 

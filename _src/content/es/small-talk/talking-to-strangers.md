@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/small-talk/how-to-start-a-conversation/
   - /speaking-coach/es/small-talk/party-where-you-know-no-one/
   - /speaking-coach/es/small-talk/how-to-end-a-conversation/
-  - /speaking-coach/es/tools/small-talk-drill/
 ---
 ## Por qué cuesta tanto (y por qué es menos grave de lo que parece)
 
@@ -85,7 +84,7 @@ Tienes más frases para todo tipo de situaciones en [cómo terminar una conversa
 
 ## Practicar sin desconocidos delante
 
-Si quieres probar tus frases antes de usarlas en la calle, el [ejercicio de charla casual](/speaking-coach/es/tools/small-talk-drill/) te da frases a las que contestar en voz alta. En la app Speaking Coach hay escenas en las que un desconocido te saluda y tienes que mantener la conversación, con niveles de dificultad para empezar suave.
+Si quieres probar tus frases antes de usarlas en la calle, dilas en voz alta o pruébalas con un amigo que haga de desconocido. En la app Speaking Coach hay escenas en las que un desconocido te saluda y tienes que mantener la conversación, con niveles de dificultad para empezar suave.
 
 Para la parte de arrancar con más gente o en eventos, mira [cómo empezar una conversación](/speaking-coach/es/small-talk/how-to-start-a-conversation/) y [qué hacer en una fiesta donde no conoces a nadie](/speaking-coach/es/small-talk/party-where-you-know-no-one/).
 

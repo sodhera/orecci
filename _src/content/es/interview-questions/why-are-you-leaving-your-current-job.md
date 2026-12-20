@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/es/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/es/interview-questions/what-are-your-salary-expectations/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Qué les preocupa cuando lo preguntan
 
@@ -83,7 +82,7 @@ Son ejemplos inventados para mostrar el tono; cuenta tu propio motivo.
 1. Escribe tu motivo real tal cual, aunque sea feo. Nadie lo va a leer.
 2. Tradúcelo con la tabla de arriba a lo que buscas.
 3. Comprueba que el puesto nuevo de verdad te da eso.
-4. Dilo en voz alta. Si se te escapa un tono de queja, se nota más hablando que por escrito; cronométrate con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+4. Dilo en voz alta. Si se te escapa un tono de queja, se nota más hablando que por escrito; grábate con el móvil y escúchate para comprobarlo.
 5. Prepara la repregunta: «¿Y no lo has hablado con tu empresa?». Una respuesta tranquila: «Sí, y ahora mismo no hay opción en mi área».
 
 Si después te preguntan [cuánto quieres cobrar](/speaking-coach/es/interview-questions/what-are-your-salary-expectations/), tenlo preparado aparte; no lo mezcles con esta respuesta.

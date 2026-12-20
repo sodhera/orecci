@@ -10,7 +10,6 @@ related:
   - /speaking-coach/sv/interview-questions/how-do-you-handle-stress-and-pressure/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/
   - /speaking-coach/sv/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
-  - /speaking-coach/sv/tools/interview-answer-review/
 ---
 ## Vad intervjuaren letar efter
 
@@ -80,7 +79,7 @@ Nämn det kort. Det visar gott omdöme:
 
 ## Öva med riktig ilska, inte en artig version
 
-Det svåra med frågan är inte att kunna stegen, utan att säga dem lugnt när någon skriker. Att öva med någon som är snäll hela tiden förbereder dig inte. Spela in ditt svar med verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och hör efter om du låter lugn eller jäktad. I Speaking Coach finns scenen ”Hantera en otrevlig kund”, och du kan ställa in pressen på Tufft för att träna på att hålla rösten stadig.
+Det svåra med frågan är inte att kunna stegen, utan att säga dem lugnt när någon skriker. Att öva med någon som är snäll hela tiden förbereder dig inte. Spela in ditt svar med mobilen och hör efter om du låter lugn eller jäktad. I Speaking Coach finns scenen ”Hantera en otrevlig kund”, och du kan ställa in pressen på Tufft för att träna på att hålla rösten stadig.
 
 En arg kund är också ett bra exempel om du får frågor som [”Hur hanterar du stress?”](/speaking-coach/sv/interview-questions/how-do-you-handle-stress-and-pressure/) eller ombeds [berätta om en konflikt](/speaking-coach/sv/interview-questions/tell-me-about-a-time-you-had-a-conflict/).
 

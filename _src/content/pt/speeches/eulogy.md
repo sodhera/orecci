@@ -9,8 +9,6 @@ practice_heading: "Leia a homenagem em voz alta antes da cerimônia"
 practice_prompt: "Quero ler em voz alta uma homenagem para o meu avô. Me escuta e me diz se o ritmo está calmo o bastante."
 related:
   - /speaking-coach/pt/speeches/retirement-speech/
-  - /speaking-coach/pt/tools/speech-length-calculator/
-  - /speaking-coach/pt/tools/pace-checker/
   - /speaking-coach/pt/speeches/
 ---
 ## Onde e quando a homenagem acontece
@@ -44,7 +42,7 @@ Muita gente escreve a homenagem na véspera, cansada. Este roteiro cabe em uma h
 | O que fica | O que ela deixou em você e nas pessoas ali | 30–45 segundos |
 | A despedida | Falar diretamente com ela | 15–20 segundos |
 
-Fale devagar, mais devagar do que numa conversa. Em velório, ninguém tem pressa, e pausas longas são bem-vindas. Se quiser conferir quanto seu texto dá em minutos, use a [calculadora de duração de discurso](/speaking-coach/pt/tools/speech-length-calculator/).
+Fale devagar, mais devagar do que numa conversa. Em velório, ninguém tem pressa, e pausas longas são bem-vindas. Se quiser conferir quanto seu texto dá em minutos, leia em voz alta, devagar, com o cronômetro do celular.
 
 ## Exemplos de trechos
 
@@ -89,7 +87,7 @@ Ler em voz alta pelo menos três vezes antes faz diferença. Na primeira leitura
 
 ## Ensaie antes, mesmo que seja difícil
 
-Ensaiar uma homenagem parece estranho, mas é o que garante que você consiga falar. Leia em pé, em voz alta, devagar. Se quiser conferir se está calmo o bastante, o [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) mostra suas palavras por minuto. Em português, um ritmo bem tranquilo ajuda você e quem está ouvindo.
+Ensaiar uma homenagem parece estranho, mas é o que garante que você consiga falar. Leia em pé, em voz alta, devagar. Se quiser conferir se está calmo o bastante, grave um minuto no celular e conte as palavras. Em português, um ritmo bem tranquilo ajuda você e quem está ouvindo.
 
 ## Perguntas frequentes
 

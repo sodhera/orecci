@@ -72,7 +72,7 @@ Se o período desde a saída for longo, veja também [como explicar um intervalo
 
 ## Como treinar
 
-Fale a explicação em voz alta até ela caber em 20 a 30 segundos. Ouça o tom: se a voz muda quando você fala do último emprego, a pessoa do outro lado percebe. Treine até soar como um fato, não como um desabafo. O [medidor de ritmo](/speaking-coach/pt/tools/pace-checker/) ajuda a ver se você acelera nessa parte.
+Fale a explicação em voz alta até ela caber em 20 a 30 segundos. Ouça o tom: se a voz muda quando você fala do último emprego, a pessoa do outro lado percebe. Treine até soar como um fato, não como um desabafo. Gravar no celular ajuda a ver se você acelera nessa parte.
 
 No Speaking Coach, você pode treinar com um recrutador de IA que pergunta "mas o que exatamente aconteceu?" e "o que você faria diferente?". No fim, você vê uma frase sua com uma sugestão de como dizer.
 

@@ -87,7 +87,7 @@ Pick one story, not three. One story told well is remembered; three are a list.
 
 ## Practise it once out loud
 
-Say it with a timer and listen for where you rush. Most people speed up during the story. You can check your speed with the [pace checker](/speaking-coach/tools/pace-checker/); a relaxed toast sits around 120 to 150 words a minute. If you'd like an audience that listens and feedback that quotes your own words, Speaking Coach has an "Open a presentation or toast" scene for exactly this.
+Say it with a timer and listen for where you rush. Most people speed up during the story. You can check your speed by recording it on your phone and counting the words in one minute; a relaxed toast sits around 120 to 150 words a minute. If you'd like an audience that listens and feedback that quotes your own words, Speaking Coach has an "Open a presentation or toast" scene for exactly this.
 
 ## Questions people ask
 

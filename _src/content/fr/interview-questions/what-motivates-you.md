@@ -11,7 +11,6 @@ related:
   - /speaking-coach/fr/interview-questions/what-are-you-passionate-about/
   - /speaking-coach/fr/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/
-  - /speaking-coach/fr/tools/interview-answer-review/
 ---
 ## Ce que le recruteur cherche
 
@@ -70,7 +69,7 @@ Exemples inventés pour montrer la méthode.
 
 ## Préparez-vous
 
-Votre motivation doit sonner sincère, et ça s'entend à la voix. Racontez votre exemple à voix haute comme à un ami, puis dans l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/). Si la réponse sonne récitée, racontez l'histoire d'abord et ajoutez la motivation à la fin. Cette réponse doit rester cohérente avec celle sur [vos projets à cinq ans](/speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/).
+Votre motivation doit sonner sincère, et ça s'entend à la voix. Racontez votre exemple à voix haute comme à un ami, puis enregistrez-vous sur votre téléphone et réécoutez-vous. Si la réponse sonne récitée, racontez l'histoire d'abord et ajoutez la motivation à la fin. Cette réponse doit rester cohérente avec celle sur [vos projets à cinq ans](/speaking-coach/fr/interview-questions/where-do-you-see-yourself-in-five-years/).
 
 ## Les questions qu'on se pose
 

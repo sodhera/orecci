@@ -12,7 +12,6 @@ related:
   - /speaking-coach/glossary/elevator-pitch/
   - /speaking-coach/guides/how-to-handle-q-and-a/
   - /speaking-coach/presentations/sales-pitch/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## Meaning
 

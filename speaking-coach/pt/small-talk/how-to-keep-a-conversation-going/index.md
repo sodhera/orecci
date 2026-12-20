@@ -98,7 +98,7 @@ Em conversa presencial, uma pausa curta é natural: alguém toma um gole, olha e
 
 ## Treine em voz alta
 
-Ler sobre isso ajuda, mas a habilidade só aparece quando você responde na hora. O [treino de conversa](/speaking-coach/pt/tools/conversation-drill/) traz frases para você continuar em voz alta. No app Speaking Coach, há uma cena para manter a conversa, em que um parceiro de IA responde ao que você diz, às vezes curto de propósito, e no fim mostra uma frase sua com uma sugestão do que tentar.
+Ler sobre isso ajuda, mas a habilidade só aparece quando você responde na hora. No app Speaking Coach, há uma cena para manter a conversa, em que um parceiro de IA responde ao que você diz, às vezes curto de propósito, e no fim mostra uma frase sua com uma sugestão do que tentar.
 
 ## Perguntas frequentes
 

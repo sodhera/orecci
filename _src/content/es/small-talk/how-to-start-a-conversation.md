@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/small-talk/how-to-keep-a-conversation-going/
   - /speaking-coach/es/small-talk/talking-to-strangers/
   - /speaking-coach/es/small-talk/small-talk-topics/
-  - /speaking-coach/es/tools/small-talk-drill/
 ---
 ## Tres tipos de frase que funcionan en casi cualquier sitio
 
@@ -92,7 +91,7 @@ A veces la persona contesta con una palabra y vuelve a su móvil. No es un fraca
 
 ## Cómo practicar
 
-Elige tres frases de esta página que te parezcan naturales y dilas en voz alta hasta que no te suenen raras. El [ejercicio de charla casual](/speaking-coach/es/tools/small-talk-drill/) te propone frases de apertura para que las contestes en voz alta. En la app Speaking Coach, un desconocido de IA te saluda y tú tienes que mantener la conversación; después te muestra cuánto tardaste en arrancar y qué decir la próxima vez.
+Elige tres frases de esta página que te parezcan naturales y dilas en voz alta hasta que no te suenen raras. En la app Speaking Coach, un desconocido de IA te saluda y tú tienes que mantener la conversación; después te muestra cuánto tardaste en arrancar y qué decir la próxima vez.
 
 ## Preguntas frecuentes
 

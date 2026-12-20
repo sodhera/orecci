@@ -11,7 +11,6 @@ related:
   - /speaking-coach/pt/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/pt/interview-questions/what-motivates-you/
   - /speaking-coach/pt/interview-questions/tell-me-about-yourself/
-  - /speaking-coach/pt/tools/interview-answer-review/
 ---
 ## O que a pergunta realmente quer saber
 
@@ -70,7 +69,7 @@ Detalhes inventados, só para mostrar o formato.
 
 Escreva a resposta em três frases e fale em voz alta. Um sinal de que está boa: ela termina falando da empresa ou da vaga, não só de você.
 
-Treine também a pergunta seguinte, que costuma vir: "E se não houver promoção nesse prazo?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta de acompanhamento sobre o que você acabou de responder. Para ver se a resposta está mais longa do que deveria, grave uma vez no [treino de respostas de entrevista](/speaking-coach/pt/tools/interview-answer-review/).
+Treine também a pergunta seguinte, que costuma vir: "E se não houver promoção nesse prazo?". No Speaking Coach, o entrevistador de IA faz esse tipo de pergunta de acompanhamento sobre o que você acabou de responder. Para ver se a resposta está mais longa do que deveria, grave uma vez no celular e cronometre.
 
 ## Perguntas frequentes
 

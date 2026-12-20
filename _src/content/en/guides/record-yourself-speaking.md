@@ -7,9 +7,6 @@ updated: 2026-10-22
 practice_heading: "Get a second opinion on your recording"
 practice_prompt: "Listen to me answer 'What are your strengths?' and tell me my pace, my filler words and one thing to change."
 related:
-  - /speaking-coach/tools/pace-checker/
-  - /speaking-coach/tools/filler-word-counter/
-  - /speaking-coach/tools/free-speech-review/
   - /speaking-coach/guides/how-to-stop-sounding-monotone/
   - /speaking-coach/guides/how-to-practice-a-speech/
 ---
@@ -38,8 +35,8 @@ Don't try to catch everything in one listen. Use separate passes, each with one 
 
 | Check | What to look for | How to measure |
 | --- | --- | --- |
-| **Pace** | Do you speed up when nervous or at the end? | Count words in one minute, or use the [pace checker](/speaking-coach/tools/pace-checker/) |
-| **Fillers** | Which filler is most frequent: um, like, so, you know? | Tally by hand, or use the [filler word counter](/speaking-coach/tools/filler-word-counter/) |
+| **Pace** | Do you speed up when nervous or at the end? | Count the words you say in one minute |
+| **Fillers** | Which filler is most frequent: um, like, so, you know? | Tally each one by hand as you listen |
 | **Pauses** | Do you pause between ideas, or run everything together? | Mark where pauses fall on a transcript |
 | **Long silences** | Any freezes where you lost your place? | Note the time stamp |
 
@@ -96,7 +93,7 @@ What helps:
 
 ## When to get outside feedback
 
-Recordings show you what you do, but not always what a listener makes of it. Every few rounds, get another view: a friend, a colleague, or a tool. The [free speech review](/speaking-coach/tools/free-speech-review/) measures pace, filler words and pauses in your browser. Speaking Coach goes further: after each session you see how you sounded, what to keep, and tips that quote something you actually said, then you can retry the same moment for 90 seconds and see what changed.
+Recordings show you what you do, but not always what a listener makes of it. Every few rounds, get another view: a friend, a colleague, or an app. In Speaking Coach, an AI partner plays the other side, and after each session you see how you sounded, what to keep, and tips that quote something you actually said, then you can retry the same moment for 90 seconds and see what changed.
 
 ## Questions people ask
 

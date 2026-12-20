@@ -11,7 +11,6 @@ related:
   - /speaking-coach/es/interview-questions/do-you-have-any-questions-for-us/
   - /speaking-coach/es/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/es/interview-questions/why-should-we-hire-you/
-  - /speaking-coach/es/tools/interview-answer-review/
 ---
 ## Primero, la investigación
 
@@ -86,7 +85,7 @@ Ejemplos con cifras inventadas; pon las tuyas.
 
 1. Haz tu investigación y apunta tu horquilla con la unidad completa.
 2. Escribe las frases de arriba con tus cifras.
-3. Dilas en voz alta hasta que la cifra salga sin dudar. Es la parte que más se atasca: «eh… pues… unos…». Grábate con la [revisión de respuestas de entrevista](/speaking-coach/es/tools/interview-answer-review/).
+3. Dilas en voz alta hasta que la cifra salga sin dudar. Es la parte que más se atasca: «eh… pues… unos…». Grábate con el móvil y escúchate.
 4. Ten preparada una pregunta sobre el paquete para el final de la entrevista; mira [qué preguntar al final](/speaking-coach/es/interview-questions/do-you-have-any-questions-for-us/).
 
 ## Preguntas frecuentes

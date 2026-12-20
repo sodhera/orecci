@@ -10,7 +10,6 @@ related:
   - /speaking-coach/pl/interview-questions/why-are-you-leaving-your-current-job/
   - /speaking-coach/pl/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/pl/interview-questions/why-do-you-want-this-job/
-  - /speaking-coach/pl/tools/interview-answer-review/
 ---
 ## Dlaczego to inne pytanie, gdy już odszedłeś
 
@@ -83,7 +82,7 @@ Jeśli rozstaliście się za porozumieniem stron, możesz tak to nazwać, ale do
 
 ## Zadbaj o to, jak to mówisz
 
-Przy tym pytaniu ludzie często przyspieszają, urywają w pół zdania albo dorzucają nerwowe „ale to nic, naprawdę”. Powiedz odpowiedź na głos pięć razy i nagraj ostatnią wersję. Jeśli słyszysz, że tłumaczysz swoją decyzję dwa razy, wytnij drugie tłumaczenie. [Test odpowiedzi rekrutacyjnych](/speaking-coach/pl/tools/interview-answer-review/) pokaże tempo i słowa-wypełniacze, więc sprawdzisz, czy brzmisz spokojnie.
+Przy tym pytaniu ludzie często przyspieszają, urywają w pół zdania albo dorzucają nerwowe „ale to nic, naprawdę”. Powiedz odpowiedź na głos pięć razy i nagraj ostatnią wersję. Jeśli słyszysz, że tłumaczysz swoją decyzję dwa razy, wytnij drugie tłumaczenie. Na nagraniu usłyszysz też tempo i słowa-wypełniacze, więc sprawdzisz, czy brzmisz spokojnie.
 
 Jeśli chcesz bardziej realistycznej próby, rekruter AI w Speaking Coach dopyta o twoją odpowiedź. Usłyszysz, czy „to nie było to” wywołuje „Co ma Pan na myśli?”, i przećwiczysz odpowiedź.
 

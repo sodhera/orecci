@@ -98,7 +98,7 @@ Das ist selten, kommt aber vor. Bleib ruhig und freundlich, drück den Notrufkno
 
 ## Üb den Satz und den Abschied
 
-Der Einstieg und das „Schönen Tag noch“ fallen leichter, wenn du sie ein paarmal laut gesagt hast. Mit der kostenlosen [Smalltalk-Übung](/speaking-coach/de/tools/small-talk-drill/) antwortest du laut auf Gesprächseinstiege. In der Speaking-Coach-App beschreibst du die Situation, etwa eine Aufzugfahrt mit der Chefin deiner Chefin, und ein KI-Gesprächspartner spielt diese Person.
+Der Einstieg und das „Schönen Tag noch“ fallen leichter, wenn du sie ein paarmal laut gesagt hast. Lies dir ein paar typische Einstiege vor und antworte jeweils laut darauf. In der Speaking-Coach-App beschreibst du die Situation, etwa eine Aufzugfahrt mit der Chefin deiner Chefin, und ein KI-Gesprächspartner spielt diese Person.
 
 ## Häufige Fragen
 

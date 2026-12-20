@@ -11,7 +11,6 @@ related:
   - /speaking-coach/nl/interview-questions/why-did-you-leave-your-last-job/
   - /speaking-coach/nl/interview-questions/why-do-you-want-this-job/
   - /speaking-coach/nl/interview-questions/where-do-you-see-yourself-in-five-years/
-  - /speaking-coach/nl/tools/interview-answer-review/
 ---
 ## Waar de interviewer op let
 

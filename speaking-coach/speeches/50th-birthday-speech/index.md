@@ -83,7 +83,7 @@ A good test: would they retell this joke themselves next week? If yes, keep it.
 - **Practise out loud** at least three times. Jokes need timing, and the sincere part needs you to have said it before.
 - **Pause after a laugh** before your next line. Speaking over laughter kills the next joke.
 - **Look at the birthday person** for the sincere part, then at the room for the toast.
-- **Check your timing** with the [speech length calculator](/speaking-coach/tools/speech-length-calculator/) before the night.
+- **Check your timing** with your phone's stopwatch before the night.
 
 If you want to hear how it sounds before the party, Speaking Coach can play a listening audience and show your pace and filler words afterwards.
 

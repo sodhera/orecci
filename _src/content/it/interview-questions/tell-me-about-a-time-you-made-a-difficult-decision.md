@@ -10,7 +10,6 @@ related:
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-faced-a-challenge/
   - /speaking-coach/it/interview-questions/tell-me-about-a-time-you-made-a-mistake/
   - /speaking-coach/it/interview-questions/how-do-you-prioritize-your-work/
-  - /speaking-coach/it/tools/interview-answer-review/
 ---
 ## Cosa rende «difficile» una decisione agli occhi del selezionatore
 
@@ -84,7 +83,7 @@ Aspettati domande di approfondimento come:
 - «Chi non era d'accordo con lei?»
 - «Oggi prenderebbe la stessa decisione?»
 
-La risposta sincera all'ultima è spesso «sì, quasi tutta, con una modifica». Mostra che ci hai riflettuto senza rimetterti in discussione su tutto. Se davanti a queste domande ti blocchi, va benissimo prenderti tre secondi: «Bella domanda, ci penso un attimo». La [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) ti mostra quanto ci metti a partire e dove si allungano le pause. Nell'app Speaking Coach, che funziona in italiano, il selezionatore IA fa proprio queste domande sul tuo ragionamento, e se ti blocchi puoi chiedere un momento.
+La risposta sincera all'ultima è spesso «sì, quasi tutta, con una modifica». Mostra che ci hai riflettuto senza rimetterti in discussione su tutto. Se davanti a queste domande ti blocchi, va benissimo prenderti tre secondi: «Bella domanda, ci penso un attimo». Registrati con il telefono e riascoltati: sentirai quanto ci metti a partire e dove si allungano le pause. Nell'app Speaking Coach, che funziona in italiano, il selezionatore IA fa proprio queste domande sul tuo ragionamento, e se ti blocchi puoi chiedere un momento.
 
 ## Domande frequenti
 

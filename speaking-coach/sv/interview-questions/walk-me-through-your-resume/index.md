@@ -23,7 +23,7 @@ De har CV:t framför sig. Det du tillför är berättelsen mellan raderna: varf�
 | Senaste en eller två rollerna | 45–60 s | Vad du gjorde, vad du lärde dig, ett resultat |
 | Varför du är här | 15–20 s | Hur tjänsten är nästa steg |
 
-Totalt 90–120 sekunder, ungefär 200–280 ord i ett lugnt tempo. Du kan räkna om ord till tid med [kalkylatorn för talets längd](/speaking-coach/sv/tools/speech-length-calculator/).
+Totalt 90–120 sekunder, ungefär 200–280 ord i ett lugnt tempo. Läs ditt svar högt och ta tid med mobilen för att se var du hamnar.
 
 ## Förklara varje byte
 
@@ -60,7 +60,7 @@ Påhittade exempel som visar upplägget.
 
 ## Öva med klocka
 
-Bakgrundsfrågan är den som oftast blir för lång, eftersom allt känns viktigt. Säg den högt med klocka och korta tills du ligger under två minuter. Använd verktyget för att [öva intervjusvar högt](/speaking-coach/sv/tools/interview-answer-review/) och se både tid och tempo. Med Speaking Coach kan du lägga in ditt CV, så frågar AI-intervjuaren om just dina byten och följer upp det du säger om varje steg.
+Bakgrundsfrågan är den som oftast blir för lång, eftersom allt känns viktigt. Säg den högt med klocka och korta tills du ligger under två minuter. Spela in dig med mobilen och lyssna på tempot. Med Speaking Coach kan du lägga in ditt CV, så frågar AI-intervjuaren om just dina byten och följer upp det du säger om varje steg.
 
 ## Vanliga frågor
 

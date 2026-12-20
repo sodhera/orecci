@@ -86,7 +86,7 @@ Keep it mostly professional, since you're being assessed for a job. A personal t
 
 ## How to practise it
 
-Because this answer is short, small habits stand out: filler words at the start, rising tone at the end of each sentence, rushing. Say yours out loud a few times and record one. The free [filler word counter](/speaking-coach/tools/filler-word-counter/) can show how many "um"s slip into 30 seconds. In Speaking Coach, the interviewer follows up on what you said, so expect "Can you give me an example of that?" on any trait you didn't prove.
+Because this answer is short, small habits stand out: filler words at the start, rising tone at the end of each sentence, rushing. Say yours out loud a few times and record one. Play it back and count how many "um"s slip into 30 seconds. In Speaking Coach, the interviewer follows up on what you said, so expect "Can you give me an example of that?" on any trait you didn't prove.
 
 ## Questions people ask
 

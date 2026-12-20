@@ -8,7 +8,6 @@ practice_heading: "Rehearse a timed talk with someone listening"
 practice_prompt: "Listen to my Pecha Kucha run-through and then ask me the questions the audience would ask afterwards."
 related:
   - /speaking-coach/presentations/lightning-talk/
-  - /speaking-coach/tools/speech-length-calculator/
   - /speaking-coach/presentations/ted-style-talk/
   - /speaking-coach/glossary/rule-of-three/
 sources:
@@ -30,7 +29,7 @@ The format began at events in Tokyo where designers showed their work, with the 
 | 130 wpm | About 43 | About 870 |
 | 150 wpm | About 50 | About 1,000 |
 
-Forty words is two or three short sentences per slide. Plan for less than you think: you need a beat of silence when a slide changes. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) can check other formats.
+Forty words is two or three short sentences per slide. Plan for less than you think: you need a beat of silence when a slide changes. To check a slide, read it out loud with your phone's stopwatch running.
 
 ## Example topic plan
 

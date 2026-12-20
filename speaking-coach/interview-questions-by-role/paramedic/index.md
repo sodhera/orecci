@@ -56,7 +56,7 @@ Be honest. Panels distrust "it doesn't bother me". They want to hear you have he
 | Skipping scene safety in scenarios | It's the first thing they listen for | Mention it in every scenario answer |
 | Blaming a partner or the hospital | Suggests you'll blame your next crew | Say what you'd do differently |
 
-Say your scenario answers out loud before the day. The [interview answer review](/speaking-coach/tools/interview-answer-review/) shows whether you speed up under pressure, and Speaking Coach's interviewer, on the Tough pressure level, follows up on what you actually said.
+Say your scenario answers out loud before the day. Record them on your phone to hear whether you speed up under pressure. Speaking Coach's interviewer, on the Tough pressure level, follows up on what you actually said.
 
 ## Questions people ask
 

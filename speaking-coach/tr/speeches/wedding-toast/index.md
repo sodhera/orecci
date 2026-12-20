@@ -73,7 +73,7 @@ Takı töreninde her çiftin önünde birkaç saniyen vardır. Uzun konuşma yap
 - **Mikrofonu ağzına bir yumruk uzaklıkta tut.** Uzak tutarsan seni sadece ön masa duyar.
 - **Kimin adını söyleyeceğini bil.** Gelinin ve damadın isimlerini, sırasıyla, kafanda hazır tut.
 - **Gülüşme olursa bekle.** Gülerken bir sonraki cümleye geçersen kimse onu duymaz.
-- **“Iı, şey, yani” ile başlama.** İlk kelimen ismin olsun: “Ben Tolga.” Konuşurken ne kadar dolgu kelimesi kullandığını görmek istersen [dolgu kelimesi sayacı](/speaking-coach/tr/tools/filler-word-counter/) ile kendini bir kez kaydet.
+- **“Iı, şey, yani” ile başlama.** İlk kelimen ismin olsun: “Ben Tolga.” Konuşurken ne kadar dolgu kelimesi kullandığını görmek istersen kendini bir kez telefonuna kaydet ve dinlerken say.
 
 Önceden konuşmak istendiğini biliyorsan, Speaking Coach'ta bir dakikalık konuşmanı söyleyip hızını ve dolgu kelimelerini görebilir, sonra aynı anı 90 saniyede tekrar deneyerek ne değiştiğine bakabilirsin.
 

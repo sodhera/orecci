@@ -97,7 +97,7 @@ Dopo la prima frase guarda la risposta:
 
 ## Come allenarti
 
-Aprire una conversazione è un riflesso: diventa più facile solo se lo fai spesso, e a voce. Prova una volta al giorno con persone che vedi comunque, come il barista, il vicino o il collega di un altro ufficio. Per allenarti senza pressione, l'[esercizio di small talk](/speaking-coach/it/tools/small-talk-drill/) ti dà aperture a cui rispondere ad alta voce.
+Aprire una conversazione è un riflesso: diventa più facile solo se lo fai spesso, e a voce. Prova una volta al giorno con persone che vedi comunque, come il barista, il vicino o il collega di un altro ufficio. Per allenarti senza pressione, di' ad alta voce le tue aperture preferite finché ti escono naturali.
 
 In Speaking Coach, che funziona in italiano, puoi allenarti a conoscere qualcuno di nuovo: un partner IA fa lo sconosciuto e reagisce a quello che dici, e alla fine vedi una frase che hai detto e come renderla più aperta.
 

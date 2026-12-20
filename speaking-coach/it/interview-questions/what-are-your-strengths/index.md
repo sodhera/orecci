@@ -65,7 +65,7 @@ Esempi con dettagli inventati: usa i tuoi fatti.
 
 ## Come allenarti
 
-Scrivi i tuoi tre punti di forza con la prova accanto, poi dilli ad alta voce. Spesso, a voce, la prova si allunga e il punto si perde: registrati con la [verifica gratuita delle risposte del colloquio](/speaking-coach/it/tools/interview-answer-review/) e controlla quanto dura ogni blocco. Se il selezionatore ti chiede di dirli in tre parole, la guida su [descriverti con tre aggettivi](/speaking-coach/it/interview-questions/describe-yourself-in-three-words/) ti aiuta a comprimerli. Con l'app Speaking Coach puoi provare la risposta con un selezionatore IA che, dopo ogni punto di forza, ti chiede «Mi fa un esempio?».
+Scrivi i tuoi tre punti di forza con la prova accanto, poi dilli ad alta voce. Spesso, a voce, la prova si allunga e il punto si perde: registrati con il telefono e controlla quanto dura ogni blocco. Se il selezionatore ti chiede di dirli in tre parole, la guida su [descriverti con tre aggettivi](/speaking-coach/it/interview-questions/describe-yourself-in-three-words/) ti aiuta a comprimerli. Con l'app Speaking Coach puoi provare la risposta con un selezionatore IA che, dopo ogni punto di forza, ti chiede «Mi fa un esempio?».
 
 ## Domande frequenti
 

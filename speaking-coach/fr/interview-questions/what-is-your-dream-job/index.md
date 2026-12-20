@@ -81,7 +81,7 @@ Si votre vrai rêve est loin de ce poste, vous n'avez pas à mentir, mais choisi
 4. Relisez l'offre et trouvez deux missions qui y correspondent.
 5. Dites la réponse à voix haute. Elle doit tenir en moins d'une minute et sonner comme vous, pas comme une lettre de motivation.
 
-Pour cette dernière étape, l'outil [répondre à voix haute aux questions d'entretien](/speaking-coach/fr/tools/interview-answer-review/) vous montre votre débit et vos mots de remplissage. Et si vous avez du mal à trouver ce qui vous anime, la page [qu'est-ce qui vous motive ?](/speaking-coach/fr/interview-questions/what-motivates-you/) part de la même réflexion.
+Pour cette dernière étape, enregistrez-vous sur votre téléphone et réécoutez votre débit et vos mots de remplissage. Et si vous avez du mal à trouver ce qui vous anime, la page [qu'est-ce qui vous motive ?](/speaking-coach/fr/interview-questions/what-motivates-you/) part de la même réflexion.
 
 ## Les questions qu'on se pose
 

@@ -12,7 +12,6 @@ related:
   - /speaking-coach/small-talk/networking-event/
   - /speaking-coach/small-talk/phone-call-small-talk/
   - /speaking-coach/small-talk/party-where-you-know-no-one/
-  - /speaking-coach/tools/conversation-drill/
 ---
 ## The four-part exit
 
@@ -92,7 +91,7 @@ On video calls, it's fine to say you have a hard stop at the start, then use it 
 
 ## Practice the exit out loud
 
-Exit lines sound fine in your head and stiff the first time you say them, which is why people avoid using them. Say your two or three favourite lines out loud a few times so they come easily. The [conversation drill](/speaking-coach/tools/conversation-drill/) is a quick way to practise speaking in response to a prompt. If you'd like a partner to practise on, describe the situation to Speaking Coach and an AI partner plays the person who won't stop talking.
+Exit lines sound fine in your head and stiff the first time you say them, which is why people avoid using them. Say your two or three favourite lines out loud a few times so they come easily. If you'd like a partner to practise on, describe the situation to Speaking Coach and an AI partner plays the person who won't stop talking.
 
 ## Questions people ask
 

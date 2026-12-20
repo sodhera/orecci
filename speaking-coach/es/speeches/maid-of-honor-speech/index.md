@@ -81,7 +81,7 @@ En España es habitual que las amigas de la novia preparen algo juntas: un discu
 
 Es probable que se te quiebre la voz justo en la frase de la pareja. Ensáyala en voz alta muchas veces, hasta que deje de pillarte por sorpresa. Ten agua cerca. Si lloras, para, respira y sigue: los invitados lo ven como cariño, no como un fallo.
 
-Mide tu borrador con la [calculadora de duración](/speaking-coach/es/tools/speech-length-calculator/) y grábate una vez para ver tu ritmo con el [medidor de ritmo](/speaking-coach/es/tools/pace-checker/). Si quieres ensayarlo con alguien que no sea tu madre, en Speaking Coach puedes dar el discurso ante un compañero de IA, en español, y ver después dónde vas rápido o dónde aparecen las muletillas.
+Cronometra tu borrador leyéndolo en voz alta y grábate una vez con el móvil para escuchar tu ritmo. Si quieres ensayarlo con alguien que no sea tu madre, en Speaking Coach puedes dar el discurso ante un compañero de IA, en español, y ver después dónde vas rápido o dónde aparecen las muletillas.
 
 ## Preguntas frecuentes
 

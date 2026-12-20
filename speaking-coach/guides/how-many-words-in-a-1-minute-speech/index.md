@@ -13,7 +13,7 @@ By the Speaking Coach team at Sodhera Intelligence. Updated 2026-11-16. Source: 
 | Fast (170 words per minute) | 170 |
 | **Write this many** (80–90% of average) | 112–126 |
 
-Conversational English is commonly cited at about 120 to 160 words per minute, so 140 is a fair middle. Write under it, because a real minute is not all talking: you breathe, you wait for a nod, you pause before your last line. For any other length, use the [speech length calculator](/speaking-coach/tools/speech-length-calculator/).
+Conversational English is commonly cited at about 120 to 160 words per minute, so 140 is a fair middle. Write under it, because a real minute is not all talking: you breathe, you wait for a nod, you pause before your last line. For any other length, multiply the minutes by 140.
 
 **On paper,** 140 words is a little over a quarter of a page. That assumes about 500 words to a single-spaced page of 12-point text, which is only a rough rule of thumb. Fonts and margins change it, so count words, not lines.
 
@@ -62,7 +62,7 @@ If that took you 60 seconds, you speak at 140 words per minute. If it didn't, yo
 
 The last column is 85% of your pace, rounded to the nearest 5. If you finished well under 55 seconds, try again as if a room were listening. Nerves usually speed you up on the day, and a rushed minute is harder to follow than a short one.
 
-The sample itself is too long for a strict one-minute slot: 140 words leaves no room to pause. Drop the last paragraph about the bike (28 words) and you have 112 words, which is 48 seconds of talking and 12 seconds of air. To measure your pace from your own words instead, use the [pace checker](/speaking-coach/tools/pace-checker/).
+The sample itself is too long for a strict one-minute slot: 140 words leaves no room to pause. Drop the last paragraph about the bike (28 words) and you have 112 words, which is 48 seconds of talking and 12 seconds of air. To measure your pace from your own words instead, record one minute of yourself talking on your phone and count the words.
 
 ## Slides for a 1-minute speech
 

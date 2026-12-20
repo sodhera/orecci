@@ -11,7 +11,6 @@ related:
   - /speaking-coach/interview-questions/tell-me-about-yourself/
   - /speaking-coach/interview-questions/why-is-there-a-gap-in-your-resume/
   - /speaking-coach/interview-questions/why-have-you-changed-jobs-so-often/
-  - /speaking-coach/tools/speech-length-calculator/
 ---
 ## How this differs from "Tell me about yourself"
 
@@ -37,7 +36,7 @@ Spend time in proportion to relevance. Older and less relevant roles get one sen
 | Current or most recent role | What you do, your best result, what you've learned | 30–40 seconds |
 | Why this role | How it's the logical next step | 10–15 seconds |
 
-For three or four jobs, that comes to about 90–120 seconds, or roughly 200–260 words. The [speech length calculator](/speaking-coach/tools/speech-length-calculator/) converts your draft's word count into minutes.
+For three or four jobs, that comes to about 90–120 seconds, or roughly 200–260 words. Divide your draft's word count by about 130 to get its length in minutes.
 
 ## Transition lines that explain your moves
 
