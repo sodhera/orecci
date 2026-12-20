@@ -32,6 +32,8 @@ const CHATGPT = 'https://chatgpt.com/';
 const APPLE_PROVIDER_TOKEN = '';
 // PostHog's public project key (Sodhera, project 616125), the same one the apps use.
 const POSTHOG_KEY = 'phc_ALgrnBzj9vrzd5ETJZPS3WSAPMGkBboz9dWHWwvaQmy2';
+// Share card for links to Speaking Coach pages (1200×630).
+const OG_IMAGE = '/speaking-coach-og.png';
 
 // Store links that say where the visitor came from: Google Play keeps the UTM referrer for Play
 // Console's acquisition reports; the App Store takes a campaign once the provider token is set.
@@ -45,6 +47,56 @@ function storeLinks(p, lang, place) {
   return { appStore, play: `${PLAY}&referrer=${encodeURIComponent(referrer)}`, chatgpt: CHATGPT };
 }
 const TOOLS = new Set(['speech-checker', 'filler-counter', 'pace-checker', 'speech-length', 'role-questions']);
+
+// The smart download link, www.orecci.com/download/ (the one link in the Instagram bio; /app/ is a short
+// alias). iPhones and iPads go to the App Store, Android to Google Play with the Instagram campaign in the
+// install referrer (Play Console → acquisition). Both happen twice: at Vercel's edge (vercel.json, before
+// any page loads) and in the page's first script, which also catches iPads that say they are Macs. Bots,
+// link previews, desktops and unknown systems get the page. ?os=ios / ?os=android force a store and
+// ?stay (any value) always shows the page. No Apple campaign token until APPLE_PROVIDER_TOKEN is set.
+const DOWNLOAD = {
+  updated: '2026-12-20',
+  appStore: APPLE_PROVIDER_TOKEN ? `https://apps.apple.com/app/speaking-coach/id6767124039?pt=${APPLE_PROVIDER_TOKEN}&ct=instagram-bio&mt=8` : 'https://apps.apple.com/app/speaking-coach/id6767124039',
+  play: `${PLAY}&referrer=${encodeURIComponent('utm_source=instagram&utm_medium=bio&utm_campaign=profile_link')}`,
+};
+// Never redirected: crawlers and link-preview fetchers, several of which send an iPhone or Android user
+// agent (Googlebot, Applebot, Lighthouse). Matched as parts of a word, any case. Deliberately not "Telegram",
+// "LinkedIn" or "Twitter": their apps' own in-app browsers add those names for real people; their preview
+// fetchers (TelegramBot, LinkedInBot, Twitterbot) are caught by "bot".
+const BOT_WORDS = ['bot', 'crawl', 'spider', 'slurp', 'facebookexternalhit', 'facebot', 'meta-external', 'whatsapp', 'slack-imgproxy', 'embedly', 'iframely', 'lighthouse', 'headless', 'inspectiontool', 'pagerenderer', 'mediapartners', 'skypeuripreview', 'bingpreview'];
+// Vercel's has/missing values are regular expressions; spelling each letter as [aA] keeps them
+// case-insensitive without relying on an engine flag.
+const anyCase = (w) => w.replace(/[a-z]/g, (c) => `[${c}${c.toUpperCase()}]`);
+const UA_IOS = 'iPhone|iPad|iPod';
+const UA_ANDROID = 'Android';
+function downloadRedirects() {
+  const stay = { type: 'query', key: 'stay' };
+  const notBot = { type: 'header', key: 'user-agent', value: `.*(?:${BOT_WORDS.map(anyCase).join('|')}).*` };
+  const temp = { permanent: false };
+  return [
+    { source: '/app', destination: '/download/', permanent: true },
+    { source: '/app/', destination: '/download/', permanent: true },
+    { source: '/download/', has: [{ type: 'query', key: 'os', value: 'ios' }], missing: [stay], destination: DOWNLOAD.appStore, ...temp },
+    { source: '/download/', has: [{ type: 'query', key: 'os', value: 'android' }], missing: [stay], destination: DOWNLOAD.play, ...temp },
+    { source: '/download/', has: [{ type: 'header', key: 'user-agent', value: `.*(?:${UA_IOS}).*` }], missing: [stay, notBot], destination: DOWNLOAD.appStore, ...temp },
+    { source: '/download/', has: [{ type: 'header', key: 'user-agent', value: `.*${anyCase('android')}.*` }], missing: [stay, notBot], destination: DOWNLOAD.play, ...temp },
+  ];
+}
+
+// Store buttons: one look everywhere (black badge-style pill, store glyph, two lines when the label ends
+// with the store's name). `label` is the full accessible text ("Get it on the App Store").
+const STORE_ICON = {
+  app_store: '<svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>',
+  google_play: '<svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>',
+};
+function storeButton(store, href, label, extra = '') {
+  const brand = store === 'app_store' ? 'App Store' : 'Google Play';
+  const i = label.lastIndexOf(brand);
+  const text = i > 0 && i + brand.length === label.length
+    ? `<span class="store-text"><small>${esc(label.slice(0, i).trim())}</small><b>${brand}</b></span>`
+    : `<span class="store-text"><b>${esc(label)}</b></span>`;
+  return `<a class="store-btn" href="${esc(href)}" rel="noopener" data-store="${store}"${extra}>${STORE_ICON[store]}${text}</a>`;
+}
 
 const errors = [];
 const warnings = [];
@@ -326,34 +378,81 @@ function alternates(p) {
 // The apps whose legal documents live on orecci.com, in the order the home page lists them.
 const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock']];
 
+// The header: a floating Liquid Glass capsule. Desktop shows the section links inline; phones get the
+// "Get the app" pill (the smart /download/ link) and a <details> menu that works without JavaScript.
 function siteHeader(lang, alts = []) {
   const langOptions = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<option value="${a ? a[1] : urlOf(l, 'home', '')}"${l === lang ? ' selected' : ''}>${esc(ui[l].language_name)}</option>`; }).join('');
-  const nav = NAV.filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a>`).join('');
-  return `      <header class="site-header">
-        <nav class="nav sc-nav" aria-label="${esc(t(lang, 'main_nav'))}">
+  const navLinks = NAV.filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a>`).join('');
+  const select = (id) => `<label class="lang-pick"><span class="visually-hidden">${esc(t(lang, 'language'))}</span><select id="${id}" onchange="location.href=this.value" aria-label="${esc(t(lang, 'language'))}">${langOptions}</select></label>`;
+  return `      <a class="skip-link" href="#main">${esc(t(lang, 'skip'))}</a>
+      <header class="site-header" data-cta="header">
+        <div class="nav-shell glass">
           <a class="brand" href="${lang === 'en' ? '/' : urlOf(lang, 'home', '')}">
-            <img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="36" height="36">
+            <img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="32" height="32">
             <span>Speaking Coach</span>
           </a>
-          <div class="nav-links">${nav}</div>
-          <label class="lang-pick"><span class="visually-hidden">${esc(t(lang, 'language'))}</span>
-            <select onchange="location.href=this.value" aria-label="${esc(t(lang, 'language'))}">${langOptions}</select>
-          </label>
-        </nav>
+          <nav class="nav-links" aria-label="${esc(t(lang, 'main_nav'))}">${navLinks}</nav>
+          <div class="nav-end">
+            ${select(`lang-${lang}`)}
+            <a class="get-app${t(lang, 'get_app').length > 12 ? ' is-long' : ''}" href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a>
+            <details class="menu">
+              <summary><span class="visually-hidden">${esc(t(lang, 'menu'))}</span><span class="menu-icon" aria-hidden="true"></span></summary>
+              <div class="menu-panel glass">
+                <div class="menu-links">${navLinks}<a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></div>
+                ${select(`lang-menu-${lang}`)}
+              </div>
+            </details>
+          </div>
+        </div>
       </header>`;
 }
 
 function siteFooter(lang) {
-  const links = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a>`).join('');
-  const apps = LEGAL_APPS.map(([dir, name]) => `<a href="/${dir}/">${esc(name)}</a>`).join('');
-  return `      <footer class="site-footer sc-footer">
+  const about = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<li><a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a></li>`).join('');
+  const practice = ['interview-questions', 'interview-questions-by-role', 'speeches', 'presentations', 'small-talk', 'guides', 'tools'].filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<li><a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a></li>`).join('');
+  const apps = LEGAL_APPS.filter(([dir]) => dir !== 'speakingcoach').map(([dir, name]) => `<li><a href="/${dir}/">${esc(name)}</a></li>`).join('');
+  const store = storeLinks({ section: 'site', slug: 'footer' }, lang, 'footer');
+  return `      <footer class="site-footer">
         <div class="footer-inner">
-          <div class="footer-links"><a href="${urlOf(lang, 'home', '')}">${esc(t(lang, 'home_crumb'))}</a>${links}<a href="/speakingcoach/">${esc(t(lang, 'privacy_terms'))}</a><a href="/sitemap.xml">Sitemap</a></div>
-          <div class="footer-links footer-apps"><span>Legal documents:</span>${apps}</div>
-          <p>${esc(t(lang, 'footer_line'))} © 2026 Sodhera Intelligence Private Limited.</p>
+          <div class="footer-brand">
+            <a class="brand" href="${lang === 'en' ? '/' : urlOf(lang, 'home', '')}"><img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="36" height="36" loading="lazy"><span>Speaking Coach</span></a>
+            <p class="footer-tagline">${lang === 'en' ? 'Know what to say. Say it confidently.' : esc(t(lang, 'one_line'))}</p>
+            <div class="footer-stores" data-cta="footer">${storeButton('app_store', store.appStore, t(lang, 'cta.app_store'), ' data-size="s"')}${storeButton('google_play', store.play, t(lang, 'cta.google_play'), ' data-size="s"')}</div>
+          </div>
+          <nav class="footer-cols" aria-label="Footer">
+            <div class="footer-col"><h2>${esc(t(lang, 'footer_practice'))}</h2><ul>${practice}</ul></div>
+            <div class="footer-col"><h2>Speaking Coach</h2><ul>${about}<li><a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></li><li><a href="/speakingcoach/">${esc(t(lang, 'privacy_terms'))}</a></li><li><a href="/support.html">${esc(t(lang, 'support'))}</a></li></ul></div>
+            <div class="footer-col"><h2>${esc(t(lang, 'footer_apps'))}</h2><ul>${apps}</ul></div>
+          </nav>
+          <div class="footer-bottom">
+            <p>${esc(t(lang, 'footer_line'))} © 2026 Sodhera Intelligence Private Limited.</p>
+            <p><a href="/#legal">Legal documents</a><a href="/sitemap.xml">Sitemap</a></p>
+          </div>
         </div>
       </footer>`;
 }
+
+// Shared <head> pieces: one stylesheet, the brand font (preloaded, shown only if it arrives in time:
+// font-display optional, so it never shifts the layout), icons and the share card.
+const FONT_PRELOAD = `<link rel="preload" href="${BASE}/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>`;
+function shareTags({ title, description, url, image = OG_IMAGE, large = true }) {
+  return `<meta property="og:title" content="${esc(title)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:url" content="${ORIGIN}${url}">
+    <meta property="og:image" content="${ORIGIN}${image}">${large ? `
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Speaking Coach: Know what to say. Say it confidently.">` : ''}
+    <meta property="og:site_name" content="Speaking Coach">
+    <meta name="twitter:card" content="${large ? 'summary_large_image' : 'summary'}">`;
+}
+const HEAD_COMMON = `<meta name="theme-color" content="#F5F8FB">
+    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
+    ${FONT_PRELOAD}
+    <link rel="stylesheet" href="${BASE}/assets/sc.css">`;
 
 function layout(p, { title, description, main, jsonld, lang }) {
   const alts = alternates(p);
@@ -369,27 +468,17 @@ function layout(p, { title, description, main, jsonld, lang }) {
     <link rel="canonical" href="${ORIGIN}${p.url}">
     ${altLinks}
     <meta property="og:type" content="${p.hub || p.section === 'home' ? 'website' : 'article'}">
-    <meta property="og:title" content="${esc(title)}">
-    <meta property="og:description" content="${esc(description)}">
-    <meta property="og:url" content="${ORIGIN}${p.url}">
-    <meta property="og:image" content="${ORIGIN}/speaking-coach-logo.png">
-    <meta property="og:site_name" content="Speaking Coach">
-    <meta name="twitter:card" content="summary">
+    ${shareTags({ title, description, url: p.url })}
     <meta name="apple-itunes-app" content="app-id=6767124039">
-    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
-    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
+    ${HEAD_COMMON}
     ${p.mdUrl ? `<link rel="alternate" type="text/markdown" href="${p.mdUrl}">` : ''}
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="${BASE}/assets/sc.css">
     <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
     <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${esc(p.section || 'hub')}" data-slug="${esc(p.slug || (p.hub ? 'hub' : 'home'))}" data-lang="${lang}" defer></script>
   </head>
   <body class="sc">
     <div class="site-shell">
 ${siteHeader(lang, alts)}
-      <main class="sc-main">
+      <main class="sc-main" id="main">
 ${main}
       </main>
 ${siteFooter(lang)}
@@ -421,15 +510,15 @@ function ctaCard(p, lang, place = 'top') {
   const heading = place === 'end' ? t(lang, 'cta.heading') : (p.meta.practice_heading || t(lang, 'cta.heading'));
   const links = storeLinks(p, lang, place);
   return `<aside class="cta${place === 'end' ? ' cta-end' : ''}" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
-          <div>
-            <p class="cta-kicker">${esc(t(lang, 'cta.kicker'))}</p>
+          <div class="cta-copy">
+            <p class="cta-kicker">${rods('rods-s')}${esc(t(lang, 'cta.kicker'))}</p>
             <h2>${esc(heading)}</h2>
             <p>${esc(t(lang, 'cta.body'))}</p>
             ${prompt ? `<p class="cta-prompt"><span>${esc(t(lang, 'cta.try_saying'))}</span> “${esc(prompt)}”</p>` : ''}
           </div>
           <div class="cta-actions">
-            <a class="button" href="${esc(links.appStore)}" rel="noopener" data-store="app_store">${esc(t(lang, 'cta.app_store'))}</a>
-            <a class="button secondary" href="${esc(links.play)}" rel="noopener" data-store="google_play">${esc(t(lang, 'cta.google_play'))}</a>
+            ${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'))}
+            ${storeButton('google_play', links.play, t(lang, 'cta.google_play'))}
             <a class="button secondary" href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))}</a>
             ${chatgptNote}
           </div>
@@ -470,14 +559,14 @@ function reviewHtml(p, lang) {
   const followUp = { interview: 'an AI interviewer asks the follow-up questions', speech: 'an AI audience listens and asks questions afterwards', smalltalk: 'an AI partner talks back, so you can keep a real conversation going' }[setup.mode];
   return `<section class="review" data-review aria-labelledby="review-${esc(p.slug)}">
           <script type="application/json" class="review-config">${JSON.stringify(cfg).replace(/</g, '\\u003c')}</script>
-          <p class="cta-kicker">Free · no account</p>
-          <h2 id="review-${esc(p.slug)}">Say your answer out loud and get feedback</h2>
+          <p class="cta-kicker">${rods('rods-s')}Free · no account</p>
+          <h${p.reviewLevel || 2} id="review-${esc(p.slug)}">${esc(p.reviewHeading || 'Say your answer out loud and get feedback')}</h${p.reviewLevel || 2}>
           <div class="review-body"><noscript><p>Turn on JavaScript to record your answer.</p></noscript></div>
           <div class="review-upsell" data-cta="review" hidden>
             <p><strong>That was one answer.</strong> In the Speaking Coach app, ${followUp}, then you retry the moment and see what changed. Practise any interview, speech or conversation, in 20 languages.</p>
             <div class="row">
-              <a class="button" href="${esc(links.appStore)}" rel="noopener" data-store="app_store">${esc(t(lang, 'cta.app_store'))}</a>
-              <a class="button secondary" href="${esc(links.play)}" rel="noopener" data-store="google_play">${esc(t(lang, 'cta.google_play'))}</a>
+              ${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'))}
+              ${storeButton('google_play', links.play, t(lang, 'cta.google_play'))}
             </div>
           </div>
         </section>
@@ -672,6 +761,9 @@ function renderStatic(sp) {
   };
   const ld = graph ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, '\\u003c')}</script>` : meta.jsonld.map((j) => `<script type="application/ld+json">${j}</script>`).join('\n    ');
   const robots = meta.noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large';
+  // Speaking Coach's own pages share the large card; other apps' documents keep their own logo.
+  const ownApp = !appDir || appDir === 'speakingcoach';
+  const share = shareTags({ title: meta.title, description: meta.description, url, ...(ownApp ? {} : { image: logo && !logo.endsWith('.svg') ? logo : '/speaking-coach-logo.png', large: false }) });
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -682,18 +774,8 @@ function renderStatic(sp) {
     <meta name="robots" content="${robots}">
     ${rel === '404.html' ? '' : `<link rel="canonical" href="${ORIGIN}${url}">`}
     <meta property="og:type" content="website">
-    <meta property="og:title" content="${esc(meta.title)}">
-    <meta property="og:description" content="${esc(meta.description)}">
-    <meta property="og:url" content="${ORIGIN}${url}">
-    <meta property="og:image" content="${ORIGIN}${logo && appDir !== 'speakingcoach' && !logo.endsWith('.svg') ? logo : '/speaking-coach-logo.png'}">
-    <meta property="og:site_name" content="Speaking Coach">
-    <meta name="twitter:card" content="summary">
-    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
-    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="${BASE}/assets/sc.css">
+    ${share}
+    ${HEAD_COMMON}
     ${ld}
     ${meta.styles || ''}
     <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${meta.app === 'root' ? 'root' : rel === '404.html' ? '404' : 'legal'}" data-slug="${esc(rel.replace(/\.html$/, ''))}" data-lang="en" defer></script>
@@ -701,8 +783,8 @@ function renderStatic(sp) {
   <body class="sc${meta.body_class ? ' ' + esc(meta.body_class) : ''}${app ? ' legal' : ''}">
     <div class="site-shell">
 ${siteHeader('en')}
-${legalBar}      <main class="sc-main${meta.main_class ? ' ' + esc(meta.main_class) : ''}">
-${sp.body.trimEnd()}
+${legalBar}      <main class="sc-main${meta.main_class ? ' ' + esc(meta.main_class) : ''}" id="main">
+${expandMacros(sp.body.trimEnd())}
         ${note}
       </main>
 ${siteFooter('en')}
@@ -711,6 +793,160 @@ ${siteFooter('en')}
 </html>
 `;
 }
+
+// Small helpers static pages can use, written {{name args}}: {{rods cls}}, {{wave bars seed gap cls}},
+// {{store app_store|google_play place}} (store links tagged like the home page's, campaign root-<place>),
+// {{review mode | question | heading}} (the free voice review box, English).
+function expandMacros(body) {
+  return body.replace(/\{\{(\w+)\s*([^}]*)\}\}/g, (all, name, args) => {
+    const a = args.trim().split(/\s+/).filter(Boolean);
+    if (name === 'rods') return rods(a[0] || '');
+    if (name === 'wave') return wave(Number(a[0]) || 24, Number(a[1]) || 1, { gap: a[2] === undefined ? -1 : Number(a[2]), cls: a[3] || '' });
+    if (name === 'store') {
+      const links = storeLinks({ section: 'root', slug: 'root' }, 'en', a[1] || 'top');
+      return a[0] === 'google_play' ? storeButton('google_play', links.play, 'Get it on Google Play') : storeButton('app_store', links.appStore, 'Download on the App Store');
+    }
+    if (name === 'review') {
+      const [mode, question, heading] = args.split('|').map((x) => x.trim());
+      return reviewHtml({ lang: 'en', section: 'root', slug: 'home', reviewHeading: heading, reviewLevel: 3, meta: { review_mode: mode, review_question: question } }, 'en');
+    }
+    err('_src/static', `unknown macro ${all}`);
+    return all;
+  });
+}
+
+// ---------- the waveform motif ----------
+// A row of rounded bars shaped like a short spoken phrase (syllables, breaths, one longer pause when
+// `gap` is set). Deterministic, so the build output doesn't change between runs. Animated in CSS only.
+function wave(n, seed = 1, { gap = -1, cls = '' } = {}) {
+  let s = seed * 9301 + 49297;
+  const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+  const bars = [];
+  for (let i = 0; i < n; i++) {
+    if (gap >= 0 && i >= gap && i < gap + 4) { bars.push('<i class="rest"></i>'); continue; }
+    const env = Math.abs(Math.sin((i + seed) * 0.55)) * 0.65 + 0.35;
+    const h = Math.max(0.14, Math.min(1, env * (0.35 + rnd() * 0.75)));
+    bars.push(`<i style="--h:${h.toFixed(2)};--d:${(rnd() * 1.2).toFixed(2)}s"></i>`);
+  }
+  return `<span class="wave${cls ? ' ' + cls : ''}" aria-hidden="true">${bars.join('')}</span>`;
+}
+
+// The voice rods: seven coral Liquid Glass rods in a symmetric waveform, as the app draws them wherever
+// it listens. They swell on beats travelling outward from the middle (CSS, off under reduced motion).
+function rods(cls = '') {
+  return `<span class="rods${cls ? ' ' + cls : ''}" aria-hidden="true">${[0.42, 0.66, 0.86, 1, 0.86, 0.66, 0.42].map((h, i) => `<i style="--h:${h};--i:${Math.abs(i - 3)}"></i>`).join('')}</span>`;
+}
+
+// ---------- the smart download page ----------
+function downloadPage() {
+  const url = '/download/';
+  const title = 'Get Speaking Coach for iPhone and Android';
+  const description = 'Know what to say. Say it confidently. Practice interviews, speeches and hard conversations out loud with an AI partner, on iPhone and Android.';
+  const ogTitle = 'Speaking Coach: Know what to say. Say it confidently.';
+  const botRe = BOT_WORDS.join('|');
+  // Runs before anything else on the page, so a phone is on its way to the store before a pixel is drawn.
+  const redirect = `(function(){var q=location.search,u=navigator.userAgent||'',n=navigator;function g(k){var m=new RegExp('[?&]'+k+'(?:=([^&#]*))?(?=&|#|$)','i').exec(q);return m?(m[1]||'').toLowerCase():null}if(g('stay')!==null)return;var o=g('os');if(o!=='ios'&&o!=='android'){if(/${botRe}/i.test(u))return;o=/${UA_IOS}/.test(u)||((n.platform==='MacIntel'||/Macintosh/.test(u))&&n.maxTouchPoints>1)?'ios':/${UA_ANDROID}/i.test(u)?'android':''}if(o)location.replace(o==='ios'?${JSON.stringify(DOWNLOAD.appStore)}:${JSON.stringify(DOWNLOAD.play)})})();`;
+  const jsonld = { '@context': 'https://schema.org', '@graph': [ORG, { ...APP, url: ORIGIN + url, downloadUrl: [DOWNLOAD.appStore, PLAY], installUrl: DOWNLOAD.appStore, availableOnDevice: 'iPhone, iPad, Android', inLanguage: LANGS.map((l) => HREFLANG[l] || l) },
+    { '@type': 'WebPage', '@id': ORIGIN + url, url: ORIGIN + url, name: title, description, inLanguage: 'en', isPartOf: { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, url: `${ORIGIN}/`, name: 'Speaking Coach' }, about: { '@id': APP['@id'] }, dateModified: DOWNLOAD.updated }] };
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <script>${redirect}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>${esc(title)}</title>
+    <meta name="description" content="${esc(description)}">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="${ORIGIN}${url}">
+    <meta name="theme-color" content="#2B68A6">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Speaking Coach">
+    <meta property="og:title" content="${esc(ogTitle)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:url" content="${ORIGIN}${url}">
+    <meta property="og:image" content="${ORIGIN}${OG_IMAGE}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Speaking Coach: Know what to say. Say it confidently.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${esc(ogTitle)}">
+    <meta name="twitter:description" content="${esc(description)}">
+    <meta name="twitter:image" content="${ORIGIN}${OG_IMAGE}">
+    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <style>${DOWNLOAD_CSS}</style>
+    <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
+  </head>
+  <body>
+    <main class="dl">
+      <section class="dl-sky">
+        <div class="dl-col">
+          <a class="dl-brand glass" href="/"><img src="/speaking-coach-logo.svg" alt="" width="30" height="30"><span>Speaking Coach</span></a>
+          ${rods()}
+          <h1>Know what to say. <span>Say it confidently.</span></h1>
+          <p class="dl-lede">Practice job interviews, speeches and hard conversations out loud with an AI partner who follows up on what you said, then see exactly what to change.</p>
+        </div>
+        <div class="dl-sun" aria-hidden="true"></div>
+      </section>
+      <section class="dl-water" aria-label="Download">
+        <div class="dl-col">
+          <div class="dl-stores" data-cta="download">
+            ${storeButton('app_store', DOWNLOAD.appStore, 'Download on the App Store')}
+            ${storeButton('google_play', DOWNLOAD.play, 'Get it on Google Play')}
+          </div>
+          <p class="dl-meta">iPhone and Android · 20 languages</p>
+          <a class="dl-try glass" href="/#try">Not ready to install? <span>Try a free spoken review in your browser&nbsp;→</span></a>
+          <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
+        </div>
+      </section>
+    </main>
+    <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="download" data-slug="download" data-lang="en" defer></script>
+  </body>
+</html>
+`;
+}
+
+// The download page carries its own styles (no stylesheet request in front of it). Same tokens as sc.css.
+const DOWNLOAD_CSS = `
+@font-face{font-family:"DM Sans";src:url(${BASE}/assets/fonts/dm-sans.woff2) format("woff2");font-weight:400 700;font-display:optional}
+:root{color-scheme:light;--navy:#11235A;--cobalt:#2B68A6;--pool:#56B2D2;--sun:#E8B548;--coral:#FF5A5F;--font:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--hard:3px 3px 0 rgba(17,35,90,.42)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--pool)}
+body{margin:0;color:var(--navy);font:400 17px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:12px}
+.dl{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.dl-col{position:relative;z-index:1;width:min(520px,100% - 36px);margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center}
+.dl-sky{position:relative;overflow:hidden;background:var(--cobalt);color:#fff;padding:max(14px,env(safe-area-inset-top)) 0 clamp(96px,26vw,124px)}
+.dl-sun{position:absolute;left:50%;bottom:calc(clamp(220px,62vw,300px) * -.66);width:clamp(220px,62vw,300px);aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:var(--sun)}
+.dl-water{position:relative;z-index:1;flex:1;border-top:3px solid #fff;background:repeating-linear-gradient(180deg,transparent 0 26px,rgba(255,255,255,.3) 26px 28px),var(--pool);padding:30px 0 max(24px,env(safe-area-inset-bottom))}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.58));-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 14px 32px -16px rgba(17,35,90,.5)}
+.dl-brand{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 16px 0 8px;border-radius:999px;color:var(--navy);font-weight:600;font-size:16px;letter-spacing:-.01em;text-decoration:none}
+.dl-brand img{border-radius:8px}
+.rods{display:inline-flex;align-items:center;gap:5px;height:40px;margin:30px 0 18px}
+.rods i{display:block;width:8px;height:calc(var(--h)*100%);border-radius:9px;background:linear-gradient(90deg,rgba(255,255,255,.6),rgba(255,255,255,0) 60%),var(--coral);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 3px 8px -3px rgba(255,90,95,.9);animation:swell 1.5s ease-in-out infinite;animation-delay:calc(var(--i)*.14s)}
+@keyframes swell{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1)}}
+h1{margin:0;font-weight:600;font-size:clamp(38px,11vw,56px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+h1 span{display:block;color:var(--sun)}
+.dl-lede{margin:16px 0 0;max-width:30em;color:rgba(255,255,255,.94);font-size:17px;text-wrap:pretty}
+.dl-stores{display:grid;gap:12px;width:100%}
+.store-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 22px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;box-shadow:var(--hard);transition:transform .12s ease,box-shadow .12s ease}
+.store-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(17,35,90,.42)}
+.store-icon{width:24px;height:24px;flex:none}
+.store-text{display:flex;flex-direction:column;align-items:flex-start;line-height:1.12}
+.store-text small{font-size:11px;font-weight:500;opacity:.86}
+.store-text b{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.dl-meta{margin:14px 0 0;font-size:14.5px;font-weight:500}
+.dl-try{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:0 .3em;align-items:center;min-height:50px;margin-top:16px;padding:8px 20px;border-radius:999px;color:var(--navy);font-size:15px;text-decoration:none}
+.dl-try span{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.dl-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;margin-top:22px;font-size:14px}
+.dl-foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+@media (min-width:560px){.dl-stores{grid-template-columns:1fr 1fr}.store-btn{padding:0 16px}.dl-sky{padding-top:24px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.95)}}
+@media (prefers-reduced-transparency:reduce){.glass{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){.rods i{animation:none}.store-btn{transition:none}}
+`.trim();
 
 // ---------- build ----------
 function main() {
@@ -750,11 +986,13 @@ function main() {
 
   const statics = staticPages = readStatic();
   for (const sp of statics) write(sp.rel, renderStatic(sp));
+  write('download/index.html', downloadPage());
   // sitemap: every Speaking Coach page plus the rest of the site (not noindex pages or the 404 page).
   const entries = [
     ...pages.map((p) => ({ loc: p.url, lastmod: p.meta.updated, alts: alternates(p) })),
     ...hubs.map((h) => ({ loc: h.url, lastmod: h.members.map((m) => m.meta.updated).sort().pop(), alts: alternates(h) })),
     ...statics.filter((sp) => !sp.meta.noindex && sp.rel !== '404.html').map((sp) => ({ loc: sp.url, lastmod: sp.url === '/' ? new Date().toISOString().slice(0, 10) : sp.lastmod })),
+    { loc: '/download/', lastmod: DOWNLOAD.updated },
   ];
   const sm = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.map((e) => `  <url><loc>${ORIGIN}${e.loc}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${(e.alts || []).length > 1 ? e.alts.map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${HREFLANG[l] || l}" href="${ORIGIN}${u}"/>`).join('') : ''}</url>`).join('\n')}\n</urlset>\n`;
   write('sitemap.xml', sm);
@@ -767,7 +1005,9 @@ function main() {
   }
   // trailingSlash: /speaking-coach/x answers with a permanent redirect to /speaking-coach/x/, so each
   // page has one address (files with an extension are untouched).
-  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })) }, null, 2) + '\n');
+  // Then the smart download link's store redirects (see DOWNLOAD). Vercel adds the trailing slash first,
+  // so /download answers at /download/.
+  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })), ...downloadRedirects()] }, null, 2) + '\n');
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const en = pages.filter((p) => p.lang === 'en');
@@ -785,7 +1025,7 @@ ${recent.map((p) => `  <entry><title>${esc(p.meta.title)}</title><link href="${O
 `);
   const llmsSections = SECTIONS.map((s) => { const m = en.filter((p) => p.section === s); if (!m.length) return ''; return `\n## ${t('en', `sections.${s}.title`)}\n\n${m.map((p) => `- [${p.meta.title}](${ORIGIN}${p.url}index.md): ${p.meta.description}`).join('\n')}\n`; }).join('');
   const others = Object.keys(ui).filter((l) => l !== 'en').map((l) => `- [${ui[l].language_name}](${ORIGIN}${urlOf(l, 'home', '')}): ${pages.filter((p) => p.lang === l).length} pages`).join('\n');
-  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
+  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n\nGet the app: ${ORIGIN}/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
   console.log(`wrote ${outputs.size} HTML pages, ${pages.length} Markdown copies, sitemap (${entries.length} URLs), robots.txt, llms.txt`);
 }
 

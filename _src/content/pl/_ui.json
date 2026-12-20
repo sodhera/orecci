@@ -12,6 +12,12 @@
   "see_all": "Zobacz wszystko",
   "privacy_terms": "Prywatność i regulamin",
   "footer_line": "Speaking Coach tworzy Sodhera Intelligence.",
+  "get_app": "Pobierz aplikację",
+  "menu": "Menu",
+  "skip": "Przejdź do treści",
+  "footer_practice": "Ćwicz",
+  "footer_apps": "Inne aplikacje Sodhera",
+  "support": "Pomoc",
   "fillers": ["yyy", "yy", "eee", "ee", "hmm", "no", "jakby", "w sensie", "generalnie", "po prostu", "tak naprawdę", "wiesz", "znaczy", "w zasadzie", "że tak powiem"],
   "cta": {
     "kicker": "Przećwicz to na głos",

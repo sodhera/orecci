@@ -12,6 +12,12 @@
   "see_all": "Visa alla",
   "privacy_terms": "Integritet och villkor",
   "footer_line": "Speaking Coach utvecklas av Sodhera Intelligence.",
+  "get_app": "Hämta appen",
+  "menu": "Meny",
+  "skip": "Hoppa till innehållet",
+  "footer_practice": "Öva",
+  "footer_apps": "Andra appar från Sodhera",
+  "support": "Support",
   "fillers": ["eh", "ehm", "öh", "äh", "hmm", "liksom", "typ", "alltså", "asså", "ba", "så här", "du vet", "på något sätt", "i princip", "faktiskt", "eller hur"],
   "cta": {
     "kicker": "Öva högt",

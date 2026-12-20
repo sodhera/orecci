@@ -12,6 +12,12 @@
   "see_all": "Ver tudo",
   "privacy_terms": "Privacidade e termos",
   "footer_line": "O Speaking Coach é feito pela Sodhera Intelligence.",
+  "get_app": "Baixe o app",
+  "menu": "Menu",
+  "skip": "Pular para o conteúdo",
+  "footer_practice": "Praticar",
+  "footer_apps": "Outros apps da Sodhera",
+  "support": "Suporte",
   "fillers": ["hum", "hã", "ahn", "eh", "tipo", "né", "sabe", "entendeu", "então", "aí", "na verdade", "basicamente", "literalmente", "meio que"],
   "cta": {
     "kicker": "Treine em voz alta",

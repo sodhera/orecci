@@ -4,6 +4,8 @@
 
 Speaking Coach is an iPhone and Android app by Sodhera Intelligence (https://apps.apple.com/app/id6767124039, https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: https://www.orecci.com/speaking-coach/feed.xml
 
+Get the app: https://www.orecci.com/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).
+
 ## Free speaking tools
 
 - [Conversation practice drill: keep it going out loud](https://www.orecci.com/speaking-coach/tools/conversation-drill/index.md): Practice three conversation skills out loud: asking follow-up questions, sharing something of your own and ending politely. 12 prompts, free, in your browser.

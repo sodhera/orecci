@@ -12,6 +12,12 @@
   "see_all": "Tümünü gör",
   "privacy_terms": "Gizlilik ve koşullar",
   "footer_line": "Speaking Coach, Sodhera Intelligence tarafından geliştirilir.",
+  "get_app": "Uygulamayı indir",
+  "menu": "Menü",
+  "skip": "İçeriğe geç",
+  "footer_practice": "Pratik",
+  "footer_apps": "Diğer Sodhera uygulamaları",
+  "support": "Destek",
   "fillers": ["ıı", "ee", "hmm", "yani", "şey", "hani", "işte", "İşte", "aslında", "falan", "filan", "böyle", "açıkçası", "nasıl desem", "ne diyordum", "tamam mı"],
   "cta": {
     "kicker": "Sesli olarak çalış",
