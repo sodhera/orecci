@@ -25,64 +25,63 @@
     <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
     <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <style>@font-face{font-family:"DM Sans";src:url(/speaking-coach/assets/fonts/dm-sans.woff2) format("woff2");font-weight:400 700;font-display:optional}
-:root{color-scheme:light;--navy:#11235A;--cobalt:#2B68A6;--pool:#56B2D2;--sun:#E8B548;--coral:#FF5A5F;--font:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--hard:3px 3px 0 rgba(17,35,90,.42)}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--pool)}
-body{margin:0;color:var(--navy);font:400 17px/1.5 var(--font);-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:12px}
-.dl{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-.dl-col{position:relative;z-index:1;width:min(520px,100% - 36px);margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center}
-.dl-sky{position:relative;overflow:hidden;background:var(--cobalt);color:#fff;padding:max(14px,env(safe-area-inset-top)) 0 clamp(96px,26vw,124px)}
-.dl-sun{position:absolute;left:50%;bottom:calc(clamp(220px,62vw,300px) * -.66);width:clamp(220px,62vw,300px);aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:var(--sun)}
-.dl-water{position:relative;z-index:1;flex:1;border-top:3px solid #fff;background:repeating-linear-gradient(180deg,transparent 0 26px,rgba(255,255,255,.3) 26px 28px),var(--pool);padding:30px 0 max(24px,env(safe-area-inset-bottom))}
-.glass{background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.58));-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 14px 32px -16px rgba(17,35,90,.5)}
-.dl-brand{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 16px 0 8px;border-radius:999px;color:var(--navy);font-weight:600;font-size:16px;letter-spacing:-.01em;text-decoration:none}
+    <link rel="preload" href="/speaking-coach/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/speaking-coach/assets/sc.css">
+    <style>.dl-page .site-footer{display:none}
+.dl-hero{min-height:100vh;min-height:100svh;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:84px}
+.dl-brand{display:inline-flex;align-items:center;gap:9px;min-height:46px;margin-bottom:28px;padding:0 16px 0 8px;border-radius:999px;color:var(--navy);font-weight:700;font-size:16px;letter-spacing:-.01em;text-decoration:none}
 .dl-brand img{border-radius:8px}
-.rods{display:inline-flex;align-items:center;gap:5px;height:40px;margin:30px 0 18px}
-.rods i{display:block;width:8px;height:calc(var(--h)*100%);border-radius:9px;background:linear-gradient(90deg,rgba(255,255,255,.6),rgba(255,255,255,0) 60%),var(--coral);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 3px 8px -3px rgba(255,90,95,.9);animation:swell 1.5s ease-in-out infinite;animation-delay:calc(var(--i)*.14s)}
-@keyframes swell{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1)}}
-h1{margin:0;font-weight:700;font-size:clamp(36px,10vw,54px);line-height:1.02;letter-spacing:-.028em;text-wrap:balance}
-h1 span{display:block;color:var(--sun)}
-.dl-lede{margin:16px 0 0;max-width:24em;color:rgba(255,255,255,.92);font-size:17px;text-wrap:pretty}
-.dl-stores{display:grid;gap:12px;width:100%}
-.store-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 22px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;box-shadow:var(--hard);transition:transform .12s ease,box-shadow .12s ease}
-.store-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(17,35,90,.42)}
-.store-icon{width:24px;height:24px;flex:none}
-.store-text{display:flex;flex-direction:column;align-items:flex-start;line-height:1.12}
-.store-text small{font-size:11px;font-weight:500;opacity:.86}
-.store-text b{font-size:19px;font-weight:600;letter-spacing:-.01em}
-.dl-meta{margin:14px 0 0;font-size:14.5px;font-weight:500}
-.dl-try{display:inline-flex;align-items:center;min-height:50px;margin-top:18px;padding:8px 22px;border-radius:999px;color:var(--navy);font-size:15.5px;font-weight:600;text-decoration:none}
-
-.dl-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;margin-top:22px;font-size:14px}
-.dl-foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
-@media (min-width:560px){.dl-stores{grid-template-columns:1fr 1fr}.store-btn{padding:0 16px}.dl-sky{padding-top:24px}}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.95)}}
-@media (prefers-reduced-transparency:reduce){.glass{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
-@media (prefers-reduced-motion:reduce){.rods i{animation:none}.store-btn{transition:none}}</style>
+.dl-qr{display:none}
+.dl-foot{position:absolute;z-index:3;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;justify-content:center;gap:0 22px;font-size:14px}
+.dl-foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--navy);font-weight:600}
+@media (max-width:959px){.dl-hero .hero-copy{text-align:center}.dl-hero .hero-lede{margin-inline:auto}.dl-hero .hero-actions{justify-content:center}}
+@media (min-width:960px){.dl-hero{display:flex;align-items:center;padding-top:40px;padding-bottom:110px}.dl-hero>.wrap{width:min(var(--wrap),100% - 40px)}
+.dl-qr{display:flex;align-items:center;gap:16px;margin-top:30px;max-width:330px}
+.dl-qr img{flex:none;border-radius:14px;background:#fff;padding:7px;box-shadow:var(--hard)}
+.dl-qr p{margin:0;color:rgba(255,255,255,.92);font-size:14.5px;line-height:1.4}}</style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.orecci.com/#sodhera","name":"Sodhera Intelligence","legalName":"Sodhera Intelligence Private Limited","url":"https://www.sodhera.com"},{"@type":"MobileApplication","@id":"https://www.orecci.com/speaking-coach/#app","name":"Speaking Coach","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","publisher":{"@id":"https://www.orecci.com/#sodhera"},"installUrl":"https://apps.apple.com/app/speaking-coach/id6767124039","sameAs":["https://apps.apple.com/app/id6767124039","https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach"],"image":"https://www.orecci.com/speaking-coach-logo.png","url":"https://www.orecci.com/download/","downloadUrl":["https://apps.apple.com/app/speaking-coach/id6767124039","https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach"],"availableOnDevice":"iPhone, iPad, Android","inLanguage":["en","es","fr","de","it","pt-BR","nl","pl","sv","tr","ru","uk","hi","ar","ja","ko","zh-Hans","id","fil","vi"]},{"@type":"WebPage","@id":"https://www.orecci.com/download/","url":"https://www.orecci.com/download/","name":"Get Speaking Coach for iPhone and Android","description":"Know what to say. Say it confidently. Practice interviews, speeches and hard conversations out loud with an AI partner, on iPhone and Android.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://www.orecci.com/#website","url":"https://www.orecci.com/","name":"Speaking Coach"},"about":{"@id":"https://www.orecci.com/speaking-coach/#app"},"dateModified":"2026-12-20"}]}</script>
   </head>
-  <body>
-    <main class="dl">
-      <section class="dl-sky">
-        <div class="dl-col">
-          <a class="dl-brand glass" href="/"><img src="/speaking-coach-logo.svg" alt="" width="30" height="30"><span>Speaking Coach</span></a>
-          <span class="rods" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span>
-          <h1>Know what to say. <span>Say it confidently.</span></h1>
-          <p class="dl-lede">Practice interviews, speeches and hard conversations out loud with an AI partner.</p>
-        </div>
-        <div class="dl-sun" aria-hidden="true"></div>
-      </section>
-      <section class="dl-water" aria-label="Download">
-        <div class="dl-col">
-          <div class="dl-stores" data-cta="download">
-            <a class="store-btn" href="https://apps.apple.com/app/speaking-coach/id6767124039" rel="noopener" data-store="app_store"><svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="store-text"><small>Download on the</small><b>App Store</b></span></a>
-            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dprofile_link" rel="noopener" data-store="google_play"><svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span class="store-text"><small>Get it on</small><b>Google Play</b></span></a>
+  <body class="sc home dl-page">
+    <main class="dl" id="main">
+      <section class="home-hero on-sky dl-hero" aria-labelledby="dl-title">
+        <div class="hero-sun" aria-hidden="true"></div>
+        <div class="hero-water water" aria-hidden="true"></div>
+        <div class="wrap">
+          <div class="hero-copy">
+            <a class="dl-brand glass" href="/"><img src="/speaking-coach-logo.svg" alt="" width="30" height="30"><span>Speaking Coach</span></a>
+            <h1 id="dl-title">Know what to say. <span>Say it confidently.</span></h1>
+            <p class="hero-lede">Practice interviews, speeches and hard conversations out loud with an AI partner.</p>
+            <div class="hero-actions" data-cta="download">
+              <a class="store-btn" href="https://apps.apple.com/app/speaking-coach/id6767124039" rel="noopener" data-store="app_store"><svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="store-text"><small>Download on the</small><b>App Store</b></span></a>
+              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dprofile_link" rel="noopener" data-store="google_play"><svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span class="store-text"><small>Get it on</small><b>Google Play</b></span></a>
+            </div>
+            <div class="dl-qr"><img src="/speaking-coach/assets/download-qr.svg" alt="QR code for www.orecci.com/download" width="96" height="96" loading="lazy"><p>Scan with your phone’s camera to get the app.</p></div>
           </div>
-                    <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
+          <div class="hero-visual" role="img" aria-label="Three practice screens. A hiring manager, someone new at a party and a manager each talk to you, listen to your answer, then follow up on what you said.">
+              <div class="phone side left" style="--delay:-3.4s;--sky:#56B2D2;--floor:#6FBF8A">
+                <div class="phone-screen">
+                  <div class="ps-scene"><span class="char" aria-hidden="true"><img src="/speaking-coach/assets/cast/mia-neutral.webp" alt="" width="300" height="404" decoding="async"><span class="ph ph-talk"><span class="mouth" style="left:45.58%;top:56.19%;width:8.50%"><svg viewBox="0 0 20 14"><path d="M1.2 1.6C6 .6 14 .6 18.8 1.6 18 8.8 14.6 12.8 10 12.8S2 8.8 1.2 1.6Z" fill="#7E2433" stroke="#1B2452" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.6 10.4c2.5-2 6.3-2 8.8 0-1.2 1.5-2.8 2.2-4.4 2.2s-3.2-.7-4.4-2.2Z" fill="#D9606F"/></svg></span></span><span class="ph ph-react"><img src="/speaking-coach/assets/cast/mia-impressed.webp" alt="" width="300" height="404" decoding="async" fetchpriority="low"></span></span></div>
+                  <div class="ps-body"><p class="ps-who"><span class="rods rods-s" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span>Someone new</p><div class="caps"><p class="cap cap-1">Hi! How do you know the host?</p><p class="cap cap-turn"><small>Your turn</small><span class="rods" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span></p><p class="cap cap-2">Oh nice! How long have you been climbing?</p></div></div>
+                </div>
+              </div>
+              <div class="phone side right" style="--delay:-6.8s;--sky:#E8B548;--floor:#56B2D2">
+                <div class="phone-screen">
+                  <div class="ps-scene"><span class="char" aria-hidden="true"><img src="/speaking-coach/assets/cast/okafor-neutral.webp" alt="" width="300" height="404" decoding="async"><span class="ph ph-talk"><span class="mouth" style="left:45.00%;top:57.18%;width:10.00%"><svg viewBox="0 0 20 14"><path d="M1.2 1.6C6 .6 14 .6 18.8 1.6 18 8.8 14.6 12.8 10 12.8S2 8.8 1.2 1.6Z" fill="#7E2433" stroke="#1B2452" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.6 10.4c2.5-2 6.3-2 8.8 0-1.2 1.5-2.8 2.2-4.4 2.2s-3.2-.7-4.4-2.2Z" fill="#D9606F"/></svg></span></span><span class="ph ph-react"><img src="/speaking-coach/assets/cast/okafor-impressed.webp" alt="" width="300" height="404" decoding="async" fetchpriority="low"></span></span></div>
+                  <div class="ps-body"><p class="ps-who"><span class="rods rods-s" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span>Your manager</p><div class="caps"><p class="cap cap-1">Budgets are tight this year. Why now?</p><p class="cap cap-turn"><small>Your turn</small><span class="rods" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span></p><p class="cap cap-2">Two more accounts? Walk me through what changed.</p></div></div>
+                </div>
+              </div>
+              <div class="phone front" style="--sky:#FF5A5F;--floor:#3EB8AE">
+                <div class="phone-screen">
+                  <div class="ps-scene">
+                    <div class="ps-top"><span class="ps-x glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>3:04 left</span><span class="ps-x"></span></div>
+                    <span class="char" aria-hidden="true"><img src="/speaking-coach/assets/cast/manager-neutral.webp" alt="" width="300" height="404" decoding="async" fetchpriority="high"><span class="ph ph-talk"><span class="mouth" style="left:45.58%;top:56.19%;width:8.50%"><svg viewBox="0 0 20 14"><path d="M1.2 1.6C6 .6 14 .6 18.8 1.6 18 8.8 14.6 12.8 10 12.8S2 8.8 1.2 1.6Z" fill="#7E2433" stroke="#1B2452" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.6 10.4c2.5-2 6.3-2 8.8 0-1.2 1.5-2.8 2.2-4.4 2.2s-3.2-.7-4.4-2.2Z" fill="#D9606F"/></svg></span></span><span class="ph ph-react"><img src="/speaking-coach/assets/cast/manager-impressed.webp" alt="" width="300" height="404" decoding="async" fetchpriority="low"></span></span>
+                  </div>
+                  <div class="ps-body"><p class="ps-who"><span class="rods rods-s" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span>A hiring manager</p><div class="caps"><p class="cap cap-1">Tell me about a time you disagreed with your manager.</p><p class="cap cap-turn"><small>Your turn</small><span class="rods" aria-hidden="true"><i style="--h:0.42;--i:3"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.86;--i:1"></i><i style="--h:1;--i:0"></i><i style="--h:0.86;--i:1"></i><i style="--h:0.66;--i:2"></i><i style="--h:0.42;--i:3"></i></span></p><p class="cap cap-2">You said testing wasn’t done. What happened next?</p></div><span class="ps-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>Help me</span></div>
+                </div>
+              </div>
+            </div>
         </div>
+        <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
       </section>
     </main>
     <script src="/speaking-coach/assets/track.js" data-key="phc_ALgrnBzj9vrzd5ETJZPS3WSAPMGkBboz9dWHWwvaQmy2" data-section="download" data-slug="download" data-lang="en" defer></script>
