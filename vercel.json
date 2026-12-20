@@ -1,4 +1,97 @@
 {
   "trailingSlash": true,
-  "redirects": []
+  "redirects": [
+    {
+      "source": "/app",
+      "destination": "/download/",
+      "statusCode": 301
+    },
+    {
+      "source": "/app/",
+      "destination": "/download/",
+      "statusCode": 301
+    },
+    {
+      "source": "/download/",
+      "has": [
+        {
+          "type": "query",
+          "key": "os",
+          "value": "ios"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "stay"
+        }
+      ],
+      "destination": "https://apps.apple.com/app/speaking-coach/id6767124039",
+      "permanent": false
+    },
+    {
+      "source": "/download/",
+      "has": [
+        {
+          "type": "query",
+          "key": "os",
+          "value": "android"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "stay"
+        }
+      ],
+      "destination": "https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dprofile_link",
+      "permanent": false
+    },
+    {
+      "source": "/download/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:iPhone|iPad|iPod).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "stay"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[bB][oO][tT]|[cC][rR][aA][wW][lL]|[sS][pP][iI][dD][eE][rR]|[sS][lL][uU][rR][pP]|[fF][aA][cC][eE][bB][oO][oO][kK][eE][xX][tT][eE][rR][nN][aA][lL][hH][iI][tT]|[fF][aA][cC][eE][bB][oO][tT]|[mM][eE][tT][aA]-[eE][xX][tT][eE][rR][nN][aA][lL]|[wW][hH][aA][tT][sS][aA][pP][pP]|[sS][lL][aA][cC][kK]-[iI][mM][gG][pP][rR][oO][xX][yY]|[eE][mM][bB][eE][dD][lL][yY]|[iI][fF][rR][aA][mM][eE][lL][yY]|[lL][iI][gG][hH][tT][hH][oO][uU][sS][eE]|[hH][eE][aA][dD][lL][eE][sS][sS]|[iI][nN][sS][pP][eE][cC][tT][iI][oO][nN][tT][oO][oO][lL]|[pP][aA][gG][eE][rR][eE][nN][dD][eE][rR][eE][rR]|[mM][eE][dD][iI][aA][pP][aA][rR][tT][nN][eE][rR][sS]|[sS][kK][yY][pP][eE][uU][rR][iI][pP][rR][eE][vV][iI][eE][wW]|[bB][iI][nN][gG][pP][rR][eE][vV][iI][eE][wW]).*"
+        }
+      ],
+      "destination": "https://apps.apple.com/app/speaking-coach/id6767124039",
+      "permanent": false
+    },
+    {
+      "source": "/download/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*[aA][nN][dD][rR][oO][iI][dD].*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "stay"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[bB][oO][tT]|[cC][rR][aA][wW][lL]|[sS][pP][iI][dD][eE][rR]|[sS][lL][uU][rR][pP]|[fF][aA][cC][eE][bB][oO][oO][kK][eE][xX][tT][eE][rR][nN][aA][lL][hH][iI][tT]|[fF][aA][cC][eE][bB][oO][tT]|[mM][eE][tT][aA]-[eE][xX][tT][eE][rR][nN][aA][lL]|[wW][hH][aA][tT][sS][aA][pP][pP]|[sS][lL][aA][cC][kK]-[iI][mM][gG][pP][rR][oO][xX][yY]|[eE][mM][bB][eE][dD][lL][yY]|[iI][fF][rR][aA][mM][eE][lL][yY]|[lL][iI][gG][hH][tT][hH][oO][uU][sS][eE]|[hH][eE][aA][dD][lL][eE][sS][sS]|[iI][nN][sS][pP][eE][cC][tT][iI][oO][nN][tT][oO][oO][lL]|[pP][aA][gG][eE][rR][eE][nN][dD][eE][rR][eE][rR]|[mM][eE][dD][iI][aA][pP][aA][rR][tT][nN][eE][rR][sS]|[sS][kK][yY][pP][eE][uU][rR][iI][pP][rR][eE][vV][iI][eE][wW]|[bB][iI][nN][gG][pP][rR][eE][vV][iI][eE][wW]).*"
+        }
+      ],
+      "destination": "https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dprofile_link",
+      "permanent": false
+    }
+  ]
 }

@@ -32,6 +32,8 @@ const CHATGPT = 'https://chatgpt.com/';
 const APPLE_PROVIDER_TOKEN = '';
 // PostHog's public project key (Sodhera, project 616125), the same one the apps use.
 const POSTHOG_KEY = 'phc_ALgrnBzj9vrzd5ETJZPS3WSAPMGkBboz9dWHWwvaQmy2';
+// Share card for links to Speaking Coach pages (1200×630).
+const OG_IMAGE = '/speaking-coach-og.png';
 
 // Store links that say where the visitor came from: Google Play keeps the UTM referrer for Play
 // Console's acquisition reports; the App Store takes a campaign once the provider token is set.
@@ -45,6 +47,56 @@ function storeLinks(p, lang, place) {
   return { appStore, play: `${PLAY}&referrer=${encodeURIComponent(referrer)}`, chatgpt: CHATGPT };
 }
 const TOOLS = new Set(['speech-checker', 'filler-counter', 'pace-checker', 'speech-length', 'role-questions']);
+
+// The smart download link, www.orecci.com/download/ (the one link in the Instagram bio; /app/ is a short
+// alias). iPhones and iPads go to the App Store, Android to Google Play with the Instagram campaign in the
+// install referrer (Play Console → acquisition). Both happen twice: at Vercel's edge (vercel.json, before
+// any page loads) and in the page's first script, which also catches iPads that say they are Macs. Bots,
+// link previews, desktops and unknown systems get the page. ?os=ios / ?os=android force a store and
+// ?stay (any value) always shows the page. No Apple campaign token until APPLE_PROVIDER_TOKEN is set.
+const DOWNLOAD = {
+  updated: '2026-12-20',
+  appStore: APPLE_PROVIDER_TOKEN ? `https://apps.apple.com/app/speaking-coach/id6767124039?pt=${APPLE_PROVIDER_TOKEN}&ct=instagram-bio&mt=8` : 'https://apps.apple.com/app/speaking-coach/id6767124039',
+  play: `${PLAY}&referrer=${encodeURIComponent('utm_source=instagram&utm_medium=bio&utm_campaign=profile_link')}`,
+};
+// Never redirected: crawlers and link-preview fetchers, several of which send an iPhone or Android user
+// agent (Googlebot, Applebot, Lighthouse). Matched as parts of a word, any case. Deliberately not "Telegram",
+// "LinkedIn" or "Twitter": their apps' own in-app browsers add those names for real people; their preview
+// fetchers (TelegramBot, LinkedInBot, Twitterbot) are caught by "bot".
+const BOT_WORDS = ['bot', 'crawl', 'spider', 'slurp', 'facebookexternalhit', 'facebot', 'meta-external', 'whatsapp', 'slack-imgproxy', 'embedly', 'iframely', 'lighthouse', 'headless', 'inspectiontool', 'pagerenderer', 'mediapartners', 'skypeuripreview', 'bingpreview'];
+// Vercel's has/missing values are regular expressions; spelling each letter as [aA] keeps them
+// case-insensitive without relying on an engine flag.
+const anyCase = (w) => w.replace(/[a-z]/g, (c) => `[${c}${c.toUpperCase()}]`);
+const UA_IOS = 'iPhone|iPad|iPod';
+const UA_ANDROID = 'Android';
+function downloadRedirects() {
+  const stay = { type: 'query', key: 'stay' };
+  const notBot = { type: 'header', key: 'user-agent', value: `.*(?:${BOT_WORDS.map(anyCase).join('|')}).*` };
+  const temp = { permanent: false };
+  return [
+    { source: '/app', destination: '/download/', statusCode: 301 },
+    { source: '/app/', destination: '/download/', statusCode: 301 },
+    { source: '/download/', has: [{ type: 'query', key: 'os', value: 'ios' }], missing: [stay], destination: DOWNLOAD.appStore, ...temp },
+    { source: '/download/', has: [{ type: 'query', key: 'os', value: 'android' }], missing: [stay], destination: DOWNLOAD.play, ...temp },
+    { source: '/download/', has: [{ type: 'header', key: 'user-agent', value: `.*(?:${UA_IOS}).*` }], missing: [stay, notBot], destination: DOWNLOAD.appStore, ...temp },
+    { source: '/download/', has: [{ type: 'header', key: 'user-agent', value: `.*${anyCase('android')}.*` }], missing: [stay, notBot], destination: DOWNLOAD.play, ...temp },
+  ];
+}
+
+// Store buttons: one look everywhere (black badge-style pill, store glyph, two lines when the label ends
+// with the store's name). `label` is the full accessible text ("Get it on the App Store").
+const STORE_ICON = {
+  app_store: '<svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>',
+  google_play: '<svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>',
+};
+function storeButton(store, href, label, extra = '') {
+  const brand = store === 'app_store' ? 'App Store' : 'Google Play';
+  const i = label.lastIndexOf(brand);
+  const text = i > 0 && i + brand.length === label.length
+    ? `<span class="store-text"><small>${esc(label.slice(0, i).trim())}</small><b>${brand}</b></span>`
+    : `<span class="store-text"><b>${esc(label)}</b></span>`;
+  return `<a class="store-btn" href="${esc(href)}" rel="noopener" data-store="${store}"${extra}>${STORE_ICON[store]}${text}</a>`;
+}
 
 const errors = [];
 const warnings = [];
@@ -326,34 +378,88 @@ function alternates(p) {
 // The apps whose legal documents live on orecci.com, in the order the home page lists them.
 const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock']];
 
-function siteHeader(lang, alts = []) {
-  const langOptions = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<option value="${a ? a[1] : urlOf(l, 'home', '')}"${l === lang ? ' selected' : ''}>${esc(ui[l].language_name)}</option>`; }).join('');
-  const nav = NAV.filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a>`).join('');
-  return `      <header class="site-header">
-        <nav class="nav sc-nav" aria-label="${esc(t(lang, 'main_nav'))}">
-          <a class="brand" href="${lang === 'en' ? '/' : urlOf(lang, 'home', '')}">
-            <img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="36" height="36">
+// Rough width of a label in Latin letters: CJK and other wide glyphs count double. Long labels hide
+// the header's Get the app pill on small phones (it's in the menu too).
+const labelWidth = (s) => [...s].reduce((n, c) => n + (/[\u1100-\u11ff\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef]/.test(c) ? 2 : 1), 0);
+
+// The header: a floating Liquid Glass capsule. Desktop shows the section links and a small language
+// menu; phones get the "Get the app" pill (the smart /download/ link) and a menu. Both menus are
+// <details>, so they work without JavaScript, and the languages are plain links.
+const GLOBE = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.6 5.8 3.6 9s-1.1 6.2-3.6 9c-2.5-2.8-3.6-5.8-3.6-9S9.5 5.8 12 3z"/></svg>';
+// `langs`: the language menu only appears in the guides, where pages exist in other languages. The
+// landing, legal and support pages are English only, so a menu there would jump to a different page.
+function siteHeader(lang, alts = [], langs = true) {
+  const langLinks = Object.keys(ui).map((l) => { const a = alts.find(([x]) => x === l); return `<a href="${a ? a[1] : urlOf(l, 'home', '')}" hreflang="${HREFLANG[l] || l}" lang="${HREFLANG[l] || l}"${l === lang ? ' aria-current="true"' : ''}>${esc(ui[l].language_name)}</a>`; }).join('');
+  // The header shows the app; the guide library sits behind one link (its sections are in the footer).
+  const navLinks = `<a href="${urlOf(lang, 'home', '')}">${esc(t(lang, 'guides_nav'))}</a>`;
+  return `      <a class="skip-link" href="#main">${esc(t(lang, 'skip'))}</a>
+      <header class="site-header" data-cta="header">
+        <div class="nav-shell glass">
+          <a class="brand" href="${homeUrl(lang)}">
+            <img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="32" height="32">
             <span>Speaking Coach</span>
           </a>
-          <div class="nav-links">${nav}</div>
-          <label class="lang-pick"><span class="visually-hidden">${esc(t(lang, 'language'))}</span>
-            <select onchange="location.href=this.value" aria-label="${esc(t(lang, 'language'))}">${langOptions}</select>
-          </label>
-        </nav>
+          <nav class="nav-links" aria-label="${esc(t(lang, 'main_nav'))}">${navLinks}</nav>
+          <div class="nav-end">
+            ${langs ? `<details class="lang-menu">
+              <summary aria-label="${esc(t(lang, 'language'))}: ${esc(ui[lang].language_name)}">${GLOBE}<span>${lang.toUpperCase()}</span></summary>
+              <div class="lang-list glass">${langLinks}</div>
+            </details>` : ''}
+            <a class="get-app${labelWidth(t(lang, 'get_app')) > 11 ? ' is-long' : ''}" href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a>
+            <details class="menu">
+              <summary><span class="visually-hidden">${esc(t(lang, 'menu'))}</span><span class="menu-icon" aria-hidden="true"></span></summary>
+              <div class="menu-panel glass">
+                <div class="menu-links">${navLinks}<a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></div>
+                ${langs ? `<p class="menu-label">${GLOBE}${esc(t(lang, 'language'))}</p>
+                <div class="menu-langs">${langLinks}</div>` : ''}
+              </div>
+            </details>
+          </div>
+        </div>
       </header>`;
 }
 
 function siteFooter(lang) {
-  const links = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a>`).join('');
-  const apps = LEGAL_APPS.map(([dir, name]) => `<a href="/${dir}/">${esc(name)}</a>`).join('');
-  return `      <footer class="site-footer sc-footer">
+  const about = [['pages', 'about'], ['pages', 'how-we-review'], ['pages', 'chatgpt']].map(([s, slug]) => byKey.get(`${lang}|${s}|${slug}`) || byKey.get(`en|${s}|${slug}`)).filter(Boolean).map((q) => `<li><a href="${q.url}">${esc(q.meta.nav_label || q.meta.title)}</a></li>`).join('');
+  const practice = ['interview-questions', 'interview-questions-by-role', 'speeches', 'presentations', 'small-talk', 'guides', 'tools'].filter((s) => allUrls.has(urlOf(lang, s, ''))).map((s) => `<li><a href="${urlOf(lang, s, '')}">${esc(t(lang, `sections.${s}.nav`))}</a></li>`).join('');
+  const apps = LEGAL_APPS.filter(([dir]) => dir !== 'speakingcoach').map(([dir, name]) => `<li><a href="/${dir}/">${esc(name)}</a></li>`).join('');
+  return `      <footer class="site-footer">
         <div class="footer-inner">
-          <div class="footer-links"><a href="${urlOf(lang, 'home', '')}">${esc(t(lang, 'home_crumb'))}</a>${links}<a href="/speakingcoach/">${esc(t(lang, 'privacy_terms'))}</a><a href="/sitemap.xml">Sitemap</a></div>
-          <div class="footer-links footer-apps"><span>Legal documents:</span>${apps}</div>
-          <p>${esc(t(lang, 'footer_line'))} © 2026 Sodhera Intelligence Private Limited.</p>
+          <a class="brand" href="${homeUrl(lang)}"><img class="brand-logo" src="/speaking-coach-logo.svg" alt="" width="32" height="32" loading="lazy"><span>Speaking Coach</span></a>
+          <nav class="footer-cols" id="legal" aria-label="Footer">
+            <div class="footer-col"><h2>${esc(t(lang, 'footer_practice'))}</h2><ul>${practice}</ul></div>
+            <div class="footer-col"><h2>Speaking Coach</h2><ul>${about}<li><a href="/download/" data-store="download">${esc(t(lang, 'get_app'))}</a></li><li><a href="/speakingcoach/">${esc(t(lang, 'privacy_terms'))}</a></li><li><a href="/support.html">${esc(t(lang, 'support'))}</a></li></ul></div>
+            <div class="footer-col"><h2>${esc(t(lang, 'footer_apps'))}</h2><ul>${apps}</ul></div>
+          </nav>
+          <div class="footer-bottom">
+            <p>© 2026 Sodhera Intelligence Private Limited</p>
+            <p><a href="/#legal">Legal documents</a><a href="/sitemap.xml">Sitemap</a></p>
+          </div>
         </div>
       </footer>`;
 }
+
+// Shared <head> pieces: one stylesheet, the brand font (preloaded, shown only if it arrives in time:
+// font-display optional, so it never shifts the layout), icons and the share card.
+const FONT_PRELOAD = `<link rel="preload" href="${BASE}/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>`;
+function shareTags({ title, description, url, image = OG_IMAGE, large = true }) {
+  return `<meta property="og:title" content="${esc(title)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:url" content="${ORIGIN}${url}">
+    <meta property="og:image" content="${ORIGIN}${image}">${large ? `
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Speaking Coach: Know what to say. Say it confidently.">` : ''}
+    <meta property="og:site_name" content="Speaking Coach">
+    <meta name="twitter:card" content="${large ? 'summary_large_image' : 'summary'}">`;
+}
+const HEAD_COMMON = `<meta name="theme-color" content="#F5F8FB">
+    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
+    ${FONT_PRELOAD}
+    <link rel="stylesheet" href="${BASE}/assets/sc.css">`;
 
 function layout(p, { title, description, main, jsonld, lang }) {
   const alts = alternates(p);
@@ -369,27 +475,17 @@ function layout(p, { title, description, main, jsonld, lang }) {
     <link rel="canonical" href="${ORIGIN}${p.url}">
     ${altLinks}
     <meta property="og:type" content="${p.hub || p.section === 'home' ? 'website' : 'article'}">
-    <meta property="og:title" content="${esc(title)}">
-    <meta property="og:description" content="${esc(description)}">
-    <meta property="og:url" content="${ORIGIN}${p.url}">
-    <meta property="og:image" content="${ORIGIN}/speaking-coach-logo.png">
-    <meta property="og:site_name" content="Speaking Coach">
-    <meta name="twitter:card" content="summary">
+    ${shareTags({ title, description, url: p.url })}
     <meta name="apple-itunes-app" content="app-id=6767124039">
-    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
-    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
+    ${HEAD_COMMON}
     ${p.mdUrl ? `<link rel="alternate" type="text/markdown" href="${p.mdUrl}">` : ''}
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="${BASE}/assets/sc.css">
     <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
     <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${esc(p.section || 'hub')}" data-slug="${esc(p.slug || (p.hub ? 'hub' : 'home'))}" data-lang="${lang}" defer></script>
   </head>
   <body class="sc">
     <div class="site-shell">
 ${siteHeader(lang, alts)}
-      <main class="sc-main">
+      <main class="sc-main" id="main">
 ${main}
       </main>
 ${siteFooter(lang)}
@@ -412,27 +508,21 @@ function crumbHtml(list) {
   return `<nav class="crumbs" aria-label="Breadcrumb">${list.map(([n, u], i) => (i === list.length - 1 ? `<span aria-current="page">${esc(n)}</span>` : `<a href="${u}">${esc(n)}</a>`)).join('<span class="sep">›</span>')}</nav>`;
 }
 
-// The download box. `place` is 'top' (under the answer, or under the tool) or 'end' (after the
-// article and its questions, for readers who got to the bottom). The end box uses the general
-// heading, so the page doesn't show the same heading twice.
+// The download box. 'top' is one slim line under the answer (or the tool); 'end' is the sky card after
+// the article and its questions. Few words on both: the article does the talking.
 function ctaCard(p, lang, place = 'top') {
-  const prompt = p.meta.practice_prompt || t(lang, 'cta.default_prompt');
-  const chatgptNote = lang === 'en' ? '' : `<p class="cta-note">${esc(t(lang, 'cta.chatgpt_english_only'))}</p>`;
-  const heading = place === 'end' ? t(lang, 'cta.heading') : (p.meta.practice_heading || t(lang, 'cta.heading'));
   const links = storeLinks(p, lang, place);
-  return `<aside class="cta${place === 'end' ? ' cta-end' : ''}" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
-          <div>
-            <p class="cta-kicker">${esc(t(lang, 'cta.kicker'))}</p>
-            <h2>${esc(heading)}</h2>
-            <p>${esc(t(lang, 'cta.body'))}</p>
-            ${prompt ? `<p class="cta-prompt"><span>${esc(t(lang, 'cta.try_saying'))}</span> “${esc(prompt)}”</p>` : ''}
-          </div>
-          <div class="cta-actions">
-            <a class="button" href="${esc(links.appStore)}" rel="noopener" data-store="app_store">${esc(t(lang, 'cta.app_store'))}</a>
-            <a class="button secondary" href="${esc(links.play)}" rel="noopener" data-store="google_play">${esc(t(lang, 'cta.google_play'))}</a>
-            <a class="button secondary" href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))}</a>
-            ${chatgptNote}
-          </div>
+  const stores = (size) => `${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'), size)}${storeButton('google_play', links.play, t(lang, 'cta.google_play'), size)}`;
+  if (place === 'top') {
+    return `<aside class="cta-strip" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="top">
+          <p>${rods('rods-s')}<span>${esc(p.meta.practice_heading || t(lang, 'cta.heading'))}</span></p>
+          <div class="cta-strip-stores">${stores(' data-size="s"')}</div>
+        </aside>`;
+  }
+  return `<aside class="cta cta-end" aria-label="${esc(t(lang, 'cta.heading'))}" data-cta="${place}">
+          <h2>${esc(t(lang, 'cta.heading'))}</h2>
+          <div class="cta-actions">${stores('')}</div>
+          <p class="cta-alt"><a href="${esc(links.chatgpt)}" rel="noopener" data-store="chatgpt">${esc(t(lang, 'cta.chatgpt'))} →</a>${lang === 'en' ? '' : ` <span>${esc(t(lang, 'cta.chatgpt_english_only'))}</span>`}</p>
         </aside>`;
 }
 
@@ -470,14 +560,14 @@ function reviewHtml(p, lang) {
   const followUp = { interview: 'an AI interviewer asks the follow-up questions', speech: 'an AI audience listens and asks questions afterwards', smalltalk: 'an AI partner talks back, so you can keep a real conversation going' }[setup.mode];
   return `<section class="review" data-review aria-labelledby="review-${esc(p.slug)}">
           <script type="application/json" class="review-config">${JSON.stringify(cfg).replace(/</g, '\\u003c')}</script>
-          <p class="cta-kicker">Free · no account</p>
-          <h2 id="review-${esc(p.slug)}">Say your answer out loud and get feedback</h2>
+          <p class="cta-kicker">${rods('rods-s')}Free · no account</p>
+          <h${p.reviewLevel || 2} id="review-${esc(p.slug)}">${esc(p.reviewHeading || 'Say your answer out loud and get feedback')}</h${p.reviewLevel || 2}>
           <div class="review-body"><noscript><p>Turn on JavaScript to record your answer.</p></noscript></div>
           <div class="review-upsell" data-cta="review" hidden>
             <p><strong>That was one answer.</strong> In the Speaking Coach app, ${followUp}, then you retry the moment and see what changed. Practise any interview, speech or conversation, in 20 languages.</p>
             <div class="row">
-              <a class="button" href="${esc(links.appStore)}" rel="noopener" data-store="app_store">${esc(t(lang, 'cta.app_store'))}</a>
-              <a class="button secondary" href="${esc(links.play)}" rel="noopener" data-store="google_play">${esc(t(lang, 'cta.google_play'))}</a>
+              ${storeButton('app_store', links.appStore, t(lang, 'cta.app_store'))}
+              ${storeButton('google_play', links.play, t(lang, 'cta.google_play'))}
             </div>
           </div>
         </section>
@@ -556,6 +646,7 @@ function renderPage(p) {
             <p class="byline">${byline}</p>
           </header>
           <div class="answer">${answerHtml.split(/\n\n/).map((x) => `<p>${x}</p>`).join('')}</div>
+          ${p.section === 'home' ? homeExtra : ''}
           ${reviewHtml(p, lang)}${tool}
           ${ctaCard(p, lang)}
           <div class="prose">
@@ -563,8 +654,7 @@ ${bodyHtml}
           </div>
           ${faq.length ? `<section class="faq"><h2>${esc(t(lang, 'faq_heading'))}</h2>${faq.map((q) => `<details><summary>${esc(q.q)}</summary>${q.html.join('')}</details>`).join('')}</section>` : ''}
           ${isContent && p.section !== 'pages' ? ctaCard(p, lang, 'end') : ''}
-          ${homeExtra}
-          ${related.length ? `<section class="related"><h2>${esc(t(lang, 'related'))}</h2><ul class="card-list">${related.map((r) => `<li><a href="${r.url}"><strong>${esc(r.hub ? t(lang, `sections.${r.section}.title`) : r.meta.title)}</strong><span>${esc(r.hub ? t(lang, `sections.${r.section}.intro`) : r.meta.description)}</span></a></li>`).join('')}</ul></section>` : ''}
+          ${related.length ? `<section class="related"><h2>${esc(t(lang, 'related'))}</h2><ul class="link-list">${related.map((r) => `<li><a href="${r.url}">${esc(r.hub ? t(lang, `sections.${r.section}.title`) : r.meta.title)}</a></li>`).join('')}</ul></section>` : ''}
           ${more.join('\n          ')}
           ${sources.length ? `<section class="sources"><h2>${esc(t(lang, 'sources'))}</h2><ol>${sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a></li>`).join('')}</ol></section>` : ''}
         </article>`;
@@ -582,9 +672,8 @@ ${bodyHtml}
 function homeSections(lang) {
   return `<section class="hub-grid">${SECTIONS.filter((s) => s !== 'pages').map((s) => hubs.find((h) => h.lang === lang && h.section === s)).filter(Boolean).map((h) => `
             <div class="hub-card">
-              <h2><a href="${h.url}">${esc(t(lang, `sections.${h.section}.title`))}</a></h2>
-              <p>${esc(t(lang, `sections.${h.section}.intro`))}</p>
-              <ul>${h.members.slice(0, 6).map((m) => `<li><a href="${m.url}">${esc(m.meta.breadcrumb || m.meta.title)}</a></li>`).join('')}</ul>
+              <h2><a href="${h.url}">${esc(t(lang, `sections.${h.section}.nav`))}</a></h2>
+              <ul>${h.members.slice(0, 4).map((m) => `<li><a href="${m.url}">${esc(m.meta.breadcrumb || m.meta.title)}</a></li>`).join('')}</ul>
               <a class="more" href="${h.url}">${esc(t(lang, 'see_all'))} (${h.members.length}) →</a>
             </div>`).join('')}
           </section>`;
@@ -598,10 +687,9 @@ function renderHub(h) {
   const intro = t(lang, `sections.${h.section}.intro`);
   const main = `        <article class="page hub">
           ${crumbHtml(list)}
-          <header class="page-head"><h1>${esc(title)}</h1><p class="byline">${esc(t(lang, 'byline'))}</p></header>
-          <div class="answer"><p>${esc(intro)}</p></div>
-          <ul class="card-list">${members.map((m) => `<li><a href="${m.url}"><strong>${esc(m.meta.title)}</strong><span>${esc(m.meta.description)}</span></a></li>`).join('')}</ul>
-          ${ctaCard({ meta: {} }, lang)}
+          <header class="page-head"><h1>${esc(title)}</h1><p class="lede">${esc(intro)}</p></header>
+          <ul class="link-list cols">${members.map((m) => `<li><a href="${m.url}">${esc(m.meta.title)}</a></li>`).join('')}</ul>
+          ${ctaCard({ meta: {} }, lang, 'end')}
         </article>`;
   const graph = [ORG, APP,
     { '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: ORIGIN + u })) },
@@ -672,6 +760,9 @@ function renderStatic(sp) {
   };
   const ld = graph ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, '\\u003c')}</script>` : meta.jsonld.map((j) => `<script type="application/ld+json">${j}</script>`).join('\n    ');
   const robots = meta.noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large';
+  // Speaking Coach's own pages share the large card; other apps' documents keep their own logo.
+  const ownApp = !appDir || appDir === 'speakingcoach';
+  const share = shareTags({ title: meta.title, description: meta.description, url, ...(ownApp ? {} : { image: logo && !logo.endsWith('.svg') ? logo : '/speaking-coach-logo.png', large: false }) });
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -682,27 +773,17 @@ function renderStatic(sp) {
     <meta name="robots" content="${robots}">
     ${rel === '404.html' ? '' : `<link rel="canonical" href="${ORIGIN}${url}">`}
     <meta property="og:type" content="website">
-    <meta property="og:title" content="${esc(meta.title)}">
-    <meta property="og:description" content="${esc(meta.description)}">
-    <meta property="og:url" content="${ORIGIN}${url}">
-    <meta property="og:image" content="${ORIGIN}${logo && appDir !== 'speakingcoach' && !logo.endsWith('.svg') ? logo : '/speaking-coach-logo.png'}">
-    <meta property="og:site_name" content="Speaking Coach">
-    <meta name="twitter:card" content="summary">
-    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
-    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="alternate" type="application/atom+xml" title="Speaking Coach: new and updated guides" href="${BASE}/feed.xml">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="${BASE}/assets/sc.css">
+    ${share}
+    ${HEAD_COMMON}
     ${ld}
     ${meta.styles || ''}
     <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${meta.app === 'root' ? 'root' : rel === '404.html' ? '404' : 'legal'}" data-slug="${esc(rel.replace(/\.html$/, ''))}" data-lang="en" defer></script>
   </head>
   <body class="sc${meta.body_class ? ' ' + esc(meta.body_class) : ''}${app ? ' legal' : ''}">
     <div class="site-shell">
-${siteHeader('en')}
-${legalBar}      <main class="sc-main${meta.main_class ? ' ' + esc(meta.main_class) : ''}">
-${sp.body.trimEnd()}
+${siteHeader('en', [], false)}
+${legalBar}      <main class="sc-main${meta.main_class ? ' ' + esc(meta.main_class) : ''}" id="main">
+${expandMacros(sp.body.trimEnd())}
         ${note}
       </main>
 ${siteFooter('en')}
@@ -711,6 +792,362 @@ ${siteFooter('en')}
 </html>
 `;
 }
+
+// Small helpers static pages can use, written {{name args}}: {{rods cls}}, {{wave bars seed gap cls}},
+// {{store app_store|google_play place}} (store links tagged like the home page's, campaign root-<place>),
+// {{review mode | question | heading}} (the free voice review box, English).
+function expandMacros(body) {
+  return body.replace(/\{\{(\w+)\s*([^}]*)\}\}/g, (all, name, args) => {
+    const a = args.trim().split(/\s+/).filter(Boolean);
+    if (name === 'rods') return rods(a[0] || '');
+    if (name === 'char') return character(a[0], a[1]);
+    if (name === 'wave') return wave(Number(a[0]) || 24, Number(a[1]) || 1, { gap: a[2] === undefined ? -1 : Number(a[2]), cls: a[3] || '' });
+    if (name === 'store') {
+      const links = storeLinks({ section: 'root', slug: 'root' }, 'en', a[1] || 'top');
+      return a[0] === 'google_play' ? storeButton('google_play', links.play, 'Get it on Google Play') : storeButton('app_store', links.appStore, 'Download on the App Store');
+    }
+    if (name === 'review') {
+      const [mode, question, heading] = args.split('|').map((x) => x.trim());
+      return reviewHtml({ lang: 'en', section: 'root', slug: 'home', reviewHeading: heading, reviewLevel: 3, meta: { review_mode: mode, review_question: question } }, 'en');
+    }
+    err('_src/static', `unknown macro ${all}`);
+    return all;
+  });
+}
+
+// ---------- the waveform motif ----------
+// A row of rounded bars shaped like a short spoken phrase (syllables, breaths, one longer pause when
+// `gap` is set). Deterministic, so the build output doesn't change between runs. Animated in CSS only.
+function wave(n, seed = 1, { gap = -1, cls = '' } = {}) {
+  let s = seed * 9301 + 49297;
+  const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+  const bars = [];
+  for (let i = 0; i < n; i++) {
+    if (gap >= 0 && i >= gap && i < gap + 4) { bars.push('<i class="rest"></i>'); continue; }
+    const env = Math.abs(Math.sin((i + seed) * 0.55)) * 0.65 + 0.35;
+    const h = Math.max(0.14, Math.min(1, env * (0.35 + rnd() * 0.75)));
+    bars.push(`<i style="--h:${h.toFixed(2)};--d:${(rnd() * 1.2).toFixed(2)}s"></i>`);
+  }
+  return `<span class="wave${cls ? ' ' + cls : ''}" aria-hidden="true">${bars.join('')}</span>`;
+}
+
+// The voice rods: seven coral Liquid Glass rods in a symmetric waveform, as the app draws them wherever
+// it listens. They swell on beats travelling outward from the middle (CSS, off under reduced motion).
+function rods(cls = '') {
+  return `<span class="rods${cls ? ' ' + cls : ''}" aria-hidden="true">${[0.42, 0.66, 0.86, 1, 0.86, 0.66, 0.42].map((h, i) => `<i style="--h:${h};--i:${Math.abs(i - 3)}"></i>`).join('')}</span>`;
+}
+
+// A talking character from the app's cast (_src/assets/cast/<name>-<mood>.webp). Only the mouth moves
+// while they talk: a drawn open mouth in the art's style (dark red, navy outline) sits on the resting
+// face and opens and closes on a calm rhythm. Their reaction is a soft crossfade to the "impressed"
+// smile. The mouths were found on each neutral frame (300×404): [top y, left x, right x].
+// `load`: "first" for the hero's front face (the largest thing on screen), "lazy" below the fold.
+const MOUTH = { manager: [228, 141, 158], mia: [228, 141, 158], jess: [228, 141, 158], dev: [232, 140, 159], okafor: [232, 140, 160] };
+function character(name, load = '') {
+  const has = (m) => fs.existsSync(path.join(SRC, 'assets', 'cast', `${name}-${m}.webp`));
+  if (!has('neutral') || !has('impressed') || !MOUTH[name]) { err('_src/assets/cast', `no frames or mouth for ${name}`); return ''; }
+  const lazy = load === 'lazy' ? ' loading="lazy"' : '';
+  const img = (m) => `<img src="${BASE}/assets/cast/${name}-${m}.webp" alt="" width="300" height="404" decoding="async"${lazy}${m === 'neutral' ? (load === 'first' ? ' fetchpriority="high"' : '') : ' fetchpriority="low"'}>`;
+  const [y, x0, x1] = MOUTH[name];
+  const w = (x1 - x0) * 1.5, cx = (x0 + x1) / 2, pct = (v, of) => `${(v / of * 100).toFixed(2)}%`;
+  const mouth = `<span class="mouth" style="left:${pct(cx - w / 2, 300)};top:${pct(y - 1, 404)};width:${pct(w, 300)}"><svg viewBox="0 0 20 14"><path d="M1.2 1.6C6 .6 14 .6 18.8 1.6 18 8.8 14.6 12.8 10 12.8S2 8.8 1.2 1.6Z" fill="#7E2433" stroke="#1B2452" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.6 10.4c2.5-2 6.3-2 8.8 0-1.2 1.5-2.8 2.2-4.4 2.2s-3.2-.7-4.4-2.2Z" fill="#D9606F"/></svg></span>`;
+  return `<span class="char" aria-hidden="true">${img('neutral')}<span class="ph ph-talk">${mouth}</span><span class="ph ph-react">${img('impressed')}</span></span>`;
+}
+
+// ---------- the landing page, in every app language ----------
+// One template, strings in _src/landing/<lang>.json (English at /, the others at /<lang>/). It shows the
+// app only: no trial, no free review, no guide lists (the guides sit behind the header's Guides link).
+const LANDING_DIR = path.join(SRC, 'landing');
+const landingEn = JSON.parse(fs.readFileSync(path.join(LANDING_DIR, 'en.json'), 'utf8'));
+const LANDING_LANGS = LANGS.filter((l) => fs.existsSync(path.join(LANDING_DIR, `${l}.json`)));
+const landingUrl = (lang) => (lang === 'en' ? '/' : `/${lang}/`);
+const homeUrl = (lang) => (LANDING_LANGS.includes(lang) ? landingUrl(lang) : urlOf(lang, 'home', ''));
+function landingStrings(lang) {
+  const own = lang === 'en' ? {} : JSON.parse(fs.readFileSync(path.join(LANDING_DIR, `${lang}.json`), 'utf8'));
+  for (const k of Object.keys(landingEn)) if (!(k in own) && lang !== 'en') warn(`_src/landing/${lang}.json`, `missing ${k} (falls back to English)`);
+  return { ...landingEn, ...own };
+}
+// Text with the one tag translators may use: <mark> around the words a partner quotes back.
+const rich = (s) => esc(s).replace(/&lt;(\/?)mark&gt;/g, '<$1mark>');
+const ICON_X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const ICON_BULB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>';
+const ICON_RETRY = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg>';
+
+// The three practice screens (home page hero and /download): each partner talks on a loop, listens
+// while it's your turn, smiles, and follows up on what you said.
+function heroPhones(L) {
+  const caps = (a, b) => `<div class="caps"><p class="cap cap-1">${esc(a)}</p><p class="cap cap-turn"><small>${esc(L.your_turn)}</small>${rods()}</p><p class="cap cap-2">${esc(b)}</p></div>`;
+  return `<div class="hero-visual" role="img" aria-label="${esc(L.hero_label)}">
+              <div class="phone side left" style="--delay:-3.4s;--sky:#56B2D2;--floor:#6FBF8A">
+                <div class="phone-screen">
+                  <div class="ps-scene">${character('mia')}</div>
+                  <div class="ps-body"><p class="ps-who">${rods('rods-s')}${esc(L.who_new)}</p>${caps(L.new_1, L.new_2)}</div>
+                </div>
+              </div>
+              <div class="phone side right" style="--delay:-6.8s;--sky:#E8B548;--floor:#56B2D2">
+                <div class="phone-screen">
+                  <div class="ps-scene">${character('okafor')}</div>
+                  <div class="ps-body"><p class="ps-who">${rods('rods-s')}${esc(L.who_manager)}</p>${caps(L.manager_1, L.manager_2)}</div>
+                </div>
+              </div>
+              <div class="phone front" style="--sky:#FF5A5F;--floor:#3EB8AE">
+                <div class="phone-screen">
+                  <div class="ps-scene">
+                    <div class="ps-top"><span class="ps-x glass">${ICON_X}</span><span>${esc(L.time_left)}</span><span class="ps-x"></span></div>
+                    ${character('manager', 'first')}
+                  </div>
+                  <div class="ps-body"><p class="ps-who">${rods('rods-s')}${esc(L.who_hiring)}</p>${caps(L.hiring_1, L.hiring_2)}<span class="ps-pill">${ICON_BULB}${esc(L.help_me)}</span></div>
+                </div>
+              </div>
+            </div>`;
+}
+
+function landingStores(lang, place) {
+  const links = storeLinks({ section: 'root', slug: 'root' }, lang, place);
+  const label = (k, en) => (lang === 'en' ? en : t(lang, k));
+  return `${storeButton('app_store', links.appStore, label('cta.app_store', 'Download on the App Store'))}
+                ${storeButton('google_play', links.play, label('cta.google_play', 'Get it on Google Play'))}`;
+}
+
+function landingMain(lang, L) {
+  const moments = [
+    ['interview', L.tab_interview, L.who_hiring, 'manager', '--sky:#FF5A5F;--floor:#3EB8AE', L.m_interview],
+    ['presentation', L.tab_presentation, L.who_audience, 'dev', '--sky:#E8B548;--floor:#2B68A6;--sunc:#FFF6DC', L.m_presentation],
+    ['toast', L.tab_toast, L.who_guest, 'jess', '--sky:#56B2D2;--floor:#6FBF8A;--sunc:#E8B548', L.m_toast],
+    ['raise', L.tab_raise, L.who_manager, 'okafor', '--sky:#2B68A6;--floor:#56B2D2;--sunc:#E8B548', L.m_raise],
+    ['smalltalk', L.tab_smalltalk, L.who_new, 'mia', '--sky:#D1466E;--floor:#E8B548', L.m_smalltalk],
+  ];
+  const bubble = (b) => { const i = b.indexOf('|'); const who = b.slice(0, i) === 'you' ? 'you' : 'them'; return `<p class="bubble ${who}">${rich(b.slice(i + 1))}</p>`; };
+  return `        <section class="home-hero on-sky" aria-labelledby="hero-title">
+          <div class="hero-sun" aria-hidden="true"></div>
+          <div class="hero-water water" aria-hidden="true"></div>
+          <div class="wrap">
+            <div class="hero-copy">
+              <h1 id="hero-title">${esc(L.h1_a)} <span>${esc(L.h1_b)}</span></h1>
+              <p class="hero-lede">${esc(L.lede)}</p>
+              <div class="hero-actions" data-cta="top">
+                ${landingStores(lang, 'top')}
+              </div>
+            </div>
+            ${heroPhones(L)}
+          </div>
+        </section>
+
+        <section class="section moments" id="moments" aria-labelledby="moments-title">
+          <div class="wrap">
+            <div class="section-head" data-reveal>
+              <h2 class="section-title" id="moments-title">${esc(L.moments_title)}</h2>
+              <p class="section-lede">${esc(L.moments_lede)}</p>
+            </div>
+            <div class="moment-picker" data-reveal>
+              ${moments.map(([id], i) => `<input class="visually-hidden" type="radio" name="moment" id="m-${id}"${i ? '' : ' checked'}>`).join('\n              ')}
+              <div class="seg glass">
+                ${moments.map(([id, tab]) => `<label for="m-${id}">${esc(tab)}</label>`).join('\n                ')}
+              </div>
+              <div class="moment-panels">
+                ${moments.map(([id, , who, ch, style, lines]) => `<div class="moment-panel p-${id}">
+                  <div class="scene" style="${style}" aria-hidden="true"><span class="who glass">${rods('rods-s')}${esc(who)}</span>${character(ch, 'lazy')}</div>
+                  <div class="convo">${(lines || []).map(bubble).join('')}</div>
+                </div>`).join('\n                ')}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section feedback" id="feedback" aria-labelledby="feedback-title">
+          <div class="wrap center">
+            <div class="section-head" data-reveal>
+              <h2 class="section-title" id="feedback-title">${esc(L.feedback_title)}</h2>
+              <p class="section-lede">${esc(L.feedback_lede)}</p>
+            </div>
+            <div class="report" data-reveal>
+              <div class="report-stats">
+                <div><b>148</b><span>${esc(L.wpm)}</span></div>
+                <div><b>3</b><span>${esc(L.fillers)}</span></div>
+                <div><b>1</b><span>${esc(L.pause)}</span></div>
+              </div>
+              <div class="report-tip">
+                <p><span>${esc(L.you_said)}</span>${esc(L.said_quote)}</p>
+                <p class="better"><span>${esc(L.try)}</span>${esc(L.try_quote)}</p>
+              </div>
+              <span class="report-retry">${ICON_RETRY}${esc(L.retry)}</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section features" aria-labelledby="features-title">
+          <div class="wrap">
+            <h2 class="section-title center" id="features-title" data-reveal>${esc(L.little_title)}</h2>
+            <ul class="feature-cards">
+              <li data-reveal>
+                <div class="fc-vis" style="--sky:#56B2D2" aria-hidden="true"><span class="fc-pill glass">${rods('rods-s')}${esc(L.help_me)}</span></div>
+                <h3>${esc(L.f1_title)}</h3>
+                <p>${esc(L.f1_text)}</p>
+              </li>
+              <li data-reveal>
+                <div class="fc-vis" style="--sky:#E8B548" aria-hidden="true"><span class="fc-pill solid">${ICON_RETRY}${esc(L.f2_pill)}</span></div>
+                <h3>${esc(L.f2_title)}</h3>
+                <p>${esc(L.f2_text)}</p>
+              </li>
+              <li data-reveal>
+                <div class="fc-vis langs-vis" style="--sky:#2B68A6" aria-hidden="true"><span lang="es">Hola</span><span lang="ja">こんにちは</span><span lang="fr">Bonjour</span><span lang="hi">नमस्ते</span><span lang="ar">مرحبا</span><span lang="de">Hallo</span></div>
+                <h3>${esc(L.f3_title)}</h3>
+                <p>${esc(L.f3_text)}</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="final on-sky" aria-labelledby="final-title">
+          <div class="wrap" data-reveal>
+            <img class="brand-mark" src="/speaking-coach-logo.svg" alt="" width="72" height="72" loading="lazy">
+            <h2 id="final-title">${esc(L.final_title)}</h2>
+            <div class="hero-actions" data-cta="end">
+                ${landingStores(lang, 'end')}
+            </div>
+          </div>
+        </section>
+        <script>
+          // Scroll reveals: on only with motion allowed and IntersectionObserver present; content is visible without it.
+          (function () {
+            if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var els = document.querySelectorAll('[data-reveal]');
+            var io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+            els.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight) el.classList.add('in'); io.observe(el); });
+            document.documentElement.classList.add('reveal-on');
+          })();
+        </script>`;
+}
+
+function renderLanding(lang) {
+  const L = landingStrings(lang);
+  const url = landingUrl(lang);
+  const title = L.title;
+  const description = lang === 'en' ? L.description : L.description_app;
+  const alts = LANDING_LANGS.map((l) => [l, landingUrl(l)]);
+  const altLinks = alts.map(([l, u]) => `<link rel="alternate" hreflang="${HREFLANG[l] || l}" href="${ORIGIN}${u}">`).join('\n    ') + `\n    <link rel="alternate" hreflang="x-default" href="${ORIGIN}/">`;
+  const jsonld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, url: `${ORIGIN}/`, name: 'Speaking Coach', publisher: { '@id': ORG['@id'] } },
+    { ...ORG, logo: `${ORIGIN}/speaking-coach-logo.png` },
+    { ...APP, url: ORIGIN + url, description: L.description_app, downloadUrl: [APP_STORE, PLAY], inLanguage: LANGS.map((l) => HREFLANG[l] || l) },
+    { '@type': 'WebPage', '@id': ORIGIN + url, url: ORIGIN + url, name: title, description, inLanguage: HREFLANG[lang] || lang, isPartOf: { '@id': `${ORIGIN}/#website` }, about: { '@id': APP['@id'] } },
+  ] };
+  return `<!doctype html>
+<html lang="${HREFLANG[lang] || lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(title)}</title>
+    <meta name="description" content="${esc(description)}">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="${ORIGIN}${url}">
+    ${altLinks}
+    <meta property="og:type" content="website">
+    ${shareTags({ title, description, url })}
+    <meta name="apple-itunes-app" content="app-id=6767124039">
+    ${HEAD_COMMON}
+    <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
+    <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="root" data-slug="home" data-lang="${lang}" defer></script>
+  </head>
+  <body class="sc home">
+    <div class="site-shell">
+${siteHeader(lang, alts)}
+      <main class="sc-main" id="main">
+${landingMain(lang, L)}
+      </main>
+${siteFooter(lang)}
+    </div>
+  </body>
+</html>
+`;
+}
+
+// ---------- the smart download page ----------
+function downloadPage() {
+  const L = landingEn;
+  const url = '/download/';
+  const title = 'Get Speaking Coach for iPhone and Android';
+  const description = 'Know what to say. Say it confidently. Practice interviews, speeches and hard conversations out loud with an AI partner, on iPhone and Android.';
+  const ogTitle = 'Speaking Coach: Know what to say. Say it confidently.';
+  const botRe = BOT_WORDS.join('|');
+  // Runs before anything else on the page, so a phone is on its way to the store before a pixel is drawn.
+  const redirect = `(function(){var q=location.search,u=navigator.userAgent||'',n=navigator;function g(k){var m=new RegExp('[?&]'+k+'(?:=([^&#]*))?(?=&|#|$)','i').exec(q);return m?(m[1]||'').toLowerCase():null}if(g('stay')!==null)return;var o=g('os');if(o!=='ios'&&o!=='android'){if(/${botRe}/i.test(u))return;o=/${UA_IOS}/.test(u)||((n.platform==='MacIntel'||/Macintosh/.test(u))&&n.maxTouchPoints>1)?'ios':/${UA_ANDROID}/i.test(u)?'android':''}if(o)location.replace(o==='ios'?${JSON.stringify(DOWNLOAD.appStore)}:${JSON.stringify(DOWNLOAD.play)})})();`;
+  const jsonld = { '@context': 'https://schema.org', '@graph': [ORG, { ...APP, url: ORIGIN + url, downloadUrl: [DOWNLOAD.appStore, PLAY], installUrl: DOWNLOAD.appStore, availableOnDevice: 'iPhone, iPad, Android', inLanguage: LANGS.map((l) => HREFLANG[l] || l) },
+    { '@type': 'WebPage', '@id': ORIGIN + url, url: ORIGIN + url, name: title, description, inLanguage: 'en', isPartOf: { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, url: `${ORIGIN}/`, name: 'Speaking Coach' }, about: { '@id': APP['@id'] }, dateModified: DOWNLOAD.updated }] };
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <script>${redirect}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>${esc(title)}</title>
+    <meta name="description" content="${esc(description)}">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="${ORIGIN}${url}">
+    <meta name="theme-color" content="#2B68A6">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Speaking Coach">
+    <meta property="og:title" content="${esc(ogTitle)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:url" content="${ORIGIN}${url}">
+    <meta property="og:image" content="${ORIGIN}${OG_IMAGE}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Speaking Coach: Know what to say. Say it confidently.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${esc(ogTitle)}">
+    <meta name="twitter:description" content="${esc(description)}">
+    <meta name="twitter:image" content="${ORIGIN}${OG_IMAGE}">
+    <link rel="icon" href="/speaking-coach-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/speaking-coach-logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    ${FONT_PRELOAD}
+    <link rel="stylesheet" href="${BASE}/assets/sc.css">
+    <style>${DOWNLOAD_CSS}</style>
+    <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
+  </head>
+  <body class="sc home dl-page">
+    <main class="dl" id="main">
+      <section class="home-hero on-sky dl-hero" aria-labelledby="dl-title">
+        <div class="hero-sun" aria-hidden="true"></div>
+        <div class="hero-water water" aria-hidden="true"></div>
+        <div class="wrap">
+          <div class="hero-copy">
+            <a class="dl-brand glass" href="/"><img src="/speaking-coach-logo.svg" alt="" width="30" height="30"><span>Speaking Coach</span></a>
+            <h1 id="dl-title">${esc(L.h1_a)} <span>${esc(L.h1_b)}</span></h1>
+            <p class="hero-lede">${esc(L.lede)}</p>
+            <div class="hero-actions" data-cta="download">
+              ${storeButton('app_store', DOWNLOAD.appStore, 'Download on the App Store')}
+              ${storeButton('google_play', DOWNLOAD.play, 'Get it on Google Play')}
+            </div>
+            <div class="dl-qr"><img src="${BASE}/assets/download-qr.svg" alt="QR code for www.orecci.com/download" width="96" height="96" loading="lazy"><p>${esc(L.scan)}</p></div>
+          </div>
+          ${heroPhones(L)}
+        </div>
+        <nav class="dl-foot" aria-label="More"><a href="/">orecci.com</a><a href="/speakingcoach/">Privacy and terms</a><a href="/support.html">Support</a></nav>
+      </section>
+    </main>
+    <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="download" data-slug="download" data-lang="en" defer></script>
+  </body>
+</html>
+`;
+}
+
+// The download page carries its own styles (no stylesheet request in front of it). Same tokens as sc.css.
+const DOWNLOAD_CSS = `
+.dl-page .site-footer{display:none}
+.dl-hero{min-height:100vh;min-height:100svh;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:84px}
+.dl-brand{display:inline-flex;align-items:center;gap:9px;min-height:46px;margin-bottom:28px;padding:0 16px 0 8px;border-radius:999px;color:var(--navy);font-weight:700;font-size:16px;letter-spacing:-.01em;text-decoration:none}
+.dl-brand img{border-radius:8px}
+.dl-qr{display:none}
+.dl-foot{position:absolute;z-index:3;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;justify-content:center;gap:0 22px;font-size:14px}
+.dl-foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--navy);font-weight:600}
+@media (max-width:959px){.dl-hero .hero-copy{text-align:center}.dl-hero .hero-lede{margin-inline:auto}.dl-hero .hero-actions{justify-content:center}}
+@media (min-width:960px){.dl-hero{display:flex;align-items:center;padding-top:40px;padding-bottom:110px}.dl-hero>.wrap{width:min(var(--wrap),100% - 40px)}
+.dl-qr{display:flex;align-items:center;gap:16px;margin-top:30px;max-width:330px}
+.dl-qr img{flex:none;border-radius:14px;background:#fff;padding:7px;box-shadow:var(--hard)}
+.dl-qr p{margin:0;color:rgba(255,255,255,.92);font-size:14.5px;line-height:1.4}}
+`.trim();
 
 // ---------- build ----------
 function main() {
@@ -750,11 +1187,15 @@ function main() {
 
   const statics = staticPages = readStatic();
   for (const sp of statics) write(sp.rel, renderStatic(sp));
+  write('download/index.html', downloadPage());
+  for (const l of LANDING_LANGS) write(`${landingUrl(l).slice(1)}index.html`, renderLanding(l));
   // sitemap: every Speaking Coach page plus the rest of the site (not noindex pages or the 404 page).
   const entries = [
     ...pages.map((p) => ({ loc: p.url, lastmod: p.meta.updated, alts: alternates(p) })),
     ...hubs.map((h) => ({ loc: h.url, lastmod: h.members.map((m) => m.meta.updated).sort().pop(), alts: alternates(h) })),
     ...statics.filter((sp) => !sp.meta.noindex && sp.rel !== '404.html').map((sp) => ({ loc: sp.url, lastmod: sp.url === '/' ? new Date().toISOString().slice(0, 10) : sp.lastmod })),
+    { loc: '/download/', lastmod: DOWNLOAD.updated },
+    ...LANDING_LANGS.map((l) => ({ loc: landingUrl(l), lastmod: new Date().toISOString().slice(0, 10), alts: LANDING_LANGS.map((x) => [x, landingUrl(x)]) })),
   ];
   const sm = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.map((e) => `  <url><loc>${ORIGIN}${e.loc}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${(e.alts || []).length > 1 ? e.alts.map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${HREFLANG[l] || l}" href="${ORIGIN}${u}"/>`).join('') : ''}</url>`).join('\n')}\n</urlset>\n`;
   write('sitemap.xml', sm);
@@ -767,7 +1208,9 @@ function main() {
   }
   // trailingSlash: /speaking-coach/x answers with a permanent redirect to /speaking-coach/x/, so each
   // page has one address (files with an extension are untouched).
-  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: redirects.map((r) => ({ source: r.from, destination: r.to, permanent: true })) }, null, 2) + '\n');
+  // Then the smart download link's store redirects (see DOWNLOAD). Vercel adds the trailing slash first,
+  // so /download answers at /download/.
+  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()] }, null, 2) + '\n');
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const en = pages.filter((p) => p.lang === 'en');
@@ -785,7 +1228,7 @@ ${recent.map((p) => `  <entry><title>${esc(p.meta.title)}</title><link href="${O
 `);
   const llmsSections = SECTIONS.map((s) => { const m = en.filter((p) => p.section === s); if (!m.length) return ''; return `\n## ${t('en', `sections.${s}.title`)}\n\n${m.map((p) => `- [${p.meta.title}](${ORIGIN}${p.url}index.md): ${p.meta.description}`).join('\n')}\n`; }).join('');
   const others = Object.keys(ui).filter((l) => l !== 'en').map((l) => `- [${ui[l].language_name}](${ORIGIN}${urlOf(l, 'home', '')}): ${pages.filter((p) => p.lang === l).length} pages`).join('\n');
-  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
+  write('llms.txt', `# Speaking Coach\n\n> ${t('en', 'one_line')}\n\nSpeaking Coach is an iPhone and Android app by Sodhera Intelligence (${APP_STORE}, ${PLAY}), with a free voice review in ChatGPT and on the English pages below (answer out loud, get pace, fillers, pauses and feedback that quotes your words; no sign-up). These pages answer common questions about interviews, speeches, presentations and conversations. Each page has a Markdown copy at index.md. Recently updated pages: ${ORIGIN}${BASE}/feed.xml\n\nGet the app: ${ORIGIN}/download/ (on a phone it opens the App Store or Google Play; elsewhere it shows both).\n${llmsSections}\n## Other languages\n\n${others}\n\n## Legal documents\n\n${LEGAL_APPS.map(([d, n]) => `- [${n}](${ORIGIN}/${d}/): privacy policy, terms and support`).join('\n')}\n`);
   console.log(`wrote ${outputs.size} HTML pages, ${pages.length} Markdown copies, sitemap (${entries.length} URLs), robots.txt, llms.txt`);
 }
 

@@ -136,7 +136,7 @@
     else root.append(el('p', { class: 'status', text: S.unsupported }));
     // Paste fallback (always available).
     const ta = el('textarea', { 'aria-label': S.paste_label });
-    const mins = el('input', { type: 'number', min: '0.1', step: '0.1', inputmode: 'decimal' });
+    const mins = el('input', { type: 'number', min: '0.1', step: '0.1', inputmode: 'decimal', 'aria-label': S.minutes_label });
     const paste = el('details', {}, el('summary', { text: S.paste_label }), el('label', { text: S.paste_label }), ta);
     if (opts.wantsTime) paste.append(el('label', { text: S.minutes_label }), mins);
     paste.append(el('div', { class: 'row' }, el('button', { class: 'button secondary', type: 'button', text: S.paste_button, onclick: () => {
@@ -150,8 +150,8 @@
   function paceTool(root, cfg) {
     speechTool(root, cfg, { wantsTime: true });
     const S = cfg.strings;
-    const w = el('input', { type: 'number', min: '1', inputmode: 'numeric' });
-    const m = el('input', { type: 'number', min: '0.1', step: '0.1', inputmode: 'decimal' });
+    const w = el('input', { type: 'number', min: '1', inputmode: 'numeric', 'aria-label': S.words_label });
+    const m = el('input', { type: 'number', min: '0.1', step: '0.1', inputmode: 'decimal', 'aria-label': S.minutes_label });
     const res = el('p', { class: 'note', 'aria-live': 'polite' });
     const calc = () => { const wpm = Math.round(parseFloat(w.value) / parseFloat(m.value)); res.textContent = wpm > 0 && isFinite(wpm) ? `${wpm} ${S.wpm}. ${paceNote(wpm, S)}` : ''; };
     w.addEventListener('input', calc); m.addEventListener('input', calc);
@@ -161,8 +161,8 @@
   function lengthTool(root, cfg) {
     const S = cfg.strings;
     const PACES = [[S.slow, 110], [S.average, 140], [S.fast, 170]];
-    const words = el('input', { type: 'number', min: '1', inputmode: 'numeric', value: String(cfg.words || (cfg.minutes ? cfg.minutes * 140 : 500)) });
-    const minutes = el('input', { type: 'number', min: '0.5', step: '0.5', inputmode: 'decimal', value: String(cfg.minutes || 5) });
+    const words = el('input', { type: 'number', min: '1', inputmode: 'numeric', 'aria-label': S.length_words, value: String(cfg.words || (cfg.minutes ? cfg.minutes * 140 : 500)) });
+    const minutes = el('input', { type: 'number', min: '0.5', step: '0.5', inputmode: 'decimal', 'aria-label': S.length_minutes, value: String(cfg.minutes || 5) });
     const a = el('div', { class: 'stats', 'aria-live': 'polite' });
     const b = el('div', { class: 'stats', 'aria-live': 'polite' });
     const fmt = (min) => { const s = Math.round(min * 60); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
@@ -178,7 +178,7 @@
 
   async function roleTool(root, cfg) {
     const S = cfg.strings;
-    const input = el('input', { type: 'search', placeholder: S.role_placeholder, list: 'sc-roles', autocomplete: 'off' });
+    const input = el('input', { type: 'search', 'aria-label': S.role_label, placeholder: S.role_placeholder, list: 'sc-roles', autocomplete: 'off' });
     const list = el('datalist', { id: 'sc-roles' });
     const out = el('div', { 'aria-live': 'polite' });
     root.append(el('label', { text: S.role_label }), input, list, out);

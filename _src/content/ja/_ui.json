@@ -12,6 +12,13 @@
   "see_all": "すべて見る",
   "privacy_terms": "プライバシーと利用規約",
   "footer_line": "Speaking Coach は Sodhera Intelligence が開発しています。",
+  "guides_nav": "ガイド",
+  "get_app": "アプリを入手",
+  "menu": "メニュー",
+  "skip": "本文へ移動",
+  "footer_practice": "練習",
+  "footer_apps": "Sodhera のほかのアプリ",
+  "support": "サポート",
   "fillers": ["えー", "えっと", "ええと", "あのー", "そのー", "うーん", "まあ", "なんか", "やっぱり", "一応", "とりあえず", "みたいな", "っていうか", "なんていうか", "そうですね"],
   "cta": {
     "kicker": "声に出して練習する",

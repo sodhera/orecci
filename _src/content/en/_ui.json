@@ -12,6 +12,13 @@
   "see_all": "See all",
   "privacy_terms": "Privacy and terms",
   "footer_line": "Speaking Coach is made by Sodhera Intelligence.",
+  "guides_nav": "Guides",
+  "get_app": "Get the app",
+  "menu": "Menu",
+  "skip": "Skip to content",
+  "footer_practice": "Practice",
+  "footer_apps": "Other Sodhera apps",
+  "support": "Support",
   "fillers": ["um", "uh", "er", "ah", "like", "you know", "I mean", "basically", "actually", "literally", "sort of", "kind of", "right", "so yeah"],
   "cta": {
     "kicker": "Practice it out loud",
