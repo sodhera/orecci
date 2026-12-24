@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6LYZDNCM4M.com.sulav.showup"],
+        "components": [{ "/": "/my-circle/@*", "comment": "My Circle: someone's page, which is what an invite is" }]
+      }
+    ]
+  }
+}

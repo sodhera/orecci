@@ -1150,6 +1150,14 @@ const DOWNLOAD_CSS = `
 .dl-qr p{margin:0;color:rgba(255,255,255,.92);font-size:14.5px;line-height:1.4}}
 `.trim();
 
+// ---------- My Circle's invites ----------
+// /my-circle/@theo_ok is Theo's own page, made by api/my-circle/person.mjs (see _src/my-circle/README.md).
+// Some apps send the @ as %40. iPhones only take Apple's file, which lets such a link open the app, as JSON.
+const MY_CIRCLE_INVITES = {
+  rewrites: ['@', '%40'].map((at) => ({ source: `/my-circle/${at}:username/`, destination: '/api/my-circle/person?username=:username' })),
+  headers: [{ source: '/.well-known/apple-app-site-association', headers: [{ key: 'Content-Type', value: 'application/json' }] }],
+};
+
 // ---------- build ----------
 function main() {
   for (const p of pages) p.mdUrl = `${p.url}index.md`;
@@ -1211,7 +1219,7 @@ function main() {
   // page has one address (files with an extension are untouched).
   // Then the smart download link's store redirects (see DOWNLOAD). Vercel adds the trailing slash first,
   // so /download answers at /download/.
-  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()] }, null, 2) + '\n');
+  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()], ...MY_CIRCLE_INVITES }, null, 2) + '\n');
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const en = pages.filter((p) => p.lang === 'en');

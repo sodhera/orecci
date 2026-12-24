@@ -93,5 +93,26 @@
       "destination": "https://play.google.com/store/apps/details?id=com.sodhera.speakingcoach&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dprofile_link",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/my-circle/@:username/",
+      "destination": "/api/my-circle/person?username=:username"
+    },
+    {
+      "source": "/my-circle/%40:username/",
+      "destination": "/api/my-circle/person?username=:username"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
+    }
   ]
 }
