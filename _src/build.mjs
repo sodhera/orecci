@@ -376,7 +376,7 @@ function alternates(p) {
 
 // ---------- shared header and footer (every page on orecci.com) ----------
 // The apps whose legal documents live on orecci.com, in the order the home page lists them.
-const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock']];
+const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock'], ['my-circle', 'My Circle']];
 
 // Rough width of a label in Latin letters: CJK and other wide glyphs count double. Long labels hide
 // the header's Get the app pill on small phones (it's in the menu too).
@@ -706,7 +706,8 @@ function markdownCopy(p) {
 // ---------- the rest of orecci.com ----------
 // The home page, the 404 page and every app's legal pages live in _src/static/<path>.html: a JSON
 // header (title, description, app, document tabs, note) and the page's own content, kept word for
-// word. They get the same header, footer and styles as the Speaking Coach pages.
+// word. They get the same header, footer and styles as the Speaking Coach pages, and the same page
+// counter unless the header says "track": false. My Circle's policy promises that its pages don't count.
 const STATIC = path.join(SRC, 'static');
 const MONTHS = 'january february march april may june july august september october november december'.split(' ');
 let staticPages = [];
@@ -777,7 +778,7 @@ function renderStatic(sp) {
     ${HEAD_COMMON}
     ${ld}
     ${meta.styles || ''}
-    <script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${meta.app === 'root' ? 'root' : rel === '404.html' ? '404' : 'legal'}" data-slug="${esc(rel.replace(/\.html$/, ''))}" data-lang="en" defer></script>
+    ${meta.track === false ? '' : `<script src="${BASE}/assets/track.js" data-key="${POSTHOG_KEY}" data-section="${meta.app === 'root' ? 'root' : rel === '404.html' ? '404' : 'legal'}" data-slug="${esc(rel.replace(/\.html$/, ''))}" data-lang="en" defer></script>`}
   </head>
   <body class="sc${meta.body_class ? ' ' + esc(meta.body_class) : ''}${app ? ' legal' : ''}">
     <div class="site-shell">
