@@ -2,7 +2,7 @@
 
 **GymBlock**
 **Effective Date:** October 8, 2026
-**Last Updated:** November 12, 2026
+**Last Updated:** December 24, 2026
 
 Please read these Terms of Service ("**Terms**") carefully before using the GymBlock application for iPhone (the "**App**") operated by Sodhera Intelligence Private Limited ("**Sodhera**," "**we**," "**us**," or "**our**"), Satdobato, Lalitpur, Bagmati Province 44700, Nepal.
 
@@ -31,7 +31,7 @@ GymBlock is a strength-training companion that provides:
 - **Like-for-like progress:** comparisons of the same exercise within the same split, with reps or load held constant, calculated from what you log.
 - **App blocking:** the apps, categories, and websites you choose are blocked through Apple's Screen Time while a workout runs. See Section 4.
 - **Lock Screen Live Activity** showing the current rest or set during a workout.
-- **GymBuddy:** connecting with friends by code to see each other's workout weeks and streaks, nudge each other, and get push notifications about each other's workouts. See Section 7.5.
+- **GymBuddy:** connecting with friends by link or code to see each other's gym days, keep a streak together, nudge each other, and get push notifications about each other's workouts and missed gym days. See Section 7.5.
 - **Streak card** that you can save to Photos or share to apps you choose.
 - **Account sync** between your iPhone and your account.
 - **Feature board:** suggesting features and voting and commenting on what others suggest. See Section 7.6.
@@ -132,9 +132,9 @@ Purchases are processed by Apple and are subject to Apple's refund policies. We 
 
 If you reinstall the App or sign in on a new iPhone, use **Restore purchases** in the App to reactivate GymBlock Pro under the same Apple Account. We may change subscription prices for future periods; Apple will notify you in advance of any increase and, depending on your region, may ask you to agree to the new price before it applies. If you do not agree, your subscription ends at the close of the current period.
 
-### 6.7 Two Weeks of Pro Through GymBuddy
+### 6.7 The GymBuddy Gift Has Ended
 
-When a friend enters your GymBuddy code (or you enter theirs), each of you gets two weeks of GymBlock Pro at no charge. If you already pay for Pro, your two weeks start when your current paid period ends. These two weeks are a promotional gift: they do not renew, have no cash value, cannot be transferred or exchanged, and do not change a paid subscription, which you still manage with Apple. You can have up to five GymBuddies at a time. We may limit, withhold, or withdraw the gift, or end the offer, where it is abused (for example, through accounts created to collect it).
+Connecting with a friend used to give each of you two weeks of GymBlock Pro at no charge. GymBlock is free now, so new connections no longer come with it. Weeks already given run to their end; they do not renew, have no cash value, cannot be transferred or exchanged, and do not change a paid subscription, which you still manage with Apple.
 
 ---
 
@@ -158,7 +158,7 @@ The App keeps a copy of your data on your iPhone and syncs it to your account. S
 
 ### 7.5 GymBuddy
 
-GymBuddy is optional and starts only when you or a friend enters the other's code. Your friends see your first name, the days you finished workouts in the last ten weeks, your last workout's name and time, and your streak, and may get push notifications when you finish a workout or nudge them, as described in Section 1.6 of the [Privacy Policy](privacy-policy.md). Connect only with people you are happy to share that with. You can remove a friend at any time. You agree not to use nudges or GymBuddy to harass anyone, and not to create accounts or share codes in bulk to collect the gift in Section 6.7.
+GymBuddy is optional and starts only when you or a friend says yes to the other's invite link or enters the other's code. Your friends see your first name, the days you trained, whether you are training now, a gym day you missed, any break you are on, your last workout's name and time, and the streak you keep together, and may get push notifications when you finish a workout, miss a gym day, or nudge them, as described in Section 1.6 of the [Privacy Policy](privacy-policy.md). Connect only with people you are happy to share that with. You can have up to five GymBuddies at a time and can remove a friend at any time. You agree not to use nudges, invites, or GymBuddy to harass anyone, and not to send invites in bulk or to people who don't know you.
 
 ### 7.6 Feature Requests
 
@@ -196,7 +196,7 @@ The App, including its design, code, graphics, icons, illustrations, text, user 
 
 ## 10. Third-Party Services
 
-The App relies on third-party services, including Apple (Sign in with Apple, the App Store, Apple Push Notification service, and iOS features such as notifications and Live Activities), Google (Sign in with Google), Supabase (authentication, database, hosting, and sending push notifications), RevenueCat (purchase validation and the GymBuddy gift), PostHog (product analytics), and TikTok (measuring our ads). When you share your streak card, the app you choose (for example Instagram or Messages) receives the image under its own terms. Your use of those services may be subject to their own terms and privacy policies, including:
+The App relies on third-party services, including Apple (Sign in with Apple, the App Store, Apple Push Notification service, and iOS features such as notifications and Live Activities), Google (Sign in with Google), Supabase (authentication, database, hosting, and sending push notifications), RevenueCat (purchase validation), Vercel (hosting our website), PostHog (product analytics), and TikTok (measuring our ads). When you share your streak card or an invite, the app you choose (for example Instagram or Messages) receives the image or the link under its own terms. Your use of those services may be subject to their own terms and privacy policies, including:
 
 - Apple — [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/) and [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 - Google — [Google Terms of Service](https://policies.google.com/terms)

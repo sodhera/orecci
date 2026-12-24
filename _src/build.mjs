@@ -1158,6 +1158,11 @@ const MY_CIRCLE_INVITES = {
   headers: [{ source: '/.well-known/apple-app-site-association', headers: [{ key: 'Content-Type', value: 'application/json' }] }],
 };
 
+// ---------- GymBlock's invites ----------
+// /gymblock/with/7KD4QX is what a friend's link opens on a phone without GymBlock: one page for every code,
+// gymblock/with/index.html, kept in the gymblock repository (web/, with its notes).
+const GYMBLOCK_INVITES = [{ source: '/gymblock/with/:code([A-Za-z0-9]{6})/', destination: '/gymblock/with/index.html' }];
+
 // ---------- build ----------
 function main() {
   for (const p of pages) p.mdUrl = `${p.url}index.md`;
@@ -1219,7 +1224,7 @@ function main() {
   // page has one address (files with an extension are untouched).
   // Then the smart download link's store redirects (see DOWNLOAD). Vercel adds the trailing slash first,
   // so /download answers at /download/.
-  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()], ...MY_CIRCLE_INVITES }, null, 2) + '\n');
+  write('vercel.json', JSON.stringify({ trailingSlash: true, redirects: [...redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 })), ...downloadRedirects()], ...MY_CIRCLE_INVITES, rewrites: [...MY_CIRCLE_INVITES.rewrites, ...GYMBLOCK_INVITES] }, null, 2) + '\n');
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const en = pages.filter((p) => p.lang === 'en');

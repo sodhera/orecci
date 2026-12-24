@@ -1,0 +1,120 @@
+<!doctype html>
+<!-- A GymBuddy invite, https://www.orecci.com/gymblock/with/7KD4QX, on a phone without GymBlock (one with
+     it opens the app instead). It knows only the code in its own address: never who sent it, nothing is
+     looked up, nothing is counted. How it's put online: web/README.md. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Train with me on GymBlock</title>
+<meta name="description" content="A free gym log for iPhone. You’ll see each other’s gym days.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GymBlock">
+<meta property="og:title" content="Train with me on GymBlock">
+<meta property="og:description" content="A free gym log for iPhone. You’ll see each other’s gym days.">
+<meta property="og:image" content="https://www.orecci.com/gymblock/with/invite.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="/gymblock/with/mark.svg">
+<link rel="preload" href="/gymblock/with/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "DM Sans"; src: url(/gymblock/with/dm-sans.woff2) format("woff2"); font-weight: 100 1000; font-display: swap; }
+:root { --page: #fff; --ink: #141417; --grey: #66666b; --signal: #0f996b; }
+@media (prefers-color-scheme: dark) { :root { --page: #151412; --ink: #f3f0ea; --grey: #b0ada8; --signal: #33c28a; } }
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--page); -webkit-text-size-adjust: 100%; }
+body {
+  display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; max-width: 480px; margin: 0 auto;
+  padding: max(20px, env(safe-area-inset-top)) 24px max(16px, env(safe-area-inset-bottom));
+  background: var(--page); color: var(--ink); font: 400 17px/1.4 "DM Sans", -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+header { display: flex; align-items: center; gap: 8px; color: var(--grey); font-size: 15px; font-weight: 600; }
+header svg { width: 18px; height: 20px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; }
+h1 { font-size: clamp(38px, 12.5vw, 54px); font-weight: 700; line-height: 1.04; letter-spacing: -.03em; }
+main p { margin-top: 16px; color: var(--grey); text-wrap: balance; }
+a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.get { display: grid; place-items: center; min-height: 54px; border-radius: 27px; background: var(--ink); color: var(--page); font-weight: 600; }
+.get:active, .have:active { opacity: .7; }
+.note { margin-top: 12px; color: var(--grey); font-size: 14px; text-align: center; text-wrap: balance; }
+.have { display: grid; place-items: center; min-height: 52px; font-weight: 500; }
+.code { color: var(--grey); font-size: 14px; text-align: center; }
+.code b { color: var(--ink); font-weight: 600; letter-spacing: .12em; -webkit-user-select: all; user-select: all; }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="15 4 70 92" aria-hidden="true"><path fill="var(--ink)" fill-rule="evenodd" d="M71.91 6.43C82.00 10.46 86.91 21.92 82.87 32.01L75.12 51.39C74.79 52.22 74.86 53.15 75.30 53.93L75.62 54.49C75.93 55.05 76.21 55.62 76.48 56.20C83.28 70.83 76.92 88.19 62.30 94.98L37.70 94.98C36.93 94.62 36.17 94.23 35.43 93.80C21.45 85.76 16.65 67.90 24.70 53.93L24.85 53.63C25.15 52.92 25.17 52.11 24.88 51.39L17.13 32.01C16.20 29.68 15.72 27.20 15.72 24.70C15.72 13.83 24.53 5.02 35.40 5.02L64.60 5.02C67.10 5.02 69.58 5.50 71.91 6.43ZM35.40 17.14C31.22 17.14 27.84 20.52 27.84 24.70C27.84 25.81 28.08 26.91 28.56 27.92L34.65 40.87C35.16 41.96 36.41 42.47 37.52 42.09L37.75 42.00C44.55 38.85 52.26 38.46 59.29 40.82L62.25 42.00C63.42 42.54 64.80 42.03 65.35 40.87L71.44 27.92C73.22 24.14 71.60 19.64 67.82 17.86C66.81 17.38 65.71 17.14 64.60 17.14Z"/><path fill="var(--signal)" d="M55.40 66.16C55.40 68.22 54.25 70.01 52.56 70.92L53.89 80.76L46.11 80.76L47.44 70.92C45.75 70.01 44.60 68.22 44.60 66.16C44.60 63.18 47.02 60.76 50.00 60.76C52.98 60.76 55.40 63.18 55.40 66.16Z"/></svg>
+GymBlock
+</header>
+<main>
+<h1 id="title">Your friend wants to train with&nbsp;you.</h1>
+<p id="line">GymBlock is a free gym log for iPhone. You’ll see each other’s gym days.</p>
+</main>
+<footer>
+<a class="get" id="get" href="https://apps.apple.com/app/id6821339641">Get GymBlock</a>
+<p class="note" id="note" role="status" hidden></p>
+<a class="have" id="have" href="gymblock://" hidden>I have GymBlock</a>
+<p class="code" id="code" hidden></p>
+</footer>
+<script>
+(function () {
+  var spanish = /^es/i.test(navigator.language || '')
+  var words = spanish ? {
+    title: 'Tu amigo quiere entrenar contigo.', line: 'GymBlock es un diario de gym gratis para iPhone. Veréis los días de gym del otro.',
+    get: 'Descargar GymBlock', note: 'Copia tu invitación para pegarla al registrarte.',
+    copied: 'Invitación copiada. Pégala en GymBlock.', have: 'Ya tengo GymBlock', code: 'Tu código es ',
+    alone: 'Entrena con un amigo.', about: 'GymBlock es un diario de gym gratis para iPhone.', iPhone: 'Por ahora, GymBlock es solo para iPhone.'
+  } : {
+    note: 'Copies your invite, to paste when you sign up.',
+    copied: 'Invite copied. Paste it when GymBlock asks.', code: 'Your code is ',
+    alone: 'Train with a friend.', about: 'GymBlock is a free gym log for iPhone.', iPhone: 'GymBlock is only on iPhone for now.'
+  }
+  function at(id) { return document.getElementById(id) }
+  function say(id, text) { at(id).textContent = text; at(id).hidden = false }
+  if (spanish) {
+    document.documentElement.lang = 'es'
+    say('title', words.title); say('line', words.line); say('get', words.get); at('have').textContent = words.have
+  }
+  // The address is /gymblock/with/7KD4QX/.
+  var code = (location.pathname.split('/').filter(Boolean)[2] || '').toUpperCase()
+  if (!/^[A-Z0-9]{6}$/.test(code)) { say('title', words.alone); say('line', words.about); return }
+  at('code').append(words.code, Object.assign(document.createElement('b'), { textContent: code }))
+  at('code').hidden = false
+  if (/Android/i.test(navigator.userAgent)) { at('get').hidden = true; say('note', words.iPhone); at('code').hidden = true; return }
+  say('note', words.note)
+  at('have').href = 'gymblock://with/' + code
+  at('have').hidden = false
+
+  // Installing loses the address, so the button copies the invite on its way to the App Store and
+  // GymBlock offers Paste after sign-up. Copied twice over: as the link, for a person to paste anywhere,
+  // and as a type of our own, so the app can tell an invite may be there without reading the clipboard.
+  at('get').addEventListener('click', function () {
+    var link = 'https://www.orecci.com/gymblock/with/' + code, copied = false
+    function put(event) {
+      event.clipboardData.setData('text/plain', link)
+      event.clipboardData.setData('application/x-gymblock-invite', code)
+      event.preventDefault()
+      copied = true
+    }
+    // Safari copies only when something is selected.
+    var range = document.createRange(), selection = getSelection()
+    range.selectNodeContents(at('code')); selection.removeAllRanges(); selection.addRange(range)
+    document.addEventListener('copy', put)
+    try { document.execCommand('copy') } catch (e) {}
+    document.removeEventListener('copy', put)
+    selection.removeAllRanges()
+    if (copied) say('note', words.copied)
+  })
+})()
+</script>
+</body>
+</html>

@@ -102,6 +102,10 @@
     {
       "source": "/my-circle/%40:username/",
       "destination": "/api/my-circle/person?username=:username"
+    },
+    {
+      "source": "/gymblock/with/:code([A-Za-z0-9]{6})/",
+      "destination": "/gymblock/with/index.html"
     }
   ],
   "headers": [

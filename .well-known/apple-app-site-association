@@ -4,6 +4,10 @@
       {
         "appIDs": ["6LYZDNCM4M.com.sulav.showup"],
         "components": [{ "/": "/my-circle/@*", "comment": "My Circle: someone's page, which is what an invite is" }]
+      },
+      {
+        "appIDs": ["6LYZDNCM4M.com.sodhera.gymblock"],
+        "components": [{ "/": "/gymblock/with/*", "comment": "GymBlock: a GymBuddy invite" }]
       }
     ]
   }

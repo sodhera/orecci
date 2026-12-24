@@ -2,13 +2,13 @@
 
 **GymBlock**
 **Effective Date:** October 8, 2026
-**Last Updated:** November 12, 2026
+**Last Updated:** December 24, 2026
 
 Sodhera Intelligence Private Limited ("**Sodhera**," "**we**," "**us**," or "**our**") operates the GymBlock application for iPhone (the "**App**"). GymBlock helps you keep your phone away between sets, time your rests, log your sets, and see like-for-like strength progress. This Privacy Policy explains what information we collect when you use the App, why we collect it, where it is stored, who processes it on our behalf, and the choices you have. By using GymBlock, you agree to the practices described in this Privacy Policy.
 
 We are committed to transparency and to safeguarding your personal data. Please read this Privacy Policy carefully. If you do not agree with any part of it, please do not use the App.
 
-> **At a glance.** Everything you log is kept on your iPhone and synced to your account in our own database. If you add a friend as your GymBuddy, they see your first name and your workout days, and we send push notifications about each other's workouts (Sections 1.6 and 4). If you post a feature request or a comment, every GymBlock user can read it with your first name (Section 1.7). We record how the App is used (screens, taps, workout events) in that same database and with PostHog, the product analytics service that processes those events for us. We advertise GymBlock on TikTok, so the App tells TikTok when it is installed and opened and when an account, a free trial, or a subscription starts, to measure those ads (Section 1.5); never your name, email address, workouts, or anything you type. There are no ads in the App, we never use the advertising identifier, and your data is never sold. Blocking uses Apple's Screen Time: the apps you choose stay on your iPhone in a form Apple keeps unreadable to us, so we never learn which apps they are or how you use them.
+> **At a glance.** Everything you log is kept on your iPhone and synced to your account in our own database. If you add a friend as your GymBuddy, you see each other's first name, gym days (the ones you train and the ones you miss) and when the other is training, and we send push notifications about them (Sections 1.6 and 4). If you post a feature request or a comment, every GymBlock user can read it with your first name (Section 1.7). We record how the App is used (screens, taps, workout events) in that same database and with PostHog, the product analytics service that processes those events for us. We advertise GymBlock on TikTok, so the App tells TikTok when it is installed and opened and when an account, a free trial, or a subscription starts, to measure those ads (Section 1.5); never your name, email address, workouts, or anything you type. There are no ads in the App, we never use the advertising identifier, and your data is never sold. Blocking uses Apple's Screen Time: the apps you choose stay on your iPhone in a form Apple keeps unreadable to us, so we never learn which apps they are or how you use them.
 
 ---
 
@@ -31,9 +31,10 @@ GymBlock creates an account for you automatically near the end of setup, without
 |---|---|---|
 | **Profile** | Name, gender, height, weight, preferred units (metric or imperial), language | Personalize the App and show weights and heights in your units |
 | **Onboarding answers** | How you use your phone between sets, estimated minutes per rest, whether blocking is on, your preferred rest length, alert preferences, and the pledge you make at the end of onboarding | Set up your rest timer and alerts, and show you the estimate of time spent on your phone |
+| **Gym days and breaks** | The days of the week you train, and any break you take (its first and last day) | Show your week, remind you on those days, and tell your GymBuddies when you miss one or are on a break (Section 1.6) |
 | **Splits** | Named lists of exercises you create or edit (for example "Push," "Pull," "Legs") | Rotate your training days and compare progress within the same split |
 | **Workouts and sets** | For every set you log: the exercise, weight, reps, minutes (for timed exercises), start and end timestamps, set duration, rest and gap durations, and warm-up or unsuccessful flags; plus the workout's name, start, and finish times | Keep your training log, time your rests, and calculate like-for-like progress |
-| **GymBuddy** | Your GymBuddy code, any code you enter, the friends you are connected with and when, the nudges you send and receive, and how often you want a push when a friend finishes a workout (every workout, rarely, or none) | Connect you with friends and run the features in Section 1.6 |
+| **GymBuddy** | Your GymBuddy code, any code or invite link you use, the friends you are connected with and when, the nudges you send and receive, and how often you want a push when a friend finishes a workout (every workout, rarely, or none) | Connect you with friends and run the features in Section 1.6 |
 | **Feature requests** | The requests and comments you post on the feature board, your votes, what you report and whose posts you hide, and the App version, build, and language you posted from | Show the board to everyone and run the features in Section 1.7 |
 
 ### 1.3 Information Generated Automatically
@@ -43,7 +44,7 @@ GymBlock creates an account for you automatically near the end of setup, without
 | **Install ID** | A random identifier created when the App is first installed on an iPhone | Tell one installation from another, including before you sign in |
 | **Device record** | Device model, iOS version, App version, locale, time zone, and the install ID | Support, compatibility, and understanding which devices and versions are in use |
 | **Push token** | The address Apple's push service gives your iPhone for GymBlock, and whether it is for a test or App Store build. Kept only while you are signed in and have allowed notifications | Send the push notifications in Section 4 |
-| **Subscription status snapshot** | Whether GymBlock Pro is active, the plan (weekly, monthly, or yearly), expiry and renewal state, Apple transaction identifiers, and any two weeks of Pro given through GymBuddy | Unlock GymBlock Pro, restore purchases, and resolve billing questions |
+| **Subscription status snapshot** | Whether GymBlock Pro is active, the plan (weekly, monthly, or yearly), expiry and renewal state, Apple transaction identifiers, and any two weeks of Pro given through GymBuddy before that gift ended | Unlock GymBlock Pro, restore purchases, and resolve billing questions |
 | **Product analytics events** | Described in Section 1.4 | Understand how the App is used and improve it |
 | **Ad measurement events** | Described in Section 1.5 | Measure and improve our ads on TikTok |
 | **Error reports** | The type of error, where in the App it happened, and the device and version information above | Find and fix bugs |
@@ -56,7 +57,7 @@ GymBlock records how the App is used. The events are written by the App to our o
 - **Interactions:** every button tap, toggle, and choice you make, including the option you selected.
 - **Blocking:** whether Screen Time access was allowed, how many apps, categories, and websites you chose (counts only, never which ones), and how many one-minute passes were used.
 - **Workouts:** when a workout starts and finishes; each set logged, edited, or deleted; each rest started, skipped, or completed, with durations.
-- **GymBuddy and sharing:** codes shared or entered, friends added or removed, nudges sent, and where you chose to share your streak card (for example Instagram, Messages, or Save), never the friend's name or the message.
+- **GymBuddy and sharing:** invites sent, opened, and answered, codes entered, friends added or removed, nudges sent, breaks started and ended, and where you chose to share an invite or your streak card (for example Instagram, Messages, or Save), never the friend's name, the code, or the message.
 - **Onboarding:** each onboarding step you reach, the answer you give, and where you stop if you do not finish.
 - **Purchases:** paywall views, purchase attempts, completions, failures, and restores.
 - **Account:** sign-in and sign-out.
@@ -81,13 +82,14 @@ TikTok uses these events to measure our ads and to show them to people more like
 
 ### 1.6 GymBuddy (Training With a Friend)
 
-GymBuddy is optional. You become someone's GymBuddy only when one of you enters the other's code. Once connected:
+GymBuddy is optional. You become someone's GymBuddy only when one of you says yes to the other's invite link or enters the other's code. Anyone who opens your link in GymBlock sees your first name before they answer, so send it only to people you want to train with. Once connected:
 
-- **What your friend sees:** your first name (the first word of the name in your profile, or "Your friend" if you left it empty), the days you finished a workout in the last ten weeks, the name of your last workout and when you finished it, and your streak.
-- **What your friend's notifications say:** when you finish a workout, a push such as "Alex just finished Push. 52 min · 18 sets." (how often depends on their setting); when your streak is about to end, a reminder that they can nudge you; and when you nudge them, that you did.
-- **What your friend never sees:** your weights, reps, exercises, body measurements, onboarding answers, the apps you block, your email address, or your subscription.
-- **The two weeks of Pro:** when a friend enters your code (or you enter theirs), each of you gets two weeks of GymBlock Pro. We give it through RevenueCat under your account ID (your two weeks start when your current paid plan ends).
-- **Ending it:** Remove a friend in the App at any time, and they stop seeing your weeks; the two weeks of Pro stay. Deleting your account removes all of your GymBuddy connections.
+- **What your friend sees:** your first name (the first word of the name in your profile, or "Your friend" if you left it empty); the days you trained in the last ten weeks, or since the week you became friends if that is longer (their iPhone also receives the time each workout of the last ten weeks ended, which the App doesn't show); whether you are training right now; how many workouts a week you aim for; a gym day you chose and missed this week; any break you are on and its last day; the name of your last workout and when you finished it; and the streak you keep together.
+- **What your friend's notifications say:** when you finish a workout, a push such as "Alex just finished Push. 52 min · 18 sets." (how often depends on their setting); on the evening of a gym day you missed, that you haven't trained today (once a week at most; if you haven't chosen gym days, only on a Sunday when you haven't trained all week); when you join them, that you did; and when you nudge them, that you did.
+- **What your friend never sees:** your weights, reps, exercises, body measurements, other onboarding answers, the apps you block, your email address, or your subscription.
+- **Taking a break:** for a holiday or an injury, Settings → Gym days → Take a break tells your friends you are on a break instead of showing the days as missed, and nobody can nudge you until it ends.
+- **The invite link:** it holds your GymBuddy code. It opens GymBlock or, without GymBlock, a page on our website that doesn't say who sent it, sets no cookies, and counts nothing. **Get GymBlock** on that page copies the link, so that you can paste it once you have signed up. After sign-up the App checks only whether an invite was copied; it reads your clipboard only when you tap Paste.
+- **Ending it:** Remove a friend in the App at any time, and you stop seeing each other's gym days. Deleting your account removes all of your GymBuddy connections.
 
 ### 1.7 Feature Requests (Request a Feature)
 
@@ -126,8 +128,8 @@ We use the information we collect for the following purposes:
 1. **Providing the App:** storing your splits, workouts, and sets; keeping a copy on your iPhone and in your account; and restoring your data when you sign in on another iPhone.
 2. **Timing rests and alerts:** your rest length and alert preferences drive the rest timer, local notifications, and the Lock Screen Live Activity. These run on your iPhone.
 3. **Showing progress:** like-for-like progress is calculated from the sets you log, comparing the same exercise within the same split with reps or load held constant. The "time on your phone" figure is calculated from your onboarding answers. These are calculations from what you entered, not measurements of you.
-4. **Subscriptions:** confirming whether GymBlock Pro is active, restoring purchases, and giving the two weeks of Pro that come with GymBuddy.
-5. **GymBuddy and push notifications:** showing your friends' weeks and sending the push notifications in Section 4.
+4. **Subscriptions:** confirming whether GymBlock Pro is active and restoring purchases.
+5. **GymBuddy and push notifications:** showing you and your friends each other's gym days and sending the push notifications in Section 4.
 6. **Understanding and improving the App:** the product analytics described in Section 1.4.
 7. **Measuring our ads:** the TikTok events described in Section 1.5.
 8. **Support, security, and legal obligations:** answering your questions, verifying requests, protecting accounts and systems, complying with applicable law, and enforcing our [Terms of Service](terms-of-service.md).
@@ -153,8 +155,8 @@ GymBlock does **not** read which apps are installed on your iPhone, which apps y
 
 ## 4. Notifications and Live Activities
 
-- **Local notifications:** GymBlock can notify you when a rest ends and remind you if a workout has been left running. These are scheduled by the App on your iPhone, and their content never leaves your device.
-- **Push notifications:** if you allow notifications and are signed in, the App registers a push token with our database. Our server (a Supabase function) then sends pushes through **Apple Push Notification service**: when a friend joins with your code, nudges you, or finishes a workout (every workout, rarely, or none: choose in Settings → Buddy workouts or on the GymBuddy page), when a friend's streak is about to end, and occasionally a message from us about GymBlock, such as a new feature. The text of each push is stored in our database with the time it was sent. The token is removed when you log out or delete your account.
+- **Local notifications:** GymBlock can notify you when a rest ends, remind you if a workout has been left running, and remind you on your gym days. These are scheduled by the App on your iPhone, and their content never leaves your device.
+- **Push notifications:** if you allow notifications and are signed in, the App registers a push token with our database. Our server (a Supabase function) then sends pushes through **Apple Push Notification service**: when a friend joins you, nudges you, or finishes a workout (every workout, rarely, or none: choose in Settings → Buddy workouts or on the GymBuddy page), on the evening of a gym day a friend missed (one a day at most, and never with Buddy workouts set to none), and occasionally a message from us about GymBlock, such as a new feature. The text of each push is stored in our database with the time it was sent. The token is removed when you log out or delete your account.
 - **Turning them off:** iOS Settings → Notifications → GymBlock turns off all of them.
 - **Live Activity:** during a workout, GymBlock can show the current rest or set on your Lock Screen and in the Dynamic Island, rendered by iOS from data already on your iPhone.
 
@@ -179,7 +181,8 @@ We share your data only with the service providers below, each acting on our ins
 | Provider | Role | What they receive | Their policy |
 |---|---|---|---|
 | **Supabase** | Processor. Authentication, database, hosting, and sending push notifications | Everything in Sections 1 and 5: account, profile, settings, splits, workouts, sets, GymBuddy connections, device records and push tokens, push messages, subscription snapshot, and analytics events | [supabase.com/privacy](https://supabase.com/privacy) |
-| **RevenueCat** | Processor. Validates App Store purchases, reports whether GymBlock Pro is active, and records the two weeks of Pro from GymBuddy | An app user ID (your account ID, not your name or email), App Store receipts and transaction identifiers, product identifiers, entitlement status, and any GymBuddy grant | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
+| **RevenueCat** | Processor. Validates App Store purchases, reports whether GymBlock Pro is active, and keeps the record of any two weeks of Pro given through GymBuddy before that gift ended | An app user ID (your account ID, not your name or email), App Store receipts and transaction identifiers, product identifiers, entitlement status, and any past GymBuddy grant | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
+| **Vercel** | Processor. Hosts our website, including the page an invite link opens without GymBlock | The address of the page (an invite's address holds a GymBuddy code), your IP address, and your browser type, as any website's host does | [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy) |
 | **PostHog** | Processor. Product analytics | The analytics events in Section 1.4, with the install ID, a session ID, your account ID when you are signed in, device model, iOS and App version, locale, time zone, screen size, and your IP address when an event arrives (not used to find your location). Never your name, email address, or anything you type | [posthog.com/privacy](https://posthog.com/privacy) |
 | **TikTok** | Measures our ads on TikTok, and uses the events under its own terms | The events in Section 1.5, with the identifier for vendor, IP address, device model, iOS and App version, language and region, and user agent; the price and currency of a paid subscription. Never your name, email address, account ID, workouts, or anything you type | [tiktok.com/legal/privacy-policy](https://www.tiktok.com/legal/privacy-policy) |
 | **Apple** | Independent controller. Sign in with Apple, App Store billing, Apple Push Notification service, and the App Store's public version lookup | Your Apple Account and purchase records; when the App opens, a request to the App Store asking which version of GymBlock is current (with your IP address and region, nothing about your account); Apple shares your name and email (or a relay address) with us if you save your account with Apple; the push token and the text of each push notification sent to you | [apple.com/legal/privacy](https://www.apple.com/legal/privacy/) |
@@ -246,7 +249,7 @@ While we take reasonable measures to protect your data, no method of electronic 
 - **Deletion:** delete your account in Settings → Delete account, or email us.
 - **Export:** email **admin@sodhera.com** for a machine-readable (JSON) copy of your data within 30 days.
 - **Notifications:** choose how often a friend's workout reaches you in Settings → Buddy workouts, and turn off all notifications and Live Activities in iOS Settings.
-- **GymBuddy:** remove a friend at any time on the GymBuddy page, and they stop seeing your weeks.
+- **GymBuddy:** remove a friend at any time on the GymBuddy page, and you stop seeing each other's gym days. Take a break in Settings → Gym days, and your days off aren't shown as missed.
 - **Sign-in privacy:** Sign in with Apple lets you hide your email behind a private relay address.
 - **Analytics:** email us to object to, or request deletion of, the analytics events linked to you, in our database and in PostHog.
 - **Ad measurement:** the App never asks to track you, and TikTok never receives the advertising identifier. To object to the TikTok events in Section 1.5, email us; for data TikTok already holds, you can also contact TikTok through its privacy policy.
@@ -333,7 +336,7 @@ The following summary aligns with Apple's App Store privacy label categories:
 | Usage Data (product interaction; install, open, and new account events) | Analytics, App Functionality, Developer's Advertising or Marketing |
 | Diagnostics (error reports) | App Functionality, Analytics |
 | User Content (feature requests and comments) | App Functionality |
-| Other Data (onboarding answers, splits, preferences, GymBuddy connections and nudges, feature board votes and reports) | App Functionality |
+| Other Data (onboarding answers, gym days and breaks, splits, preferences, GymBuddy connections and nudges, feature board votes and reports) | App Functionality |
 
 ### Data Not Collected
 
