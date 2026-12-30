@@ -2,6 +2,26 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/sexercise/",
+      "destination": "/good-in-bed/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sexercise/privacy-policy.html",
+      "destination": "/good-in-bed/privacy-policy.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/sexercise/terms-and-conditions.html",
+      "destination": "/good-in-bed/terms-and-conditions.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/sexercise/support.html",
+      "destination": "/good-in-bed/support.html",
+      "statusCode": 301
+    },
+    {
       "source": "/app",
       "destination": "/download/",
       "statusCode": 301

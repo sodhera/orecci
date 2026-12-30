@@ -376,7 +376,7 @@ function alternates(p) {
 
 // ---------- shared header and footer (every page on orecci.com) ----------
 // The apps whose legal documents live on orecci.com, in the order the home page lists them.
-const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock'], ['my-circle', 'My Circle'], ['sexercise', 'Sexercise']];
+const LEGAL_APPS = [['speakingcoach', 'Speaking Coach'], ['verseblock', 'VerseBlock'], ['sleepblock', 'SleepBlock'], ['journalblock', 'JournalBlock'], ['bhetam', 'Bhetam'], ['jyotish', 'Jyotish Baje'], ['pdf-all-in-one', 'PDF All-in-One'], ['gymblock', 'GymBlock'], ['my-circle', 'My Circle'], ['good-in-bed', 'Good in Bed']];
 
 // Rough width of a label in Latin letters: CJK and other wide glyphs count double. Long labels hide
 // the header's Get the app pill on small phones (it's in the menu too).
@@ -707,7 +707,7 @@ function markdownCopy(p) {
 // The home page, the 404 page and every app's legal pages live in _src/static/<path>.html: a JSON
 // header (title, description, app, document tabs, note) and the page's own content, kept word for
 // word. They get the same header, footer and styles as the Speaking Coach pages, and the same page
-// counter unless the header says "track": false. My Circle's and Sexercise's policies promise that their pages don't count.
+// counter unless the header says "track": false. My Circle's and Good in Bed's policies promise that their pages don't count.
 const STATIC = path.join(SRC, 'static');
 const MONTHS = 'january february march april may june july august september october november december'.split(' ');
 let staticPages = [];
@@ -1218,7 +1218,7 @@ function main() {
   const redirects = fs.existsSync(redirectsFile) ? JSON.parse(fs.readFileSync(redirectsFile, 'utf8')) : [];
   for (const r of redirects) {
     if (allUrls.has(r.from)) console.error(`ERROR redirect from ${r.from} but that page still exists`);
-    if (!allUrls.has(r.to)) console.error(`ERROR redirect to ${r.to} which does not exist`);
+    if (!allUrls.has(r.to) && !fs.existsSync(path.join(SRC, 'static', r.to.endsWith('/') ? `${r.to}index.html` : r.to))) console.error(`ERROR redirect to ${r.to} which does not exist`);
   }
   // trailingSlash: /speaking-coach/x answers with a permanent redirect to /speaking-coach/x/, so each
   // page has one address (files with an extension are untouched).
